@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import { HolidayPackage } from '@/data/packagesData';
 import { findCatalogPackage } from '@/data/packageCatalog';
 import { findServerPackage, mapSupabaseRowToPackage, saveServerCustomPackages } from '@/lib/serverPackageStore';
+import { fetchFirestorePackage } from '@/lib/serverFirestore';
 import getSupabaseServer, { withTimeout, markSupabaseOffline, isSupabaseOffline } from '@/lib/supabaseServer';
 import { PackageDetailClientView } from '@/components/holidays/PackageDetailClientView';
 
@@ -38,6 +39,17 @@ const getMatchedPackage = cache(async (destinationParam: string, packageParam: s
     const catalogPkg = findCatalogPackage(decodedDestParam, decodedPkgParam);
     if (catalogPkg && isExactMatch(catalogPkg)) {
       return catalogPkg;
+    }
+  } catch (err) {}
+
+  // 3. Look in Cloud Firestore (Persistent across all devices & browsers)
+  try {
+    const firestorePkg = await fetchFirestorePackage(decodedPkgParam);
+    if (firestorePkg && isExactMatch(firestorePkg)) {
+      try {
+        saveServerCustomPackages([firestorePkg]);
+      } catch {}
+      return firestorePkg;
     }
   } catch (err) {}
 

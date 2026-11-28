@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { HolidayPackage } from '@/data/packagesData';
 import { findCatalogPackage } from '@/data/packageCatalog';
+import { fetchFirestorePackages, fetchFirestorePackage } from '@/lib/serverFirestore';
 import getSupabaseServer, { withTimeout, markSupabaseOffline, isSupabaseOffline } from '@/lib/supabaseServer';
 import {
   mapSupabaseRowToPackage,
@@ -46,6 +47,15 @@ export async function GET(req: Request) {
         return NextResponse.json({ success: true, package: catalogMatch, source: 'catalog' });
       }
 
+      // Check Cloud Firestore (Persistent across all devices & browsers)
+      try {
+        const firestoreMatch = await fetchFirestorePackage(queryParam);
+        if (firestoreMatch) {
+          saveServerCustomPackages([firestoreMatch]).catch(() => {});
+          return NextResponse.json({ success: true, package: firestoreMatch, source: 'firestore' });
+        }
+      } catch (fErr) {}
+
       // Check Supabase only if circuit breaker is not tripped
       if (!isSupabaseOffline()) {
         const supabaseServer = getSupabaseServer();
@@ -81,44 +91,23 @@ export async function GET(req: Request) {
     }
 
     // 2. Query all custom/MMT packages
-    if (!isSupabaseOffline()) {
-      const supabaseServer = getSupabaseServer();
-      if (supabaseServer) {
-        try {
-          const { data, error }: any = await withTimeout(
-            supabaseServer
-              .from('packages')
-              .select('*')
-              .order('created_at', { ascending: false }),
-            1000,
-            'Supabase packages query timed out'
-          );
-
-          if (!error && Array.isArray(data) && data.length > 0) {
-            const mapped = data.map(mapSupabaseRowToPackage);
-            return NextResponse.json({
-              success: true,
-              packages: mapped,
-              isLegacyDeleted: getServerIsLegacyDeleted(),
-              total: mapped.length,
-              source: 'supabase',
-            });
-          }
-        } catch (supaErr: any) {
-          console.warn('[API GET /api/packages] Supabase query note:', supaErr?.message || supaErr);
-          markSupabaseOffline(60000);
-        }
-      }
-    }
-
-    // Fallback to server local store
     const fallbackList = getServerCustomPackages();
+    let firestoreList: HolidayPackage[] = [];
+    try {
+      firestoreList = await fetchFirestorePackages();
+    } catch {}
+
+    const map = new Map<string, HolidayPackage>();
+    fallbackList.forEach((p) => map.set(p.id.toLowerCase(), p));
+    firestoreList.forEach((p) => map.set(p.id.toLowerCase(), p));
+    const mergedList = Array.from(map.values());
+
     return NextResponse.json({
       success: true,
-      packages: fallbackList,
+      packages: mergedList,
       isLegacyDeleted: getServerIsLegacyDeleted(),
-      total: fallbackList.length,
-      source: 'local_store',
+      total: mergedList.length,
+      source: firestoreList.length > 0 ? 'firestore_merged' : 'local_store',
     });
   } catch (error: any) {
     return NextResponse.json(

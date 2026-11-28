@@ -377,6 +377,9 @@ const initCloudListeners = () => {
   if (typeof window === 'undefined' || isCloudListenerInitialized) return;
   isCloudListenerInitialized = true;
 
+  // Immediately pull global packages from server API (which fetches Firestore) so new devices get everything
+  cloudStore.syncCustomPackagesFromServer().catch(() => {});
+
   // Sync server bookings and leads if on admin route
   if (window.location.pathname.startsWith('/admin')) {
     syncFromCloud();
@@ -945,10 +948,11 @@ export const cloudStore = {
         updated.push(normalizedPkg);
       }
 
-      // Sync to Cloud Firestore DB
+      // Sync to Cloud Firestore DB (clean undefined fields so Firestore never rejects)
       if (db) {
         try {
-          setDoc(doc(db, 'packages', normalizedPkg.id), normalizedPkg, { merge: true }).catch((err) => {
+          const cleanDoc = JSON.parse(JSON.stringify(normalizedPkg));
+          setDoc(doc(db, 'packages', normalizedPkg.id), cleanDoc, { merge: true }).catch((err) => {
             console.warn('[CloudStore] Firestore package save note:', err);
           });
         } catch (e) {
@@ -1120,9 +1124,12 @@ export const cloudStore = {
     for (let i = 0; i < pkgs.length; i += PKG_CHUNK) {
       const chunk = pkgs.slice(i, i + PKG_CHUNK);
       await Promise.all(
-        chunk.map((p) => setDoc(doc(db, 'packages', p.id), p, { merge: true }).catch((err) => {
-          console.warn(`[CloudStore] Failed to sync package ${p.id}:`, err);
-        }))
+        chunk.map((p) => {
+          const cleanP = JSON.parse(JSON.stringify(p));
+          return setDoc(doc(db, 'packages', p.id), cleanP, { merge: true }).catch((err) => {
+            console.warn(`[CloudStore] Failed to sync package ${p.id}:`, err);
+          });
+        })
       );
     }
 
