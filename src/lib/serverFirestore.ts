@@ -112,6 +112,24 @@ let cachedFirestorePackages: HolidayPackage[] | null = null;
 let lastCacheTime = 0;
 const CACHE_TTL_MS = 3000; // 3 seconds fast cache for serverless performance
 
+export async function fetchFirestoreSettings(): Promise<{ isLegacyDeleted: boolean; totalPackages: number } | null> {
+  try {
+    const res = await fetch(`${FIRESTORE_REST_BASE}/settings/package_config`, {
+      cache: 'no-store',
+      headers: { Accept: 'application/json' },
+    });
+    if (!res.ok) return null;
+    const data = await res.json().catch(() => ({}));
+    if (data && data.fields) {
+      return {
+        isLegacyDeleted: Boolean(data.fields.isLegacyDeleted?.booleanValue),
+        totalPackages: Number(data.fields.totalPackages?.integerValue || 0),
+      };
+    }
+  } catch (err) {}
+  return null;
+}
+
 export async function fetchFirestorePackages(): Promise<HolidayPackage[]> {
   const now = Date.now();
   if (cachedFirestorePackages && now - lastCacheTime < CACHE_TTL_MS) {

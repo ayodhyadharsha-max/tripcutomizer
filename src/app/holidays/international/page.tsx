@@ -1,6 +1,10 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import { HolidayListingView } from '@/components/holidays/HolidayListingView';
+import { fetchFirestorePackages } from '@/lib/serverFirestore';
+
+export const dynamic = 'force-dynamic';
+export const revalidate = 0;
 
 export const metadata: Metadata = {
   title: 'International Tour Packages 2026: 2,080+ Curated Worldwide Trips',
@@ -36,7 +40,8 @@ export const metadata: Metadata = {
   },
 };
 
-export default function InternationalHolidaysPage() {
+export default async function InternationalHolidaysPage() {
+  const firestorePackages = await fetchFirestorePackages().catch(() => []);
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'OfferCatalog',
@@ -113,6 +118,7 @@ export default function InternationalHolidaysPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <HolidayListingView
+        initialPackages={firestorePackages}
         title="International Tour Packages"
         subtitle="Explore Europe, Dubai, Bali, Singapore, Maldives, Thailand & Japan with flights, visas, 4-star hotels & Indian meals."
         badgeText="Worldwide Destinations"

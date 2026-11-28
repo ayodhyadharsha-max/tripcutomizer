@@ -4,6 +4,7 @@ import { findCatalogPackage } from '@/data/packageCatalog';
 import {
   fetchFirestorePackages,
   fetchFirestorePackage,
+  fetchFirestoreSettings,
   saveFirestorePackages,
   deleteFirestorePackage,
 } from '@/lib/serverFirestore';
@@ -107,10 +108,13 @@ export async function GET(req: Request) {
     firestoreList.forEach((p) => map.set(p.id.toLowerCase(), p));
     const mergedList = Array.from(map.values());
 
+    const firestoreSettings = await fetchFirestoreSettings().catch(() => null);
+    const isLegacyDel = firestoreSettings ? firestoreSettings.isLegacyDeleted : getServerIsLegacyDeleted();
+
     return NextResponse.json({
       success: true,
       packages: mergedList,
-      isLegacyDeleted: getServerIsLegacyDeleted(),
+      isLegacyDeleted: isLegacyDel,
       total: mergedList.length,
       source: firestoreList.length > 0 ? 'firestore_merged' : 'local_store',
     });

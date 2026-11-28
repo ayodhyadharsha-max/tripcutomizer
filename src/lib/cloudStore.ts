@@ -380,16 +380,34 @@ const initCloudListeners = () => {
   // Immediately pull global packages from server API (which fetches Firestore) so new devices get everything
   cloudStore.syncCustomPackagesFromServer().catch(() => {});
 
-  // If this device has user-edited packages in local storage, automatically push to server & Firestore in background
-  setTimeout(() => {
+  // If this device has packages in local storage (such as the 339 packages in admin Chrome), automatically push them to Firestore!
+  setTimeout(async () => {
     try {
-      const localPkgs = cloudStore.getCustomPackages().filter((p) => p.user_edited);
-      if (localPkgs.length > 0) {
-        fetch('/api/packages', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ packages: localPkgs }),
-        }).catch(() => {});
+      const allLocal = cloudStore.getCustomPackages();
+      if (allLocal.length > 5) {
+        // 1. Direct Cloud Firestore SDK sync (fast client-side)
+        if (db) {
+          const CHUNK = 25;
+          for (let i = 0; i < allLocal.length; i += CHUNK) {
+            const batch = allLocal.slice(i, i + CHUNK);
+            await Promise.all(
+              batch.map((p) => {
+                const cleanP = JSON.parse(JSON.stringify(p));
+                return setDoc(doc(db, 'packages', p.id), cleanP, { merge: true }).catch(() => {});
+              })
+            );
+          }
+        }
+        // 2. Dual-write via Server REST API in chunks of 30
+        const REST_CHUNK = 30;
+        for (let i = 0; i < allLocal.length; i += REST_CHUNK) {
+          const batch = allLocal.slice(i, i + REST_CHUNK);
+          await fetch('/api/packages', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ packages: batch }),
+          }).catch(() => {});
+        }
       }
     } catch {}
   }, 1000);
@@ -1137,14 +1155,20 @@ export const cloudStore = {
     const PKG_CHUNK = 25;
     for (let i = 0; i < pkgs.length; i += PKG_CHUNK) {
       const chunk = pkgs.slice(i, i + PKG_CHUNK);
-      await Promise.all(
-        chunk.map((p) => {
+      // Dual-write: Direct client Firestore SDK + Server REST API
+      await Promise.all([
+        ...chunk.map((p) => {
           const cleanP = JSON.parse(JSON.stringify(p));
           return setDoc(doc(db, 'packages', p.id), cleanP, { merge: true }).catch((err) => {
             console.warn(`[CloudStore] Failed to sync package ${p.id}:`, err);
           });
-        })
-      );
+        }),
+        fetch('/api/packages', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ packages: chunk }),
+        }).catch(() => null),
+      ]);
     }
 
     // 3. Batch Sync Bookings

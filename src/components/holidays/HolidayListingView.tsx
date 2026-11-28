@@ -215,9 +215,8 @@ export function HolidayListingView({
       (initialPackages.length === 50 || initialPackages.length === 80 || initialPackages.length === 130) &&
       !defaultDestinationSlug;
 
-    const sourcePool = isCategoryPage || isHoneymoonCategoryPage || isFilterModified || isOldDemoSubset
-      ? allCatalog
-      : (initialPackages && initialPackages.length > 0 ? initialPackages : allCatalog);
+    const poolCandidates = [allCatalog, initialPackages].filter((arr) => Array.isArray(arr) && arr.length > 0);
+    const sourcePool = poolCandidates.reduce((best, curr) => (curr.length > best.length ? curr : best), allCatalog);
 
     const deletedIds = new Set(cloudStore.getDeletedPackageIds().map((s) => s.toLowerCase().trim()));
     const nonDeletedPool = sourcePool.filter(
