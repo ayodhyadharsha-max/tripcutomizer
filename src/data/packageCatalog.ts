@@ -1,4 +1,7 @@
 import { HolidayPackage, ItineraryDay } from './packagesData';
+import bundledPackagesRaw from './allCustomPackages.json';
+
+const BUNDLED_PACKAGES: HolidayPackage[] = (bundledPackagesRaw as any) || [];
 
 export interface SectorDefinition {
   region: string;
@@ -1101,21 +1104,28 @@ function initializeCatalog(): { all: HolidayPackage[]; lookup: Map<string, Holid
 
   const lookup = new Map<string, HolidayPackage>();
   const all: HolidayPackage[] = [];
+  const seenKeys = new Set<string>();
 
-  // Register Curated Custom Packages First
-  CURATED_CUSTOM_PACKAGES.forEach((pkg) => {
+  // Helper to register package with aliases
+  const registerPkg = (pkg: HolidayPackage) => {
+    const key = (pkg.slug || pkg.id).toLowerCase().trim();
+    if (!key || seenKeys.has(key)) return;
+    seenKeys.add(key);
+    seenKeys.add(pkg.id.toLowerCase().trim());
     all.push(pkg);
+
     lookup.set(pkg.id.toLowerCase(), pkg);
     lookup.set(pkg.slug.toLowerCase(), pkg);
     lookup.set('pkg-' + pkg.slug.toLowerCase(), pkg);
     lookup.set(pkg.id.toLowerCase().replace(/^pkg-/, ''), pkg);
-    
+
     // Register Tirupati aliases so both old and new slugs resolve instantly
-    if (pkg.name.toLowerCase().includes('tirupati')) {
+    if (pkg.name.toLowerCase().includes('tirupati') || pkg.slug.toLowerCase().includes('tirupati')) {
       lookup.set('andhra-pradesh-soulful-tirupati-pilgrimage-3n4d-4d3n-mmt-2', pkg);
       lookup.set('tirupati-soulful-tirupati-pilgrimage-3n4d-4d3n-mmt-2', pkg);
       lookup.set('soulful-tirupati-pilgrimage-3n4d-4d3n-mmt-2', pkg);
       lookup.set('soulful-tirupati-pilgrimage-3n-4d', pkg);
+      lookup.set('andhra-pradesh-sacred-tirupati-mahabalipuram-chennai-trip-4n5d-5d4n-mmt-2', pkg);
     }
 
     // Register Vizag / Araku aliases so URL variants match seamlessly
@@ -1124,9 +1134,21 @@ function initializeCatalog(): { all: HolidayPackage[]; lookup: Map<string, Holid
       lookup.set('andhra-pradesh-vizag-adventure-escape-2n3d', pkg);
       lookup.set('vizag-adventure-escape-2n-3d', pkg);
       lookup.set('vizag-adventure-escape-2n3d', pkg);
-      lookup.set('andhra-pradesh-araku-valley-bliss-1n-2d', pkg);
     }
-  });
+
+    if (pkg.name.toLowerCase().includes('araku') || pkg.slug.toLowerCase().includes('araku')) {
+      lookup.set('andhra-pradesh-araku-valley-bliss-1n-2d', pkg);
+      lookup.set('andhra-pradesh-araku-valley-bliss-1n2d-2d1n-mmt-2', pkg);
+      lookup.set('araku-valley-bliss-1n-2d', pkg);
+      lookup.set('araku-valley-bliss-1n2d', pkg);
+    }
+  };
+
+  // 1. Register Bundled Packages First (Contains all user edits directly from backup JSON)
+  BUNDLED_PACKAGES.forEach(registerPkg);
+
+  // 2. Register Curated Custom Packages as additional fallback
+  CURATED_CUSTOM_PACKAGES.forEach(registerPkg);
 
   _memoizedAllCatalog = all;
   _memoizedLookupMap = lookup;
@@ -1135,6 +1157,7 @@ function initializeCatalog(): { all: HolidayPackage[]; lookup: Map<string, Holid
 }
 
 export function getAllCatalogPackages(): HolidayPackage[] {
+  const baseCatalog = initializeCatalog().all;
   // In browser runtime, seamlessly use user uploaded MMT Sync packages and ensure legacy is permanently deleted
   if (typeof window !== 'undefined') {
     try {
@@ -1162,19 +1185,17 @@ export function getAllCatalogPackages(): HolidayPackage[] {
         return Array.from(dedupMap.values());
       }
 
-      // If legacy is deleted and no custom packages loaded yet, fallback to clean curated packages
-      if (isLegacyDeleted) {
-        return CURATED_CUSTOM_PACKAGES.filter(
-          (cp) => !deletedIds.has(cp.id.toLowerCase().trim()) && !deletedIds.has(cp.slug.toLowerCase().trim())
-        );
-      }
+      // Fallback to bundled packages filtered by deleted IDs
+      return baseCatalog.filter(
+        (cp) => !deletedIds.has(cp.id.toLowerCase().trim()) && !deletedIds.has(cp.slug.toLowerCase().trim())
+      );
     } catch (e) {
-      return CURATED_CUSTOM_PACKAGES;
+      return baseCatalog;
     }
   }
 
-  // Server runtime: Never return 1000+ synthesized legacy packages; return clean curated packages
-  return CURATED_CUSTOM_PACKAGES;
+  // Server runtime: Return clean bundled packages (No 1000+ legacy, No duplicate loops)
+  return baseCatalog;
 }
 
 export function getCatalogPackageCount(): number {

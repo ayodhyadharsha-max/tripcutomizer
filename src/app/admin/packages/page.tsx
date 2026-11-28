@@ -170,11 +170,20 @@ export default function AdminPackagesPage() {
       refreshCatalogData();
     });
 
+    // Automatically push all local packages to Cloud Firestore on admin load so all devices & customers see them
+    const timer = setTimeout(() => {
+      const localPkgs = cloudStore.getCustomPackages();
+      if (localPkgs.length > 5) {
+        handleCloudPush();
+      }
+    }, 1200);
+
     // Listen to storage events across tabs
     const handleStorageUpdate = () => refreshCatalogData();
     window.addEventListener('storage', handleStorageUpdate);
     window.addEventListener('cloudstore_update', handleStorageUpdate);
     return () => {
+      clearTimeout(timer);
       window.removeEventListener('storage', handleStorageUpdate);
       window.removeEventListener('cloudstore_update', handleStorageUpdate);
     };

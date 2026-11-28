@@ -380,12 +380,44 @@ const initCloudListeners = () => {
   // Immediately pull global packages from server API (which fetches Firestore) so new devices get everything
   cloudStore.syncCustomPackagesFromServer().catch(() => {});
 
+  // If this device has packages in local storage (such as the 339 packages in admin Chrome), automatically push them to Firestore!
+  setTimeout(async () => {
+    try {
+      const allLocal = cloudStore.getCustomPackages();
+      if (allLocal.length > 5) {
+        // 1. Direct Cloud Firestore SDK sync (fast client-side)
+        if (db) {
+          const CHUNK = 25;
+          for (let i = 0; i < allLocal.length; i += CHUNK) {
+            const batch = allLocal.slice(i, i + CHUNK);
+            await Promise.all(
+              batch.map((p) => {
+                const cleanP = JSON.parse(JSON.stringify(p));
+                return setDoc(doc(db, 'packages', p.id), cleanP, { merge: true }).catch(() => {});
+              })
+            );
+          }
+        }
+        // 2. Dual-write via Server REST API in chunks of 30
+        const REST_CHUNK = 30;
+        for (let i = 0; i < allLocal.length; i += REST_CHUNK) {
+          const batch = allLocal.slice(i, i + REST_CHUNK);
+          await fetch('/api/packages', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ packages: batch }),
+          }).catch(() => {});
+        }
+      }
+    } catch {}
+  }, 1000);
+
   // Sync server bookings and leads if on admin route
   if (window.location.pathname.startsWith('/admin')) {
     syncFromCloud();
     setInterval(() => {
       syncFromCloud();
-    }, 30000);
+    }, 4000);
   }
 
   if (db) {

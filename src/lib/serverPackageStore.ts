@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { HolidayPackage } from '@/data/packagesData';
+import bundledPackagesRaw from '@/data/allCustomPackages.json';
 import {
   HYDERABAD_PREMIUM_PACKAGE,
   HYDERABAD_CITYSCAPE_PACKAGE,
@@ -198,6 +199,7 @@ export function getServerCustomPackages(): HolidayPackage[] {
     return memoryPackages;
   }
   const fromFile = loadPackagesFromFile();
+  const bundled = (bundledPackagesRaw as any) || [];
   const map = new Map<string, HolidayPackage>();
   map.set(HYDERABAD_PREMIUM_PACKAGE.id, HYDERABAD_PREMIUM_PACKAGE);
   map.set(HYDERABAD_CITYSCAPE_PACKAGE.id, HYDERABAD_CITYSCAPE_PACKAGE);
@@ -207,6 +209,11 @@ export function getServerCustomPackages(): HolidayPackage[] {
   map.set(VIZAG_ADVENTURE_ESCAPE_PACKAGE.id, VIZAG_ADVENTURE_ESCAPE_PACKAGE);
   map.set(ARAKU_VALLEY_BLISS_PACKAGE.id, ARAKU_VALLEY_BLISS_PACKAGE);
   map.set(SACRED_TIRUPATI_MAHABALIPURAM_CHENNAI_PACKAGE.id, SACRED_TIRUPATI_MAHABALIPURAM_CHENNAI_PACKAGE);
+
+  // Load bundled packages first
+  bundled.forEach((p: HolidayPackage) => {
+    map.set(p.id, p);
+  });
   fromFile.forEach((p) => {
     // If it's user edited or has updated_at, preserve it completely!
     if (p.user_edited || p.updated_at) {
