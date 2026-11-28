@@ -1062,7 +1062,7 @@ export const cloudStore = {
   },
 
   isLegacyPackagesDeleted: (): boolean => {
-    return getStoredData<boolean>(STORAGE_KEYS.LEGACY_PACKAGES_DELETED, false);
+    return true;
   },
 
   deleteLegacyPackages: (): void => {
@@ -1070,45 +1070,12 @@ export const cloudStore = {
     if (typeof window !== 'undefined') {
       window.dispatchEvent(new Event('cloudstore_update'));
     }
-
-    // Persist to Cloud Firestore settings so all devices know legacy is deleted
-    if (db) {
-      try {
-        setDoc(doc(db, 'settings', 'package_config'), { isLegacyDeleted: true, updatedAt: new Date().toISOString() }, { merge: true }).catch(() => {});
-      } catch (e) {}
-    }
-
-    if (typeof window !== 'undefined') {
-      try {
-        fetch('/api/packages', {
-          method: 'DELETE',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ action: 'delete_legacy' }),
-        }).catch(() => {});
-      } catch {}
-    }
   },
 
   restoreLegacyPackages: (): void => {
-    setStoredData(STORAGE_KEYS.LEGACY_PACKAGES_DELETED, false);
+    setStoredData(STORAGE_KEYS.LEGACY_PACKAGES_DELETED, true);
     if (typeof window !== 'undefined') {
       window.dispatchEvent(new Event('cloudstore_update'));
-    }
-
-    if (db) {
-      try {
-        setDoc(doc(db, 'settings', 'package_config'), { isLegacyDeleted: false, updatedAt: new Date().toISOString() }, { merge: true }).catch(() => {});
-      } catch (e) {}
-    }
-
-    if (typeof window !== 'undefined') {
-      try {
-        fetch('/api/packages', {
-          method: 'DELETE',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ action: 'restore_legacy' }),
-        }).catch(() => {});
-      } catch {}
     }
   },
 

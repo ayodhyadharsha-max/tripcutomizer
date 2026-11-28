@@ -115,19 +115,18 @@ export default function AdminPackagesPage() {
       activeList.push({ ...p, batch_source: 'mmt_sync' });
     });
 
-    // 2. Add base catalog packages if legacy not deleted
-    if (!legacyDeleted) {
+    // 2. Fallback to curated custom packages only if no custom packages uploaded
+    if (activeList.length === 0) {
       baseCatalog.forEach((p) => {
+        if ((p.batch_source || '') === 'legacy') return; // Permanently exclude all legacy
         const cleanId = (p.id || '').toLowerCase().trim();
         const cleanSlug = (p.slug || '').toLowerCase().trim();
-        const cleanName = (p.name || '').toLowerCase().trim();
         if (deletedIds.has(cleanId) || deletedIds.has(cleanSlug)) return;
-        if (seenIds.has(cleanId) || (cleanSlug && seenSlugs.has(cleanSlug)) || (cleanName && seenNames.has(cleanName))) return;
+        if (seenIds.has(cleanId) || (cleanSlug && seenSlugs.has(cleanSlug))) return;
 
         seenIds.add(cleanId);
         if (cleanSlug) seenSlugs.add(cleanSlug);
-        if (cleanName) seenNames.add(cleanName);
-        activeList.push({ ...p, batch_source: p.batch_source || 'legacy' });
+        activeList.push(p);
       });
     }
 
@@ -198,12 +197,10 @@ export default function AdminPackagesPage() {
 
   // Counts summary
   const counts = useMemo(() => {
-    const mmtSyncCount = packages.filter((p) => p.batch_source === 'mmt_sync').length;
-    const legacyCount = packages.filter((p) => (p.batch_source || 'legacy') === 'legacy').length;
     return {
       total: packages.length,
-      mmtSync: mmtSyncCount,
-      legacy: legacyCount,
+      mmtSync: packages.length,
+      legacy: 0,
     };
   }, [packages]);
 
@@ -448,26 +445,7 @@ export default function AdminPackagesPage() {
     }
   };
 
-  // Handle Delete All Legacy Packages
-  const handleConfirmDeleteLegacy = () => {
-    cloudStore.deleteLegacyPackages();
-    refreshCatalogData();
-    setIsDeleteModalOpen(false);
-    setActiveBatchFilter('mmt_sync');
-    setCurrentPage(1);
 
-    triggerNotification(
-      'All legacy packages have been deleted. Platform is now operating on MMT Sync packages.',
-      'info'
-    );
-  };
-
-  // Handle Restore Legacy Packages
-  const handleRestoreLegacy = () => {
-    cloudStore.restoreLegacyPackages();
-    refreshCatalogData();
-    triggerNotification('All legacy packages have been restored successfully.', 'success');
-  };
 
   // Delete Single Package (Supports both Custom & Legacy packages)
   const handleDeleteSinglePackage = (pkg: HolidayPackage) => {
@@ -1212,52 +1190,7 @@ export default function AdminPackagesPage() {
         </div>
       )}
 
-      {/* ======================================================== */}
-      {/* 2. CONFIRMATION POPUP MODAL: DELETE ALL LEGACY PACKAGES   */}
-      {/* ======================================================== */}
-      {isDeleteModalOpen && (
-        <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4 animate-in fade-in">
-          <div className="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-slate-200 space-y-4">
-            <div className="w-12 h-12 rounded-2xl bg-rose-100 text-rose-700 flex items-center justify-center mx-auto shadow-2xs">
-              <Trash2 className="w-6 h-6 text-rose-600" />
-            </div>
 
-            <div className="text-center space-y-2">
-              <h3 className="text-lg font-black text-slate-900">Delete All Legacy Packages?</h3>
-              <p className="text-xs text-slate-600 leading-relaxed">
-                This action will delete all <strong className="text-slate-900 font-bold">{counts.legacy.toLocaleString('en-IN')} legacy packages</strong> from the active platform.
-                <br />
-                <span className="block mt-1.5 text-emerald-800 font-bold bg-emerald-50 p-2 rounded-xl border border-emerald-200 text-[11px]">
-                  ✓ Your newly uploaded MMT Sync packages ({counts.mmtSync}) will remain 100% untouched and live.
-                </span>
-              </p>
-            </div>
-
-            <div className="p-3 bg-amber-50 rounded-xl text-[11px] text-amber-900 font-medium">
-              💡 <strong>Safety Note:</strong> You can restore these legacy packages at any time using the &quot;Restore Legacy Packages&quot; button.
-            </div>
-
-            <div className="flex items-center justify-end space-x-2 pt-2 border-t border-slate-100">
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => setIsDeleteModalOpen(false)}
-                className="text-xs font-bold"
-              >
-                Cancel / Keep Legacy
-              </Button>
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={handleConfirmDeleteLegacy}
-                className="text-xs font-black bg-rose-600 hover:bg-rose-700 text-white border-transparent"
-              >
-                Yes, Delete {counts.legacy.toLocaleString('en-IN')} Legacy Packages
-              </Button>
-            </div>
-          </div>
-        </div>
-      )}
 
       {/* Quick Package Creator & Editor Modal */}
       <QuickPackageCreatorModal

@@ -238,11 +238,7 @@ export function getServerCustomPackages(): HolidayPackage[] {
 }
 
 export function getServerIsLegacyDeleted(): boolean {
-  if (memoryLegacyDeleted !== null) {
-    return memoryLegacyDeleted;
-  }
-  memoryLegacyDeleted = loadLegacyDeletedFromFile();
-  return memoryLegacyDeleted;
+  return true;
 }
 
 export async function setServerLegacyDeleted(isDeleted: boolean): Promise<void> {
