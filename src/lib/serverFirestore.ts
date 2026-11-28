@@ -25,6 +25,43 @@ function parseFirestoreValue(val: any): any {
   return null;
 }
 
+export function encodeToFirestoreValue(val: any): any {
+  if (val === null || val === undefined) return { nullValue: null };
+  if (typeof val === 'string') return { stringValue: val };
+  if (typeof val === 'number') {
+    if (Number.isInteger(val)) return { integerValue: String(val) };
+    return { doubleValue: val };
+  }
+  if (typeof val === 'boolean') return { booleanValue: val };
+  if (Array.isArray(val)) {
+    return {
+      arrayValue: {
+        values: val.map(encodeToFirestoreValue),
+      },
+    };
+  }
+  if (typeof val === 'object') {
+    const fields: Record<string, any> = {};
+    for (const [k, v] of Object.entries(val)) {
+      if (v !== undefined) {
+        fields[k] = encodeToFirestoreValue(v);
+      }
+    }
+    return { mapValue: { fields } };
+  }
+  return { stringValue: String(val) };
+}
+
+export function encodePackageToFirestoreFields(pkg: HolidayPackage): Record<string, any> {
+  const fields: Record<string, any> = {};
+  for (const [k, v] of Object.entries(pkg)) {
+    if (v !== undefined) {
+      fields[k] = encodeToFirestoreValue(v);
+    }
+  }
+  return fields;
+}
+
 export function parseFirestoreDocToPackage(doc: any): HolidayPackage | null {
   if (!doc || !doc.fields) return null;
   const fields = doc.fields;
@@ -81,19 +118,32 @@ export async function fetchFirestorePackages(): Promise<HolidayPackage[]> {
     return cachedFirestorePackages;
   }
 
+  const allDocs: any[] = [];
+  let pageToken: string | null = null;
+  let iterations = 0;
+
   try {
-    const res = await fetch(`${FIRESTORE_REST_BASE}/packages?pageSize=100`, {
-      cache: 'no-store',
-      headers: { Accept: 'application/json' },
-    });
+    do {
+      iterations++;
+      const url: string = `${FIRESTORE_REST_BASE}/packages?pageSize=300${
+        pageToken ? `&pageToken=${encodeURIComponent(pageToken)}` : ''
+      }`;
+      const res = await fetch(url, {
+        cache: 'no-store',
+        headers: { Accept: 'application/json' },
+      });
 
-    if (!res.ok) {
-      return cachedFirestorePackages || [];
-    }
+      if (!res.ok) break;
 
-    const data = await res.json().catch(() => ({}));
-    if (Array.isArray(data.documents)) {
-      const parsedList = data.documents
+      const data = await res.json().catch(() => ({}));
+      if (Array.isArray(data.documents)) {
+        allDocs.push(...data.documents);
+      }
+      pageToken = data.nextPageToken || null;
+    } while (pageToken && iterations < 5);
+
+    if (allDocs.length > 0) {
+      const parsedList = allDocs
         .map(parseFirestoreDocToPackage)
         .filter((p: any): p is HolidayPackage => p !== null && Boolean(p.id));
       cachedFirestorePackages = parsedList;
@@ -125,4 +175,51 @@ export async function fetchFirestorePackage(slugOrId: string): Promise<HolidayPa
   );
 
   return match || null;
+}
+
+export async function saveFirestorePackage(pkg: HolidayPackage): Promise<boolean> {
+  if (!pkg || !pkg.id) return false;
+  try {
+    const cleanDoc = JSON.parse(JSON.stringify(pkg));
+    const fields = encodePackageToFirestoreFields(cleanDoc);
+    const docId = encodeURIComponent(pkg.id);
+    const res = await fetch(`${FIRESTORE_REST_BASE}/packages/${docId}`, {
+      method: 'PATCH',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({ fields }),
+    });
+    return res.ok;
+  } catch (err) {
+    console.warn('[serverFirestore] saveFirestorePackage error:', err);
+    return false;
+  }
+}
+
+export async function saveFirestorePackages(packages: HolidayPackage[]): Promise<number> {
+  let savedCount = 0;
+  for (const p of packages) {
+    if (p && p.id) {
+      const ok = await saveFirestorePackage(p);
+      if (ok) savedCount++;
+    }
+  }
+  // Invalidate in-memory cache so next fetch gets freshly saved data
+  cachedFirestorePackages = null;
+  return savedCount;
+}
+
+export async function deleteFirestorePackage(id: string): Promise<boolean> {
+  if (!id) return false;
+  try {
+    const docId = encodeURIComponent(id);
+    const res = await fetch(`${FIRESTORE_REST_BASE}/packages/${docId}`, {
+      method: 'DELETE',
+    });
+    cachedFirestorePackages = null;
+    return res.ok;
+  } catch (err) {
+    return false;
+  }
 }

@@ -28,21 +28,7 @@ const getMatchedPackage = cache(async (destinationParam: string, packageParam: s
     );
   };
 
-  // 1. Look in persistent server store first (0ms)
-  try {
-    const serverPkg = findServerPackage(decodedDestParam, decodedPkgParam);
-    if (serverPkg && isExactMatch(serverPkg)) return serverPkg;
-  } catch (err) {}
-
-  // 2. Look in static catalog (0ms)
-  try {
-    const catalogPkg = findCatalogPackage(decodedDestParam, decodedPkgParam);
-    if (catalogPkg && isExactMatch(catalogPkg)) {
-      return catalogPkg;
-    }
-  } catch (err) {}
-
-  // 3. Look in Cloud Firestore (Persistent across all devices & browsers)
+  // 1. Look in Cloud Firestore FIRST (Holds user's live custom edits across all devices & browsers)
   try {
     const firestorePkg = await fetchFirestorePackage(decodedPkgParam);
     if (firestorePkg && isExactMatch(firestorePkg)) {
@@ -50,6 +36,20 @@ const getMatchedPackage = cache(async (destinationParam: string, packageParam: s
         saveServerCustomPackages([firestorePkg]);
       } catch {}
       return firestorePkg;
+    }
+  } catch (err) {}
+
+  // 2. Look in persistent server store (0ms)
+  try {
+    const serverPkg = findServerPackage(decodedDestParam, decodedPkgParam);
+    if (serverPkg && isExactMatch(serverPkg)) return serverPkg;
+  } catch (err) {}
+
+  // 3. Look in static catalog (Fallback baseline)
+  try {
+    const catalogPkg = findCatalogPackage(decodedDestParam, decodedPkgParam);
+    if (catalogPkg && isExactMatch(catalogPkg)) {
+      return catalogPkg;
     }
   } catch (err) {}
 

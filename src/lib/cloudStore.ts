@@ -380,6 +380,20 @@ const initCloudListeners = () => {
   // Immediately pull global packages from server API (which fetches Firestore) so new devices get everything
   cloudStore.syncCustomPackagesFromServer().catch(() => {});
 
+  // If this device has user-edited packages in local storage, automatically push to server & Firestore in background
+  setTimeout(() => {
+    try {
+      const localPkgs = cloudStore.getCustomPackages().filter((p) => p.user_edited);
+      if (localPkgs.length > 0) {
+        fetch('/api/packages', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ packages: localPkgs }),
+        }).catch(() => {});
+      }
+    } catch {}
+  }, 1000);
+
   // Sync server bookings and leads if on admin route
   if (window.location.pathname.startsWith('/admin')) {
     syncFromCloud();

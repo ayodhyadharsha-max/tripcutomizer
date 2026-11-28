@@ -1,7 +1,12 @@
 import { NextResponse } from 'next/server';
 import { HolidayPackage } from '@/data/packagesData';
 import { findCatalogPackage } from '@/data/packageCatalog';
-import { fetchFirestorePackages, fetchFirestorePackage } from '@/lib/serverFirestore';
+import {
+  fetchFirestorePackages,
+  fetchFirestorePackage,
+  saveFirestorePackages,
+  deleteFirestorePackage,
+} from '@/lib/serverFirestore';
 import getSupabaseServer, { withTimeout, markSupabaseOffline, isSupabaseOffline } from '@/lib/supabaseServer';
 import {
   mapSupabaseRowToPackage,
@@ -24,7 +29,16 @@ export async function GET(req: Request) {
 
     // 1. Single package lookup by slug or id
     if (queryParam) {
-      // Check local server store first (0ms)
+      // Check Cloud Firestore FIRST (Holds user's live custom edits across all devices & browsers)
+      try {
+        const firestoreMatch = await fetchFirestorePackage(queryParam);
+        if (firestoreMatch) {
+          saveServerCustomPackages([firestoreMatch]).catch(() => {});
+          return NextResponse.json({ success: true, package: firestoreMatch, source: 'firestore' });
+        }
+      } catch (fErr) {}
+
+      // Check local server store (0ms)
       const localPackages = getServerCustomPackages();
       const strippedParam = queryParam.replace(/^pkg-/, '');
       const localMatch = localPackages.find(
@@ -41,20 +55,11 @@ export async function GET(req: Request) {
         return NextResponse.json({ success: true, package: localMatch, source: 'local_store' });
       }
 
-      // Check static catalog
+      // Check static catalog fallback
       const catalogMatch = findCatalogPackage('', queryParam);
       if (catalogMatch) {
         return NextResponse.json({ success: true, package: catalogMatch, source: 'catalog' });
       }
-
-      // Check Cloud Firestore (Persistent across all devices & browsers)
-      try {
-        const firestoreMatch = await fetchFirestorePackage(queryParam);
-        if (firestoreMatch) {
-          saveServerCustomPackages([firestoreMatch]).catch(() => {});
-          return NextResponse.json({ success: true, package: firestoreMatch, source: 'firestore' });
-        }
-      } catch (fErr) {}
 
       // Check Supabase only if circuit breaker is not tripped
       if (!isSupabaseOffline()) {
@@ -159,6 +164,11 @@ export async function POST(req: Request) {
 
     // 1. Always save to local server storage as persistent cache
     await saveServerCustomPackages(rawPackages).catch(() => {});
+
+    // 2. Persist to Cloud Firestore REST API so all devices and customers get it immediately!
+    await saveFirestorePackages(rawPackages).catch((fErr) => {
+      console.warn('[API POST /api/packages] saveFirestorePackages note:', fErr);
+    });
 
     if (isSupabaseOffline()) {
       return NextResponse.json({
@@ -283,6 +293,8 @@ export async function DELETE(req: Request) {
         }
       }
       await deleteServerCustomPackage(target, slug || undefined).catch(() => {});
+      if (id) await deleteFirestorePackage(id).catch(() => {});
+      if (slug && slug !== id) await deleteFirestorePackage(slug).catch(() => {});
       return NextResponse.json({ success: true, message: `Package ${target} deleted successfully` });
     }
 
