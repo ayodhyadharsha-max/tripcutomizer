@@ -103,20 +103,15 @@ export async function GET(req: Request) {
       firestoreList = await fetchFirestorePackages();
     } catch {}
 
-    const map = new Map<string, HolidayPackage>();
-    fallbackList.forEach((p) => map.set(p.id.toLowerCase(), p));
-    firestoreList.forEach((p) => map.set(p.id.toLowerCase(), p));
-    const mergedList = Array.from(map.values());
-
-    const firestoreSettings = await fetchFirestoreSettings().catch(() => null);
-    const isLegacyDel = firestoreSettings ? firestoreSettings.isLegacyDeleted : getServerIsLegacyDeleted();
+    // If Firestore has packages, use firestoreList directly so fallback packages are NEVER appended as duplicates (preventing 343 vs 338 bug)
+    const activeList = firestoreList.length > 0 ? firestoreList : fallbackList;
 
     return NextResponse.json({
       success: true,
-      packages: mergedList,
-      isLegacyDeleted: isLegacyDel,
-      total: mergedList.length,
-      source: firestoreList.length > 0 ? 'firestore_merged' : 'local_store',
+      packages: activeList,
+      isLegacyDeleted: true,
+      total: activeList.length,
+      source: firestoreList.length > 0 ? 'firestore' : 'server_store',
     });
   } catch (error: any) {
     return NextResponse.json(

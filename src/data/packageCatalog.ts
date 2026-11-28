@@ -2093,13 +2093,12 @@ function initializeCatalog(): { all: HolidayPackage[]; lookup: Map<string, Holid
 }
 
 export function getAllCatalogPackages(): HolidayPackage[] {
-  const baseCatalog = initializeCatalog().all;
-
-  // In browser runtime, seamlessly merge user uploaded MMT Sync packages and honor legacy delete
+  // In browser runtime, seamlessly use user uploaded MMT Sync packages and ensure legacy is permanently deleted
   if (typeof window !== 'undefined') {
     try {
       const rawLegacyDeleted = localStorage.getItem('tc_cloud_legacy_deleted_v1');
-      const isLegacyDeleted = rawLegacyDeleted ? JSON.parse(rawLegacyDeleted) : false;
+      // Default to TRUE because user permanently deleted legacy packages
+      const isLegacyDeleted = rawLegacyDeleted ? JSON.parse(rawLegacyDeleted) : true;
 
       const rawDeleted = localStorage.getItem('tc_cloud_deleted_packages_v1');
       const deletedIds = new Set<string>(
@@ -2109,50 +2108,31 @@ export function getAllCatalogPackages(): HolidayPackage[] {
       const rawCustom = localStorage.getItem('tc_cloud_custom_packages_v1');
       const customPackages: HolidayPackage[] = rawCustom ? JSON.parse(rawCustom) : [];
 
-      // Curated map for default fallback baseline only
-      const curatedMap = new Map<string, HolidayPackage>();
-      CURATED_CUSTOM_PACKAGES.forEach((cp) => {
-        curatedMap.set(cp.id.toLowerCase(), cp);
-        curatedMap.set(cp.slug.toLowerCase(), cp);
-      });
-
-      const sanitizedCustom = customPackages
-        .filter(
-          (cp) =>
-            !deletedIds.has(cp.id.toLowerCase().trim()) &&
-            !deletedIds.has(cp.slug.toLowerCase().trim())
-        )
-        .map((cp) => {
-          // If the package was edited by user, never overwrite user edits!
-          if (cp.user_edited) return cp;
-          const cur = curatedMap.get(cp.id.toLowerCase()) || curatedMap.get(cp.slug.toLowerCase());
-          if (cur) {
-            // Curated provides baseline defaults, user's cp fields take precedence
-            return { ...cur, ...cp };
+      if (customPackages.length > 0) {
+        // Return ONLY the user's custom packages, filtered by deleted IDs (No 1000+ legacy, No 343 duplicates)
+        const dedupMap = new Map<string, HolidayPackage>();
+        customPackages.forEach((cp) => {
+          const key = (cp.slug || cp.id).toLowerCase().trim();
+          if (!deletedIds.has((cp.id || '').toLowerCase().trim()) && !deletedIds.has((cp.slug || '').toLowerCase().trim())) {
+            dedupMap.set(key, cp);
           }
-          return cp;
         });
+        return Array.from(dedupMap.values());
+      }
 
-      // Avoid duplicates between sanitizedCustom and baseCatalog
-      const customIds = new Set(
-        sanitizedCustom.map((p) => p.id.toLowerCase()).concat(sanitizedCustom.map((p) => p.slug.toLowerCase()))
-      );
-      const nonDuplicateBase = baseCatalog.filter(
-        (p) =>
-          !customIds.has(p.id.toLowerCase()) &&
-          !customIds.has(p.slug.toLowerCase()) &&
-          !deletedIds.has(p.id.toLowerCase()) &&
-          !deletedIds.has(p.slug.toLowerCase())
-      );
-
-      const activeLegacy = isLegacyDeleted ? [] : nonDuplicateBase;
-      return [...sanitizedCustom, ...activeLegacy];
+      // If legacy is deleted and no custom packages loaded yet, fallback to clean curated packages
+      if (isLegacyDeleted) {
+        return CURATED_CUSTOM_PACKAGES.filter(
+          (cp) => !deletedIds.has(cp.id.toLowerCase().trim()) && !deletedIds.has(cp.slug.toLowerCase().trim())
+        );
+      }
     } catch (e) {
-      return baseCatalog;
+      return CURATED_CUSTOM_PACKAGES;
     }
   }
 
-  return baseCatalog;
+  // Server runtime: Never return 1000+ synthesized legacy packages; return clean curated packages
+  return CURATED_CUSTOM_PACKAGES;
 }
 
 export function getCatalogPackageCount(): number {
