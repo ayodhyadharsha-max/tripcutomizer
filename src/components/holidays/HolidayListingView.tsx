@@ -829,7 +829,7 @@ export function HolidayListingView({
                       {/* Image Thumbnail */}
                       <div className="md:col-span-4 relative h-56 md:h-auto bg-slate-100 min-h-[200px]">
                         <Image
-                          src={pkg.heroImage}
+                          src={pkg.heroImage || '/destinations/hero-holidays.jpg'}
                           alt={pkg.name}
                           fill
                           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
