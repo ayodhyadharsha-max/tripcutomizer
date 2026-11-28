@@ -1,5 +1,4 @@
 import { HolidayPackage, ItineraryDay } from './packagesData';
-import { getSectorCircuit } from './catalogCircuits';
 
 export interface SectorDefinition {
   region: string;

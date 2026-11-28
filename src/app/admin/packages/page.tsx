@@ -626,94 +626,39 @@ export default function AdminPackagesPage() {
             <Upload className="w-3.5 h-3.5 text-white" />
             <span>Bulk Upload Packages</span>
           </Button>
-
-          {/* Delete / Restore Legacy Packages Button */}
-          {!isLegacyDeleted ? (
-            <Button
-              variant="outline"
-              size="sm"
-              onClick={() => setIsDeleteModalOpen(true)}
-              className="text-xs font-bold text-rose-700 border-rose-300 hover:bg-rose-50 flex items-center space-x-1.5"
-            >
-              <Trash2 className="w-3.5 h-3.5 text-rose-600" />
-              <span>Delete Legacy Packages</span>
-            </Button>
-          ) : (
-            <Button
-              variant="outline"
-              size="sm"
-              onClick={handleRestoreLegacy}
-              className="text-xs font-bold text-indigo-700 border-indigo-300 hover:bg-indigo-50 flex items-center space-x-1.5"
-            >
-              <RefreshCw className="w-3.5 h-3.5 text-indigo-600" />
-              <span>Restore Legacy Packages</span>
-            </Button>
-          )}
         </div>
       </div>
 
-      {/* Legacy Deleted Status Banner */}
-      {isLegacyDeleted && (
-        <div className="p-4 bg-amber-50 border border-amber-300 rounded-2xl flex items-center justify-between text-xs text-amber-950 font-medium">
-          <div className="flex items-center space-x-2">
-            <ShieldAlert className="w-5 h-5 text-amber-600 shrink-0" />
-            <span>
-              <strong>Legacy Packages are currently Deleted / Deactivated.</strong> Only verified MMT Sync packages are active on the site.
-            </span>
-          </div>
-          <button
-            onClick={handleRestoreLegacy}
-            className="text-xs font-bold text-indigo-700 hover:underline flex items-center space-x-1 cursor-pointer"
-          >
-            <RefreshCw className="w-3.5 h-3.5 text-indigo-600" />
-            <span>Restore All Legacy Packages</span>
-          </button>
-        </div>
-      )}
-
       {/* Stats Cards Row */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         <Card className="p-4 bg-white border-slate-200">
           <div className="flex items-center justify-between">
             <span className="text-xs font-bold text-slate-500 uppercase">Total Catalog</span>
             <Layers className="w-4 h-4 text-brand-600" />
           </div>
-          <div className="mt-2 text-2xl font-black text-slate-900">{counts.total.toLocaleString('en-IN')}</div>
-          <span className="text-[10px] text-slate-400 font-semibold">Active packages in memory</span>
+          <div className="mt-2 text-2xl font-black text-slate-900">{packages.length.toLocaleString('en-IN')}</div>
+          <span className="text-[10px] text-slate-400 font-semibold">Active verified packages</span>
         </Card>
 
         <Card className="p-4 bg-white border-slate-200">
           <div className="flex items-center justify-between">
-            <span className="text-xs font-bold text-emerald-700 uppercase">MMT Sync (New)</span>
+            <span className="text-xs font-bold text-emerald-700 uppercase">Live Database</span>
             <CheckCircle2 className="w-4 h-4 text-emerald-600" />
           </div>
-          <div className="mt-2 text-2xl font-black text-emerald-700">{counts.mmtSync.toLocaleString('en-IN')}</div>
-          <span className="text-[10px] text-emerald-600 font-semibold">Uploaded via bulk importer</span>
+          <div className="mt-2 text-2xl font-black text-emerald-700">{packages.length.toLocaleString('en-IN')}</div>
+          <span className="text-[10px] text-emerald-600 font-semibold">100% active verified trips</span>
         </Card>
 
         <Card className="p-4 bg-white border-slate-200">
           <div className="flex items-center justify-between">
-            <span className="text-xs font-bold text-slate-500 uppercase">Legacy Packages</span>
-            <Compass className="w-4 h-4 text-slate-400" />
-          </div>
-          <div className="mt-2 text-2xl font-black text-slate-700">
-            {isLegacyDeleted ? '0 (Deleted)' : counts.legacy.toLocaleString('en-IN')}
-          </div>
-          <span className="text-[10px] text-slate-400 font-semibold">
-            {isLegacyDeleted ? 'Deactivated by admin' : 'Standard pre-loaded circuits'}
-          </span>
-        </Card>
-
-        <Card className="p-4 bg-white border-slate-200">
-          <div className="flex items-center justify-between">
-            <span className="text-xs font-bold text-slate-500 uppercase">Active View</span>
+            <span className="text-xs font-bold text-slate-500 uppercase">Filtered View</span>
             <Filter className="w-4 h-4 text-indigo-600" />
           </div>
           <div className="mt-2 text-2xl font-black text-indigo-700">
             {filteredPackages.length.toLocaleString('en-IN')}
           </div>
           <span className="text-[10px] text-slate-400 font-semibold">
-            Showing {activeBatchFilter === 'all' ? 'All' : activeBatchFilter === 'mmt_sync' ? 'MMT Sync' : 'Legacy'} packages
+            Showing filtered package matches
           </span>
         </Card>
       </div>
@@ -732,35 +677,7 @@ export default function AdminPackagesPage() {
                 activeBatchFilter === 'all' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600 hover:text-slate-900'
               }`}
             >
-              All Packages ({counts.total})
-            </button>
-
-            <button
-              onClick={() => {
-                setActiveBatchFilter('mmt_sync');
-                setCurrentPage(1);
-              }}
-              className={`px-4 py-2 rounded-xl transition-all cursor-pointer flex items-center space-x-1.5 ${
-                activeBatchFilter === 'mmt_sync'
-                  ? 'bg-emerald-600 text-white shadow-xs'
-                  : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              <span className="w-2 h-2 rounded-full bg-emerald-400" />
-              <span>MMT Sync ({counts.mmtSync})</span>
-            </button>
-
-            <button
-              onClick={() => {
-                setActiveBatchFilter('legacy');
-                setCurrentPage(1);
-              }}
-              className={`px-4 py-2 rounded-xl transition-all cursor-pointer flex items-center space-x-1.5 ${
-                activeBatchFilter === 'legacy' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              <span className="w-2 h-2 rounded-full bg-slate-400" />
-              <span>Legacy ({isLegacyDeleted ? 0 : counts.legacy})</span>
+              All Packages ({packages.length})
             </button>
           </div>
 
