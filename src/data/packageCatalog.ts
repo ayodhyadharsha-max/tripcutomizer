@@ -44,8 +44,8 @@ export const HYDERABAD_PREMIUM_PACKAGE: HolidayPackage = {
   isInternational: false,
   durationDays: 4,
   durationNights: 3,
-  startingPrice: 19999,
-  discountPrice: 24999,
+  startingPrice: 27999,
+  discountPrice: 35999,
   rating: 4.9,
   reviewsCount: 168,
   heroImage: '/destinations/andhra-pradesh.jpg',
@@ -183,8 +183,8 @@ export const HYDERABAD_CITYSCAPE_PACKAGE: HolidayPackage = {
   isInternational: false,
   durationDays: 5,
   durationNights: 4,
-  startingPrice: 14999,
-  discountPrice: 18999,
+  startingPrice: 19999,
+  discountPrice: 24999,
   rating: 4.8,
   reviewsCount: 142,
   heroImage: 'https://images.unsplash.com/photo-1572455857811-045fb4255b5d?w=1200&q=80&fm=webp&fit=crop',
@@ -330,7 +330,7 @@ export const HYDERABAD_EXCITING_RAMOJI_PACKAGE: HolidayPackage = {
   isInternational: false,
   durationDays: 4,
   durationNights: 3,
-  startingPrice: 12999,
+  startingPrice: 13999,
   discountPrice: 16999,
   rating: 4.8,
   reviewsCount: 135,
@@ -460,7 +460,7 @@ export const HYDERABAD_WEEKEND_SPECIAL_PACKAGE: HolidayPackage = {
   isInternational: false,
   durationDays: 3,
   durationNights: 2,
-  startingPrice: 9499,
+  startingPrice: 10999,
   discountPrice: 12999,
   rating: 4.8,
   reviewsCount: 118,
@@ -570,8 +570,8 @@ export const HYDERABAD_SRISAILAM_PACKAGE: HolidayPackage = {
   isInternational: false,
   durationDays: 4,
   durationNights: 3,
-  startingPrice: 13999,
-  discountPrice: 17999,
+  startingPrice: 19969,
+  discountPrice: 24999,
   rating: 4.9,
   reviewsCount: 145,
   heroImage: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=1200&q=80&fm=webp&fit=crop',
@@ -841,8 +841,8 @@ export const ARAKU_VALLEY_BLISS_PACKAGE: HolidayPackage = {
   isInternational: false,
   durationDays: 2,
   durationNights: 1,
-  startingPrice: 7999,
-  discountPrice: 9999,
+  startingPrice: 9499,
+  discountPrice: 12999,
   rating: 4.8,
   reviewsCount: 115,
   heroImage: '/packages/araku/araku-valley-card.webp',
@@ -1084,7 +1084,63 @@ export const SOULFUL_TIRUPATI_PILGRIMAGE_PACKAGE: HolidayPackage = {
   batch_source: 'mmt_sync',
 };
 
-export const SACRED_TIRUPATI_MAHABALIPURAM_CHENNAI_PACKAGE: HolidayPackage = SOULFUL_TIRUPATI_PILGRIMAGE_PACKAGE;
+export const SACRED_TIRUPATI_MAHABALIPURAM_CHENNAI_PACKAGE: HolidayPackage = {
+  id: "pkg-mmt-andhra-pradesh-sacred-tirupati-mahabalipuram-chennai-trip-4n5d-5d4n-mmt-2",
+  slug: "andhra-pradesh-sacred-tirupati-mahabalipuram-chennai-trip-4n5d-5d4n-mmt-2",
+  name: "Sacred Tirupati, Mahabalipuram & Chennai Trip (4N/5D)",
+  destination: "Andhra Pradesh",
+  destinationSlug: "andhra-pradesh",
+  state: "Andhra Pradesh",
+  stateSlug: "andhra-pradesh",
+  country: "India",
+  region: "South India",
+  isInternational: false,
+  durationDays: 5,
+  durationNights: 4,
+  startingPrice: 25000,
+  discountPrice: 29999,
+  rating: 4.8,
+  reviewsCount: 125,
+  heroImage: "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=1200&q=80&fm=webp&fit=crop",
+  gallery: [
+    "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=1200&q=80&fm=webp&fit=crop",
+    "https://images.unsplash.com/photo-1621682372775-533449e550ed?w=1200&q=80&fm=webp&fit=crop"
+  ],
+  highlights: [
+    "Airport/Railway Station Pickup, Hotel Transfer & Check-in, Marina Beach Visit",
+    "Hotel Breakfast, Hotel Check-out, Chennai to Tirupati Private Transfer, Sri Govindarajaswamy Temple",
+    "Tirumala Temple Visit, Sri Venkateswara Swamy Darshan, Tirumala Sightseeing, Return Transfer",
+    "Verified Stay: Chennai: Kansone Hotel And Banquets (1N) • Tirupati: Hotel MountView Comforts (3N)"
+  ],
+  inclusions: [
+    "4 Nights handpicked standard accommodation",
+    "Daily buffet breakfast at hotels",
+    "Private AC Cab for all intercity transfers and sightseeing",
+    "Tirupati Balaji Darshan assistance & laddu prasadam"
+  ],
+  exclusions: ["Airfare/train fare", "Personal expenses & temple VIP pass charges"],
+  itinerary: [
+    { dayNumber: 1, title: "Arrival in Chennai & Marina Beach", description: "Pickup and check-in to Kansone Hotel Chennai.", meals: ["None"], activities: ["Marina Beach", "Kapaleeshwarar Temple"], hotel: "Kansone Hotel And Banquets", transfers: "Private AC Cab" },
+    { dayNumber: 2, title: "Mahabalipuram Heritage to Tirupati", description: "Shore Temple visit and transfer to Tirupati.", meals: ["Breakfast"], activities: ["Shore Temple", "Pancha Rathas"], hotel: "Hotel MountView Comforts", transfers: "Private AC Cab" },
+    { dayNumber: 3, title: "Sacred Tirumala Balaji Darshan", description: "Holy Venkateswara Swamy temple darshan.", meals: ["Breakfast"], activities: ["Tirumala Darshan", "Padmavathi Temple"], hotel: "Hotel MountView Comforts", transfers: "Private AC Cab" },
+    { dayNumber: 4, title: "Srikalahasti Temple Excursion", description: "Visit Rahu-Ketu Kshetra at Srikalahasti.", meals: ["Breakfast"], activities: ["Srikalahasti Temple", "Local Bazaar"], hotel: "Hotel MountView Comforts", transfers: "Private AC Cab" },
+    { dayNumber: 5, title: "Departure with Divine Blessings", description: "Transfer to Chennai airport / railway station.", meals: ["Breakfast"], activities: ["Return Journey"], hotel: "Checkout", transfers: "Private AC Cab" }
+  ],
+  hotels: [
+    { name: "Kansone Hotel And Banquets", city: "Chennai", rating: "3-Star Standard", nights: 1 },
+    { name: "Hotel MountView Comforts", city: "Tirupati", rating: "3-Star Standard", nights: 3 }
+  ],
+  faqs: [],
+  theme: "Pilgrimage & Heritage",
+  hotelCategory: "3-Star Standard",
+  mealPlan: "Breakfast Included (CP)",
+  flightsIncluded: false,
+  transfersIncluded: true,
+  departureCity: "Flexible Origin",
+  batch_source: "mmt_sync",
+  updated_at: new Date().toISOString(),
+  user_edited: true
+};
 
 export const CURATED_CUSTOM_PACKAGES: HolidayPackage[] = [
   HYDERABAD_PREMIUM_PACKAGE,
@@ -1095,6 +1151,7 @@ export const CURATED_CUSTOM_PACKAGES: HolidayPackage[] = [
   VIZAG_ADVENTURE_ESCAPE_PACKAGE,
   ARAKU_VALLEY_BLISS_PACKAGE,
   SACRED_TIRUPATI_MAHABALIPURAM_CHENNAI_PACKAGE,
+  SOULFUL_TIRUPATI_PILGRIMAGE_PACKAGE,
 ];
 
 function initializeCatalog(): { all: HolidayPackage[]; lookup: Map<string, HolidayPackage> } {
