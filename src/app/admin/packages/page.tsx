@@ -153,7 +153,7 @@ export default function AdminPackagesPage() {
 
   // Download complete local packages as JSON file backup
   const handleDownloadBackup = () => {
-    const all = cloudStore.getCustomPackages();
+    const all = packages && packages.length > 0 ? packages : cloudStore.getCustomPackages();
     const blob = new Blob([JSON.stringify(all, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
