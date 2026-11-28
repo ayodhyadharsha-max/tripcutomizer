@@ -110,15 +110,21 @@ export function parseFirestoreDocToPackage(doc: any): HolidayPackage | null {
 
 let cachedFirestorePackages: HolidayPackage[] | null = null;
 let lastCacheTime = 0;
-const CACHE_TTL_MS = 3000; // 3 seconds fast cache for serverless performance
+let firestoreCooldownUntil = 0;
+const CACHE_TTL_MS = 60000; // 60 seconds cache for high-speed performance
 
 export async function fetchFirestoreSettings(): Promise<{ isLegacyDeleted: boolean; totalPackages: number } | null> {
+  if (Date.now() < firestoreCooldownUntil) return { isLegacyDeleted: true, totalPackages: 0 };
   try {
     const res = await fetch(`${FIRESTORE_REST_BASE}/settings/package_config`, {
       cache: 'no-store',
       headers: { Accept: 'application/json' },
+      signal: AbortSignal.timeout(600),
     });
-    if (!res.ok) return null;
+    if (!res.ok) {
+      if (res.status === 429) firestoreCooldownUntil = Date.now() + 60000;
+      return null;
+    }
     const data = await res.json().catch(() => ({}));
     if (data && data.fields) {
       return {
@@ -135,6 +141,9 @@ export async function fetchFirestorePackages(): Promise<HolidayPackage[]> {
   if (cachedFirestorePackages && now - lastCacheTime < CACHE_TTL_MS) {
     return cachedFirestorePackages;
   }
+  if (now < firestoreCooldownUntil) {
+    return cachedFirestorePackages || [];
+  }
 
   const allDocs: any[] = [];
   let pageToken: string | null = null;
@@ -149,9 +158,15 @@ export async function fetchFirestorePackages(): Promise<HolidayPackage[]> {
       const res = await fetch(url, {
         cache: 'no-store',
         headers: { Accept: 'application/json' },
+        signal: AbortSignal.timeout(800),
       });
 
-      if (!res.ok) break;
+      if (!res.ok) {
+        if (res.status === 429) {
+          firestoreCooldownUntil = Date.now() + 60000; // Cool down 60s if quota exceeded
+        }
+        break;
+      }
 
       const data = await res.json().catch(() => ({}));
       if (Array.isArray(data.documents)) {
@@ -170,6 +185,7 @@ export async function fetchFirestorePackages(): Promise<HolidayPackage[]> {
     }
   } catch (err) {
     console.warn('[serverFirestore] fetchFirestorePackages note:', err);
+    firestoreCooldownUntil = Date.now() + 30000;
   }
 
   return cachedFirestorePackages || [];
