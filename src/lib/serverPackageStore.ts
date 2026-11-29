@@ -124,6 +124,16 @@ const getPrimaryFilePath = (): string => {
   return path.join(dir, 'custom_packages.json');
 };
 
+const getSrcMasterFilePath = (): string => {
+  const dir = path.join(process.cwd(), 'src', 'data');
+  if (!fs.existsSync(dir)) {
+    try {
+      fs.mkdirSync(dir, { recursive: true });
+    } catch {}
+  }
+  return path.join(dir, 'allCustomPackages.json');
+};
+
 const getTmpFilePath = (): string => {
   return path.join('/tmp', 'tc_custom_packages.json');
 };
@@ -157,7 +167,7 @@ export function loadPackagesFromFile(): HolidayPackage[] {
 
 export function writePackagesToFile(packages: HolidayPackage[]): void {
   const jsonStr = JSON.stringify(packages, null, 2);
-  const paths = [getPrimaryFilePath(), getTmpFilePath()];
+  const paths = [getSrcMasterFilePath(), getPrimaryFilePath(), getTmpFilePath()];
   for (const p of paths) {
     try {
       fs.writeFileSync(p, jsonStr, 'utf-8');
