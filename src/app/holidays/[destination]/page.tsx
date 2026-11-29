@@ -167,6 +167,35 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       ) return true;
     }
 
+    // 17. Maharashtra, Mumbai, Lonavala, Mahabaleshwar, Shirdi, Matheran, Alibaug, Tadoba
+    if (
+      rawSlug === 'maharashtra' ||
+      rawSlug === 'mumbai' ||
+      rawSlug === 'lonavala' ||
+      rawSlug === 'mahabaleshwar' ||
+      rawSlug === 'matheran' ||
+      rawSlug === 'alibaug' ||
+      rawSlug === 'tadoba' ||
+      rawSlug === 'shirdi'
+    ) {
+      if (
+        rawSlug === 'maharashtra' &&
+        (dSlug === 'maharashtra' ||
+          (p.stateSlug && p.stateSlug === 'maharashtra') ||
+          (p.state && p.state.toLowerCase() === 'maharashtra') ||
+          dest.includes('maharashtra'))
+      ) {
+        return true;
+      }
+      if (
+        name.includes(rawSlug) ||
+        dSlug.includes(rawSlug) ||
+        (p.coveredCities && p.coveredCities.some((c) => c.toLowerCase().includes(rawSlug)))
+      ) {
+        return true;
+      }
+    }
+
     // Direct Destination / Country / Multi-City Circuit Match
     if (
       dSlug === rawSlug ||
