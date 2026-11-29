@@ -823,12 +823,12 @@ export function parsePackagesFromJson(jsonText: string): { packages: HolidayPack
     }
 
     items.forEach((item, idx) => {
-      const name = item.name || item.title || item.packageName;
+      const name = item.name || item.title || item.packageName || item.package_name || item.tour_name || item.tourName;
       if (!name) {
         errors.push(`Item ${idx + 1}: "name" is required.`);
         return;
       }
-      const destination = item.destination || item.city || 'India';
+      const destination = item.destination || item.city || item.location || item.state || 'India';
       const destinationSlug = item.destinationSlug ? slugify(item.destinationSlug) : slugify(destination);
       const durationDays = cleanNum(item.durationDays, item.itinerary ? item.itinerary.length : 5) || 5;
       const durationNights = cleanNum(item.durationNights, durationDays - 1) || Math.max(durationDays - 1, 1);
@@ -895,6 +895,8 @@ export function parsePackagesFromJson(jsonText: string): { packages: HolidayPack
         transfersIncluded: item.transfersIncluded !== undefined ? Boolean(item.transfersIncluded) : true,
         departureCity: item.departureCity || 'Flexible Origin',
         batch_source: 'mmt_sync', // CRITICAL: Tag as MMT Sync
+        user_edited: true,
+        updated_at: item.updated_at || new Date().toISOString(),
         itinerary,
         hotels: Array.isArray(item.hotels) && item.hotels.length > 0
           ? item.hotels

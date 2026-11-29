@@ -49850,5 +49850,1243 @@
       }
     ],
     "hotelCategory": "3-Star Deluxe"
+  },
+  {
+    "id": "pkg-mmt-andhra-pradesh-exciting-hyderabad-with-ramoji-film-city-3n4d-4d3n-mmt-3",
+    "slug": "andhra-pradesh-exciting-hyderabad-with-ramoji-film-city-3n4d-4d3n-mmt-3",
+    "name": "Exciting Hyderabad with Ramoji Film City (3N/4D)",
+    "destination": "Andhra Pradesh",
+    "destinationSlug": "andhra-pradesh",
+    "state": "Andhra Pradesh & Telangana",
+    "stateSlug": "andhra-pradesh",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 13999,
+    "discountPrice": 16999,
+    "rating": 4.8,
+    "reviewsCount": 135,
+    "heroImage": "https://images.unsplash.com/photo-1572455857811-045fb4255b5d?w=1200&q=80&fm=webp&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1572455857811-045fb4255b5d?w=1200&q=80&fm=webp&fit=crop",
+      "https://images.unsplash.com/photo-1605007493699-ce65834f8a00?w=1200&q=80&fm=webp&fit=crop",
+      "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=1200&q=80&fm=webp&fit=crop"
+    ],
+    "highlights": [
+      "Verified Stay at The Cent Hotel Hyderabad (3★ Standard)",
+      "Full-Day Excursion to Ramoji Film City with Guided Studio Passes Included",
+      "Heritage Walk: Charminar, Mecca Masjid & Chowmahalla Palace",
+      "Acoustic Golconda Fort & Royal Qutb Shahi Tombs Tour",
+      "Evening Hussain Sagar Lake Boat Cruise with Monolithic Buddha Views",
+      "Private AC Sedan Cab reserved exclusively for all transfers & sightseeing"
+    ],
+    "inclusions": [
+      "3 Nights accommodation at The Cent Hotel Hyderabad (3★ Standard)",
+      "Daily Breakfast & Dinner Included (MAP Plan)",
+      "Private AC Sedan vehicle for all airport/station transfers and scheduled sightseeing",
+      "Full-day Ramoji Film City tour excursion with entry tickets included",
+      "Hussain Sagar Lake boat cruise ticket to monolithic Buddha statue",
+      "All toll taxes, parking fees, driver allowance, and 5% GST included",
+      "24x7 Trip Customizer on-trip dedicated concierge support"
+    ],
+    "exclusions": [
+      "Airfare or train tickets (available upon request at live rates)",
+      "Monument camera fees, joy rides, and personal adventure activities",
+      "Personal expenses like laundry, room service, alcoholic drinks, and tips",
+      "Any services or meals not explicitly mentioned in package inclusions"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Hyderabad & Historic Charminar & Laad Bazaar Walk",
+        "description": "Arrive at Rajiv Gandhi International Airport (HYD) or Hyderabad / Secunderabad Railway Station. Meet our private chauffeur and transfer to The Cent Hotel Hyderabad. After check-in and leisure, proceed to the iconic Charminar, Mecca Masjid, Chowmahalla Palace, and Laad Bazaar famous for lacquer bangles and pearls.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Private Airport / Railway Station Pickup & Check-in at The Cent Hotel Hyderabad",
+          "Charminar & Historic Mecca Masjid Heritage Walk",
+          "Chowmahalla Palace Nizami Architecture Visit",
+          "Laad Bazaar Traditional Choodi & Pearl Shopping Walk"
+        ],
+        "hotel": "The Cent Hotel Hyderabad",
+        "transfers": "Private AC Cab Airport / Station Pickup & City Sightseeing"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Full-Day Ramoji Film City Studio Tour & Live Shows",
+        "description": "Enjoy delicious morning breakfast at hotel. Embark on a full-day private excursion to the world-famous Ramoji Film City. Discover magical film sets, live stunt shows, Action Studio, Eureka cultural performances, and thematic gardens. Return to The Cent Hotel Hyderabad in the evening.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Full-Day Excursion to Ramoji Film City Studio Tour",
+          "Live Action Stunt Shows & Eureka Dance Performances",
+          "Film Set Explorations & Action Studio Illusions",
+          "Eco-Zone Bird Park & Butterfly Garden Walk"
+        ],
+        "hotel": "The Cent Hotel Hyderabad",
+        "transfers": "Private AC Cab Full-Day Ramoji Film City Sightseeing"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Golconda Fort, Qutb Shahi Tombs, Salar Jung Museum & Hussain Sagar Sunset",
+        "description": "Morning breakfast at hotel. Head to the legendary medieval Golconda Fort, known for its acoustic clapping portico and royal palaces. Visit the nearby Qutb Shahi Tombs. Continue to Salar Jung Museum. Finish with a scenic sunset boat cruise on Hussain Sagar Lake.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Golconda Fort Citadel Tour with Clapping Portico & Royal Pavilions",
+          "Qutb Shahi Royal Tombs & Garden Monuments Tour",
+          "Salar Jung Museum Rare Antiquities & Musical Clock Viewing",
+          "Hussain Sagar Lake Scenic Sunset Boat Cruise to Buddha Statue"
+        ],
+        "hotel": "The Cent Hotel Hyderabad",
+        "transfers": "Private AC Cab for Full-Day Heritage & Lake Sightseeing"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Birla Mandir & Airport / Station Departure Transfer",
+        "description": "After breakfast, check out of The Cent Hotel Hyderabad. Visit the serene white marble Birla Mandir atop Naubat Pahad offering panoramic vistas of the twin cities. Chauffeur transfer to Hyderabad Airport or Railway Station for your return journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Birla Mandir White Marble Temple Visit on Naubat Pahad",
+          "Leisure Pearl & Handicraft Shopping in Abids / Banjara Hills",
+          "Private AC Vehicle Drop to Airport / Railway Station"
+        ],
+        "hotel": "Check-out completed (Departure Day)",
+        "transfers": "Private AC Cab Departure Airport / Railway Station Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "The Cent Hotel Hyderabad",
+        "city": "Hyderabad",
+        "rating": "4.8",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which hotels are provided in this Ramoji Film City package?",
+        "answer": "This package includes verified 3-Star accommodations at The Cent Hotel Hyderabad with attached bath, clean AC rooms, and daily meals. Upgrades to Grand Continent Premier Banjara Hills (4★ Deluxe) and Courtyard by Marriott Hyderabad (5★ Luxury) are available."
+      },
+      {
+        "question": "Are Ramoji Film City tickets included?",
+        "answer": "Yes! Full-day general entry tickets with guided studio tours and live entertainment shows are included with private vehicle transfers."
+      }
+    ],
+    "theme": "Entertainment & Heritage",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin / Hyderabad Pickup",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-admin-andhra-pradesh-vizag-adventure-escape-2n-3d",
+    "slug": "andhra-pradesh-vizag-adventure-escape-2n-3d",
+    "name": "Vizag Adventure Escape (2N/3D)",
+    "destination": "Andhra Pradesh",
+    "destinationSlug": "andhra-pradesh",
+    "state": "Andhra Pradesh",
+    "stateSlug": "andhra-pradesh",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 9499,
+    "discountPrice": 12999,
+    "rating": 4.8,
+    "reviewsCount": 128,
+    "heroImage": "/packages/araku/araku-valley-card.webp",
+    "gallery": [
+      "/packages/araku/araku-valley-card.webp",
+      "/packages/araku/ananthagiri-hills.avif",
+      "/packages/araku/borra-caves.avif",
+      "/packages/araku/katiki-waterfalls.avif",
+      "/packages/araku/chaparai-waterfalls.avif",
+      "/packages/araku/padmapuram-gardens.avif",
+      "/packages/araku/coffee-museum.avif",
+      "/packages/araku/tribal-museum.avif"
+    ],
+    "highlights": [
+      "Stay at verified scenic properties: Hotel Keys Select / Treebo Trend Vizag (1N) & At Home Prakruthi Resorts Araku (1N)",
+      "Scenic drive from Visakhapatnam to Araku Valley through Eastern Ghats & Ananthagiri Hills",
+      "Explore million-year-old Borra Caves with stalactite & stalagmite formations",
+      "Visit Padmapuram Botanical Gardens, Chaparai Waterfalls & Tribal Museum",
+      "Aromatic Organic Araku Coffee Plantation Tour & Coffee Museum Tasting",
+      "Vizag City Tour: Submarine Museum, Kailasagiri & Rishikonda Beach",
+      "Dedicated Private AC Sedan Cab from Vizag pickup to drop"
+    ],
+    "inclusions": [
+      "2 Nights verified hotel stay in Vizag & Araku Valley (Standard / Deluxe category)",
+      "Daily Breakfast & Dinner Included (MAP Plan)",
+      "Private AC Sedan vehicle for all transfers from Visakhapatnam and Araku sightseeing",
+      "Entry tickets to Borra Caves, Padmapuram Botanical Gardens & Tribal Museum",
+      "All toll taxes, parking fees, driver allowance, and 5% GST included",
+      "24x7 Trip Customizer on-trip dedicated concierge support"
+    ],
+    "exclusions": [
+      "Train or flight tickets to / from Visakhapatnam (available on request)",
+      "Camera fees, personal adventure sports, and joy rides",
+      "Personal expenses like room service, laundry, extra snacks, and tips",
+      "Any services or meals not explicitly mentioned in package inclusions"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Visakhapatnam & Coastal City Tour",
+        "description": "Morning pickup from Visakhapatnam Airport or Railway Station by private chauffeur. Check-in at your hotel in Vizag. Afternoon visit to the famous INS Kursura Submarine Museum, TU 142 Aircraft Museum on RK Beach, and scenic cable car ride to Kailasagiri Hilltop offering panoramic Bay of Bengal ocean views. Evening at Rishikonda Beach. Dinner and overnight stay in Visakhapatnam.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Private Pickup from Visakhapatnam Airport / Railway Station",
+          "Check-in at Hotel Keys Select / Treebo Trend Vizag (3★ Standard)",
+          "INS Kursura Submarine Museum & RK Beach Promenade",
+          "Kailasagiri Hilltop Ropeway & Bay of Bengal View",
+          "Rishikonda Beach Sunset & Relaxing Coastal Evening"
+        ],
+        "hotel": "Hotel Keys Select / Treebo Trend Vizag",
+        "transfers": "Private AC Cab Airport/Station Pickup & Vizag Sightseeing"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Visakhapatnam to Araku Valley via Borra Caves, Ananthagiri & Coffee Museum",
+        "description": "Morning pickup from hotel after breakfast. Embark on a picturesque drive through the Eastern Ghats and Ananthagiri Hills. Explore the breathtaking 1-million-year-old Borra Caves and visit Katiki Waterfalls (subject to accessibility). Continue through scenic coffee plantations and visit the Araku Coffee Museum and Tribal Museum. Check-in at At Home Prakruthi Resorts Araku. Dinner and overnight stay in Araku Valley.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Eastern Ghats & Ananthagiri Hills Drive",
+          "Guided Exploration of Borra Caves & Katiki Waterfalls",
+          "Araku Coffee Museum & Organic Coffee Tasting",
+          "Araku Tribal Museum Visit",
+          "Check-in at Valley Resort & Campfire Evening"
+        ],
+        "hotel": "At Home Prakruthi Resorts Araku",
+        "transfers": "Private AC Cab Vizag to Araku Valley with En-route Sightseeing"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Padmapuram Gardens, Chaparai Waterfalls & Drop to Visakhapatnam",
+        "description": "Wake up to the refreshing misty hill breeze and enjoy breakfast at the resort. Check out and visit Padmapuram Botanical Gardens, famous for its hanging tree huts and rare flora. Next, explore Chaparai Waterfalls surrounded by lush forests. Begin your scenic descent through the hills and transfer to Visakhapatnam Airport or Railway Station for your onward journey with timeless memories.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Resort Breakfast & Check-out Formalities",
+          "Padmapuram Botanical Gardens & Tree Hut Tour",
+          "Chaparai Water Cascade & Forest Stream Exploration",
+          "Scenic Valley Descent toward Visakhapatnam",
+          "Private AC Vehicle Drop to Vizag Airport / Railway Station"
+        ],
+        "hotel": "Check-out completed (Departure Day)",
+        "transfers": "Private AC Cab Araku to Visakhapatnam Airport / Station Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Hotel Keys Select Vizag",
+        "city": "Visakhapatnam",
+        "rating": "4.8",
+        "nights": 1
+      },
+      {
+        "name": "At Home Prakruthi Resorts",
+        "city": "Araku Valley",
+        "rating": "4.8",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which hotels are included in Vizag Adventure Escape (2N/3D)?",
+        "answer": "This package includes verified 3-Star Standard properties: 1 Night in Visakhapatnam at Hotel Keys Select / Treebo Trend Vizag, and 1 Night in Araku Valley at At Home Prakruthi Resorts with attached modern bath and daily breakfast & dinner included."
+      },
+      {
+        "question": "Is private transportation included throughout the tour?",
+        "answer": "Yes! A dedicated private AC vehicle (Sedan for 2-3 guests, Ertiga/Innova for groups) is provided from Vizag pickup to Vizag drop, covering all transfers, ghat roads, and sightseeing."
+      },
+      {
+        "question": "Can this package be customized with Vistadome train tickets?",
+        "answer": "Yes, 100%! We can arrange the scenic Vistadome train journey from Visakhapatnam to Araku on request, subject to IRCTC availability."
+      }
+    ],
+    "theme": "Nature & Hill Station",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Visakhapatnam Pickup & Drop",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-andhra-pradesh-araku-valley-bliss-1n2d-2d1n-mmt-2",
+    "slug": "andhra-pradesh-araku-valley-bliss-1n2d-2d1n-mmt-2",
+    "name": "Araku Valley Bliss (1N/2D)",
+    "destination": "Andhra Pradesh",
+    "destinationSlug": "andhra-pradesh",
+    "state": "Andhra Pradesh",
+    "stateSlug": "andhra-pradesh",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 9499,
+    "discountPrice": 12999,
+    "rating": 4.8,
+    "reviewsCount": 115,
+    "heroImage": "/packages/araku/araku-valley-card.webp",
+    "gallery": [
+      "/packages/araku/araku-valley-card.webp",
+      "/packages/araku/ananthagiri-hills.avif",
+      "/packages/araku/borra-caves.avif",
+      "/packages/araku/katiki-waterfalls.avif",
+      "/packages/araku/chaparai-waterfalls.avif",
+      "/packages/araku/padmapuram-gardens.avif",
+      "/packages/araku/coffee-museum.avif",
+      "/packages/araku/tribal-museum.avif"
+    ],
+    "highlights": [
+      "Stay at scenic Araku Valley verified resort with mountain views",
+      "Scenic drive from Visakhapatnam to Araku Valley through Eastern Ghats & Ananthagiri Hills",
+      "Explore million-year-old Borra Caves with stalactite & stalagmite formations",
+      "Visit Padmapuram Botanical Gardens & traditional Tribal Museum",
+      "Aromatic Organic Araku Coffee Plantation Tour & Coffee Museum Tasting",
+      "Chaparai Water Cascade & Katiki Waterfalls Nature Stopover",
+      "Dedicated Private AC Sedan Cab from Vizag pickup to drop"
+    ],
+    "inclusions": [
+      "1 Night verified hotel stay in Araku Valley (Standard / Deluxe category)",
+      "Daily Breakfast & Dinner Included (MAP Plan)",
+      "Private AC Sedan vehicle for all transfers from Visakhapatnam and Araku sightseeing",
+      "Entry tickets to Borra Caves, Padmapuram Botanical Gardens & Tribal Museum",
+      "All toll taxes, parking fees, driver allowance, and 5% GST included",
+      "24x7 Trip Customizer on-trip dedicated concierge support"
+    ],
+    "exclusions": [
+      "Train or flight tickets to / from Visakhapatnam (available on request)",
+      "Camera fees, personal adventure sports, and joy rides",
+      "Personal expenses like room service, laundry, extra snacks, and tips",
+      "Any services or meals not explicitly mentioned in package inclusions"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Visakhapatnam to Araku Valley via Borra Caves, Ananthagiri & Coffee Museum",
+        "description": "Morning pickup from Visakhapatnam Airport or Railway Station by our private chauffeur. Embark on a scenic drive climbing through the Eastern Ghats. Stop at the spectacular million-year-old Borra Caves and Katiki Waterfalls. Drive through lush green Ananthagiri hills and visit organic coffee plantations and the Araku Coffee Museum. Check-in to Vana Resort Araku. In the afternoon, visit the Araku Tribal Museum showcasing indigenous heritage. Savor delicious chef-cooked dinner and enjoy overnight stay at Vana Resort Araku.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Private Pickup from Visakhapatnam Airport / Railway Station",
+          "Scenic Eastern Ghats & Ananthagiri Hills Drive",
+          "Guided Exploration of Borra Caves & Katiki Waterfalls",
+          "Araku Coffee Museum & Tribal Museum Visit",
+          "Check-in at Vana Resort Araku & Relaxing Valley Evening"
+        ],
+        "hotel": "Vana Resort Araku (Standard Room)",
+        "transfers": "Private AC Cab Vizag to Araku with En-route Sightseeing"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Padmapuram Gardens, Chaparai Waterfalls & Drop to Visakhapatnam",
+        "description": "Wake up to the misty hill breeze and enjoy a wholesome breakfast at Vana Resort Araku. Check out and head to the historic Padmapuram Botanical Gardens, famous for its hanging tree cottages and rare orchids. Next, visit the picturesque Chaparai Water Cascade surrounded by dense forests. Begin your scenic descent toward Visakhapatnam. Transfer to Visakhapatnam Airport or Railway Station for your return journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Resort Breakfast & Check-out Formalities",
+          "Padmapuram Botanical Gardens & Tree Hut Tour",
+          "Chaparai Water Cascade & Forest Stream Exploration",
+          "Scenic Valley Descent toward Visakhapatnam",
+          "Private AC Vehicle Drop to Vizag Airport / Railway Station"
+        ],
+        "hotel": "Check-out completed (Departure Day)",
+        "transfers": "Private AC Cab Sightseeing & Visakhapatnam Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Vana Resort Araku (Standard Room)",
+        "city": "Araku Valley",
+        "rating": "4.8",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which hotel is provided in this Araku Valley package?",
+        "answer": "This package includes verified accommodations in Araku Valley with attached modern bath and daily meals as per selected plan. Upgrades to 4★ Deluxe are available on live rates."
+      },
+      {
+        "question": "Is transportation from Visakhapatnam included?",
+        "answer": "Yes! A dedicated private AC Sedan cab is provided exclusively for your group, picking you up from Visakhapatnam Airport or Railway Station, handling all Araku sightseeing, and dropping you back."
+      },
+      {
+        "question": "Can this package be customized for Vistadome train tickets?",
+        "answer": "Yes! We can arrange Vistadome train tickets between Vizag and Araku on request, subject to IRCTC availability."
+      }
+    ],
+    "theme": "Nature & Hill Station",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Visakhapatnam Pickup & Drop",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-madhya-pradesh-chitrakoot-1n-escape-1n2d-2d1n-mmt-1",
+    "name": "Chitrakoot 1N Escape (1N/2D)",
+    "slug": "madhya-pradesh-chitrakoot-1n-escape-1n2d-2d1n-mmt-1",
+    "destination": "Madhya Pradesh",
+    "destinationSlug": "madhya-pradesh",
+    "state": "Madhya Pradesh",
+    "stateSlug": "madhya-pradesh",
+    "country": "India",
+    "region": "India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 2627,
+    "discountPrice": 3200,
+    "rating": 4.8,
+    "reviewsCount": 120,
+    "heroImage": "/destinations/madhya-pradesh.jpg",
+    "gallery": [
+      "/destinations/madhya-pradesh.jpg"
+    ],
+    "highlights": [
+      "1 Night express stay in a 3-Star Deluxe hotel in Chitrakoot",
+      "Breakfast included at an ultra-saver rate",
+      "Ideal overnight stopover on a Prayagraj-Chitrakoot-Ayodhya pilgrimage"
+    ],
+    "inclusions": [
+      "1 Night accommodation in a 3-Star Deluxe hotel in Chitrakoot",
+      "Breakfast at the hotel & all taxes"
+    ],
+    "exclusions": [
+      "Intercity transfers & personal expenses"
+    ],
+    "theme": "Spiritual & Express",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Chitrakoot Arrival & Mandakini Ramghat Aarti",
+        "description": "Arrive in Chitrakoot, check in at your 3-star hotel, and visit Ramghat and Kamadgiri Temple.",
+        "meals": [],
+        "activities": [
+          "Chitrakoot Check-in"
+        ],
+        "hotel": "Mandakini Resort MPT / Hotel Bindu Chitrakoot (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Morning Darshan & Hotel Check-out",
+        "description": "After breakfast, check out from your hotel for your onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Self-arranged"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Madhya Pradesh 4-Star Deluxe Resort",
+        "city": "Madhya Pradesh",
+        "rating": "4.8",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this package be customized?",
+        "answer": "Yes, all hotel categories, cabs, and sightseeing are 100% customizable."
+      }
+    ]
+  },
+  {
+    "id": "pkg-mmt-madhya-pradesh-fantastic-kanha-guaranteed-safari-3n4d-4d3n-mmt-2",
+    "name": "Fantastic Kanha - Guaranteed Safari (3N/4D)",
+    "slug": "madhya-pradesh-fantastic-kanha-guaranteed-safari-3n4d-4d3n-mmt-2",
+    "destination": "Madhya Pradesh",
+    "destinationSlug": "madhya-pradesh",
+    "state": "Madhya Pradesh",
+    "stateSlug": "madhya-pradesh",
+    "country": "India",
+    "region": "India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 22656,
+    "discountPrice": 23840,
+    "rating": 4.8,
+    "reviewsCount": 120,
+    "heroImage": "/destinations/madhya-pradesh.jpg",
+    "gallery": [
+      "/destinations/madhya-pradesh.jpg"
+    ],
+    "highlights": [
+      "3 Nights stay at a 3-Star Jungle Resort in Kanha Tiger Reserve",
+      "Jabalpur Sightseeing: historic Madan Mahal Fort & cascading Dhuandhar Falls (Bhedaghat)",
+      "Private Intercity AC Car with Jabalpur / Nagpur Pickup & Drop"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in a 3-Star Jungle Resort in Kanha",
+      "Daily buffet breakfast & dinner at the resort (MAP plan)",
+      "Private Intercity AC Car for Airport/Station Pickup & Drop and Madan Mahal Fort & Dhuandhar Falls sightseeing",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets",
+      "Marble Rocks cable car/boat & camera fees",
+      "Personal expenses"
+    ],
+    "theme": "Wildlife & Nature",
+    "hotelCategory": "3-Star Jungle Resort",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Jabalpur Arrival: Madan Mahal Fort, Dhuandhar Falls & Drive to Kanha (160 km / 3.5 hrs)",
+        "description": "Pickup from Jabalpur Airport/Station, visit Madan Mahal Fort and Dhuandhar Falls at Bhedaghat, then drive to Kanha Tiger Reserve and check in at your jungle resort.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Madan Mahal Fort",
+          "Dhuandhar Falls"
+        ],
+        "hotel": "Tuli Tiger Resort / Kanha Jungle Lodge (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kanha National Park Tiger & Barasingha Safari Day",
+        "description": "Head into Kanha National Park (Mukki / Kisli / Kanha zone) to spot Royal Bengal Tigers and hard-ground Barasingha.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kanha Tiger Reserve Safari"
+        ],
+        "hotel": "Tuli Tiger Resort / Kanha Jungle Lodge (3-Star Deluxe)",
+        "transfers": "Jungle Safari Vehicle"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Bamni Dadar Sunset Point & Forest Buffer Walk",
+        "description": "Enjoy nature walks around Kanha sal meadows and tribal village crafts.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kanha Forest Leisure"
+        ],
+        "hotel": "Tuli Tiger Resort / Kanha Jungle Lodge (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Kanha to Jabalpur / Nagpur Airport Departure",
+        "description": "After breakfast, transfer back to Jabalpur or Nagpur Airport for your return flight home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Madhya Pradesh 4-Star Deluxe Resort",
+        "city": "Madhya Pradesh",
+        "rating": "4.8",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this package be customized?",
+        "answer": "Yes, all hotel categories, cabs, and sightseeing are 100% customizable."
+      }
+    ]
+  },
+  {
+    "id": "pkg-mmt-madhya-pradesh-charming-kanha-national-park-wildlife-special-2n3d-3d2n-mmt-3",
+    "name": "Charming Kanha National Park - Wildlife Special (2N/3D)",
+    "slug": "madhya-pradesh-charming-kanha-national-park-wildlife-special-2n3d-3d2n-mmt-3",
+    "destination": "Madhya Pradesh",
+    "destinationSlug": "madhya-pradesh",
+    "state": "Madhya Pradesh",
+    "stateSlug": "madhya-pradesh",
+    "country": "India",
+    "region": "India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 17148,
+    "discountPrice": 18044,
+    "rating": 4.8,
+    "reviewsCount": 120,
+    "heroImage": "/destinations/madhya-pradesh.jpg",
+    "gallery": [
+      "/destinations/madhya-pradesh.jpg"
+    ],
+    "highlights": [
+      "2 Nights stay at a 3-Star Jungle Resort in Kanha National Park",
+      "Explore Kanha National Park - inspiration behind Rudyard Kipling Jungle Book",
+      "Private Intercity AC Car with Jabalpur / Nagpur Pickup & Drop"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Jungle Resort in Kanha",
+      "Daily buffet breakfast & dinner at the resort (MAP plan)",
+      "Private Intercity AC Car for Airport/Station Pickup & Drop and 2 wildlife activities",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets",
+      "Safari camera fees & personal expenses"
+    ],
+    "theme": "Wildlife & Weekend",
+    "hotelCategory": "3-Star Jungle Resort",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Jabalpur / Nagpur Arrival & Drive to Kanha National Park (160 km / 3.5 hrs)",
+        "description": "Pickup from Jabalpur or Nagpur Airport/Station and drive into the sal forests of Kanha National Park. Check in at your jungle resort.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup"
+        ],
+        "hotel": "Tuli Tiger Resort / Kanha Jungle Lodge (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kanha National Park Wildlife Exploration",
+        "description": "Explore Kanha National Park core meadows in search of Royal Bengal Tigers, leopards, gaur, and Barasingha.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Kanha National Park"
+        ],
+        "hotel": "Tuli Tiger Resort / Kanha Jungle Lodge (3-Star Deluxe)",
+        "transfers": "Jungle Safari Vehicle"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Kanha to Jabalpur / Nagpur Airport Departure",
+        "description": "After breakfast, transfer back to Jabalpur or Nagpur Airport for your onward journey home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Madhya Pradesh 4-Star Deluxe Resort",
+        "city": "Madhya Pradesh",
+        "rating": "4.8",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this package be customized?",
+        "answer": "Yes, all hotel categories, cabs, and sightseeing are 100% customizable."
+      }
+    ]
+  },
+  {
+    "id": "pkg-mmt-madhya-pradesh-tristhal-with-chitrakoot-6n7d-7d6n-mmt-4",
+    "name": "Tristhal with Chitrakoot (6N/7D)",
+    "slug": "madhya-pradesh-tristhal-with-chitrakoot-6n7d-7d6n-mmt-4",
+    "destination": "Madhya Pradesh",
+    "destinationSlug": "madhya-pradesh",
+    "state": "Madhya Pradesh",
+    "stateSlug": "madhya-pradesh",
+    "country": "India",
+    "region": "India",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 46018,
+    "discountPrice": 48423,
+    "rating": 4.8,
+    "reviewsCount": 120,
+    "heroImage": "/destinations/madhya-pradesh.jpg",
+    "gallery": [
+      "/destinations/madhya-pradesh.jpg"
+    ],
+    "highlights": [
+      "Sacred 4-Dham Circuit: Varanasi (2N), Prayagraj (1N), Chitrakoot (1N) & Ayodhya (2N)",
+      "Kashi Vishwanath Temple, Annapurna Temple, Sankat Mochan, BHU, Sarnath & Ganga Aarti",
+      "Dashashwamedh Ghat, Manikarnika Ghat, Anand Bhawan, Chitrakoot & Shri Ram Janmabhoomi Ayodhya"
+    ],
+    "inclusions": [
+      "6 Nights accommodation across Varanasi, Prayagraj, Chitrakoot & Ayodhya in 5-Star, 4-Star & 3-Star Hotels",
+      "Daily buffet breakfast & dinner at all hotels (MAP plan)",
+      "Private Intercity AC Car for airport transfers and 6 sightseeing days",
+      "All interstate tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets",
+      "Boat rides, VIP darshan tickets & personal expenses"
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "5-Star, 4-Star & 3-Star Hotels",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Varanasi Arrival, Dashashwamedh Ghat & Evening Ganga Aarti",
+        "description": "Pickup from Varanasi Airport, check in at your hotel, and attend evening Ganga Aarti at Dashashwamedh Ghat.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Ganga Arti",
+          "Dashsahwamedh Ghat"
+        ],
+        "hotel": "Taj Ganges / Radisson Hotel Varanasi (5-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kashi Vishwanath, Annapurna, Sankat Mochan, BHU & Sarnath Tour",
+        "description": "Visit Manikarnika Ghat, Kashi Vishwanath Temple, Annapurna Temple, Sankat Mochan Temple, Benares Hindu University, and Sarnath.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kashi Vishwanath Temple",
+          "Annapurna Temple",
+          "Sankat Mochan Temple",
+          "Benares Hindu University",
+          "Sarnath",
+          "Manikarnika Ghat"
+        ],
+        "hotel": "Taj Ganges / Radisson Hotel Varanasi (5-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Varanasi to Prayagraj Triveni Sangam & Anand Bhawan (125 km / 3 hrs)",
+        "description": "Drive to Prayagraj, take a holy dip at Triveni Sangam, and visit Anand Bhawan and Hanuman Mandir.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Anand Bhawan"
+        ],
+        "hotel": "Kanha Shyam / Legend Hotel Prayagraj (4-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Prayagraj to Chitrakoot Sacred Temples & Ramghat Aarti (130 km / 3 hrs)",
+        "description": "Drive into Chitrakoot, visit Kamadgiri, Gupt Godavari, and attend evening Aarti at Mandakini Ramghat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Chitrakoot Sacred Circuit"
+        ],
+        "hotel": "Mandakini Resort MPT / Hotel Bindu Chitrakoot (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Chitrakoot to Ayodhya Dham Transfer (270 km / 5.5 hrs)",
+        "description": "Drive to Ayodhya Dham, check in at your hotel, and attend evening Saryu Ghat Aarti.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ayodhya Arrival & Saryu Aarti"
+        ],
+        "hotel": "Park Inn by Radisson / The Ramayana Hotel Ayodhya (4-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Shri Ram Janmabhoomi Mandir, Hanuman Garhi & Kanak Bhawan Darshan",
+        "description": "Seek blessings at Shri Ram Janmabhoomi Mandir, Hanuman Garhi, and Kanak Bhawan in Ayodhya.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ayodhya Temple Darshan"
+        ],
+        "hotel": "Park Inn by Radisson / The Ramayana Hotel Ayodhya (4-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Ayodhya / Lucknow / Varanasi Airport Departure",
+        "description": "After breakfast, transfer to Ayodhya, Lucknow, or Varanasi Airport for your return flight home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Madhya Pradesh 4-Star Deluxe Resort",
+        "city": "Madhya Pradesh",
+        "rating": "4.8",
+        "nights": 6
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this package be customized?",
+        "answer": "Yes, all hotel categories, cabs, and sightseeing are 100% customizable."
+      }
+    ]
+  },
+  {
+    "id": "pkg-mmt-madhya-pradesh-river-and-temples-of-chitrakoot-by-bus-3n4d-4d3n-mmt-5",
+    "name": "River and Temples of Chitrakoot by Bus (3N/4D)",
+    "slug": "madhya-pradesh-river-and-temples-of-chitrakoot-by-bus-3n4d-4d3n-mmt-5",
+    "destination": "Madhya Pradesh",
+    "destinationSlug": "madhya-pradesh",
+    "state": "Madhya Pradesh",
+    "stateSlug": "madhya-pradesh",
+    "country": "India",
+    "region": "India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 11292,
+    "discountPrice": 12400,
+    "rating": 4.8,
+    "reviewsCount": 120,
+    "heroImage": "/destinations/madhya-pradesh.jpg",
+    "gallery": [
+      "/destinations/madhya-pradesh.jpg"
+    ],
+    "highlights": [
+      "Return AC Bus Tickets to/from Chitrakoot included",
+      "3 Nights stay in a 3-Star Deluxe hotel in Chitrakoot with daily breakfast & dinner",
+      "Mandakini River ghats, Kamadgiri Parikrama, Gupt Godavari & Hanuman Dhara"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in a 3-Star Deluxe hotel in Chitrakoot",
+      "Return AC Bus Tickets included",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)"
+    ],
+    "exclusions": [
+      "Local auto/cab in Chitrakoot & personal expenses"
+    ],
+    "theme": "Spiritual & Budget",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "AC Bus Arrival in Chitrakoot & Mandakini River Walk",
+        "description": "Arrive in Chitrakoot via AC Bus, check in at your 3-star hotel, and attend evening Aarti at Ramghat.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Bus Tickets"
+        ],
+        "hotel": "Mandakini Resort MPT / Hotel Bindu Chitrakoot (3-Star Deluxe)",
+        "transfers": "AC Bus"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kamadgiri Parikrama & Bharat Milap Temple",
+        "description": "After breakfast, perform Kamadgiri Parikrama and visit Bharat Milap and Hanuman Dhara.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Chitrakoot Temples Leisure"
+        ],
+        "hotel": "Mandakini Resort MPT / Hotel Bindu Chitrakoot (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Gupt Godavari Caves & Sati Anusuya Ashram",
+        "description": "Explore Gupt Godavari caves and Sati Anusuya Ashram along the Mandakini River.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "River & Ashram Leisure"
+        ],
+        "hotel": "Mandakini Resort MPT / Hotel Bindu Chitrakoot (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Hotel Check-out & Return AC Bus",
+        "description": "After breakfast, check out and board your return AC Bus back home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Bus Tickets"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "AC Bus"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Madhya Pradesh 4-Star Deluxe Resort",
+        "city": "Madhya Pradesh",
+        "rating": "4.8",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this package be customized?",
+        "answer": "Yes, all hotel categories, cabs, and sightseeing are 100% customizable."
+      }
+    ]
+  },
+  {
+    "id": "pkg-mmt-madhya-pradesh-chitrakoot-3n-escape-room-meals-3n4d-4d3n-mmt-6",
+    "name": "Chitrakoot 3N Escape - Room & Meals (3N/4D)",
+    "slug": "madhya-pradesh-chitrakoot-3n-escape-room-meals-3n4d-4d3n-mmt-6",
+    "destination": "Madhya Pradesh",
+    "destinationSlug": "madhya-pradesh",
+    "state": "Madhya Pradesh",
+    "stateSlug": "madhya-pradesh",
+    "country": "India",
+    "region": "India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 6902,
+    "discountPrice": 7800,
+    "rating": 4.8,
+    "reviewsCount": 120,
+    "heroImage": "/destinations/madhya-pradesh.jpg",
+    "gallery": [
+      "/destinations/madhya-pradesh.jpg"
+    ],
+    "highlights": [
+      "3 Nights peaceful pilgrimage stay in a 3-Star Deluxe hotel in Chitrakoot",
+      "Daily buffet breakfast & dinner included at a super-saver rate",
+      "Minutes from Ramghat Mandakini Aarti & Kamadgiri Temple"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in a 3-Star Deluxe hotel in Chitrakoot",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Intercity transfers, local sightseeing cab & personal expenses"
+    ],
+    "theme": "Spiritual & Budget",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Chitrakoot Arrival & Ramghat Evening Aarti",
+        "description": "Arrive in Chitrakoot, check in at your 3-star hotel, and visit Ramghat for evening Mandakini Aarti.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Hotel Check-in"
+        ],
+        "hotel": "Mandakini Resort MPT / Hotel Bindu Chitrakoot (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kamadgiri Parikrama & Hanuman Dhara Leisure",
+        "description": "After breakfast, undertake Kamadgiri Parikrama and visit Hanuman Dhara at your own pace.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Chitrakoot Pilgrim Leisure"
+        ],
+        "hotel": "Mandakini Resort MPT / Hotel Bindu Chitrakoot (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Gupt Godavari & Sati Anusuya Ashram Leisure",
+        "description": "Explore Gupt Godavari limestone caves and Sati Anusuya Ashram.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ashram & Caves Leisure"
+        ],
+        "hotel": "Mandakini Resort MPT / Hotel Bindu Chitrakoot (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Hotel Check-out & Departure",
+        "description": "After breakfast, check out from your hotel for your onward journey home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Self-arranged"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Madhya Pradesh 4-Star Deluxe Resort",
+        "city": "Madhya Pradesh",
+        "rating": "4.8",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this package be customized?",
+        "answer": "Yes, all hotel categories, cabs, and sightseeing are 100% customizable."
+      }
+    ]
+  },
+  {
+    "id": "pkg-mmt-madhya-pradesh-essence-of-bandhavgarh-wildlife-6n7d-7d6n-mmt-7",
+    "name": "Essence of Bandhavgarh Wildlife (6N/7D)",
+    "slug": "madhya-pradesh-essence-of-bandhavgarh-wildlife-6n7d-7d6n-mmt-7",
+    "destination": "Madhya Pradesh",
+    "destinationSlug": "madhya-pradesh",
+    "state": "Madhya Pradesh",
+    "stateSlug": "madhya-pradesh",
+    "country": "India",
+    "region": "India",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 27327,
+    "discountPrice": 28755,
+    "rating": 4.8,
+    "reviewsCount": 120,
+    "heroImage": "/destinations/madhya-pradesh.jpg",
+    "gallery": [
+      "/destinations/madhya-pradesh.jpg"
+    ],
+    "highlights": [
+      "Complete Central India Wildlife & Heritage Trail: Khajuraho (2N), Panna (1N), Bandhavgarh (2N) & Jabalpur (1N)",
+      "UNESCO Khajuraho Temples, Pandav Falls, Raneh Falls & Panna National Park",
+      "2 Nights at Bandhavgarh National Park + Jabalpur Bhedaghat Marble Rocks"
+    ],
+    "inclusions": [
+      "6 Nights accommodation (2N Khajuraho, 1N Panna, 2N Bandhavgarh, 1N Jabalpur) in 3-Star Deluxe hotels",
+      "Daily buffet breakfast & dinner at all hotels (MAP plan)",
+      "Private Intercity AC Car for airport/station transfers and 3 sightseeing circuits",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets",
+      "Jungle Safari permits & monument entry tickets",
+      "Personal expenses"
+    ],
+    "theme": "Wildlife & Heritage",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Khajuraho Arrival & Western Group of Temples",
+        "description": "Pickup from Khajuraho Airport/Station, check in at your hotel, and explore the UNESCO World Heritage Western Group of Temples.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup"
+        ],
+        "hotel": "Hotel Isabel Palace / Clarks Khajuraho (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Raneh Falls Canyon & Pandav Falls Excursion",
+        "description": "After breakfast, visit the volcanic crystalline canyon of Raneh Falls and the lush gorge of Pandav Falls.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Pandav Falls",
+          "Raneh Falls"
+        ],
+        "hotel": "Hotel Isabel Palace / Clarks Khajuraho (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Khajuraho to Panna National Park Transfer (45 km / 1 hr)",
+        "description": "Drive to Panna Tiger Reserve along the Ken River and explore Panna National Park.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Panna National Park"
+        ],
+        "hotel": "Ken River Lodge / Pashan Garh Buffer Stay Panna (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Panna to Bandhavgarh National Park Drive (175 km / 4 hrs)",
+        "description": "Drive through Bundelkhand countryside to Bandhavgarh National Park and check in at your jungle resort.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Bandhavgarh Arrival"
+        ],
+        "hotel": "Bandhavgarh Jungle Lodge / Tiger Trails Resort (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Bandhavgarh National Park Tiger Tracking Day",
+        "description": "Spend the day exploring Bandhavgarh National Park core forests (optional morning/evening Tiger Safari).",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Bandhavgarh National Park"
+        ],
+        "hotel": "Bandhavgarh Jungle Lodge / Tiger Trails Resort (3-Star Deluxe)",
+        "transfers": "Jungle Safari Vehicle"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Bandhavgarh to Jabalpur & Dhuandhar Falls (170 km / 3.5 hrs)",
+        "description": "Drive to Jabalpur, check in at your hotel, and visit Dhuandhar Falls and Marble Rocks at Bhedaghat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Jabalpur Arrival"
+        ],
+        "hotel": "Hotel Vijan Mahal / Narmada Jacksons Jabalpur (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Jabalpur Airport / Station Departure",
+        "description": "After breakfast, transfer to Jabalpur Airport or Railway Station for your onward journey home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Madhya Pradesh 4-Star Deluxe Resort",
+        "city": "Madhya Pradesh",
+        "rating": "4.8",
+        "nights": 6
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this package be customized?",
+        "answer": "Yes, all hotel categories, cabs, and sightseeing are 100% customizable."
+      }
+    ]
   }
 ]

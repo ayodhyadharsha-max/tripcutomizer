@@ -105,8 +105,18 @@ const setStoredData = <T>(key: string, data: T): void => {
     localStorage.setItem(key, serializedNew);
     window.dispatchEvent(new Event('storage'));
     window.dispatchEvent(new CustomEvent('cloudstore_update', { detail: { key, data } }));
-  } catch (e) {
-    console.error('Failed to write cloud storage key', key, e);
+  } catch (e: any) {
+    if (e?.name === 'QuotaExceededError' || e?.code === 22 || e?.code === 1014) {
+      console.warn('LocalStorage quota exceeded for key', key, '- clearing obsolete cache');
+      try {
+        localStorage.removeItem('tc_cloud_cache');
+        localStorage.setItem(key, JSON.stringify(data));
+      } catch (retryErr) {
+        console.warn('Storage full, falling back to in-memory/server persistence');
+      }
+    } else {
+      console.error('Failed to write cloud storage key', key, e);
+    }
   }
 };
 

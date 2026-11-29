@@ -83,11 +83,25 @@ export default function AdminPackagesPage() {
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   // Load packages and legacy status on mount
-  const refreshCatalogData = () => {
+  const refreshCatalogData = (overrideList?: HolidayPackage[]) => {
     const legacyDeleted = cloudStore.isLegacyPackagesDeleted();
     setIsLegacyDeleted(legacyDeleted);
 
     const deletedIds = new Set(cloudStore.getDeletedPackageIds().map((s) => s.toLowerCase().trim()));
+
+    if (overrideList && Array.isArray(overrideList) && overrideList.length > 0) {
+      const activeMap = new Map<string, HolidayPackage>();
+      overrideList.forEach((p) => {
+        const cleanId = (p.id || '').toLowerCase().trim();
+        const cleanSlug = (p.slug || '').toLowerCase().trim();
+        if (!deletedIds.has(cleanId) && !deletedIds.has(cleanSlug)) {
+          activeMap.set(cleanId || cleanSlug, { ...p, batch_source: 'mmt_sync' });
+        }
+      });
+      setPackages(Array.from(activeMap.values()));
+      return;
+    }
+
     const baseCatalog = getAllCatalogPackages();
 
     // Use clean master catalog, merging any freshly user-edited items
@@ -104,19 +118,44 @@ export default function AdminPackagesPage() {
       }
     });
 
-    // If user edited specific packages locally, overlay them
+    // Overlay all custom and imported packages
     customMmt.forEach((p) => {
-      if (p.user_edited) {
-        const cleanId = (p.id || '').toLowerCase().trim();
-        const cleanSlug = (p.slug || '').toLowerCase().trim();
-        if (!deletedIds.has(cleanId) && !deletedIds.has(cleanSlug)) {
-          activeMap.set(cleanId || cleanSlug, { ...p, batch_source: 'mmt_sync' });
-        }
+      const cleanId = (p.id || '').toLowerCase().trim();
+      const cleanSlug = (p.slug || '').toLowerCase().trim();
+      if (!deletedIds.has(cleanId) && !deletedIds.has(cleanSlug)) {
+        activeMap.set(cleanId || cleanSlug, { ...p, batch_source: 'mmt_sync' });
       }
     });
 
     const activeList = Array.from(activeMap.values());
     setPackages(activeList);
+
+    // Also fetch latest server packages asynchronously to keep table perfectly in sync
+    if (typeof window !== 'undefined') {
+      fetch('/api/packages')
+        .then((res) => res.json())
+        .then((data) => {
+          if (data.success && Array.isArray(data.packages)) {
+            const sMap = new Map<string, HolidayPackage>();
+            data.packages.forEach((p: HolidayPackage) => {
+              const cleanId = (p.id || '').toLowerCase().trim();
+              const cleanSlug = (p.slug || '').toLowerCase().trim();
+              if (!deletedIds.has(cleanId) && !deletedIds.has(cleanSlug)) {
+                sMap.set(cleanId || cleanSlug, { ...p, batch_source: 'mmt_sync' });
+              }
+            });
+            customMmt.forEach((p) => {
+              const cleanId = (p.id || '').toLowerCase().trim();
+              const cleanSlug = (p.slug || '').toLowerCase().trim();
+              if (!deletedIds.has(cleanId) && !deletedIds.has(cleanSlug)) {
+                sMap.set(cleanId || cleanSlug, { ...p, batch_source: 'mmt_sync' });
+              }
+            });
+            setPackages(Array.from(sMap.values()));
+          }
+        })
+        .catch(() => {});
+    }
   };
 
   const [isSyncingToCloud, setIsSyncingToCloud] = useState(false);
@@ -372,9 +411,22 @@ export default function AdminPackagesPage() {
         });
       }
 
-      // 3. Refresh catalog data and close modal smoothly
+      // 3. Immediately update UI state with newly imported packages
+      setPackages((prev) => {
+        const map = new Map<string, HolidayPackage>();
+        prev.forEach((p) => {
+          const k = (p.id || p.slug || '').toLowerCase().trim();
+          if (k) map.set(k, p);
+        });
+        sanitizedToImport.forEach((p) => {
+          const k = (p.id || p.slug || '').toLowerCase().trim();
+          if (k) map.set(k, { ...p, batch_source: 'mmt_sync' });
+        });
+        return Array.from(map.values());
+      });
+
       cloudStore.saveCustomPackages(sanitizedToImport);
-      refreshCatalogData();
+      refreshCatalogData(sanitizedToImport);
       setIsUploadModalOpen(false);
       setUploadedFile(null);
       setPastedJsonText('');
@@ -382,7 +434,7 @@ export default function AdminPackagesPage() {
       setParsedPreviewPackages([]);
       setUploadProgress(null);
       if (fileInputRef.current) fileInputRef.current.value = '';
-      setActiveBatchFilter('mmt_sync');
+      setActiveBatchFilter('all');
       setSelectedDestination('all');
       setSearchQuery('');
       setCurrentPage(1);
@@ -399,8 +451,20 @@ export default function AdminPackagesPage() {
         );
       }
     } catch (netErr: any) {
+      setPackages((prev) => {
+        const map = new Map<string, HolidayPackage>();
+        prev.forEach((p) => {
+          const k = (p.id || p.slug || '').toLowerCase().trim();
+          if (k) map.set(k, p);
+        });
+        sanitizedToImport.forEach((p) => {
+          const k = (p.id || p.slug || '').toLowerCase().trim();
+          if (k) map.set(k, { ...p, batch_source: 'mmt_sync' });
+        });
+        return Array.from(map.values());
+      });
       cloudStore.saveCustomPackages(sanitizedToImport);
-      refreshCatalogData();
+      refreshCatalogData(sanitizedToImport);
       setIsUploadModalOpen(false);
       setUploadedFile(null);
       setPastedJsonText('');
@@ -408,7 +472,7 @@ export default function AdminPackagesPage() {
       setParsedPreviewPackages([]);
       setUploadProgress(null);
       if (fileInputRef.current) fileInputRef.current.value = '';
-      setActiveBatchFilter('mmt_sync');
+      setActiveBatchFilter('all');
       setSelectedDestination('all');
       setSearchQuery('');
       setCurrentPage(1);
