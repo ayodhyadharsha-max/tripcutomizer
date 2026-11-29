@@ -1,7 +1,6 @@
 import { NextResponse } from 'next/server';
 import fs from 'fs';
 import path from 'path';
-import getSupabaseServer from '@/lib/supabaseServer';
 import { verifyAdminRequest } from '@/lib/security/adminAuth';
 import { checkRateLimit, sanitizeInput } from '@/lib/security/sanitizer';
 
@@ -87,55 +86,8 @@ export async function GET(req: Request) {
     );
   }
 
-  let fileBookings = loadBookingsFromFile();
-  let supabaseBookings: ServerBooking[] = [];
-
-  try {
-    const supabaseServer = getSupabaseServer();
-    if (supabaseServer) {
-      const { data, error } = await supabaseServer
-        .from('bookings')
-        .select('*')
-        .order('created_at', { ascending: false });
-
-      if (!error && Array.isArray(data) && data.length > 0) {
-        supabaseBookings = data.map((b: any) => ({
-          id: b.id || `bk-${Date.now()}`,
-          referenceNo: b.reference_no || b.referenceNo || b.ref_no || `TC-BK-${(b.id || '').slice(0, 5)}`,
-          userId: b.user_id || b.userId || '',
-          customerName: b.customer_name || b.customerName || b.name || b.full_name || 'Valued Traveler',
-          customerPhone: b.customer_phone || b.customerPhone || b.phone || b.mobile || '',
-          customerEmail: b.customer_email || b.customerEmail || b.email || '',
-          packageName: b.package_name || b.packageName || b.destination || b.tour_name || 'Holiday Tour',
-          destination: b.destination || 'India',
-          travelDates: b.travel_dates || b.travelDates || b.dates || 'Upcoming',
-          travelersCount: Number(b.travelers_count || b.travelersCount || b.pax || 1),
-          hotelCategory: b.hotel_category || b.hotelCategory || '4-Star Premium Deluxe Hotel & Resort',
-          basePrice: Number(b.base_price || b.basePrice || 0),
-          gstAmount: Number(b.gst_amount || b.gstAmount || 0),
-          discountAmount: Number(b.discount_amount || b.discountAmount || 0),
-          couponApplied: b.coupon_applied || b.couponApplied || '',
-          paymentMethod: b.payment_method || b.paymentMethod || 'Online PG (Cashfree / UPI)',
-          transactionId: b.transaction_id || b.transactionId || '',
-          specialRequests: b.special_requests || b.specialRequests || '',
-          totalAmount: Number(b.total_amount || b.totalAmount || b.amount || b.price || 0),
-          status: b.status || 'Confirmed',
-          paymentStatus: b.payment_status || b.paymentStatus || 'Paid',
-          createdAt: b.created_at || b.createdAt || new Date().toISOString(),
-          notes: b.notes || '',
-          passengersList: b.passengers_list || b.passengersList || []
-        }));
-      }
-    }
-  } catch (err) {
-    console.warn('[API Bookings] Supabase GET info:', err);
-  }
-
-  const bookingMap = new Map<string, ServerBooking>();
-  fileBookings.forEach((b) => bookingMap.set(b.id, b));
-  supabaseBookings.forEach((b) => bookingMap.set(b.id, b));
-
-  const merged = Array.from(bookingMap.values()).sort(
+  const fileBookings = loadBookingsFromFile();
+  const merged = fileBookings.sort(
     (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
   );
 
@@ -229,42 +181,7 @@ export async function POST(req: Request) {
     const updated = [newBooking, ...existing.filter(b => b.id !== newBooking.id)];
     saveBookingsToFile(updated);
 
-    // 1. Sync to Supabase Central Database (Server Side)
-    try {
-      const supabaseServer = getSupabaseServer();
-      if (supabaseServer) {
-        await supabaseServer.from('bookings').upsert({
-          id: newBooking.id,
-          reference_no: newBooking.referenceNo,
-          user_id: newBooking.userId || null,
-          customer_name: newBooking.customerName,
-          customer_phone: newBooking.customerPhone,
-          customer_email: newBooking.customerEmail || null,
-          package_name: newBooking.packageName,
-          destination: newBooking.destination,
-          travel_dates: newBooking.travelDates,
-          travelers_count: newBooking.travelersCount || 1,
-          hotel_category: newBooking.hotelCategory || null,
-          base_price: newBooking.basePrice || 0,
-          gst_amount: newBooking.gstAmount || 0,
-          discount_amount: newBooking.discountAmount || 0,
-          coupon_applied: newBooking.couponApplied || null,
-          payment_method: newBooking.paymentMethod || null,
-          transaction_id: newBooking.transactionId || null,
-          special_requests: newBooking.specialRequests || null,
-          total_amount: newBooking.totalAmount || 0,
-          status: newBooking.status,
-          payment_status: newBooking.paymentStatus,
-          passengers_list: newBooking.passengersList || [],
-          notes: newBooking.notes || null,
-          created_at: newBooking.createdAt,
-        });
-      }
-    } catch (supaErr) {
-      console.warn('[API Bookings POST] Supabase sync info:', supaErr);
-    }
-
-    // 2. Email Notification to tripcustomizer@gmail.com via Web3Forms if configured
+    // Email Notification to tripcustomizer@gmail.com via Web3Forms if configured
     try {
       const apiKey =
         process.env.WEB3FORMS_ACCESS_KEY ||
@@ -336,13 +253,6 @@ export async function PATCH(req: Request) {
     const existing = loadBookingsFromFile();
     const updated = existing.map(b => (b.id === id ? { ...b, status } : b));
     saveBookingsToFile(updated);
-
-    try {
-      const supabaseServer = getSupabaseServer();
-      if (supabaseServer) {
-        await supabaseServer.from('bookings').update({ status }).eq('id', id);
-      }
-    } catch (e) {}
 
     return NextResponse.json({ success: true, bookings: updated });
   } catch (e: any) {

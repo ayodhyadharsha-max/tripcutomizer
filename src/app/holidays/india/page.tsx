@@ -1,7 +1,6 @@
 import React from 'react';
 import type { Metadata } from 'next';
 import { HolidayListingView } from '@/components/holidays/HolidayListingView';
-import { fetchFirestorePackages } from '@/lib/serverFirestore';
 import { getAllCatalogPackages } from '@/data/packageCatalog';
 
 export const dynamic = 'force-dynamic';

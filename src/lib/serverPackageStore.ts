@@ -12,7 +12,6 @@ import {
   ARAKU_VALLEY_BLISS_PACKAGE,
   SACRED_TIRUPATI_MAHABALIPURAM_CHENNAI_PACKAGE,
 } from '@/data/packageCatalog';
-import getSupabaseServer, { withTimeout, markSupabaseOffline, isSupabaseOffline } from '@/lib/supabaseServer';
 
 let memoryPackages: HolidayPackage[] | null = null;
 let memoryLegacyDeleted: boolean | null = null;
@@ -266,48 +265,6 @@ export async function saveServerCustomPackages(newPackages: HolidayPackage[]): P
   const updated = Array.from(map.values());
   memoryPackages = updated;
   writePackagesToFile(updated);
-
-  // Background sync to Supabase (only if circuit breaker not active)
-  if (!isSupabaseOffline()) {
-    try {
-      const supabaseServer = getSupabaseServer();
-      if (supabaseServer) {
-        const rows = newPackages.map((p) => ({
-          id: p.id,
-          name: p.name,
-          slug: p.slug,
-          destination: p.destination,
-          destination_slug: p.destinationSlug,
-          duration_days: p.durationDays,
-          duration_nights: p.durationNights,
-          starting_price: p.startingPrice,
-          discount_price: p.discountPrice || null,
-          theme: p.theme || 'Holiday Explorer',
-          hotel_category: p.hotelCategory || '4-Star Deluxe',
-          meal_plan: p.mealPlan || 'Breakfast Included',
-          hero_image: p.heroImage || `/destinations/${p.destinationSlug}.jpg`,
-          highlights: p.highlights || [],
-          inclusions: p.inclusions || [],
-          exclusions: p.exclusions || [],
-          itinerary: p.itinerary || [],
-          hotels: p.hotels || [],
-          batch_source: 'mmt_sync',
-          is_international: Boolean(p.isInternational),
-          rating: p.rating || 4.8,
-          reviews_count: p.reviewsCount || 120,
-          updated_at: new Date().toISOString(),
-        }));
-        await withTimeout(
-          supabaseServer.from('packages').upsert(rows, { onConflict: 'id' }),
-          1500,
-          'Supabase upsert timed out'
-        );
-      }
-    } catch (err: any) {
-      console.warn('[serverPackageStore] Supabase sync note:', err?.message || err);
-      markSupabaseOffline(60000);
-    }
-  }
 }
 
 export async function deleteServerCustomPackage(id: string, slug?: string): Promise<void> {
@@ -326,24 +283,6 @@ export async function deleteServerCustomPackage(id: string, slug?: string): Prom
   );
   memoryPackages = updated;
   writePackagesToFile(updated);
-
-  if (!isSupabaseOffline()) {
-    try {
-      const supabaseServer = getSupabaseServer();
-      if (supabaseServer) {
-        await withTimeout(
-          supabaseServer
-            .from('packages')
-            .delete()
-            .or(`id.eq.${id},slug.eq.${id}${slug ? `,slug.eq.${slug},id.eq.${slug}` : ''}`),
-          1500,
-          'Supabase delete timed out'
-        );
-      }
-    } catch (err: any) {
-      markSupabaseOffline(60000);
-    }
-  }
 }
 
 export function findServerPackage(destinationParam?: string, packageParam?: string): HolidayPackage | null {

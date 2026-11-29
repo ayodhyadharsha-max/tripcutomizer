@@ -1,6 +1,3 @@
-import { db } from '@/lib/firebase';
-import { collection, doc, setDoc, onSnapshot, deleteDoc } from 'firebase/firestore';
-import { supabase } from '@/lib/supabase';
 import { sendWeb3FormLead } from '@/lib/web3forms';
 import { HolidayPackage } from '@/data/packagesData';
 
@@ -113,47 +110,13 @@ const setStoredData = <T>(key: string, data: T): void => {
   }
 };
 
-// --- SYNC HELPERS (SUPABASE + FIRESTORE + SERVER API) ---
+// --- SYNC HELPERS (LOCAL STORAGE + SERVER API) ---
 
-// 1. Sync Booking to Supabase PostgreSQL & Firestore DB
+// 1. Sync Booking to Server API & Local Storage
 const syncBookingToCloud = async (booking: CustomerBooking) => {
   if (typeof window === 'undefined') return;
 
-  // A. Sync to Supabase PostgreSQL Table
-  try {
-    if (process.env.NEXT_PUBLIC_SUPABASE_URL) {
-      await supabase.from('bookings').upsert({
-        id: booking.id,
-        reference_no: booking.referenceNo,
-        user_id: booking.userId || null,
-        customer_name: booking.customerName,
-        customer_phone: booking.customerPhone,
-        customer_email: booking.customerEmail || null,
-        package_name: booking.packageName,
-        destination: booking.destination,
-        travel_dates: booking.travelDates,
-        travelers_count: booking.travelersCount || 1,
-        hotel_category: booking.hotelCategory || null,
-        base_price: booking.basePrice || 0,
-        gst_amount: booking.gstAmount || 0,
-        discount_amount: booking.discountAmount || 0,
-        coupon_applied: booking.couponApplied || null,
-        payment_method: booking.paymentMethod || null,
-        transaction_id: booking.transactionId || null,
-        special_requests: booking.specialRequests || null,
-        total_amount: booking.totalAmount || 0,
-        status: booking.status || 'Pending',
-        payment_status: booking.paymentStatus || 'Pending',
-        passengers_list: booking.passengersList || [],
-        notes: booking.notes || null,
-        created_at: booking.createdAt,
-      });
-    }
-  } catch (err) {
-    console.warn('Supabase booking sync note:', err);
-  }
-
-  // B. Post to Next.js Server API
+  // Post to Next.js Server API
   try {
     fetch('/api/bookings', {
       method: 'POST',
@@ -161,43 +124,13 @@ const syncBookingToCloud = async (booking: CustomerBooking) => {
       body: JSON.stringify(booking),
     }).catch(() => {});
   } catch (e) {}
-
-  // C. Sync to Cloud Firestore DB
-  if (db) {
-    try {
-      await setDoc(doc(db, 'bookings', booking.id), booking, { merge: true });
-    } catch (e) {
-      console.warn('Firestore booking sync note:', e);
-    }
-  }
 };
 
-// 2. Sync Lead / Custom Inquiry to Supabase & Firestore
+// 2. Sync Lead / Custom Inquiry to Server API
 const syncLeadToCloud = async (lead: CustomerLead) => {
   if (typeof window === 'undefined') return;
 
-  // A. Sync to Supabase PostgreSQL Table
-  try {
-    if (process.env.NEXT_PUBLIC_SUPABASE_URL) {
-      await supabase.from('leads').upsert({
-        id: lead.id,
-        name: lead.name,
-        phone: lead.phone,
-        email: lead.email || null,
-        destination: lead.destination,
-        budget: lead.budget || null,
-        travel_dates: lead.travelDates || null,
-        travelers_count: lead.travelersCount || 1,
-        status: lead.status || 'New',
-        source: lead.source || 'Website',
-        created_at: lead.createdAt,
-      });
-    }
-  } catch (err) {
-    console.warn('Supabase lead sync note:', err);
-  }
-
-  // B. Post to Server API
+  // Post to Server API
   try {
     fetch('/api/leads', {
       method: 'POST',
@@ -205,134 +138,20 @@ const syncLeadToCloud = async (lead: CustomerLead) => {
       body: JSON.stringify(lead),
     }).catch(() => {});
   } catch (e) {}
-
-  // C. Sync to Cloud Firestore
-  if (db) {
-    try {
-      await setDoc(doc(db, 'leads', lead.id), lead, { merge: true });
-    } catch (e) {
-      console.warn('Firestore lead sync note:', e);
-    }
-  }
 };
 
-// 3. Sync User Profile to Supabase & Firestore
+// 3. Sync User Profile to Local Storage
 const syncProfileToCloud = async (profile: UserProfile) => {
   if (typeof window === 'undefined') return;
-
-  // A. Sync to Supabase PostgreSQL 'customers' table
-  try {
-    if (process.env.NEXT_PUBLIC_SUPABASE_URL) {
-      await supabase.from('customers').upsert({
-        id: profile.uid,
-        name: profile.name,
-        phone: profile.phone || null,
-        email: profile.email || null,
-        city: profile.city || null,
-        address: profile.address || null,
-        saved_travelers: profile.savedTravelers || [],
-        updated_at: profile.updatedAt || new Date().toISOString(),
-      });
-    }
-  } catch (err) {
-    console.warn('Supabase profile sync note:', err);
-  }
-
-  // B. Sync to Cloud Firestore
-  if (db) {
-    try {
-      await setDoc(doc(db, 'profiles', profile.uid), profile, { merge: true });
-    } catch (e) {
-      console.warn('Firestore profile sync note:', e);
-    }
-  }
+  // Kept cleanly in local storage
 };
 
 // Fetch latest global bookings & leads from Supabase / Server API (Admin only)
+// Fetch latest global bookings & leads from Server API (Admin only)
 const syncFromCloud = async () => {
   if (typeof window === 'undefined') return;
-  // Security Hardening: Never sync global bookings or leads to regular user browsers
   if (!window.location.pathname.startsWith('/admin')) return;
 
-  // 1. Fetch from Supabase PostgreSQL first if configured
-  try {
-    const { data: supaBookings, error: supaErr } = await supabase
-      .from('bookings')
-      .select('*')
-      .order('created_at', { ascending: false });
-
-    if (!supaErr && Array.isArray(supaBookings) && supaBookings.length > 0) {
-      const mapped: CustomerBooking[] = supaBookings.map((b: any) => ({
-        id: b.id || `bk-${Date.now()}`,
-        referenceNo: b.reference_no || b.referenceNo || b.ref_no || `TC-BK-${(b.id || '').slice(0, 5)}`,
-        userId: b.user_id || b.userId || '',
-        customerName: b.customer_name || b.customerName || b.name || b.full_name || 'Valued Traveler',
-        customerPhone: b.customer_phone || b.customerPhone || b.phone || b.mobile || '',
-        customerEmail: b.customer_email || b.customerEmail || b.email || '',
-        packageName: b.package_name || b.packageName || b.destination || b.tour_name || 'Holiday Tour',
-        destination: b.destination || 'India',
-        travelDates: b.travel_dates || b.travelDates || b.dates || 'Upcoming',
-        travelersCount: Number(b.travelers_count || b.travelersCount || b.pax || 1),
-        hotelCategory: b.hotel_category || b.hotelCategory || '4-Star Premium Deluxe Hotel & Resort',
-        basePrice: Number(b.base_price || b.basePrice || 0),
-        gstAmount: Number(b.gst_amount || b.gstAmount || 0),
-        discountAmount: Number(b.discount_amount || b.discountAmount || 0),
-        couponApplied: b.coupon_applied || b.couponApplied || '',
-        paymentMethod: b.payment_method || b.paymentMethod || 'Online PG (Cashfree / UPI)',
-        transactionId: b.transaction_id || b.transactionId || '',
-        specialRequests: b.special_requests || b.specialRequests || '',
-        totalAmount: Number(b.total_amount || b.totalAmount || b.amount || b.price || 0),
-        status: b.status || 'Confirmed',
-        paymentStatus: b.payment_status || b.paymentStatus || 'Paid',
-        createdAt: b.created_at || b.createdAt || new Date().toISOString(),
-        notes: b.notes || '',
-        passengersList: b.passengers_list || b.passengersList || [],
-      }));
-
-      const existingLocal = getStoredData<CustomerBooking[]>(STORAGE_KEYS.BOOKINGS, []);
-      const bMap = new Map<string, CustomerBooking>();
-      existingLocal.forEach((b) => bMap.set(b.id, b));
-      mapped.forEach((b) => bMap.set(b.id, b));
-      const merged = Array.from(bMap.values()).sort(
-        (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
-      );
-      setStoredData(STORAGE_KEYS.BOOKINGS, merged);
-    }
-
-    const { data: supaLeads, error: leadErr } = await supabase
-      .from('leads')
-      .select('*')
-      .order('created_at', { ascending: false });
-
-    if (!leadErr && Array.isArray(supaLeads) && supaLeads.length > 0) {
-      const mappedLeads: CustomerLead[] = supaLeads.map((l: any) => ({
-        id: l.id || `lead-${Date.now()}`,
-        name: l.name || l.customer_name || l.customerName || 'Valued Client',
-        phone: l.phone || l.customer_phone || l.customerPhone || l.mobile || '',
-        email: l.email || l.customer_email || l.customerEmail || '',
-        destination: l.destination || l.package_name || l.packageName || 'Holiday Package',
-        budget: l.budget || '',
-        travelDates: l.travel_dates || l.travelDates || '',
-        travelersCount: Number(l.travelers_count || l.travelersCount || 1),
-        status: l.status || 'New',
-        source: l.source || 'Website',
-        createdAt: l.created_at || l.createdAt || new Date().toISOString(),
-      }));
-
-      const existingLocalLeads = getStoredData<CustomerLead[]>(STORAGE_KEYS.LEADS, []);
-      const lMap = new Map<string, CustomerLead>();
-      existingLocalLeads.forEach((l) => lMap.set(l.id, l));
-      mappedLeads.forEach((l) => lMap.set(l.id, l));
-      const merged = Array.from(lMap.values()).sort(
-        (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
-      );
-      setStoredData(STORAGE_KEYS.LEADS, merged);
-    }
-  } catch (e) {
-    console.warn('Supabase fetch info:', e);
-  }
-
-  // 2. Fetch from Next.js Server API (which queries Supabase + JSON backup on server)
   try {
     const resBookings = await fetch('/api/bookings');
     if (resBookings.ok) {
@@ -377,160 +196,9 @@ const initCloudListeners = () => {
   if (typeof window === 'undefined' || isCloudListenerInitialized) return;
   isCloudListenerInitialized = true;
 
-  // Immediately pull global packages from server API (which fetches Firestore) so new devices get everything
-  cloudStore.syncCustomPackagesFromServer().catch(() => {});
-
-  // If this device has packages in local storage (such as the 339 packages in admin Chrome), automatically push them to Firestore!
-  setTimeout(async () => {
-    try {
-      const allLocal = cloudStore.getCustomPackages();
-      if (allLocal.length > 5) {
-        // 1. Direct Cloud Firestore SDK sync (fast client-side)
-        if (db) {
-          const CHUNK = 25;
-          for (let i = 0; i < allLocal.length; i += CHUNK) {
-            const batch = allLocal.slice(i, i + CHUNK);
-            await Promise.all(
-              batch.map((p) => {
-                const cleanP = JSON.parse(JSON.stringify(p));
-                return setDoc(doc(db, 'packages', p.id), cleanP, { merge: true }).catch(() => {});
-              })
-            );
-          }
-        }
-        // 2. Dual-write via Server REST API in chunks of 30
-        const REST_CHUNK = 30;
-        for (let i = 0; i < allLocal.length; i += REST_CHUNK) {
-          const batch = allLocal.slice(i, i + REST_CHUNK);
-          await fetch('/api/packages', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ packages: batch }),
-          }).catch(() => {});
-        }
-      }
-    } catch {}
-  }, 1000);
-
   // Sync server bookings and leads if on admin route
   if (window.location.pathname.startsWith('/admin')) {
     syncFromCloud();
-    setInterval(() => {
-      syncFromCloud();
-    }, 4000);
-  }
-
-  if (db) {
-    try {
-      // 1. Settings listener (e.g. legacy packages deletion across all devices)
-      onSnapshot(doc(db, 'settings', 'package_config'), (snapshot) => {
-        if (snapshot.exists()) {
-          const data = snapshot.data();
-          if (data && typeof data.isLegacyDeleted === 'boolean') {
-            setStoredData(STORAGE_KEYS.LEGACY_PACKAGES_DELETED, data.isLegacyDeleted);
-            window.dispatchEvent(new Event('cloudstore_update'));
-          }
-        }
-      }, () => {});
-
-      // 2. Global Packages listener from Cloud Firestore (runs for all visitors & admin)
-      onSnapshot(collection(db, 'packages'), (snapshot) => {
-        if (!snapshot.empty) {
-          const deletedIds = new Set(cloudStore.getDeletedPackageIds().map((s) => s.toLowerCase().trim()));
-          const cloudPkgs: HolidayPackage[] = [];
-          snapshot.forEach((docSnap) => {
-            const p = docSnap.data() as HolidayPackage;
-            if (p && !deletedIds.has((p.id || '').toLowerCase().trim()) && !deletedIds.has((p.slug || '').toLowerCase().trim())) {
-              cloudPkgs.push(p);
-            }
-          });
-
-          const localPkgs = getStoredData<HolidayPackage[]>(STORAGE_KEYS.CUSTOM_PACKAGES, []);
-          const pkgMap = new Map<string, HolidayPackage>();
-
-          // Cloud packages first
-          cloudPkgs.forEach((p) => {
-            pkgMap.set(p.id.toLowerCase(), p);
-            if (p.slug) pkgMap.set(p.slug.toLowerCase(), p);
-          });
-
-          // Local packages with user edits or newer timestamps take precedence!
-          localPkgs.forEach((lp) => {
-            if (deletedIds.has((lp.id || '').toLowerCase().trim()) || deletedIds.has((lp.slug || '').toLowerCase().trim())) {
-              return;
-            }
-            const cp = pkgMap.get(lp.id.toLowerCase()) || (lp.slug ? pkgMap.get(lp.slug.toLowerCase()) : undefined);
-            if (!cp) {
-              pkgMap.set(lp.id.toLowerCase(), lp);
-            } else {
-              const lpTime = lp.updated_at ? new Date(lp.updated_at).getTime() : 0;
-              const cpTime = cp.updated_at ? new Date(cp.updated_at).getTime() : 0;
-              if (lp.user_edited || lpTime >= cpTime) {
-                pkgMap.set(lp.id.toLowerCase(), lp);
-                if (lp.slug) pkgMap.set(lp.slug.toLowerCase(), lp);
-              }
-            }
-          });
-
-          // Dedup by unique ID
-          const dedupedMap = new Map<string, HolidayPackage>();
-          Array.from(pkgMap.values()).forEach((p) => {
-            if (!deletedIds.has((p.id || '').toLowerCase().trim()) && !deletedIds.has((p.slug || '').toLowerCase().trim())) {
-              dedupedMap.set(p.id, p);
-            }
-          });
-
-          const merged = Array.from(dedupedMap.values());
-          setStoredData(STORAGE_KEYS.CUSTOM_PACKAGES, merged);
-          window.dispatchEvent(new Event('cloudstore_update'));
-        }
-      }, () => {});
-
-      // 3. Admin-only real-time bookings & leads listeners
-      if (window.location.pathname.startsWith('/admin')) {
-        onSnapshot(collection(db, 'bookings'), (snapshot) => {
-          if (!snapshot.empty) {
-            const cloudBookings: CustomerBooking[] = [];
-            snapshot.forEach((docSnap) => {
-              cloudBookings.push(docSnap.data() as CustomerBooking);
-            });
-
-            const localBookings = getStoredData<CustomerBooking[]>(STORAGE_KEYS.BOOKINGS, []);
-            const bookingMap = new Map<string, CustomerBooking>();
-            localBookings.forEach((b) => bookingMap.set(b.id, b));
-            cloudBookings.forEach((b) => bookingMap.set(b.id, b));
-
-            const merged = Array.from(bookingMap.values()).sort(
-              (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
-            );
-            setStoredData(STORAGE_KEYS.BOOKINGS, merged);
-            window.dispatchEvent(new Event('cloudstore_update'));
-          }
-        }, () => {});
-
-        onSnapshot(collection(db, 'leads'), (snapshot) => {
-          if (!snapshot.empty) {
-            const cloudLeads: CustomerLead[] = [];
-            snapshot.forEach((docSnap) => {
-              cloudLeads.push(docSnap.data() as CustomerLead);
-            });
-
-            const localLeads = getStoredData<CustomerLead[]>(STORAGE_KEYS.LEADS, []);
-            const leadMap = new Map<string, CustomerLead>();
-            localLeads.forEach((l) => leadMap.set(l.id, l));
-            cloudLeads.forEach((l) => leadMap.set(l.id, l));
-
-            const merged = Array.from(leadMap.values()).sort(
-              (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
-            );
-            setStoredData(STORAGE_KEYS.LEADS, merged);
-            window.dispatchEvent(new Event('cloudstore_update'));
-          }
-        }, () => {});
-      }
-    } catch (e) {
-      console.warn('[CloudStore] Firestore listener note:', e);
-    }
   }
 };
 
@@ -979,18 +647,6 @@ export const cloudStore = {
       } else {
         updated.push(normalizedPkg);
       }
-
-      // Sync to Cloud Firestore DB (clean undefined fields so Firestore never rejects)
-      if (db) {
-        try {
-          const cleanDoc = JSON.parse(JSON.stringify(normalizedPkg));
-          setDoc(doc(db, 'packages', normalizedPkg.id), cleanDoc, { merge: true }).catch((err) => {
-            console.warn('[CloudStore] Firestore package save note:', err);
-          });
-        } catch (e) {
-          console.warn('[CloudStore] Firestore package save error:', e);
-        }
-      }
     });
 
     setStoredData(STORAGE_KEYS.CUSTOM_PACKAGES, updated);
@@ -1039,14 +695,6 @@ export const cloudStore = {
     );
     setStoredData(STORAGE_KEYS.CUSTOM_PACKAGES, updated);
 
-    // Delete directly from Cloud Firestore
-    if (db) {
-      try {
-        if (id) deleteDoc(doc(db, 'packages', id)).catch(() => {});
-        if (slug && slug !== id) deleteDoc(doc(db, 'packages', slug)).catch(() => {});
-      } catch (e) {}
-    }
-
     if (typeof window !== 'undefined') {
       window.dispatchEvent(new Event('cloudstore_update'));
       try {
@@ -1080,9 +728,6 @@ export const cloudStore = {
   },
 
   syncAllLocalToCloud: async (explicitPackages?: HolidayPackage[]): Promise<{ packagesCount: number; bookingsCount: number; leadsCount: number }> => {
-    if (typeof window === 'undefined' || !db) {
-      return { packagesCount: 0, bookingsCount: 0, leadsCount: 0 };
-    }
     let pkgs = (explicitPackages && explicitPackages.length > 0) ? explicitPackages : cloudStore.getCustomPackages();
     if (!pkgs || pkgs.length === 0) {
       try {
@@ -1091,76 +736,19 @@ export const cloudStore = {
       } catch (e) {}
     }
 
-    if (!pkgs || pkgs.length === 0) {
-      console.warn('[CloudStore] syncAllLocalToCloud skipped: 0 packages found locally to sync.');
-      return { packagesCount: 0, bookingsCount: 0, leadsCount: 0 };
-    }
-    const bookings = cloudStore.getBookings();
-    const leads = cloudStore.getLeads();
-    const isLegacyDel = cloudStore.isLegacyPackagesDeleted();
-
-    // 1. Verify Firestore access with settings document first
-    try {
-      await setDoc(
-        doc(db, 'settings', 'package_config'),
-        {
-          isLegacyDeleted: isLegacyDel,
-          totalPackages: pkgs.length,
-          totalBookings: bookings.length,
-          updatedAt: new Date().toISOString(),
-        },
-        { merge: true }
-      );
-    } catch (permErr: any) {
-      console.error('[CloudStore] Firestore settings sync failed:', permErr);
-      throw new Error(
-        `Firebase Error (${permErr?.code || 'permission-denied'}): ${permErr?.message || 'Access blocked. Check Firestore security rules in Firebase Console.'}`
-      );
-    }
-
-    // 2. Batch Sync Packages (in chunks of 25 for maximum performance)
-    const PKG_CHUNK = 25;
-    for (let i = 0; i < pkgs.length; i += PKG_CHUNK) {
-      const chunk = pkgs.slice(i, i + PKG_CHUNK);
-      // Dual-write: Direct client Firestore SDK + Server REST API
-      await Promise.all([
-        ...chunk.map((p) => {
-          const cleanP = JSON.parse(JSON.stringify(p));
-          return setDoc(doc(db, 'packages', p.id), cleanP, { merge: true }).catch((err) => {
-            console.warn(`[CloudStore] Failed to sync package ${p.id}:`, err);
-          });
-        }),
-        fetch('/api/packages', {
+    if (pkgs && pkgs.length > 0) {
+      try {
+        await fetch('/api/packages', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ packages: chunk }),
-        }).catch(() => null),
-      ]);
+          body: JSON.stringify({ packages: pkgs }),
+        });
+      } catch (e) {}
     }
 
-    // 3. Batch Sync Bookings
-    const BK_CHUNK = 25;
-    for (let i = 0; i < bookings.length; i += BK_CHUNK) {
-      const chunk = bookings.slice(i, i + BK_CHUNK);
-      await Promise.all(
-        chunk.map((b) => setDoc(doc(db, 'bookings', b.id), b, { merge: true }).catch((err) => {
-          console.warn(`[CloudStore] Failed to sync booking ${b.id}:`, err);
-        }))
-      );
-    }
-
-    // 4. Batch Sync Leads
-    const LD_CHUNK = 25;
-    for (let i = 0; i < leads.length; i += LD_CHUNK) {
-      const chunk = leads.slice(i, i + LD_CHUNK);
-      await Promise.all(
-        chunk.map((l) => setDoc(doc(db, 'leads', l.id), l, { merge: true }).catch((err) => {
-          console.warn(`[CloudStore] Failed to sync lead ${l.id}:`, err);
-        }))
-      );
-    }
-
-    return { packagesCount: pkgs.length, bookingsCount: bookings.length, leadsCount: leads.length };
+    const bookings = cloudStore.getBookings();
+    const leads = cloudStore.getLeads();
+    return { packagesCount: (pkgs || []).length, bookingsCount: bookings.length, leadsCount: leads.length };
   },
 };
 

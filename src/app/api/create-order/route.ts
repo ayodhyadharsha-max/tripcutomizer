@@ -1,6 +1,5 @@
 import { NextResponse } from 'next/server';
 import Razorpay from 'razorpay';
-import getSupabaseServer from '@/lib/supabaseServer';
 import { checkRateLimit, sanitizeInput } from '@/lib/security/sanitizer';
 
 export async function POST(req: Request) {
@@ -78,25 +77,6 @@ export async function POST(req: Request) {
     };
 
     const order = await razorpay.orders.create(orderOptions);
-
-    // Save order record to Supabase payments table if configured
-    try {
-      const supabase = getSupabaseServer();
-      if (supabase) {
-        await supabase.from('payments').insert({
-          order_id: order.id,
-          amount: amountInPaise / 100,
-          currency: order.currency,
-          customer_name: cleanCustomerName,
-          customer_email: cleanCustomerEmail,
-          customer_phone: cleanCustomerPhone,
-          status: 'CREATED',
-          created_at: new Date().toISOString(),
-        });
-      }
-    } catch (dbErr) {
-      console.warn('[API create-order] Supabase save warning:', dbErr);
-    }
 
     return NextResponse.json({
       success: true,

@@ -1,7 +1,6 @@
 import { NextResponse } from 'next/server';
 import fs from 'fs';
 import path from 'path';
-import getSupabaseServer from '@/lib/supabaseServer';
 import { verifyAdminRequest } from '@/lib/security/adminAuth';
 import { checkRateLimit, sanitizeInput } from '@/lib/security/sanitizer';
 
@@ -74,42 +73,8 @@ export async function GET(req: Request) {
     );
   }
 
-  let fileLeads = loadLeadsFromFile();
-  let supabaseLeads: ServerLead[] = [];
-
-  try {
-    const supabaseServer = getSupabaseServer();
-    if (supabaseServer) {
-      const { data, error } = await supabaseServer
-        .from('leads')
-        .select('*')
-        .order('created_at', { ascending: false });
-
-      if (!error && Array.isArray(data) && data.length > 0) {
-        supabaseLeads = data.map((l: any) => ({
-          id: l.id || `lead-${Date.now()}`,
-          name: l.name || l.customer_name || l.customerName || 'Valued Client',
-          phone: l.phone || l.customer_phone || l.customerPhone || l.mobile || '',
-          email: l.email || l.customer_email || l.customerEmail || '',
-          destination: l.destination || l.package_name || l.packageName || 'Holiday Package',
-          budget: l.budget || '',
-          travelDates: l.travel_dates || l.travelDates || '',
-          travelersCount: Number(l.travelers_count || l.travelersCount || 1),
-          status: l.status || 'New',
-          createdAt: l.created_at || l.createdAt || new Date().toISOString(),
-          source: l.source || 'Website Lead Form'
-        }));
-      }
-    }
-  } catch (err) {
-    console.warn('[API Leads] Supabase GET info:', err);
-  }
-
-  const leadMap = new Map<string, ServerLead>();
-  fileLeads.forEach((l) => leadMap.set(l.id, l));
-  supabaseLeads.forEach((l) => leadMap.set(l.id, l));
-
-  const merged = Array.from(leadMap.values()).sort(
+  const fileLeads = loadLeadsFromFile();
+  const merged = fileLeads.sort(
     (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
   );
 
@@ -169,29 +134,7 @@ export async function POST(req: Request) {
     const updated = [newLead, ...existing.filter(l => l.id !== newLead.id)];
     saveLeadsToFile(updated);
 
-    // 1. Sync to Supabase Central Database (Server Side)
-    try {
-      const supabaseServer = getSupabaseServer();
-      if (supabaseServer) {
-        await supabaseServer.from('leads').upsert({
-          id: newLead.id,
-          name: newLead.name,
-          phone: newLead.phone,
-          email: newLead.email || null,
-          destination: newLead.destination,
-          budget: newLead.budget || null,
-          travel_dates: newLead.travelDates || null,
-          travelers_count: newLead.travelersCount || 1,
-          status: newLead.status || 'New',
-          source: newLead.source || 'Website',
-          created_at: newLead.createdAt,
-        });
-      }
-    } catch (supaErr) {
-      console.warn('[API Leads POST] Supabase sync info:', supaErr);
-    }
-
-    // 2. Email Notification to tripcustomizer@gmail.com via Web3Forms if configured
+    // Email Notification to tripcustomizer@gmail.com via Web3Forms if configured
     try {
       const apiKey =
         process.env.WEB3FORMS_ACCESS_KEY ||
@@ -259,13 +202,6 @@ export async function PATCH(req: Request) {
     const existing = loadLeadsFromFile();
     const updated = existing.map(l => (l.id === id ? { ...l, status } : l));
     saveLeadsToFile(updated);
-
-    try {
-      const supabaseServer = getSupabaseServer();
-      if (supabaseServer) {
-        await supabaseServer.from('leads').update({ status }).eq('id', id);
-      }
-    } catch (e) {}
 
     return NextResponse.json({ success: true, leads: updated });
   } catch (e: any) {

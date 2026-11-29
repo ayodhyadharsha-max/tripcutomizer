@@ -2,9 +2,7 @@ import React, { cache } from 'react';
 import type { Metadata } from 'next';
 import { HolidayPackage } from '@/data/packagesData';
 import { findCatalogPackage } from '@/data/packageCatalog';
-import { findServerPackage, mapSupabaseRowToPackage, saveServerCustomPackages } from '@/lib/serverPackageStore';
-import { fetchFirestorePackage } from '@/lib/serverFirestore';
-import getSupabaseServer, { withTimeout, markSupabaseOffline, isSupabaseOffline } from '@/lib/supabaseServer';
+import { findServerPackage } from '@/lib/serverPackageStore';
 import { PackageDetailClientView } from '@/components/holidays/PackageDetailClientView';
 
 export const dynamic = 'force-dynamic';
@@ -28,82 +26,19 @@ const getMatchedPackage = cache(async (destinationParam: string, packageParam: s
     );
   };
 
-  // 1. Look in Cloud Firestore FIRST (Holds user's live custom edits across all devices & browsers)
-  try {
-    const firestorePkg = await fetchFirestorePackage(decodedPkgParam);
-    if (firestorePkg && isExactMatch(firestorePkg)) {
-      try {
-        saveServerCustomPackages([firestorePkg]);
-      } catch {}
-      return firestorePkg;
-    }
-  } catch (err) {}
-
-  // 2. Look in persistent server store (0ms)
+  // 1. Look in persistent local server JSON store (0ms, 100% reliable from GitHub repo)
   try {
     const serverPkg = findServerPackage(decodedDestParam, decodedPkgParam);
     if (serverPkg && isExactMatch(serverPkg)) return serverPkg;
   } catch (err) {}
 
-  // 3. Look in static catalog (Fallback baseline)
+  // 2. Look in static catalog from GitHub master JSON (0ms)
   try {
     const catalogPkg = findCatalogPackage(decodedDestParam, decodedPkgParam);
     if (catalogPkg && isExactMatch(catalogPkg)) {
       return catalogPkg;
     }
   } catch (err) {}
-
-  // 3. Fallback to Supabase ONLY if not found locally and circuit breaker is not triggered
-  if (!isSupabaseOffline()) {
-    try {
-      const supabaseServer = getSupabaseServer();
-      if (supabaseServer) {
-        // Enforce max 2500ms timeout so the page never hangs if Supabase is slow or down
-        const supaResult: any = await withTimeout(
-          supabaseServer
-            .from('packages')
-            .select('*')
-            .or(`slug.eq.${decodedPkgParam},id.eq.${decodedPkgParam}`)
-            .maybeSingle(),
-          2500,
-          'Supabase lookup timed out'
-        );
-
-        if (supaResult && supaResult.data && !supaResult.error) {
-          const pkg = mapSupabaseRowToPackage(supaResult.data);
-          try {
-            saveServerCustomPackages([pkg]);
-          } catch {}
-          return pkg;
-        }
-
-        // Secondary check if partial slug matches
-        if (!supaResult?.data) {
-          const fallbackQuery: any = await withTimeout(
-            supabaseServer
-              .from('packages')
-              .select('*')
-              .ilike('slug', `%${decodedPkgParam}%`)
-              .limit(1)
-              .maybeSingle(),
-            1500,
-            'Supabase fallback lookup timed out'
-          );
-
-          if (fallbackQuery && fallbackQuery.data && !fallbackQuery.error) {
-            const pkg = mapSupabaseRowToPackage(fallbackQuery.data);
-            try {
-              saveServerCustomPackages([pkg]);
-            } catch {}
-            return pkg;
-          }
-        }
-      }
-    } catch (err: any) {
-      console.warn('[getMatchedPackage] Supabase fetch error or timeout, tripping circuit breaker:', err?.message || err);
-      markSupabaseOffline(60000);
-    }
-  }
 
   return null;
 });

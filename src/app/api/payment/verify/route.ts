@@ -1,6 +1,5 @@
 import { NextResponse } from 'next/server';
 import crypto from 'crypto';
-import getSupabaseServer from '@/lib/supabaseServer';
 import { checkRateLimit, sanitizeInput } from '@/lib/security/sanitizer';
 
 export async function POST(req: Request) {
@@ -83,27 +82,7 @@ export async function POST(req: Request) {
     const safeDestination = sanitizeInput(bookingData?.destination || '');
     const safeTotalAmount = Number(bookingData?.totalAmount) || 0;
 
-    // 3. Log verified payment to database
-    try {
-      const supabase = getSupabaseServer();
-      if (supabase) {
-        await supabase.from('payments').upsert({
-          order_id: razorpay_order_id,
-          payment_id: razorpay_payment_id,
-          amount: safeTotalAmount,
-          customer_name: safeCustomerName,
-          customer_email: safeCustomerEmail,
-          customer_phone: safeCustomerPhone,
-          pnr_voucher: pnrVoucher,
-          status: 'SUCCESS',
-          updated_at: timestamp,
-        });
-      }
-    } catch (dbErr) {
-      console.warn('[API payment/verify] Supabase payment logging info:', dbErr);
-    }
-
-    // 4. Send booking confirmation notification via Web3Forms if configured
+    // Send booking confirmation notification via Web3Forms if configured
     try {
       const apiKey = process.env.WEB3FORMS_ACCESS_KEY || process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
       if (apiKey) {
