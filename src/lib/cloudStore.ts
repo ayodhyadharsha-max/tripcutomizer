@@ -79,6 +79,8 @@ const STORAGE_KEYS = {
   DELETED_PACKAGES: 'tc_cloud_deleted_packages_v1',
 };
 
+let inMemoryCustomPackages: HolidayPackage[] | null = null;
+
 // Initial Seed Data
 const DEFAULT_BOOKINGS: CustomerBooking[] = [];
 const DEFAULT_LEADS: CustomerLead[] = [];
@@ -582,7 +584,9 @@ export const cloudStore = {
     if (typeof window !== 'undefined') {
       initCloudListeners();
     }
-    const list = getStoredData<HolidayPackage[]>(STORAGE_KEYS.CUSTOM_PACKAGES, []);
+    const list = (inMemoryCustomPackages && inMemoryCustomPackages.length > 0)
+      ? inMemoryCustomPackages
+      : getStoredData<HolidayPackage[]>(STORAGE_KEYS.CUSTOM_PACKAGES, []);
     const deleted = new Set(cloudStore.getDeletedPackageIds().map((s) => s.toLowerCase()));
     if (deleted.size === 0) return list;
     return list.filter(
@@ -659,6 +663,7 @@ export const cloudStore = {
       }
     });
 
+    inMemoryCustomPackages = updated;
     setStoredData(STORAGE_KEYS.CUSTOM_PACKAGES, updated);
     if (typeof window !== 'undefined') {
       window.dispatchEvent(new Event('cloudstore_update'));

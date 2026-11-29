@@ -151,7 +151,18 @@ export default function AdminPackagesPage() {
                 sMap.set(cleanId || cleanSlug, { ...p, batch_source: 'mmt_sync' });
               }
             });
-            setPackages(Array.from(sMap.values()));
+            setPackages((prev) => {
+              // Merge server packages with existing state so newly added packages NEVER disappear!
+              const combined = new Map<string, HolidayPackage>();
+              sMap.forEach((v, k) => combined.set(k, v));
+              prev.forEach((p) => {
+                const k = (p.id || p.slug || '').toLowerCase().trim();
+                if (k && !deletedIds.has(k)) {
+                  combined.set(k, p);
+                }
+              });
+              return Array.from(combined.values());
+            });
           }
         })
         .catch(() => {});
