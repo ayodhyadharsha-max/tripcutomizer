@@ -51088,5 +51088,3399 @@
         "answer": "Yes, all hotel categories, cabs, and sightseeing are 100% customizable."
       }
     ]
+  },
+  {
+    "name": "Wonderful Mahabaleshwar - From Mumbai (2N/3D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 13790,
+    "discountPrice": 15681,
+    "theme": "Hills & Weekend",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "2 Nights hill station stay in Mahabaleshwar with Mumbai Pickup & Drop",
+      "Venna Lake, Elephant's Head Point, Mapro Garden & Lodwick Point",
+      "Pratapgarh Fort, Needle Hole Point & Panchaganga Mandir"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Deluxe hotel in Mahabaleshwar",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Private Intercity AC Car from Mumbai for Pickup & Drop and 3 sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, boating/horse riding & fort entry fees",
+      "Personal expenses and tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mumbai Pickup, Drive to Mahabaleshwar & Venna Lake",
+        "description": "Pickup from Mumbai and drive up the Western Ghats to Mahabaleshwar (260 km / 6 hrs). Check in at your 3-star hotel and enjoy evening boating at Venna Lake and Mapro Garden.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Venna Lake",
+          "Mapro Garden"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Pratapgarh Fort, Panchaganga Mandir, Needle Hole & Elephant's Head Point",
+        "description": "After breakfast, visit historic Pratapgarh Fort, Panchaganga Mandir, Needle Hole Point (Elephant's Head Point), and scenic valley viewpoints.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Pratapgarh Fort",
+          "Needle Hole Point",
+          "Panchaganga Mandir",
+          "Elephant's Head Point"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Lodwick Point & Return Drive to Mumbai",
+        "description": "After breakfast, visit Lodwick Point and drive back down to Mumbai for your onward journey home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Lodwick Point",
+          "Mumbai Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-wonderful-mahabaleshwar-from-mumbai-2n3d-3d2n-mmt-1",
+    "slug": "maharashtra-wonderful-mahabaleshwar-from-mumbai-2n3d-3d2n-mmt-1",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.282Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Wonderful Mahabaleshwar - From Mumbai (2N/3D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Peaceful Lonavala Trip - From Mumbai (2N/3D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 11363,
+    "discountPrice": 12800,
+    "theme": "Hills & Weekend",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "2 Nights stay in Lonavala & Khandala with Mumbai Pickup & Drop",
+      "Tiger Point, Bhushi Dam, Tiger's Leap & serene Pawna Lake",
+      "Ancient Buddhist Karla-Bhaja Caves heritage excursion"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Deluxe hotel in Lonavala & Khandala",
+      "Daily breakfast at the hotel",
+      "Private Intercity AC Car from Mumbai for Pickup & Drop and 2 sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, dinners & entry fees",
+      "Personal expenses and tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mumbai Pickup, Drive to Lonavala, Tiger Point & Bhushi Dam",
+        "description": "Pickup from Mumbai and drive along the Mumbai-Pune Expressway to Lonavala (85 km / 2 hrs). Check in and visit Tiger Point, Tiger's Leap, and Bhushi Dam.",
+        "meals": [],
+        "activities": [
+          "tiger point",
+          "Bhushi Dam",
+          "Tigers Leap"
+        ],
+        "hotel": "Fariyas Resort / Rhythm Lonavala 3-Star Wing (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Karla-Bhaja Caves & Pawna Lake Excursion",
+        "description": "After breakfast, explore the rock-cut Karla-Bhaja Caves and unwind by the tranquil waters of Pawna Lake.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Karla-Bhaja Caves",
+          "Pawna Lake"
+        ],
+        "hotel": "Fariyas Resort / Rhythm Lonavala 3-Star Wing (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Return Drive to Mumbai",
+        "description": "After breakfast, check out and drive back to Mumbai for your onward journey home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Mumbai Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-peaceful-lonavala-trip-from-mumbai-2n3d-3d2n-mmt-2",
+    "slug": "maharashtra-peaceful-lonavala-trip-from-mumbai-2n3d-3d2n-mmt-2",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.289Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Peaceful Lonavala Trip - From Mumbai (2N/3D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Peaceful Mahabaleshwar Holiday - From Pune (2N/3D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 13207,
+    "discountPrice": 15018,
+    "theme": "Hills & Weekend",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "2 Nights stay in Mahabaleshwar with Pune Pickup & Drop",
+      "Venna Lake, Mapro Garden & historic Pratapgarh Fort",
+      "Needle Hole Point & Elephant's Head Point valley views"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Deluxe hotel in Mahabaleshwar",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Private Intercity AC Car from Pune for Pickup & Drop and sightseeing",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, boating & fort entry tickets",
+      "Personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Pune Pickup, Drive to Mahabaleshwar, Venna Lake & Mapro Garden",
+        "description": "Pickup from Pune and drive to Mahabaleshwar (120 km / 3 hrs). Check in and visit Venna Lake and Mapro Garden.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Venna Lake",
+          "Mapro Garden"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Pratapgarh Fort, Needle Hole Point & Elephant's Head Point",
+        "description": "After breakfast, visit Pratapgarh Fort, Needle Hole Point, and Elephant's Head Point.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Pratapgarh Fort",
+          "Needle Hole Point",
+          "Elephant's Head Point"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Return Drive to Pune",
+        "description": "After breakfast, check out and drive back to Pune for your onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Pune Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-peaceful-mahabaleshwar-holiday-from-pune-2n3d-3d2n-mmt-3",
+    "slug": "maharashtra-peaceful-mahabaleshwar-holiday-from-pune-2n3d-3d2n-mmt-3",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Peaceful Mahabaleshwar Holiday - From Pune (2N/3D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "2N Divine Trip to Shirdi (2N/3D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 10257,
+    "discountPrice": 11600,
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "2 Nights stay in Shirdi with Airport / Station Pickup & Drop",
+      "Darshan at Shirdi Sai Baba Temple, Khandoba Mandir & Baba's Chavadi",
+      "Excursion to Shani Shingnapur Temple"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Deluxe hotel in Shirdi",
+      "Daily breakfast at the hotel",
+      "Private Intercity AC Car for Pickup & Drop and 2 sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "VIP darshan passes, lunches, dinners & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Shirdi Arrival & Sai Baba Temple, Khandoba Mandir & Chavadi Darshan",
+        "description": "Pickup from Shirdi Airport/Station or Nagarsol/Kopargaon, check in at your hotel, and visit Shirdi Sai Baba Temple, Khandoba Mandir, and Baba's Chavadi.",
+        "meals": [],
+        "activities": [
+          "Shirdi Sai Baba Temple",
+          "Khandoba Mandir",
+          "Baba's Chavadi"
+        ],
+        "hotel": "Sun-n-Sand Shirdi / St Laurn The Spiritual Resort (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Full-Day Excursion to Shani Shingnapur",
+        "description": "After breakfast, drive to Shani Shingnapur for darshan and return to Shirdi by evening.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Shani Shingnapur"
+        ],
+        "hotel": "Sun-n-Sand Shirdi / St Laurn The Spiritual Resort (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Morning Darshan & Airport / Station Departure",
+        "description": "After breakfast, check out and transfer to Shirdi Airport or Railway Station for your onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-2n-divine-trip-to-shirdi-2n3d-3d2n-mmt-4",
+    "slug": "maharashtra-2n-divine-trip-to-shirdi-2n3d-3d2n-mmt-4",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this 2N Divine Trip to Shirdi (2N/3D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Mesmerising Mumbai Trip (3N/4D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 21639,
+    "discountPrice": 24606,
+    "theme": "Cityscape & Heritage",
+    "hotelCategory": "4-Star Hotel",
+    "mealPlan": "Breakfast Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "3 Nights stay in a 4-Star Hotel in Mumbai with Airport Pickup & Drop",
+      "Gateway of India, Marine Drive & Mahalakshmi Temple",
+      "Siddhivinayak Temple darshan & sunset at Juhu Beach"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in a 4-Star Hotel in Mumbai",
+      "Daily breakfast at the hotel",
+      "Private AC Cab for Airport/Station Pickup & Drop and 2 sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets to/from Mumbai",
+      "Lunches, dinners & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mumbai Arrival, Gateway of India, Marine Drive & Mahalakshmi Temple",
+        "description": "Pickup from Mumbai Airport/Station, check in at your 4-star hotel, and visit Gateway of India, Marine Drive, and Mahalakshmi Temple.",
+        "meals": [],
+        "activities": [
+          "Gateway of India",
+          "Marine Drive",
+          "Mahalakshmi Temple"
+        ],
+        "hotel": "The Fern Goregaon / Ginger Mumbai (4-Star)",
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Siddhivinayak Temple & Juhu Beach Evening",
+        "description": "After breakfast, seek blessings at Shree Siddhivinayak Temple and spend the evening at Juhu Beach.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Siddhivinayak Temple",
+          "Juhu Beach"
+        ],
+        "hotel": "The Fern Goregaon / Ginger Mumbai (4-Star)",
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mumbai Leisure & Shopping Day",
+        "description": "Enjoy breakfast and explore Colaba Causeway, Bandra, or local cafes at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Mumbai City Leisure"
+        ],
+        "hotel": "The Fern Goregaon / Ginger Mumbai (4-Star)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mumbai Airport / Station Departure",
+        "description": "After breakfast, check out and transfer to Mumbai Airport or Railway Station for your return flight home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Cab"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-mesmerising-mumbai-trip-3n4d-4d3n-mmt-5",
+    "slug": "maharashtra-mesmerising-mumbai-trip-3n4d-4d3n-mmt-5",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Mesmerising Mumbai Trip (3N/4D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Scenic Matheran, Lonavala and Alibaug Holiday (3N/4D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 19300,
+    "discountPrice": 21946,
+    "theme": "Hills, Caves & Coast",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "3-Destination Western Ghats & Konkan Coast Circuit: 1N Matheran, 1N Lonavala & 1N Alibaug",
+      "Matheran Points: Alexander Point, Echo Point, Panorama Point & Charlotte Lake",
+      "Karla-Bhaja Caves, Pawna Lake, Nagaon Beach & Kihim Beach"
+    ],
+    "inclusions": [
+      "3 Nights accommodation (1N Matheran, 1N Lonavala, 1N Alibaug) in 3-Star Deluxe stays",
+      "Daily buffet breakfast & dinner at all stays (MAP plan)",
+      "Private Intercity AC Car for transfers and 4 sightseeing activities",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Matheran Dasturi entry & pony/rickshaw charges",
+      "Personal expenses and tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Drive to Matheran: Alexander Point, Echo Point, Panorama Point & Charlotte Lake",
+        "description": "Arrive and head to vehicle-free Matheran. Explore Alexander Point, Echo Point, Panorama Point, and Charlotte Lake before checking in.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Alexander Point",
+          "Echo Point",
+          "Panorama Point",
+          "Charlotte Lake"
+        ],
+        "hotel": "The Byke Heritage / Adamo The Resort Matheran (3-Star Deluxe)",
+        "transfers": "Intercity AC Car & Local"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Matheran to Lonavala: Panthers Caves, Karla-Bhaja Caves & Pawna Lake",
+        "description": "Drive to Lonavala and visit Panthers Caves, Karla-Bhaja Caves, and Pawna Lake, then check in at your Lonavala hotel.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Panthers Caves",
+          "Karla-Bhaja Caves",
+          "Pawna Lake"
+        ],
+        "hotel": "Fariyas Resort / Lonavala 3-Star Stay (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Lonavala to Alibaug: Nagaon Beach & Kihim Beach",
+        "description": "Drive to coastal Alibaug, check in at your stay, and relax at Nagaon Beach and Kihim Beach.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Nagaon Beach",
+          "Kihim Beach"
+        ],
+        "hotel": "Hotel Samudra City / Alibaug Beach Stay (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Alibaug Departure",
+        "description": "After breakfast, check out and proceed for your return journey to Mumbai or Pune.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Departure"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-scenic-matheran-lonavala-and-alibaug-holiday-3n4d-4d3n-mmt-6",
+    "slug": "maharashtra-scenic-matheran-lonavala-and-alibaug-holiday-3n4d-4d3n-mmt-6",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Scenic Matheran, Lonavala and Alibaug Holiday (3N/4D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Quick Getaway to Shirdi (1N/2D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 8326,
+    "discountPrice": 9400,
+    "theme": "Spiritual & Express",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "1 Night express pilgrimage stay in Shirdi with Airport / Station Pickup & Drop",
+      "Sacred darshan at Shirdi Sai Baba Temple",
+      "Ideal quick weekend spiritual break"
+    ],
+    "inclusions": [
+      "1 Night accommodation in a 3-Star Deluxe hotel in Shirdi",
+      "Breakfast at the hotel",
+      "Private Intercity AC Car for Pickup & Drop and Sai Baba Temple visit"
+    ],
+    "exclusions": [
+      "VIP darshan passes, lunches, dinners & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Shirdi Arrival & Sai Baba Temple Darshan",
+        "description": "Pickup from Shirdi Airport/Station, check in at your hotel, and proceed for darshan at Shirdi Sai Baba Temple.",
+        "meals": [],
+        "activities": [
+          "Shirdi Sai Baba Temple"
+        ],
+        "hotel": "Sun-n-Sand Shirdi / St Laurn Shirdi (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Morning Prayers & Airport / Station Departure",
+        "description": "After breakfast, check out and transfer to Shirdi Airport or Railway Station for your onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-quick-getaway-to-shirdi-1n2d-2d1n-mmt-7",
+    "slug": "maharashtra-quick-getaway-to-shirdi-1n2d-2d1n-mmt-7",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Quick Getaway to Shirdi (1N/2D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Mahabaleshwar Escape by Bus (1N/2D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 4256,
+    "discountPrice": 4950,
+    "theme": "Budget & Weekend",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Bus Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "Bus Ticket included for an easy overnight hill break",
+      "1 Night stay in a 3-Star Deluxe hotel in Mahabaleshwar",
+      "Daily breakfast & 2 sightseeing activities included"
+    ],
+    "inclusions": [
+      "1 Night accommodation in a 3-Star Deluxe hotel in Mahabaleshwar",
+      "Bus Ticket & 2 sightseeing activities included",
+      "Breakfast at the hotel & all taxes"
+    ],
+    "exclusions": [
+      "Lunches, dinners & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Bus Arrival in Mahabaleshwar & Local Sightseeing",
+        "description": "Arrive in Mahabaleshwar via bus, check in at your 3-star hotel, and enjoy local sightseeing.",
+        "meals": [],
+        "activities": [
+          "Bus Ticket",
+          "Mahabaleshwar Sightseeing"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Bus & Local"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Breakfast & Return Bus Departure",
+        "description": "After breakfast, check out and board your return bus for your onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Return Bus"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Bus"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-mahabaleshwar-escape-by-bus-1n2d-2d1n-mmt-8",
+    "slug": "maharashtra-mahabaleshwar-escape-by-bus-1n2d-2d1n-mmt-8",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Mahabaleshwar Escape by Bus (1N/2D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Mahabaleshwar Short Escape (1N/2D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 2907,
+    "discountPrice": 3500,
+    "theme": "Budget & Express",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Room Only",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "1 Night budget stay in a 3-Star Deluxe hotel in Mahabaleshwar",
+      "Close to Venna Lake, Mapro Garden & viewpoint points",
+      "Great value stopover in the Western Ghats"
+    ],
+    "inclusions": [
+      "1 Night accommodation in a 3-Star Deluxe hotel in Mahabaleshwar",
+      "All applicable hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Meals, transfers & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mahabaleshwar Arrival & Hotel Check-in",
+        "description": "Arrive in Mahabaleshwar, check in at your 3-star hotel, and enjoy an evening walk around the market or Venna Lake.",
+        "meals": [],
+        "activities": [
+          "Hotel Check-in"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Hotel Check-out & Departure",
+        "description": "Check out from your hotel after a relaxed morning in the hills.",
+        "meals": [],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Self-arranged"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-mahabaleshwar-short-escape-1n2d-2d1n-mmt-9",
+    "slug": "maharashtra-mahabaleshwar-short-escape-1n2d-2d1n-mmt-9",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Mahabaleshwar Short Escape (1N/2D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Wonderful Mahabaleshwar Premium Package - From Mumbai (2N/3D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 26397,
+    "discountPrice": 30017,
+    "theme": "Luxury & Hills",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "2 Nights luxury stay at a 5-Star Resort in Mahabaleshwar with Mumbai Pickup & Drop",
+      "Venna Lake, Elephant's Head Point, Mapro Garden & Lodwick Point",
+      "Pratapgarh Fort, Needle Hole Point & Panchaganga Mandir"
+    ],
+    "inclusions": [
+      "2 Nights luxury accommodation in a 5-Star Hotel in Mahabaleshwar",
+      "Daily buffet breakfast & dinner at the resort (MAP plan)",
+      "Private Intercity AC Car from Mumbai for Pickup & Drop and 3 sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, entry fees & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mumbai Pickup, Luxury Drive to Mahabaleshwar & Venna Lake",
+        "description": "Pickup from Mumbai and drive to Mahabaleshwar. Check in at your 5-star resort and visit Venna Lake and Mapro Garden.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Venna Lake",
+          "Mapro Garden"
+        ],
+        "hotel": "Le Meridien Mahabaleshwar Resort & Spa / Evershine Resort (5-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Pratapgarh Fort, Panchaganga Mandir, Needle Hole & Elephant's Head Point",
+        "description": "Visit Pratapgarh Fort, Panchaganga Mandir, Needle Hole Point, and Elephant's Head Point.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Pratapgarh Fort",
+          "Needle Hole Point",
+          "Panchaganga Mandir",
+          "Elephant's Head Point"
+        ],
+        "hotel": "Le Meridien Mahabaleshwar Resort & Spa / Evershine Resort (5-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Lodwick Point & Return Drive to Mumbai",
+        "description": "After breakfast, visit Lodwick Point and transfer back to Mumbai.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Lodwick Point",
+          "Mumbai Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-wonderful-mahabaleshwar-premium-package-from-mumbai-2n3d-3d2n-mmt-10",
+    "slug": "maharashtra-wonderful-mahabaleshwar-premium-package-from-mumbai-2n3d-3d2n-mmt-10",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Wonderful Mahabaleshwar Premium Package - From Mumbai (2N/3D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Mist & Meadows Mahabaleshwar (From Mumbai) (2N/3D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 14248,
+    "discountPrice": 16202,
+    "theme": "Hills & Nature",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "2 Nights stay in a 3-Star Deluxe Mahabaleshwar hotel with Mumbai Pickup & Drop",
+      "Venna Lake, Elephant's Head Point, Mapro Garden & Lodwick Point",
+      "Pratapgarh Fort, Needle Hole Point & Panchaganga Mandir"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Deluxe hotel in Mahabaleshwar",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Private Intercity AC Car from Mumbai for Pickup & Drop and 3 sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, entry fees & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mumbai Pickup, Drive to Mahabaleshwar & Venna Lake",
+        "description": "Pickup from Mumbai and drive to Mahabaleshwar. Check in and visit Venna Lake and Mapro Garden.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Venna Lake",
+          "Mapro Garden"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Pratapgarh Fort, Panchaganga Mandir, Needle Hole & Elephant's Head Point",
+        "description": "Visit Pratapgarh Fort, Panchaganga Mandir, Needle Hole Point, and Elephant's Head Point.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Pratapgarh Fort",
+          "Needle Hole Point",
+          "Panchaganga Mandir",
+          "Elephant's Head Point"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Lodwick Point & Return Drive to Mumbai",
+        "description": "After breakfast, visit Lodwick Point and return to Mumbai.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Lodwick Point",
+          "Mumbai Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-mist-meadows-mahabaleshwar-from-mumbai-2n3d-3d2n-mmt-11",
+    "slug": "maharashtra-mist-meadows-mahabaleshwar-from-mumbai-2n3d-3d2n-mmt-11",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Mist & Meadows Mahabaleshwar (From Mumbai) (2N/3D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Mist & Meadows Mahabaleshwar (From Pune) (2N/3D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 13665,
+    "discountPrice": 15539,
+    "theme": "Hills & Nature",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "2 Nights stay in Mahabaleshwar with Pune Pickup & Drop",
+      "Venna Lake, Mapro Garden & Pratapgarh Fort",
+      "Needle Hole Point & Elephant's Head Point views"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Deluxe hotel in Mahabaleshwar",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Private Intercity AC Car from Pune for Pickup & Drop and sightseeing",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, entry fees & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Pune Pickup, Drive to Mahabaleshwar & Venna Lake",
+        "description": "Pickup from Pune and drive to Mahabaleshwar. Check in and visit Venna Lake and Mapro Garden.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Venna Lake",
+          "Mapro Garden"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Pratapgarh Fort, Needle Hole Point & Elephant's Head Point",
+        "description": "Visit Pratapgarh Fort, Needle Hole Point, and Elephant's Head Point.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Pratapgarh Fort",
+          "Needle Hole Point",
+          "Elephant's Head Point"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Return Drive to Pune",
+        "description": "After breakfast, check out and return to Pune.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Pune Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-mist-meadows-mahabaleshwar-from-pune-2n3d-3d2n-mmt-12",
+    "slug": "maharashtra-mist-meadows-mahabaleshwar-from-pune-2n3d-3d2n-mmt-12",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Mist & Meadows Mahabaleshwar (From Pune) (2N/3D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Wonderful Mahabaleshwar - From Mumbai By Bus (2N/3D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 15597,
+    "discountPrice": 17736,
+    "theme": "Hills & Bus Escape",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast, Dinner & Bus Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "Bus Ticket included from Mumbai + 2 Nights 3-Star Deluxe stay in Mahabaleshwar",
+      "Venna Lake, Elephant's Head Point & Mapro Garden",
+      "Pratapgarh Fort, Needle Hole Point & Panchaganga Mandir (5 activities)"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Deluxe hotel in Mahabaleshwar",
+      "Bus Ticket & 5 sightseeing activities included",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "All tolls, parking & GST"
+    ],
+    "exclusions": [
+      "Lunches, personal expenses & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mumbai Bus Transfer, Mahabaleshwar Check-in & Venna Lake",
+        "description": "Travel from Mumbai to Mahabaleshwar via bus, check in at your hotel, and visit Venna Lake and Mapro Garden.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Bus Ticket",
+          "Venna Lake",
+          "Mapro Garden"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Bus & Local"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Pratapgarh Fort, Needle Hole Point, Panchaganga Mandir & Elephant's Head Point",
+        "description": "Visit Pratapgarh Fort, Needle Hole Point, Panchaganga Mandir, and Elephant's Head Point.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Pratapgarh Fort",
+          "Needle Hole Point",
+          "Panchaganga Mandir",
+          "Elephant's Head Point"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Local Sightseeing"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Return Bus to Mumbai",
+        "description": "After breakfast, check out and board your return bus to Mumbai.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Mumbai Return Bus"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Bus"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-wonderful-mahabaleshwar-from-mumbai-by-bus-2n3d-3d2n-mmt-13",
+    "slug": "maharashtra-wonderful-mahabaleshwar-from-mumbai-by-bus-2n3d-3d2n-mmt-13",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Wonderful Mahabaleshwar - From Mumbai By Bus (2N/3D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Mahabaleshwar Wanderlust (3N/4D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 7260,
+    "discountPrice": 8400,
+    "theme": "Budget & Hills",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Room Only",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "3 Nights value stay in a 3-Star Deluxe hotel in Mahabaleshwar",
+      "Unhurried 4-day hill station stay near strawberry farms & viewpoints",
+      "Great budget option for extended hill relaxation"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in a 3-Star Deluxe hotel in Mahabaleshwar",
+      "All applicable hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Meals, local sightseeing & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mahabaleshwar Arrival & Hotel Check-in",
+        "description": "Arrive in Mahabaleshwar, check in at your 3-star hotel, and unwind in the cool mountain air.",
+        "meals": [],
+        "activities": [
+          "Hotel Check-in"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Mapro Garden, Venna Lake & Viewpoints Leisure",
+        "description": "Spend the day exploring Venna Lake, Mapro Garden, and local points at your own pace.",
+        "meals": [],
+        "activities": [
+          "Mahabaleshwar Leisure"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Panchgani & Table Land Leisure",
+        "description": "Take a relaxed day trip to Panchgani and Table Land at your own pace.",
+        "meals": [],
+        "activities": [
+          "Panchgani Leisure"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Hotel Check-out & Departure",
+        "description": "Check out from your hotel for your onward journey.",
+        "meals": [],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Self-arranged"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-mahabaleshwar-wanderlust-3n4d-4d3n-mmt-14",
+    "slug": "maharashtra-mahabaleshwar-wanderlust-3n4d-4d3n-mmt-14",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Mahabaleshwar Wanderlust (3N/4D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Marriott Hotel Stay in Mahabaleshwar (2N/3D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 36914,
+    "discountPrice": 41976,
+    "theme": "Ultra Luxury & Hills",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "2 Nights ultra-luxury stay at 5-Star Marriott Resort in Mahabaleshwar",
+      "Venna Lake, Elephant's Head Point, Mapro Garden & Lodwick Point",
+      "Pratapgarh Fort, Needle Hole Point & Panchaganga Mandir"
+    ],
+    "inclusions": [
+      "2 Nights luxury accommodation at 5-Star Marriott Resort in Mahabaleshwar",
+      "Daily buffet breakfast & dinner at the resort (MAP plan)",
+      "Private Intercity AC Car for Pickup & Drop and 3 sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, spa treatments & entry tickets",
+      "Personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival, 5-Star Marriott Check-in & Venna Lake",
+        "description": "Arrive in Mahabaleshwar, check in at your 5-star Marriott resort, and visit Venna Lake and Mapro Garden.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Venna Lake",
+          "Mapro Garden"
+        ],
+        "hotel": "Le Meridien Mahabaleshwar Resort & Spa / Marriott Mahabaleshwar (5-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Pratapgarh Fort, Panchaganga Mandir, Needle Hole & Elephant's Head Point",
+        "description": "Explore Pratapgarh Fort, Panchaganga Mandir, Needle Hole Point, and Elephant's Head Point.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Pratapgarh Fort",
+          "Needle Hole Point",
+          "Panchaganga Mandir",
+          "Elephant's Head Point"
+        ],
+        "hotel": "Le Meridien Mahabaleshwar Resort & Spa / Marriott Mahabaleshwar (5-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Lodwick Point & Departure",
+        "description": "After breakfast, visit Lodwick Point and proceed for your return journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Lodwick Point",
+          "Departure"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-marriott-hotel-stay-in-mahabaleshwar-2n3d-3d2n-mmt-15",
+    "slug": "maharashtra-marriott-hotel-stay-in-mahabaleshwar-2n3d-3d2n-mmt-15",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Marriott Hotel Stay in Mahabaleshwar (2N/3D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Misty Escapes Lonavala & Khandala (From Mumbai) (2N/3D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 11854,
+    "discountPrice": 13480,
+    "theme": "Hills & Nature",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "2 Nights stay in Lonavala & Khandala with Mumbai Pickup & Drop",
+      "Tiger Point, Bhushi Dam & Tiger's Leap",
+      "Karla-Bhaja Caves & Pawna Lake excursion"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Deluxe hotel in Lonavala & Khandala",
+      "Daily breakfast at the hotel",
+      "Private Intercity AC Car from Mumbai for Pickup & Drop and 2 sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, dinners & entry fees",
+      "Personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mumbai Pickup, Drive to Lonavala, Tiger Point & Bhushi Dam",
+        "description": "Pickup from Mumbai and drive to Lonavala. Check in and visit Tiger Point, Tiger's Leap, and Bhushi Dam.",
+        "meals": [],
+        "activities": [
+          "tiger point",
+          "Bhushi Dam",
+          "Tigers Leap"
+        ],
+        "hotel": "Fariyas Resort / Rhythm Lonavala 3-Star Wing (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Karla-Bhaja Caves & Pawna Lake",
+        "description": "After breakfast, visit Karla-Bhaja Caves and unwind at Pawna Lake.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Karla-Bhaja Caves",
+          "Pawna Lake"
+        ],
+        "hotel": "Fariyas Resort / Rhythm Lonavala 3-Star Wing (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Return Drive to Mumbai",
+        "description": "After breakfast, check out and transfer back to Mumbai.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Mumbai Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-misty-escapes-lonavala-khandala-from-mumbai-2n3d-3d2n-mmt-16",
+    "slug": "maharashtra-misty-escapes-lonavala-khandala-from-mumbai-2n3d-3d2n-mmt-16",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Misty Escapes Lonavala & Khandala (From Mumbai) (2N/3D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Relaxing Escape to Lonavala - From Pune (2N/3D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 11363,
+    "discountPrice": 12800,
+    "theme": "Hills & Weekend",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "2 Nights stay in Lonavala & Khandala with Pune Pickup & Drop",
+      "Lonavala Lake, Bhushi Dam & serene Pawna Lake",
+      "Ancient Buddhist Karla-Bhaja Caves heritage visit"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Deluxe hotel in Lonavala & Khandala",
+      "Daily breakfast at the hotel",
+      "Private Intercity AC Car from Pune for Pickup & Drop and 2 sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, dinners & entry tickets",
+      "Personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Pune Pickup, Drive to Lonavala, Lonavala Lake & Bhushi Dam",
+        "description": "Pickup from Pune and drive to Lonavala (65 km / 1.5 hrs). Check in and visit Lonavala Lake and Bhushi Dam.",
+        "meals": [],
+        "activities": [
+          "Visit to Lonavala Lake",
+          "Bhushi Dam"
+        ],
+        "hotel": "Fariyas Resort / Rhythm Lonavala 3-Star Wing (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Karla-Bhaja Caves & Pawna Lake Excursion",
+        "description": "After breakfast, visit the historic Karla-Bhaja Caves and unwind by Pawna Lake.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Karla-Bhaja Caves",
+          "Pawna Lake"
+        ],
+        "hotel": "Fariyas Resort / Rhythm Lonavala 3-Star Wing (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Return Drive to Pune",
+        "description": "After breakfast, check out and drive back to Pune for your onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Pune Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-relaxing-escape-to-lonavala-from-pune-2n3d-3d2n-mmt-17",
+    "slug": "maharashtra-relaxing-escape-to-lonavala-from-pune-2n3d-3d2n-mmt-17",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Relaxing Escape to Lonavala - From Pune (2N/3D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Divine Maharashtra (6N/7D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 34365,
+    "discountPrice": 39078,
+    "theme": "Spiritual & Heritage",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "Complete 6-Night Maharashtra circuit: Mumbai (1N), Pune (1N), Nasik (1N), Shirdi (1N) & Aurangabad (2N)",
+      "Jyotirlinga darshan at Trimbakeshwar Temple & Darshan assistance at Grishneshwar Temple",
+      "Siddhivinayak Temple, Gateway of India & Marine Drive"
+    ],
+    "inclusions": [
+      "6 Nights accommodation across Mumbai, Pune, Nasik, Shirdi & Aurangabad in 3-Star Deluxe hotels",
+      "Daily buffet breakfast & dinner at all hotels (MAP plan)",
+      "Private Intercity AC Car for airport/station transfers and 9 sightseeing activities",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets",
+      "VIP darshan passes, monument entry fees & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mumbai Arrival, Gateway of India, Marine Drive & Siddhivinayak Temple",
+        "description": "Pickup from Mumbai Airport/Station, check in at your hotel, and visit Gateway of India, Marine Drive, and Siddhivinayak Temple.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Siddhivinayak Temple",
+          "Gateway of India",
+          "Marine Drive"
+        ],
+        "hotel": "The Fern Goregaon / Ginger Mumbai (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Mumbai to Pune Heritage Transfer (150 km / 3.5 hrs)",
+        "description": "Drive to Pune, check in at your hotel, and explore Pune heritage landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Pune Sightseeing"
+        ],
+        "hotel": "Lemon Tree Premier / Pride Hotel Pune (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Pune to Nasik & Trimbakeshwar Jyotirlinga Darshan (210 km / 4.5 hrs)",
+        "description": "Drive to Nasik, visit Trimbakeshwar Temple Jyotirlinga, and check in at your Nasik hotel.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Darshan at Trimbakeshwar Temple"
+        ],
+        "hotel": "IBIS Nashik / Grand Rio Nashik (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Nasik to Shirdi Sai Baba Darshan (90 km / 2 hrs)",
+        "description": "Drive to Shirdi, check in at your hotel, and seek blessings at Shirdi Sai Baba Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Shirdi Sai Baba Darshan"
+        ],
+        "hotel": "Sun-n-Sand Shirdi / St Laurn Shirdi (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Shirdi to Aurangabad & Grishneshwar Temple Darshan Assistance (140 km / 3 hrs)",
+        "description": "Drive to Aurangabad with darshan assistance at Grishneshwar Jyotirlinga Temple, then check in at Aurangabad.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Darshan assistance - Grishneshwar Temple"
+        ],
+        "hotel": "Lemon Tree / Ginger Aurangabad (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Ellora / Ajanta Caves & Aurangabad Heritage Leisure",
+        "description": "Explore world-famous rock-cut caves and Bibi Ka Maqbara around Aurangabad.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Aurangabad Heritage Leisure"
+        ],
+        "hotel": "Lemon Tree / Ginger Aurangabad (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Aurangabad Airport / Station Departure",
+        "description": "After breakfast, transfer to Aurangabad Airport or Railway Station for your onward journey home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-divine-maharashtra-6n7d-7d6n-mmt-18",
+    "slug": "maharashtra-divine-maharashtra-6n7d-7d6n-mmt-18",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 6
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Divine Maharashtra (6N/7D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Marriott Hotel Getaway (3N/4D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 45742,
+    "discountPrice": 52015,
+    "theme": "Ultra Luxury & Hills",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "3 Nights luxury stay at 5-Star Marriott Resort in Mahabaleshwar",
+      "Pratapgarh Fort, Panchgani, Old Mahabaleshwar & Mapro Garden",
+      "Venna Lake, Needle Hole Point & Table Land Point"
+    ],
+    "inclusions": [
+      "3 Nights luxury accommodation at 5-Star Marriott Resort in Mahabaleshwar",
+      "Daily buffet breakfast & dinner at the resort (MAP plan)",
+      "Private Intercity AC Car for Pickup & Drop and 3 sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, entry tickets & spa treatments",
+      "Personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival, 5-Star Marriott Check-in & Mapro Garden",
+        "description": "Arrive in Mahabaleshwar, check in at your 5-star Marriott resort, and visit Mapro Garden and Venna Lake.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Mapro Garden",
+          "Venna Lake"
+        ],
+        "hotel": "Le Meridien Mahabaleshwar Resort & Spa / Marriott Mahabaleshwar (5-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Pratapgarh Fort, Panchgani, Old Mahabaleshwar & Table Land Point",
+        "description": "Explore Pratapgarh Fort, Panchgani, Old Mahabaleshwar temples, and Table Land Point.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Pratapgarh Fort",
+          "Panchgani",
+          "old mahabaleshwar",
+          "Table Land Point"
+        ],
+        "hotel": "Le Meridien Mahabaleshwar Resort & Spa / Marriott Mahabaleshwar (5-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Needle Hole Point & Resort Spa Leisure",
+        "description": "Visit Needle Hole Point in the morning and enjoy luxury resort amenities at leisure.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Needle Hole Point"
+        ],
+        "hotel": "Le Meridien Mahabaleshwar Resort & Spa / Marriott Mahabaleshwar (5-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Hotel Check-out & Departure",
+        "description": "After breakfast, check out from the resort for your onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Departure"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-marriott-hotel-getaway-3n4d-4d3n-mmt-19",
+    "slug": "maharashtra-marriott-hotel-getaway-3n4d-4d3n-mmt-19",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Marriott Hotel Getaway (3N/4D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Premium Mahabaleshwar - From Mumbai (3N/4D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 64173,
+    "discountPrice": 72973,
+    "theme": "Ultra Luxury & Hills",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "3 Nights luxury stay at a 5-Star Resort in Mahabaleshwar with Mumbai Pickup & Drop",
+      "Pratapgarh Fort, Panchgani, Old Mahabaleshwar & Mapro Garden",
+      "Venna Lake, Needle Hole Point & Table Land Point"
+    ],
+    "inclusions": [
+      "3 Nights luxury accommodation in a 5-Star Hotel in Mahabaleshwar",
+      "Daily buffet breakfast & dinner at the resort (MAP plan)",
+      "Private Intercity AC Car from Mumbai for Pickup & Drop and 3 sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, entry tickets & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mumbai Pickup, Luxury Drive to Mahabaleshwar & Mapro Garden",
+        "description": "Pickup from Mumbai and drive to Mahabaleshwar. Check in at your 5-star resort and visit Mapro Garden and Venna Lake.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Mapro Garden",
+          "Venna Lake"
+        ],
+        "hotel": "Le Meridien Mahabaleshwar Resort & Spa / Evershine Resort (5-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Pratapgarh Fort, Panchgani, Old Mahabaleshwar & Table Land Point",
+        "description": "Visit Pratapgarh Fort, Panchgani, Old Mahabaleshwar, and Table Land Point.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Pratapgarh Fort",
+          "Panchgani",
+          "old mahabaleshwar",
+          "Table Land Point"
+        ],
+        "hotel": "Le Meridien Mahabaleshwar Resort & Spa / Evershine Resort (5-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Needle Hole Point & Resort Relaxation",
+        "description": "Visit Needle Hole Point and relax at your 5-star mountain resort.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Needle Hole Point"
+        ],
+        "hotel": "Le Meridien Mahabaleshwar Resort & Spa / Evershine Resort (5-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Return Drive to Mumbai",
+        "description": "After breakfast, check out and drive back to Mumbai.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Mumbai Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-premium-mahabaleshwar-from-mumbai-3n4d-4d3n-mmt-20",
+    "slug": "maharashtra-premium-mahabaleshwar-from-mumbai-3n4d-4d3n-mmt-20",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.290Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Premium Mahabaleshwar - From Mumbai (3N/4D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Premium Lonavala & Mahabaleshwar Trip (4N/5D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 49765,
+    "discountPrice": 56589,
+    "theme": "Luxury & Hills",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "5-Star Luxury twin hill station stay: 2 Nights Lonavala & 2 Nights Mahabaleshwar",
+      "Bhushi Dam, Karla-Bhaja Caves & Lonavala Lake",
+      "Venna Lake, Arthur's Seat & Eco Point in Mahabaleshwar"
+    ],
+    "inclusions": [
+      "4 Nights luxury accommodation (2N Lonavala, 2N Mahabaleshwar) in 5-Star Hotels",
+      "Daily buffet breakfast & dinner at both resorts (MAP plan)",
+      "Private Intercity AC Car for transfers and 3 sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, entry tickets & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival, 5-Star Lonavala Check-in, Bhushi Dam & Lonavala Lake",
+        "description": "Arrive in Lonavala, check in at your 5-star resort, and visit Bhushi Dam and Lonavala Lake.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Bhushi Dam",
+          "Lonavala Lake"
+        ],
+        "hotel": "Rhythm Lonavala / Fariyas Resort 5-Star Wing (5-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Karla-Bhaja Caves & Lonavala Resort Leisure",
+        "description": "Visit Karla-Bhaja Caves and unwind at your 5-star resort.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Karla-Bhaja Caves"
+        ],
+        "hotel": "Rhythm Lonavala / Fariyas Resort 5-Star Wing (5-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Mahabaleshwar 5-Star Resort & Venna Lake",
+        "description": "Drive to Mahabaleshwar, check in at your 5-star resort, and enjoy Venna Lake.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Venna Lake"
+        ],
+        "hotel": "Le Meridien Mahabaleshwar Resort & Spa (5-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Arthur's Seat & Eco Point Excursion",
+        "description": "Visit Arthur's Seat and Eco Point overlooking the Savitri River valley.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Arthurs Seat",
+          "Eco Point"
+        ],
+        "hotel": "Le Meridien Mahabaleshwar Resort & Spa (5-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Hotel Check-out & Departure",
+        "description": "After breakfast, check out and proceed for your return journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Departure"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-premium-lonavala-mahabaleshwar-trip-4n5d-5d4n-mmt-21",
+    "slug": "maharashtra-premium-lonavala-mahabaleshwar-trip-4n5d-5d4n-mmt-21",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.291Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 4
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Premium Lonavala & Mahabaleshwar Trip (4N/5D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Fun Lonavala & Mahabaleshwar Trip (4N/5D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 22239,
+    "discountPrice": 25289,
+    "theme": "Hills & Family",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "2 Nights Lonavala & Khandala + 2 Nights Mahabaleshwar in 3-Star Hotels",
+      "Bhushi Dam, Tiger's Leap & Karla-Bhaja Caves",
+      "Venna Lake, Needle Hole Point, Table Land Point, Panchaganga Mandir & Mapro Garden"
+    ],
+    "inclusions": [
+      "4 Nights accommodation (2N Lonavala, 2N Mahabaleshwar) in 3-Star Hotels",
+      "Daily buffet breakfast & dinner at both hotels (MAP plan)",
+      "Private Intercity AC Car for transfers and 4 sightseeing activities",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, entry tickets & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Lonavala Arrival, Bhushi Dam, Tiger's Leap & Karla-Bhaja Caves",
+        "description": "Arrive in Lonavala, check in, and visit Bhushi Dam, Tiger's Leap, and Karla-Bhaja Caves.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Bhushi Dam",
+          "Tigers Leap",
+          "Karla-Bhaja Caves"
+        ],
+        "hotel": "Lonavala 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Lonavala & Khandala Leisure Day",
+        "description": "Spend the day exploring Lonavala local markets and viewpoints at leisure.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Lonavala Leisure"
+        ],
+        "hotel": "Lonavala 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Mahabaleshwar, Venna Lake, Needle Hole & Table Land Point",
+        "description": "Drive to Mahabaleshwar, check in, and visit Venna Lake, Needle Hole Point, and Table Land Point.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Venna Lake",
+          "Needle Hole Point",
+          "Table Land Point"
+        ],
+        "hotel": "Mahabaleshwar 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Panchaganga Mandir & Mapro Garden",
+        "description": "Visit Panchaganga Mandir and Mapro Garden before returning to the hotel.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Panchaganga Mandir",
+          "Mapro Garden"
+        ],
+        "hotel": "Mahabaleshwar 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Hotel Check-out & Departure",
+        "description": "After breakfast, check out for your return journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Departure"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-fun-lonavala-mahabaleshwar-trip-4n5d-5d4n-mmt-22",
+    "slug": "maharashtra-fun-lonavala-mahabaleshwar-trip-4n5d-5d4n-mmt-22",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.291Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 4
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Fun Lonavala & Mahabaleshwar Trip (4N/5D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Fun Trip to Tadoba National Park - From Nagpur (2N/3D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 15521,
+    "discountPrice": 17649,
+    "theme": "Wildlife & Safari",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "2 Nights stay at a 3-Star Hotel near Tadoba-Andhari Tiger Reserve",
+      "Private Intercity AC Car with Nagpur Pickup & Drop included",
+      "Gateway to Tadoba wildlife & forest trails"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Hotel in Tadoba",
+      "Daily breakfast at the hotel",
+      "Private Intercity AC Car from Nagpur for Pickup & Drop",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Tadoba safari permits, lunches, dinners & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Nagpur Pickup & Drive to Tadoba Tiger Reserve",
+        "description": "Pickup from Nagpur and drive to Tadoba (approx. 140 km / 2.5–3 hrs). Check in at your hotel and relax.",
+        "meals": [],
+        "activities": [
+          "Nagpur Pickup"
+        ],
+        "hotel": "Tadoba 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Tadoba Wildlife & Forest Leisure Day",
+        "description": "Enjoy breakfast and spend the day at leisure around Tadoba (optional safari as per permit availability).",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Tadoba Leisure"
+        ],
+        "hotel": "Tadoba 3-Star Hotel (3-Star)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Return Drive to Nagpur",
+        "description": "After breakfast, check out and transfer back to Nagpur.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Nagpur Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-fun-trip-to-tadoba-national-park-from-nagpur-2n3d-3d2n-mmt-23",
+    "slug": "maharashtra-fun-trip-to-tadoba-national-park-from-nagpur-2n3d-3d2n-mmt-23",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.291Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Fun Trip to Tadoba National Park - From Nagpur (2N/3D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Stunning Maharashtra Vacation (4N/5D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 25219,
+    "discountPrice": 28677,
+    "theme": "Coast, Hills & Food",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "4-Destination Circuit: 1N Mumbai, 1N Alibaug, 1N Ganpatipule & 1N Lonavala & Khandala",
+      "Gateway of India, Alibaug Beach, Ganpatipule Beach & Swayambhu Ganpati Temple",
+      "Karla-Bhaja Caves, Tungarli Lake & guided Street Food Crawl"
+    ],
+    "inclusions": [
+      "4 Nights accommodation across Mumbai, Alibaug, Ganpatipule & Lonavala in 3-Star Hotels",
+      "Daily breakfast at all hotels",
+      "Private Intercity AC Car for transfers and 5 sightseeing activities including Street Food Crawl",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, dinners & entry tickets",
+      "Personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mumbai Arrival, Gateway of India & Street Food Crawl",
+        "description": "Arrive in Mumbai, check in, visit Gateway of India, and enjoy a guided Street Food Crawl.",
+        "meals": [],
+        "activities": [
+          "Gateway of India",
+          "Street Food Crawl"
+        ],
+        "hotel": "Mumbai 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Drive to Alibaug & Alibaug Beach",
+        "description": "Drive to Alibaug, check in, and relax along Alibaug Beach.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Alibaug Beach"
+        ],
+        "hotel": "Alibaug 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Ganpatipule, Ganpatipule Beach & Swayambhu Ganpati Temple",
+        "description": "Drive along the Konkan coast to Ganpatipule, visit Swayambhu Ganpati Temple, and relax at Ganpatipule Beach.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Ganpatipule Beach",
+          "Swayambhu Ganpati Temple"
+        ],
+        "hotel": "Ganpatipule 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Drive to Lonavala: Karla-Bhaja Caves & Tungarli Lake",
+        "description": "Drive up to Lonavala and Khandala, visiting Karla-Bhaja Caves and Tungarli Lake.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Karla-Bhaja Caves",
+          "Tungarli Lake"
+        ],
+        "hotel": "Lonavala 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Hotel Check-out & Departure",
+        "description": "After breakfast, check out for your onward return journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Departure"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-stunning-maharashtra-vacation-4n5d-5d4n-mmt-24",
+    "slug": "maharashtra-stunning-maharashtra-vacation-4n5d-5d4n-mmt-24",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.291Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 4
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Stunning Maharashtra Vacation (4N/5D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Incredible Maharashtra with Jyotirlinga Tour (4N/5D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 27907,
+    "discountPrice": 31734,
+    "theme": "Spiritual & Heritage",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "4-Night Circuit: 1N Mumbai, 1N Pune, 1N Nasik & 1N Aurangabad",
+      "Trimbakeshwar Jyotirlinga Darshan & Grishneshwar Jyotirlinga Darshan Assistance",
+      "Shree Vighnahar Ganapati Temple Ozar, Gateway of India & Marine Drive"
+    ],
+    "inclusions": [
+      "4 Nights accommodation across Mumbai, Pune, Nasik & Aurangabad in 3-Star Hotels",
+      "Daily breakfast at all hotels",
+      "Private Intercity AC Car for transfers and 6 sightseeing activities",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "VIP darshan passes, lunches, dinners & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mumbai Arrival, Gateway of India & Marine Drive",
+        "description": "Arrive in Mumbai, check in, and visit Gateway of India and Marine Drive.",
+        "meals": [],
+        "activities": [
+          "Gateway of India",
+          "Marine Drive"
+        ],
+        "hotel": "Mumbai 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Drive to Pune & Shree Vighnahar Ganapati Temple Ozar",
+        "description": "Drive to Pune via Shree Vighnahar Ganapati Temple Ozar and check in at Pune.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Shree Vighnahar Ganapati Temple Ozar"
+        ],
+        "hotel": "Pune 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Nasik & Darshan at Trimbakeshwar Temple",
+        "description": "Drive to Nasik for darshan at Trimbakeshwar Jyotirlinga Temple and stay overnight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Darshan at Trimbakeshwar Temple"
+        ],
+        "hotel": "Nasik 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Drive to Aurangabad & Grishneshwar Temple Darshan Assistance",
+        "description": "Drive to Aurangabad with darshan assistance at Grishneshwar Jyotirlinga Temple.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Darshan assistance - Grishneshwar Temple"
+        ],
+        "hotel": "Aurangabad 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Hotel Check-out & Departure",
+        "description": "After breakfast, check out for your return journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Departure"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-incredible-maharashtra-with-jyotirlinga-tour-4n5d-5d4n-mmt-25",
+    "slug": "maharashtra-incredible-maharashtra-with-jyotirlinga-tour-4n5d-5d4n-mmt-25",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.291Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 4
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Incredible Maharashtra with Jyotirlinga Tour (4N/5D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "4N Mumbai & Lonavala Trip with Siddhivinayak Darshan (4N/5D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 21175,
+    "discountPrice": 24079,
+    "theme": "Cityscape & Hills",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "2 Nights in Mumbai + 2 Nights in Lonavala & Khandala",
+      "Siddhivinayak Temple, Haji Ali, Juhu Beach, Gateway of India, Marine Drive & Chowpatty Beach",
+      "Pawna Lake, Bhushi Dam & Tiger Point excursion"
+    ],
+    "inclusions": [
+      "4 Nights accommodation (2N Mumbai, 2N Lonavala & Khandala) in 3-Star Hotels",
+      "Daily breakfast at both hotels",
+      "Private Intercity AC Car for transfers and 4 sightseeing activities",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, dinners & entry fees",
+      "Personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mumbai Arrival, Siddhivinayak Temple, Haji Ali & Juhu Beach",
+        "description": "Arrive in Mumbai, check in, and visit Siddhivinayak Temple, Haji Ali, and Juhu Beach.",
+        "meals": [],
+        "activities": [
+          "Siddhivinayak Temple",
+          "Haji Ali",
+          "Juhu Beach"
+        ],
+        "hotel": "Mumbai 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Gateway of India, Marine Drive & Chowpatty Beach",
+        "description": "Explore Gateway of India, Marine Drive, and Chowpatty Beach in Mumbai.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Gateway of India",
+          "Marine Drive",
+          "Chowpatty Beach"
+        ],
+        "hotel": "Mumbai 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Lonavala: Pawna Lake, Bhushi Dam & Tiger Point",
+        "description": "Drive to Lonavala, check in, and visit Pawna Lake, Bhushi Dam, and Tiger Point.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Pawna Lake",
+          "Bhushi Dam",
+          "tiger point"
+        ],
+        "hotel": "Lonavala 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Lonavala & Khandala Leisure Day",
+        "description": "Enjoy breakfast and relax in the hills of Lonavala and Khandala.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Lonavala Leisure"
+        ],
+        "hotel": "Lonavala 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Hotel Check-out & Departure",
+        "description": "After breakfast, check out for your return journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Departure"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-4n-mumbai-lonavala-trip-with-siddhivinayak-darshan-4n5d-5d4n-mmt-26",
+    "slug": "maharashtra-4n-mumbai-lonavala-trip-with-siddhivinayak-darshan-4n5d-5d4n-mmt-26",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.291Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 4
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this 4N Mumbai & Lonavala Trip with Siddhivinayak Darshan (4N/5D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Mesmerising Mahabaleshwar - From Mumbai (3N/4D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 18949,
+    "discountPrice": 21548,
+    "theme": "Hills & Nature",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "3 Nights stay in Mahabaleshwar with Mumbai Pickup & Drop",
+      "Pratapgarh Fort, Panchgani, Old Mahabaleshwar & Mapro Garden",
+      "Venna Lake, Needle Hole Point & Table Land Point"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in a 3-Star Deluxe hotel in Mahabaleshwar",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Private Intercity AC Car from Mumbai for Pickup & Drop and 3 sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, entry fees & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mumbai Pickup, Drive to Mahabaleshwar & Mapro Garden",
+        "description": "Pickup from Mumbai and drive to Mahabaleshwar. Check in and visit Mapro Garden and Venna Lake.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Mapro Garden",
+          "Venna Lake"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Pratapgarh Fort, Panchgani, Old Mahabaleshwar & Table Land Point",
+        "description": "Visit Pratapgarh Fort, Panchgani, Old Mahabaleshwar, and Table Land Point.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Pratapgarh Fort",
+          "Panchgani",
+          "old mahabaleshwar",
+          "Table Land Point"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Needle Hole Point & Hill Leisure",
+        "description": "Visit Needle Hole Point and relax in the cool Western Ghats climate.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Needle Hole Point"
+        ],
+        "hotel": "Brightland Resort / Hotel Panorama Mahabaleshwar (3-Star Deluxe)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Return Drive to Mumbai",
+        "description": "After breakfast, check out and return to Mumbai.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Mumbai Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-mesmerising-mahabaleshwar-from-mumbai-3n4d-4d3n-mmt-27",
+    "slug": "maharashtra-mesmerising-mahabaleshwar-from-mumbai-3n4d-4d3n-mmt-27",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.291Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Mesmerising Mahabaleshwar - From Mumbai (3N/4D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Exciting Mumbai, Lonavala & Alibaug Vacay (5N/6D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 28392,
+    "discountPrice": 32286,
+    "theme": "City, Hills & Coast",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "5-Night Maharashtra holiday: 2N Mumbai, 2N Lonavala & Khandala + 1N Alibaug",
+      "Private Intercity AC Car for transfers & Airport Pickup & Drop",
+      "Daily breakfast included across all three destinations"
+    ],
+    "inclusions": [
+      "5 Nights accommodation (2N Mumbai, 2N Lonavala & Khandala, 1N Alibaug) in 3-Star Hotels",
+      "Daily breakfast at all hotels",
+      "Private Intercity AC Car for Airport Pickup & Drop and transfers",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, dinners, entry fees & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mumbai Arrival & Hotel Check-in",
+        "description": "Arrive in Mumbai, check in at your 3-star hotel, and relax at leisure.",
+        "meals": [],
+        "activities": [
+          "Mumbai Arrival"
+        ],
+        "hotel": "Mumbai 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Mumbai City Leisure Day",
+        "description": "Enjoy breakfast and explore Mumbai local spots or shopping at your own pace.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Mumbai Leisure"
+        ],
+        "hotel": "Mumbai 3-Star Hotel (3-Star)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Lonavala & Khandala",
+        "description": "Drive to Lonavala and Khandala and check in at your hotel.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Lonavala Transfer"
+        ],
+        "hotel": "Lonavala 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Lonavala & Khandala Leisure Day",
+        "description": "Enjoy breakfast and unwind amidst the hills and lakes of Lonavala.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Lonavala Leisure"
+        ],
+        "hotel": "Lonavala 3-Star Hotel (3-Star)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Drive to Alibaug Coastal Stay",
+        "description": "Drive to Alibaug and check in near the coast.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Alibaug Transfer"
+        ],
+        "hotel": "Alibaug 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Hotel Check-out & Departure",
+        "description": "After breakfast, check out for your onward return journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Departure"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-exciting-mumbai-lonavala-alibaug-vacay-5n6d-6d5n-mmt-28",
+    "slug": "maharashtra-exciting-mumbai-lonavala-alibaug-vacay-5n6d-6d5n-mmt-28",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.291Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 5
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Exciting Mumbai, Lonavala & Alibaug Vacay (5N/6D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Delightful Trip to Shirdi, Mumbai & Aurangabad (6N/7D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 32742,
+    "discountPrice": 37232,
+    "theme": "Spiritual & Heritage",
+    "hotelCategory": "4-Star & 3-Star Hotels",
+    "mealPlan": "Breakfast Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "6 Nights across Mumbai (2N), Shirdi (2N) & Aurangabad (2N) in 4-Star & 3-Star Hotels",
+      "Siddhivinayak Temple, Juhu Beach, Gateway of India, Marine Drive, Chowpatty, Hanging Gardens & Haji Ali",
+      "Shirdi Sai Baba Temple & Gurusthan"
+    ],
+    "inclusions": [
+      "6 Nights accommodation (2N Mumbai, 2N Shirdi, 2N Aurangabad) in 4-Star & 3-Star Hotels",
+      "Daily breakfast at all hotels",
+      "Private Intercity AC Car for transfers and 6 sightseeing activities",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "VIP darshan passes, lunches, dinners & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mumbai Arrival, Siddhivinayak Temple, Juhu Beach & Gateway of India",
+        "description": "Arrive in Mumbai, check in, and visit Siddhivinayak Temple, Juhu Beach, and Gateway of India.",
+        "meals": [],
+        "activities": [
+          "Siddhivinayak Temple",
+          "Juhu Beach",
+          "Gateway of India"
+        ],
+        "hotel": "Mumbai 4-Star Hotel (4-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Marine Drive, Chowpatty Beach, Hanging Gardens & Haji Ali",
+        "description": "Visit Marine Drive, Chowpatty Beach, Hanging Gardens, and Haji Ali Dargah.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Marine Drive",
+          "Chowpatty Beach",
+          "Hanging Gardens",
+          "Haji Ali"
+        ],
+        "hotel": "Mumbai 4-Star Hotel (4-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Shirdi & Sai Baba Temple / Gurusthan Darshan",
+        "description": "Drive to Shirdi, check in at your hotel, and visit Shirdi Sai Baba Temple and Gurusthan.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Shirdi Sai Baba Temple",
+          "Gurusthan"
+        ],
+        "hotel": "Shirdi 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Shirdi Temple Darshan & Local Leisure",
+        "description": "Enjoy breakfast and spend time in Shirdi spiritual precincts.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Shirdi Leisure"
+        ],
+        "hotel": "Shirdi 3-Star Hotel (3-Star)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Drive to Aurangabad",
+        "description": "Drive from Shirdi to Aurangabad and check in at your hotel.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Aurangabad Transfer"
+        ],
+        "hotel": "Aurangabad 3-Star Hotel (3-Star)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Aurangabad Caves & Heritage Leisure",
+        "description": "Explore Aurangabad caves and heritage monuments at leisure.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Aurangabad Leisure"
+        ],
+        "hotel": "Aurangabad 3-Star Hotel (3-Star)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Hotel Check-out & Departure",
+        "description": "After breakfast, check out for your return journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Departure"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-delightful-trip-to-shirdi-mumbai-aurangabad-6n7d-7d6n-mmt-29",
+    "slug": "maharashtra-delightful-trip-to-shirdi-mumbai-aurangabad-6n7d-7d6n-mmt-29",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.291Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 6
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Delightful Trip to Shirdi, Mumbai & Aurangabad (6N/7D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
+  },
+  {
+    "name": "Unique Stay in Lonavala - 2N (From Pune) (2N/3D)",
+    "destination": "Maharashtra",
+    "destinationSlug": "maharashtra",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 21384,
+    "discountPrice": 24317,
+    "theme": "Glamping & Hills",
+    "hotelCategory": "4-Star Camp",
+    "mealPlan": "Breakfast Included",
+    "heroImage": "/destinations/maharashtra.jpg",
+    "highlights": [
+      "2 Nights unique 4-Star Camp stay in Lonavala & Khandala with Pune Pickup & Drop",
+      "Lonavala Lake, Bhushi Dam, Karla-Bhaja Caves & Pawna Lake",
+      "Scenic outdoor glamping experience in the Sahyadris"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 4-Star Camp in Lonavala & Khandala",
+      "Daily breakfast at the camp",
+      "Private Intercity AC Car from Pune for Pickup & Drop and 2 sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Lunches, dinners, entry tickets & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Pune Pickup, Drive to Lonavala Camp, Lonavala Lake & Bhushi Dam",
+        "description": "Pickup from Pune and drive to Lonavala. Check in at your 4-star camp and visit Lonavala Lake and Bhushi Dam.",
+        "meals": [],
+        "activities": [
+          "Visit to Lonavala Lake",
+          "Bhushi Dam"
+        ],
+        "hotel": "Lonavala 4-Star Camp (4-Star Camp)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Karla-Bhaja Caves & Pawna Lake",
+        "description": "Visit Karla-Bhaja Caves and relax near Pawna Lake.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Karla-Bhaja Caves",
+          "Pawna Lake"
+        ],
+        "hotel": "Lonavala 4-Star Camp (4-Star Camp)",
+        "transfers": "Intercity AC Car"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Return Drive to Pune",
+        "description": "After breakfast, check out and return to Pune.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Pune Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity AC Car"
+      }
+    ],
+    "id": "pkg-mmt-maharashtra-unique-stay-in-lonavala-2n-from-pune-2n3d-3d2n-mmt-30",
+    "slug": "maharashtra-unique-stay-in-lonavala-2n-from-pune-2n3d-3d2n-mmt-30",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "batch_source": "mmt_sync",
+    "user_edited": true,
+    "updated_at": "2026-11-29T19:46:21.291Z",
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "gallery": [
+      "/destinations/maharashtra.jpg"
+    ],
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "hotels": [
+      {
+        "name": "Maharashtra 3-Star Deluxe Hotel",
+        "city": "Maharashtra",
+        "rating": "4.8",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Unique Stay in Lonavala - 2N (From Pune) (2N/3D) package be customized?",
+        "answer": "Yes, all hotel categories, cab transfers, dates, and sightseeing options are 100% customizable upon request."
+      }
+    ]
   }
 ]
