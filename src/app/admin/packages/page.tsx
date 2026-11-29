@@ -88,48 +88,34 @@ export default function AdminPackagesPage() {
     setIsLegacyDeleted(legacyDeleted);
 
     const deletedIds = new Set(cloudStore.getDeletedPackageIds().map((s) => s.toLowerCase().trim()));
+    const baseCatalog = getAllCatalogPackages();
+
+    // Use clean master catalog, merging any freshly user-edited items
     const customMmt = cloudStore.getCustomPackages().filter(
       (p) => !deletedIds.has(p.id.toLowerCase().trim()) && !deletedIds.has(p.slug.toLowerCase().trim())
     );
 
-    const baseCatalog = getAllCatalogPackages();
-
-    // Clean deduplication across custom MMT and base catalog
-    const seenIds = new Set<string>();
-    const seenSlugs = new Set<string>();
-    const seenNames = new Set<string>();
-    const activeList: HolidayPackage[] = [];
-
-    // 1. Add custom/edited packages first so user edits always take priority
-    customMmt.forEach((p) => {
+    const activeMap = new Map<string, HolidayPackage>();
+    baseCatalog.forEach((p) => {
       const cleanId = (p.id || '').toLowerCase().trim();
       const cleanSlug = (p.slug || '').toLowerCase().trim();
-      const cleanName = (p.name || '').toLowerCase().trim();
-      if (!cleanId && !cleanSlug) return;
-      if (deletedIds.has(cleanId) || deletedIds.has(cleanSlug)) return;
-      if (seenIds.has(cleanId) || (cleanSlug && seenSlugs.has(cleanSlug))) return;
-
-      seenIds.add(cleanId);
-      if (cleanSlug) seenSlugs.add(cleanSlug);
-      if (cleanName) seenNames.add(cleanName);
-      activeList.push({ ...p, batch_source: 'mmt_sync' });
+      if (!deletedIds.has(cleanId) && !deletedIds.has(cleanSlug)) {
+        activeMap.set(cleanId || cleanSlug, p);
+      }
     });
 
-    // 2. Fallback to curated custom packages only if no custom packages uploaded
-    if (activeList.length === 0) {
-      baseCatalog.forEach((p) => {
-        if ((p.batch_source || '') === 'legacy') return; // Permanently exclude all legacy
+    // If user edited specific packages locally, overlay them
+    customMmt.forEach((p) => {
+      if (p.user_edited) {
         const cleanId = (p.id || '').toLowerCase().trim();
         const cleanSlug = (p.slug || '').toLowerCase().trim();
-        if (deletedIds.has(cleanId) || deletedIds.has(cleanSlug)) return;
-        if (seenIds.has(cleanId) || (cleanSlug && seenSlugs.has(cleanSlug))) return;
+        if (!deletedIds.has(cleanId) && !deletedIds.has(cleanSlug)) {
+          activeMap.set(cleanId || cleanSlug, { ...p, batch_source: 'mmt_sync' });
+        }
+      }
+    });
 
-        seenIds.add(cleanId);
-        if (cleanSlug) seenSlugs.add(cleanSlug);
-        activeList.push(p);
-      });
-    }
-
+    const activeList = Array.from(activeMap.values());
     setPackages(activeList);
   };
 

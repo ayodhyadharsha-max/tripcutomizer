@@ -42,11 +42,7 @@ export const metadata: Metadata = {
 };
 
 export default async function IndiaHolidaysPage() {
-  const firestorePackages = await fetchFirestorePackages().catch(() => []);
-  const initialPackages =
-    firestorePackages.length > 0
-      ? firestorePackages
-      : getAllCatalogPackages().filter((p) => !p.isInternational);
+  const initialPackages = getAllCatalogPackages().filter((p) => !p.isInternational);
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'OfferCatalog',

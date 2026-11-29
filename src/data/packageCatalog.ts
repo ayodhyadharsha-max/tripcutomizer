@@ -1201,11 +1201,13 @@ function initializeCatalog(): { all: HolidayPackage[]; lookup: Map<string, Holid
     }
   };
 
-  // 1. Register Bundled Packages First (Contains all user edits directly from backup JSON)
+  // 1. Register Bundled Packages First (Contains all authentic 338 user packages directly from master JSON)
   BUNDLED_PACKAGES.forEach(registerPkg);
 
-  // 2. Register Curated Custom Packages as additional fallback
-  CURATED_CUSTOM_PACKAGES.forEach(registerPkg);
+  // 2. Register Curated Custom Packages only if bundled packages are empty
+  if (all.length === 0) {
+    CURATED_CUSTOM_PACKAGES.forEach(registerPkg);
+  }
 
   _memoizedAllCatalog = all;
   _memoizedLookupMap = lookup;
@@ -1215,43 +1217,26 @@ function initializeCatalog(): { all: HolidayPackage[]; lookup: Map<string, Holid
 
 export function getAllCatalogPackages(): HolidayPackage[] {
   const baseCatalog = initializeCatalog().all;
-  // In browser runtime, seamlessly use user uploaded MMT Sync packages and ensure legacy is permanently deleted
+
+  // In browser runtime, filter only if user explicitly deleted packages via admin
   if (typeof window !== 'undefined') {
     try {
-      const rawLegacyDeleted = localStorage.getItem('tc_cloud_legacy_deleted_v1');
-      // Default to TRUE because user permanently deleted legacy packages
-      const isLegacyDeleted = rawLegacyDeleted ? JSON.parse(rawLegacyDeleted) : true;
-
       const rawDeleted = localStorage.getItem('tc_cloud_deleted_packages_v1');
       const deletedIds = new Set<string>(
         rawDeleted ? (JSON.parse(rawDeleted) as string[]).map((s) => s.toLowerCase().trim()) : []
       );
 
-      const rawCustom = localStorage.getItem('tc_cloud_custom_packages_v1');
-      const customPackages: HolidayPackage[] = rawCustom ? JSON.parse(rawCustom) : [];
-
-      if (customPackages.length > 0) {
-        // Return ONLY the user's custom packages, filtered by deleted IDs (No 1000+ legacy, No 343 duplicates)
-        const dedupMap = new Map<string, HolidayPackage>();
-        customPackages.forEach((cp) => {
-          const key = (cp.slug || cp.id).toLowerCase().trim();
-          if (!deletedIds.has((cp.id || '').toLowerCase().trim()) && !deletedIds.has((cp.slug || '').toLowerCase().trim())) {
-            dedupMap.set(key, cp);
-          }
-        });
-        return Array.from(dedupMap.values());
+      if (deletedIds.size > 0) {
+        return baseCatalog.filter(
+          (cp) => !deletedIds.has(cp.id.toLowerCase().trim()) && !deletedIds.has(cp.slug.toLowerCase().trim())
+        );
       }
-
-      // Fallback to bundled packages filtered by deleted IDs
-      return baseCatalog.filter(
-        (cp) => !deletedIds.has(cp.id.toLowerCase().trim()) && !deletedIds.has(cp.slug.toLowerCase().trim())
-      );
     } catch (e) {
       return baseCatalog;
     }
   }
 
-  // Server runtime: Return clean bundled packages (No 1000+ legacy, No duplicate loops)
+  // Server runtime: Return clean bundled 338 master packages
   return baseCatalog;
 }
 

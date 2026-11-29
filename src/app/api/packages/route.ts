@@ -97,21 +97,21 @@ export async function GET(req: Request) {
     }
 
     // 2. Query all custom/MMT packages
-    const fallbackList = getServerCustomPackages();
+    // Master catalog from server JSON store has all 338 authentic packages
+    const masterList = getServerCustomPackages();
     let firestoreList: HolidayPackage[] = [];
     try {
       firestoreList = await fetchFirestorePackages();
     } catch {}
 
-    // If Firestore has packages, use firestoreList directly so fallback packages are NEVER appended as duplicates (preventing 343 vs 338 bug)
-    const activeList = firestoreList.length > 0 ? firestoreList : fallbackList;
+    const activeList = masterList.length > 0 ? masterList : firestoreList;
 
     return NextResponse.json({
       success: true,
       packages: activeList,
       isLegacyDeleted: true,
       total: activeList.length,
-      source: firestoreList.length > 0 ? 'firestore' : 'server_store',
+      source: masterList.length > 0 ? 'server_store' : 'firestore',
     });
   } catch (error: any) {
     return NextResponse.json(
