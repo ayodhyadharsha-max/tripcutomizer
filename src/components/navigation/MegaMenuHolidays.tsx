@@ -22,6 +22,7 @@ export const MegaMenuHolidays: React.FC = () => {
 
   const indiaDestinations = [
     { name: 'Ayodhya & Varanasi', slug: 'ayodhya-varanasi' },
+    { name: 'Madhya Pradesh & Kanha', slug: 'madhya-pradesh' },
     { name: 'Mathura & Vrindavan', slug: 'mathura-vrindavan' },
     { name: 'Himachal & Manali', slug: 'himachal' },
     { name: 'Kashmir Paradise', slug: 'kashmir' },

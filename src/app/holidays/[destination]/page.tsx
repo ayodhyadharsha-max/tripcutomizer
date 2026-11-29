@@ -33,7 +33,8 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'mathura', 'vrindavan', 'ayodhya-varanasi', 'mathura-vrindavan', 'tamilnadu', 'karnataka',
     'maharashtra', 'wildlife', 'andaman', 'ooty', 'kodaikanal', 'madurai', 'kanyakumari',
     'mysore', 'kabini', 'hampi', 'spiti', 'dharamshala', 'dalhousie', 'kasol', 'rishikesh',
-    'mussoorie', 'haridwar', 'lonavala', 'mahabaleshwar', 'andhra', 'andhra-pradesh', 'hyderabad', 'telangana'
+    'mussoorie', 'haridwar', 'lonavala', 'mahabaleshwar', 'andhra', 'andhra-pradesh', 'hyderabad', 'telangana',
+    'madhya-pradesh', 'mp', 'kanha', 'bandhavgarh', 'chitrakoot', 'khajuraho', 'panna', 'jabalpur'
   ].some((s) => rawSlug.includes(s));
 
   return allCatalog.filter((p) => {
@@ -142,6 +143,27 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
         name.includes('hyderabad') ||
         name.includes('tirupati') ||
         (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes('hyderabad')))
+      ) return true;
+    }
+
+    // 16. Madhya Pradesh, Kanha, Bandhavgarh, Chitrakoot & Khajuraho
+    if (
+      rawSlug === 'madhya-pradesh' ||
+      rawSlug === 'mp' ||
+      rawSlug === 'kanha' ||
+      rawSlug === 'bandhavgarh' ||
+      rawSlug === 'chitrakoot' ||
+      rawSlug === 'khajuraho'
+    ) {
+      if (
+        dSlug === 'madhya-pradesh' ||
+        dest.includes('madhya pradesh') ||
+        (p.stateSlug && p.stateSlug.includes('madhya-pradesh')) ||
+        (p.state && p.state.toLowerCase().includes('madhya pradesh')) ||
+        name.includes('kanha') ||
+        name.includes('bandhavgarh') ||
+        name.includes('chitrakoot') ||
+        name.includes('khajuraho')
       ) return true;
     }
 

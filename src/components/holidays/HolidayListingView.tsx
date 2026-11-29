@@ -521,6 +521,7 @@ export function HolidayListingView({
         >
           <option value="ALL">All Regions (Global)</option>
           <option value="North India">North India (UP, Kashmir, HP, UK)</option>
+          <option value="Central India">Central India (Madhya Pradesh, Kanha, Bandhavgarh)</option>
           <option value="South India">South India & Islands (Kerala, Tamil Nadu, Andaman)</option>
           <option value="West India">West India (Goa, Gujarat, MH, Rajasthan)</option>
           <option value="East India">East & North East India (Sikkim, Meghalaya, Assam)</option>
