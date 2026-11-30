@@ -28,7 +28,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'leh', 'ladakh', 'nubra', 'nubra-valley', 'pangong', 'pangong-tso', 'zanskar', 'kargil', 'khardungla', 'ayodhya', 'varanasi', 'kedarnath', 'badrinath', 'char-dham',
     'rajasthan', 'jaipur', 'udaipur', 'jodhpur', 'jaisalmer', 'mount-abu', 'mountabu', 'pushkar', 'ajmer', 'ranthambore', 'ranthambhore', 'kumbhalgarh', 'kumbalgarh', 'khatu', 'khatu-shyam', 'khatushyam', 'jawai', 'bikaner', 'chittorgarh', 'nathdwara', 'neemrana', 'sariska', 'alwar', 'bharatpur', 'goa', 'kerala', 'munnar', 'alleppey', 'alappuzha', 'thekkady', 'wayanad', 'kovalam', 'poovar', 'varkala', 'kumarakom', 'cochin', 'kochi', 'athirappilly', 'guruvayur', 'guruvayoor', 'trivandrum', 'thiruvananthapuram', 'marari', 'vagamon', 'bekal', 'coorg',
     'meghalaya', 'shillong', 'kaziranga', 'sikkim', 'darjeeling', 'kutch', 'dwarka',
-    'somnath', 'amritsar', 'puri', 'rameshwaram', 'tirupati', 'shirdi', 'vaishno-devi',
+    'somnath', 'amritsar', 'puri', 'rameshwaram', 'tirupati', 'shirdi', 'vaishno-devi', 'jammu', 'katra',
     'himachal', 'uttarakhand', 'gujarat', 'up', 'uttar-pradesh', 'north-east', 'himalayas',
     'mathura', 'vrindavan', 'ayodhya-varanasi', 'mathura-vrindavan', 'prayagraj', 'kashi', 'agra', 'lucknow', 'gorakhpur', 'mukteshwar', 'kushinagar', 'deoghar', 'tamilnadu', 'tamil-nadu', 'coonoor', 'puducherry', 'pondicherry', 'yercaud', 'vellore', 'tiruchirappalli', 'mahabalipuram', 'kanchipuram', 'south-india', 'karnataka',
     'coorg', 'chikmagalur', 'sakleshpur', 'bangalore', 'bengaluru', 'murudeshwar', 'gokarna',
@@ -421,6 +421,22 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
         })) return true;
         if (p.hotels && p.hotels.some(h => (h.city && (h.city.toLowerCase().includes(kwSpaced) || h.city.toLowerCase().includes(matchedKw))))) return true;
       }
+    }
+
+    const jmKeywords = ['jammu', 'katra', 'vaishno-devi', 'vaishnodevi'];
+    const isJMStateSlug = (rawSlug === 'jammu' || rawSlug === 'katra' || rawSlug === 'vaishno-devi' || rawSlug === 'vaishnodevi');
+
+    if (isJMStateSlug) {
+      if (
+        state.includes('jammu') || stateSlug.includes('jammu') || dSlug === 'jammu' || dest.includes('jammu') ||
+        jmKeywords.some(kw => dest.includes(kw) || name.includes(kw) || p.slug.includes(kw)) ||
+        (p.highlights && p.highlights.some(h => jmKeywords.some(kw => h.toLowerCase().includes(kw)))) ||
+        (p.itinerary && p.itinerary.some(day => {
+          const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
+          return jmKeywords.some(kw => dt.includes(kw));
+        })) ||
+        (p.hotels && p.hotels.some(h => (h.city && jmKeywords.some(kw => h.city.toLowerCase().includes(kw)))))
+      ) return true;
     }
 
     if (

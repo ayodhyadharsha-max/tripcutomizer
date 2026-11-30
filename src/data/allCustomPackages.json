@@ -197021,5 +197021,368 @@
     "transfersIncluded": true,
     "departureCity": "Leh",
     "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-jammu-soulful-vaishno-devi-trip-with-jammu-4d3n-mmt-857",
+    "name": "Soulful Vaishno Devi Trip with Jammu (3N/4D)",
+    "slug": "jammu-soulful-vaishno-devi-trip-with-jammu-4d3n-mmt-857",
+    "destination": "Jammu",
+    "destinationSlug": "jammu",
+    "state": "Jammu and Kashmir",
+    "stateSlug": "jammu-and-kashmir",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 20451,
+    "discountPrice": 21985,
+    "rating": 4.8,
+    "reviewsCount": 183,
+    "heroImage": "/destinations/jammu.jpg",
+    "gallery": [
+      "/destinations/jammu.jpg"
+    ],
+    "highlights": [
+      "3 Nights spiritual pilgrimage stay across 2N Katra, 1N Jammu in 3 Star & Budget Hotels",
+      "Free Darshan at Vaishno Devi",
+      "Visit to Jhajjar Kotli, Vaishno Devi Shrine, Raghunath Temple",
+      "Visit to Raghunath Temple Bahu Fort, Bagh-E-Bahu"
+    ],
+    "inclusions": [
+      "3 Nights accommodation across 2N Katra, 1N Jammu in 3 Star & Budget Hotels",
+      "Daily buffet breakfast & dinner at hotel (MAP plan)",
+      "Intercity AC Car Transfers, Jammu Tawi / Airport Pickup & Drop and designated temple sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Helicopter / ropeway / battery car tickets, Yatra pony/palki charges & personal temple offerings"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Jammu & Transfer to Katra",
+        "description": "Arrive at Jammu Airport or Jammu Tawi Railway Station, meet our driver, scenic drive to Katra, check in at your hotel, and relax before your sacred pilgrimage or local exploration.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Jammu Pickup",
+          "Katra Arrival & Check-in",
+          "Free Darshan at Vaishno Devi"
+        ],
+        "hotel": "Katra Stay (3 Star & Budget Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Mata Vaishno Devi Holy Yatra & Darshan",
+        "description": "Early morning trek from Banganga up to Mata Vaishno Devi Bhawan (13 km). Visit Ardhkuwari, Holy Bhawan cave shrine, and Bhairon Nath Temple. Return to Katra hotel for a comfortable overnight rest.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Holy Vaishno Devi Darshan",
+          "Banganga & Ardhkuwari Trek",
+          "Bhairon Ghati",
+          "Visit to Jhajjar Kotli, Vaishno Devi Shrine, Raghunath Temple"
+        ],
+        "hotel": "Katra Stay (3 Star & Budget Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mata Vaishno Devi Holy Yatra & Darshan",
+        "description": "Early morning trek from Banganga up to Mata Vaishno Devi Bhawan (13 km). Visit Ardhkuwari, Holy Bhawan cave shrine, and Bhairon Nath Temple. Return to Katra hotel for a comfortable overnight rest.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Holy Vaishno Devi Darshan",
+          "Banganga & Ardhkuwari Trek",
+          "Bhairon Ghati",
+          "Visit to Raghunath Temple Bahu Fort, Bagh-E-Bahu"
+        ],
+        "hotel": "Jammu Stay (3 Star & Budget Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Jammu Departure Transfer to Jammu",
+        "description": "After breakfast, check out from your hotel with divine blessings and transfer to Jammu Airport or Jammu Tawi Railway Station for your onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Jammu Station / Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Katra Selected Hotel",
+        "category": "3 Star & Budget Hotels",
+        "nights": 2,
+        "city": "Katra"
+      },
+      {
+        "name": "Jammu Selected Hotel",
+        "category": "3 Star & Budget Hotels",
+        "nights": 1,
+        "city": "Jammu"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Soulful Vaishno Devi Trip with Jammu (3N/4D) package be customized?",
+        "answer": "Yes, extra nights in Katra, helicopter booking assistance, and private AC cab upgrades can be customized according to your yatra plans."
+      },
+      {
+        "question": "Are Jammu Tawi station and Jammu airport transfers included?",
+        "answer": "Yes, dedicated private chauffeur pickup and drop transfers from Jammu Tawi Railway Station or Jammu Airport are included."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star & Budget Hotels",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Jammu",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-jammu-wonderful-jammu-getaway-3d2n-mmt-909",
+    "name": "Wonderful Jammu Getaway (2N/3D)",
+    "slug": "jammu-wonderful-jammu-getaway-3d2n-mmt-909",
+    "destination": "Jammu",
+    "destinationSlug": "jammu",
+    "state": "Jammu and Kashmir",
+    "stateSlug": "jammu-and-kashmir",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 2931,
+    "discountPrice": 3151,
+    "rating": 4.8,
+    "reviewsCount": 176,
+    "heroImage": "/destinations/jammu.jpg",
+    "gallery": [
+      "/destinations/jammu.jpg"
+    ],
+    "highlights": [
+      "2 Nights spiritual pilgrimage stay across 2N Jammu in 3 Star Hotel",
+      "Jammu Airport / Tawi Station Pickup & Drop with designated temple sightseeing included",
+      "Daily breakfast & dinner at hotel (Selected Meals)"
+    ],
+    "inclusions": [
+      "2 Nights accommodation across 2N Jammu in 3 Star Hotel",
+      "Daily buffet breakfast & dinner at hotel (MAP plan)",
+      "Intercity AC Car Transfers, Jammu Tawi / Airport Pickup & Drop and designated temple sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Helicopter / ropeway / battery car tickets, Yatra pony/palki charges & personal temple offerings"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Jammu & Transfer to Jammu",
+        "description": "Arrive at Jammu Airport or Jammu Tawi Railway Station, meet our driver, scenic drive to Jammu, check in at your hotel, and relax before your sacred pilgrimage or local exploration.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Jammu Pickup",
+          "Jammu Arrival & Check-in"
+        ],
+        "hotel": "Jammu Stay (3 Star Hotel)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Jammu Heritage & Temple Sightseeing",
+        "description": "After breakfast, explore the historic City of Temples: visit Raghunath Temple, historic Bahu Fort, picturesque Bagh-E-Bahu terraced gardens, and Jhajjar Kotli.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Raghunath Temple Visit",
+          "Bahu Fort & Bagh-E-Bahu",
+          "Jhajjar Kotli"
+        ],
+        "hotel": "Jammu Stay (3 Star Hotel)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Jammu Departure Transfer to Jammu",
+        "description": "After breakfast, check out from your hotel with divine blessings and transfer to Jammu Airport or Jammu Tawi Railway Station for your onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Jammu Station / Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Jammu Selected Hotel",
+        "category": "3 Star Hotel",
+        "nights": 2,
+        "city": "Jammu"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Wonderful Jammu Getaway (2N/3D) package be customized?",
+        "answer": "Yes, extra nights in Katra, helicopter booking assistance, and private AC cab upgrades can be customized according to your yatra plans."
+      },
+      {
+        "question": "Are Jammu Tawi station and Jammu airport transfers included?",
+        "answer": "Yes, dedicated private chauffeur pickup and drop transfers from Jammu Tawi Railway Station or Jammu Airport are included."
+      }
+    ],
+    "theme": "City Break & Pilgrimage",
+    "hotelCategory": "3 Star Hotel",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Jammu",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-jammu-enchanting-jammu-vacation-4d3n-mmt-734",
+    "name": "Enchanting Jammu Vacation (3N/4D)",
+    "slug": "jammu-enchanting-jammu-vacation-4d3n-mmt-734",
+    "destination": "Jammu",
+    "destinationSlug": "jammu",
+    "state": "Jammu and Kashmir",
+    "stateSlug": "jammu-and-kashmir",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 4149,
+    "discountPrice": 4460,
+    "rating": 4.8,
+    "reviewsCount": 203,
+    "heroImage": "/destinations/jammu.jpg",
+    "gallery": [
+      "/destinations/jammu.jpg"
+    ],
+    "highlights": [
+      "3 Nights spiritual pilgrimage stay across 3N Jammu in 3 Star Hotel",
+      "Jammu Airport / Tawi Station Pickup & Drop with designated temple sightseeing included",
+      "Daily breakfast & dinner at hotel (Selected Meals)"
+    ],
+    "inclusions": [
+      "3 Nights accommodation across 3N Jammu in 3 Star Hotel",
+      "Daily buffet breakfast & dinner at hotel (MAP plan)",
+      "Intercity AC Car Transfers, Jammu Tawi / Airport Pickup & Drop and designated temple sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Helicopter / ropeway / battery car tickets, Yatra pony/palki charges & personal temple offerings"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Jammu & Transfer to Jammu",
+        "description": "Arrive at Jammu Airport or Jammu Tawi Railway Station, meet our driver, scenic drive to Jammu, check in at your hotel, and relax before your sacred pilgrimage or local exploration.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Jammu Pickup",
+          "Jammu Arrival & Check-in"
+        ],
+        "hotel": "Jammu Stay (3 Star Hotel)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Jammu Heritage & Temple Sightseeing",
+        "description": "After breakfast, explore the historic City of Temples: visit Raghunath Temple, historic Bahu Fort, picturesque Bagh-E-Bahu terraced gardens, and Jhajjar Kotli.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Raghunath Temple Visit",
+          "Bahu Fort & Bagh-E-Bahu",
+          "Jhajjar Kotli"
+        ],
+        "hotel": "Jammu Stay (3 Star Hotel)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Jammu Heritage & Temple Sightseeing",
+        "description": "After breakfast, explore the historic City of Temples: visit Raghunath Temple, historic Bahu Fort, picturesque Bagh-E-Bahu terraced gardens, and Jhajjar Kotli.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Raghunath Temple Visit",
+          "Bahu Fort & Bagh-E-Bahu",
+          "Jhajjar Kotli"
+        ],
+        "hotel": "Jammu Stay (3 Star Hotel)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Jammu Departure Transfer to Jammu",
+        "description": "After breakfast, check out from your hotel with divine blessings and transfer to Jammu Airport or Jammu Tawi Railway Station for your onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Jammu Station / Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Jammu Selected Hotel",
+        "category": "3 Star Hotel",
+        "nights": 3,
+        "city": "Jammu"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Enchanting Jammu Vacation (3N/4D) package be customized?",
+        "answer": "Yes, extra nights in Katra, helicopter booking assistance, and private AC cab upgrades can be customized according to your yatra plans."
+      },
+      {
+        "question": "Are Jammu Tawi station and Jammu airport transfers included?",
+        "answer": "Yes, dedicated private chauffeur pickup and drop transfers from Jammu Tawi Railway Station or Jammu Airport are included."
+      }
+    ],
+    "theme": "City Break & Pilgrimage",
+    "hotelCategory": "3 Star Hotel",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Jammu",
+    "batch_source": "mmt_sync"
   }
 ]
