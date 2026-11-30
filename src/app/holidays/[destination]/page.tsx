@@ -30,7 +30,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'meghalaya', 'shillong', 'kaziranga', 'sikkim', 'darjeeling', 'kutch', 'dwarka',
     'somnath', 'amritsar', 'puri', 'rameshwaram', 'tirupati', 'shirdi', 'vaishno-devi',
     'himachal', 'uttarakhand', 'gujarat', 'up', 'uttar-pradesh', 'north-east', 'himalayas',
-    'mathura', 'vrindavan', 'ayodhya-varanasi', 'mathura-vrindavan', 'prayagraj', 'kashi', 'agra', 'lucknow', 'gorakhpur', 'mukteshwar', 'kushinagar', 'deoghar', 'tamilnadu', 'karnataka',
+    'mathura', 'vrindavan', 'ayodhya-varanasi', 'mathura-vrindavan', 'prayagraj', 'kashi', 'agra', 'lucknow', 'gorakhpur', 'mukteshwar', 'kushinagar', 'deoghar', 'tamilnadu', 'tamil-nadu', 'coonoor', 'puducherry', 'pondicherry', 'yercaud', 'vellore', 'tiruchirappalli', 'mahabalipuram', 'kanchipuram', 'south-india', 'karnataka',
     'coorg', 'chikmagalur', 'sakleshpur', 'bangalore', 'bengaluru', 'murudeshwar', 'gokarna',
     'maharashtra', 'wildlife', 'andaman', 'ooty', 'kodaikanal', 'madurai', 'kanyakumari',
     'mysore', 'kabini', 'hampi', 'spiti', 'dharamshala', 'dalhousie', 'kasol', 'rishikesh',
@@ -301,6 +301,14 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     ) {
       if (rawSlug === 'up' || rawSlug === 'uttar-pradesh') return true;
       if (dest.includes(rawSlug) || name.includes(rawSlug) || p.slug.includes(rawSlug) || (rawSlug === 'kashi' && (dest.includes('varanasi') || name.includes('kashi') || name.includes('varanasi')))) return true;
+    }
+
+    if (
+      (rawSlug === 'tamilnadu' || rawSlug === 'tamil-nadu' || rawSlug === 'ooty' || rawSlug === 'kodaikanal' || rawSlug === 'madurai' || rawSlug === 'rameshwaram' || rawSlug === 'kanyakumari' || rawSlug === 'puducherry' || rawSlug === 'pondicherry' || rawSlug === 'yercaud' || rawSlug === 'coonoor' || rawSlug === 'vellore' || rawSlug === 'tiruchirappalli' || rawSlug === 'mahabalipuram' || rawSlug === 'kanchipuram' || rawSlug === 'south-india') &&
+      (dest.includes('tamil') || dest.includes('ooty') || dest.includes('kodaikanal') || dest.includes('madurai') || dest.includes('rameshwaram') || dest.includes('kanyakumari') || dest.includes('puducherry') || dest.includes('pondicherry') || dest.includes('yercaud') || dest.includes('coonoor') || dest.includes('vellore') || dest.includes('tiruchirappalli') || dest.includes('mahabalipuram') || dest.includes('kanchipuram') || dest.includes('south india') || dSlug === 'tamilnadu' || dSlug === 'south-india' || p.stateSlug === 'tamilnadu' || p.slug.includes('tamilnadu') || p.slug.includes(rawSlug))
+    ) {
+      if (rawSlug === 'tamilnadu' || rawSlug === 'tamil-nadu' || rawSlug === 'south-india') return true;
+      if (dest.includes(rawSlug) || name.includes(rawSlug) || p.slug.includes(rawSlug)) return true;
     }
 
     // Direct match for MMT Sync bulk-uploaded packages
