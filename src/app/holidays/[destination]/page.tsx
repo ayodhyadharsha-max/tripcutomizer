@@ -31,7 +31,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'somnath', 'amritsar', 'puri', 'rameshwaram', 'tirupati', 'shirdi', 'vaishno-devi',
     'himachal', 'uttarakhand', 'gujarat', 'up', 'uttar-pradesh', 'north-east', 'himalayas',
     'mathura', 'vrindavan', 'ayodhya-varanasi', 'mathura-vrindavan', 'tamilnadu', 'karnataka',
-    'coorg', 'chikmagalur', 'sakleshpur', 'bangalore', 'bengaluru', 'murudeshwar',
+    'coorg', 'chikmagalur', 'sakleshpur', 'bangalore', 'bengaluru', 'murudeshwar', 'gokarna',
     'maharashtra', 'wildlife', 'andaman', 'ooty', 'kodaikanal', 'madurai', 'kanyakumari',
     'mysore', 'kabini', 'hampi', 'spiti', 'dharamshala', 'dalhousie', 'kasol', 'rishikesh',
     'mussoorie', 'haridwar', 'lonavala', 'mahabaleshwar', 'andhra', 'andhra-pradesh', 'hyderabad', 'telangana',

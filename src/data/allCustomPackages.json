@@ -89162,5 +89162,1546 @@
     "transfersIncluded": true,
     "departureCity": "Flexible Origin",
     "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-karnataka-coorg-by-bus-from-bengaluru-2n3d-3d2n-mmt-650",
+    "name": "Coorg by Bus from Bengaluru (2N/3D)",
+    "slug": "karnataka-coorg-by-bus-from-bengaluru-2n3d-3d2n-mmt-650",
+    "destination": "Karnataka",
+    "destinationSlug": "karnataka",
+    "state": "Karnataka",
+    "stateSlug": "karnataka",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 6360,
+    "discountPrice": 7000,
+    "rating": 4.8,
+    "reviewsCount": 135,
+    "heroImage": "/destinations/karnataka.jpg",
+    "gallery": [
+      "/destinations/karnataka.jpg"
+    ],
+    "highlights": [
+      "2 Nights budget hill stay in Coorg at a 3-Star Hotel",
+      "Round-trip Bus Ticket from Bengaluru + 2 sightseeing activities",
+      "Daily breakfast & dinner included (MAP plan)"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Hotel in Coorg",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Bus Ticket from Bengaluru and 2 sightseeing activities",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Entry tickets, local auto/jeep rides, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Bengaluru Bus Arrival in Coorg & Hotel Check-in",
+        "description": "Arrive in Coorg via included bus transfer from Bengaluru, check in at your 3-star hotel, and relax at leisure.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Bus Ticket"
+        ],
+        "hotel": "Coorg 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Bus Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Coorg Local Sightseeing: Raja's Seat, Abbey Falls & Omkareshwara Temple",
+        "description": "Explore Raja's Seat, Abbey Falls, and Omkareshwara Temple on your included Coorg sightseeing tour.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Coorg Sightseeing"
+        ],
+        "hotel": "Coorg 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "As per tour"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Breakfast & Return Bus to Bengaluru",
+        "description": "After breakfast, check out and board your return bus to Bengaluru.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Return Bus"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Bus Transfer"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Handpicked 4-Star / 3-Star Deluxe Hotel",
+        "category": "3-Star Deluxe",
+        "nights": 2,
+        "city": "Karnataka"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Coorg by Bus from Bengaluru (2N/3D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, sightseeing activities, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Are cab transfers and sightseeing private?",
+        "answer": "Yes, private AC vehicles are provided for all included transfers and sightseeing as mentioned in the package."
+      }
+    ],
+    "theme": "Hills & Budget",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-karnataka-coorg-wayanad-trip-with-homestay-villa-experience-4n5d-5d4n-mmt-652",
+    "name": "Coorg & Wayanad Trip with Homestay & Villa Experience (4N/5D)",
+    "slug": "karnataka-coorg-wayanad-trip-with-homestay-villa-experience-4n5d-5d4n-mmt-652",
+    "destination": "Karnataka",
+    "destinationSlug": "karnataka",
+    "state": "Karnataka",
+    "stateSlug": "karnataka",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 21519,
+    "discountPrice": 22819,
+    "rating": 4.8,
+    "reviewsCount": 135,
+    "heroImage": "/destinations/karnataka.jpg",
+    "gallery": [
+      "/destinations/karnataka.jpg"
+    ],
+    "highlights": [
+      "4 Nights authentic homestay circuit across Coorg (2N) & Wayanad (2N)",
+      "Omkareshwara Temple, Dubare Elephant Camp, Tibetan Temple, Abbey Falls & Raja's Seat",
+      "Banasura Sagar Dam, Pookode Lake & Edakkal Caves (4 activities)"
+    ],
+    "inclusions": [
+      "4 Nights accommodation (2N Coorg, 2N Wayanad) in 4-Star & 3-Star Homestays",
+      "Daily buffet breakfast & dinner at both homestays (MAP plan)",
+      "Intercity Car Transfers, Airport Pickup & Drop and 4 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Drive to Coorg Homestay",
+        "description": "Pickup from airport/station, drive to Coorg, and check in at your 4-star homestay.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop"
+        ],
+        "hotel": "Coorg 4-Star Homestay (4-Star Homestay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Omkareshwara Temple, Dubare Elephant Camp, Tibetan Temple, Abbey Falls & Raja's Seat",
+        "description": "Visit Omkareshwara Temple, Dubare Elephant Camp, Tibetan Temple, Abbey Falls, and Raja's Seat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Omkareshwara Temple",
+          "Dubare Elephant Camp",
+          "Tibetan Temple",
+          "Visit to Abbi Falls",
+          "Raja's Seat"
+        ],
+        "hotel": "Coorg 4-Star Homestay (4-Star Homestay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Wayanad Homestay & Banasura Sagar Dam",
+        "description": "Drive to Wayanad, check in at your homestay, and visit Banasura Sagar Dam.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Banasura Sagar Dam"
+        ],
+        "hotel": "Wayanad 3-Star Homestay (3-Star Homestay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Pookode Lake & Edakkal Caves",
+        "description": "Visit Pookode Lake and ancient Edakkal Caves in Wayanad.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Pookode Lake",
+          "Edakkal Caves"
+        ],
+        "hotel": "Wayanad 3-Star Homestay (3-Star Homestay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Wayanad to Airport / Station Departure",
+        "description": "After breakfast, transfer back to the airport or station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Handpicked 4-Star / 3-Star Deluxe Hotel",
+        "category": "4-Star Homestay & 3-Star Homestay",
+        "nights": 4,
+        "city": "Karnataka"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Coorg & Wayanad Trip with Homestay & Villa Experience (4N/5D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, sightseeing activities, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Are cab transfers and sightseeing private?",
+        "answer": "Yes, private AC vehicles are provided for all included transfers and sightseeing as mentioned in the package."
+      }
+    ],
+    "theme": "Homestay & Hills",
+    "hotelCategory": "4-Star Homestay & 3-Star Homestay",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-karnataka-amazing-kabini-adventure-4n5d-5d4n-mmt-654",
+    "name": "Amazing Kabini Adventure (4N/5D)",
+    "slug": "karnataka-amazing-kabini-adventure-4n5d-5d4n-mmt-654",
+    "destination": "Karnataka",
+    "destinationSlug": "karnataka",
+    "state": "Karnataka",
+    "stateSlug": "karnataka",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 30609,
+    "discountPrice": 32459,
+    "rating": 4.8,
+    "reviewsCount": 135,
+    "heroImage": "/destinations/karnataka.jpg",
+    "gallery": [
+      "/destinations/karnataka.jpg"
+    ],
+    "highlights": [
+      "4 Nights wildlife & hills circuit across Mysore (1N), Kabini (1N) & Wayanad (2N)",
+      "4-Star & 3-Star Hotels with Airport Pickup & Drop",
+      "Intercity Car Transfers & daily breakfast & dinner included"
+    ],
+    "inclusions": [
+      "4 Nights accommodation (1N Mysore, 1N Kabini, 2N Wayanad) in 4-Star & 3-Star Hotels",
+      "Daily buffet breakfast & dinner at all hotels (MAP plan)",
+      "Intercity Car Transfers and Airport Pickup & Drop"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, Nagarhole/Kabini jungle safari tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Drive to Mysore",
+        "description": "Pickup from airport/station, drive to Mysore, and check in at your hotel.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop"
+        ],
+        "hotel": "Mysore Hotel (4-Star / 3-Star)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Drive to Kabini Backwaters",
+        "description": "Drive to Kabini, check in, and relax along the Nagarhole forest fringe.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kabini Transfer"
+        ],
+        "hotel": "Kabini Hotel (4-Star / 3-Star)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive from Kabini to Wayanad",
+        "description": "Drive through scenic forest roads to Wayanad and check in.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Wayanad Transfer"
+        ],
+        "hotel": "Wayanad Hotel (4-Star / 3-Star)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Wayanad Hills & Plantations Leisure Day",
+        "description": "Enjoy breakfast and explore Wayanad's viewpoints and lakes at leisure.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Wayanad Leisure"
+        ],
+        "hotel": "Wayanad Hotel (4-Star / 3-Star)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Wayanad to Airport / Station Departure",
+        "description": "After breakfast, transfer back to the airport or station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Handpicked 4-Star / 3-Star Deluxe Hotel",
+        "category": "4-Star & 3-Star Hotels",
+        "nights": 4,
+        "city": "Karnataka"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Amazing Kabini Adventure (4N/5D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, sightseeing activities, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Are cab transfers and sightseeing private?",
+        "answer": "Yes, private AC vehicles are provided for all included transfers and sightseeing as mentioned in the package."
+      }
+    ],
+    "theme": "Wildlife & Hills",
+    "hotelCategory": "4-Star & 3-Star Hotels",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-karnataka-mysore-getaway-2n-2n3d-3d2n-mmt-656",
+    "name": "Mysore Getaway 2N (2N/3D)",
+    "slug": "karnataka-mysore-getaway-2n-2n3d-3d2n-mmt-656",
+    "destination": "Karnataka",
+    "destinationSlug": "karnataka",
+    "state": "Karnataka",
+    "stateSlug": "karnataka",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 39795,
+    "discountPrice": 42139,
+    "rating": 4.8,
+    "reviewsCount": 135,
+    "heroImage": "/destinations/karnataka.jpg",
+    "gallery": [
+      "/destinations/karnataka.jpg"
+    ],
+    "highlights": [
+      "Round Trip Flights included with 2 Nights stay in Mysore at a 4-Star Hotel",
+      "Brindavan Gardens, Mysore Palace & Shivanasamudra Falls",
+      "Airport Transfers & 2 sightseeing activities"
+    ],
+    "inclusions": [
+      "Round Trip Economy Class Flights",
+      "2 Nights accommodation in a 4-Star Hotel in Mysore",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Private AC Cab for Airport Transfers and 2 sightseeing days"
+    ],
+    "exclusions": [
+      "Monument/garden entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Flight Arrival, Mysore Check-in, Mysore Palace & Brindavan Gardens",
+        "description": "Arrive via included flight, transfer to Mysore, check in, and visit Mysore Palace and Brindavan Gardens.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Transfers",
+          "Visit to Brindavan Gardens",
+          "Mysore Palace"
+        ],
+        "hotel": "Mysore 4-Star Hotel (4-Star Hotel)",
+        "transfers": "Private AC Cab & Flight"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Shivanasamudra Falls Excursion",
+        "description": "Proceed on a scenic excursion to Shivanasamudra Falls and return to Mysore.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Shivanasamudra Falls"
+        ],
+        "hotel": "Mysore 4-Star Hotel (4-Star Hotel)",
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Airport Transfer & Return Flight Departure",
+        "description": "After breakfast, transfer to the airport for your included return flight home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Cab & Flight"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Handpicked 4-Star / 3-Star Deluxe Hotel",
+        "category": "4-Star Hotel",
+        "nights": 2,
+        "city": "Karnataka"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Mysore Getaway 2N (2N/3D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, sightseeing activities, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Are cab transfers and sightseeing private?",
+        "answer": "Yes, private AC vehicles are provided for all included transfers and sightseeing as mentioned in the package."
+      }
+    ],
+    "theme": "Heritage & Waterfalls",
+    "hotelCategory": "4-Star Hotel",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-karnataka-bangalore-to-mysore-3n-3n4d-4d3n-mmt-658",
+    "name": "Bangalore to Mysore - 3N (3N/4D)",
+    "slug": "karnataka-bangalore-to-mysore-3n-3n4d-4d3n-mmt-658",
+    "destination": "Karnataka",
+    "destinationSlug": "karnataka",
+    "state": "Karnataka",
+    "stateSlug": "karnataka",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 43496,
+    "discountPrice": 46058,
+    "rating": 4.8,
+    "reviewsCount": 135,
+    "heroImage": "/destinations/karnataka.jpg",
+    "gallery": [
+      "/destinations/karnataka.jpg"
+    ],
+    "highlights": [
+      "Round Trip Flights included with 3 Nights stay in Mysore at a 4-Star Hotel",
+      "Mysore Palace & Mysore Zoo sightseeing included",
+      "Airport Transfers & daily breakfast & dinner"
+    ],
+    "inclusions": [
+      "Round Trip Economy Class Flights",
+      "3 Nights accommodation in a 4-Star Hotel in Mysore",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Private AC Cab for Airport Transfers and Mysore sightseeing"
+    ],
+    "exclusions": [
+      "Palace/zoo entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Flight Arrival & Mysore 4-Star Hotel Check-in",
+        "description": "Arrive via included flight, transfer to Mysore, and check in at your 4-star hotel.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Transfers"
+        ],
+        "hotel": "Mysore 4-Star Hotel (4-Star Hotel)",
+        "transfers": "Private AC Cab & Flight"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Mysore Palace & Mysore Zoo Sightseeing",
+        "description": "Visit royal Mysore Palace and Sri Chamarajendra Zoological Gardens (Mysore Zoo).",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Mysore Palace",
+          "Mysore Zoo"
+        ],
+        "hotel": "Mysore 4-Star Hotel (4-Star Hotel)",
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mysore Local Markets & Leisure Day",
+        "description": "Enjoy breakfast and explore Chamundi Hills or silk markets at your own pace.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Mysore Leisure"
+        ],
+        "hotel": "Mysore 4-Star Hotel (4-Star Hotel)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Airport Transfer & Return Flight Departure",
+        "description": "After breakfast, transfer to the airport for your included return flight home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Cab & Flight"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Handpicked 4-Star / 3-Star Deluxe Hotel",
+        "category": "4-Star Hotel",
+        "nights": 3,
+        "city": "Karnataka"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Bangalore to Mysore - 3N (3N/4D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, sightseeing activities, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Are cab transfers and sightseeing private?",
+        "answer": "Yes, private AC vehicles are provided for all included transfers and sightseeing as mentioned in the package."
+      }
+    ],
+    "theme": "Heritage & Family",
+    "hotelCategory": "4-Star Hotel",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-karnataka-weekened-getaway-to-gokarna-2n3d-3d2n-mmt-660",
+    "name": "Weekened Getaway to Gokarna (2N/3D)",
+    "slug": "karnataka-weekened-getaway-to-gokarna-2n3d-3d2n-mmt-660",
+    "destination": "Karnataka",
+    "destinationSlug": "karnataka",
+    "state": "Karnataka",
+    "stateSlug": "karnataka",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 7474,
+    "discountPrice": 8200,
+    "rating": 4.8,
+    "reviewsCount": 135,
+    "heroImage": "/destinations/karnataka.jpg",
+    "gallery": [
+      "/destinations/karnataka.jpg"
+    ],
+    "highlights": [
+      "2 Nights coastal stay in Gokarna at a 3-Star Hotel",
+      "Daily breakfast & dinner included (MAP plan)",
+      "Easy access to Om Beach, Kudle Beach & Mahabaleshwar Temple"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Hotel in Gokarna",
+      "Daily breakfast & dinner at the hotel (MAP plan)",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Transfers, local cabs/auto rides, boat trips, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Gokarna Arrival & 3-Star Hotel Check-in",
+        "description": "Arrive in Gokarna, check in at your 3-star hotel, and watch the sunset at Kudle Beach.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Hotel Check-in"
+        ],
+        "hotel": "Gokarna 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Gokarna Beaches & Temple Leisure Day",
+        "description": "Enjoy breakfast and explore Om Beach, Half Moon Beach, and Mahabaleshwar Temple at your own pace.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gokarna Beach Leisure"
+        ],
+        "hotel": "Gokarna 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Breakfast & Hotel Check-out",
+        "description": "After breakfast, check out from your hotel for your onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Self-arranged"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Handpicked 4-Star / 3-Star Deluxe Hotel",
+        "category": "3-Star Deluxe",
+        "nights": 2,
+        "city": "Karnataka"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Weekened Getaway to Gokarna (2N/3D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, sightseeing activities, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Are cab transfers and sightseeing private?",
+        "answer": "Yes, private AC vehicles are provided for all included transfers and sightseeing as mentioned in the package."
+      }
+    ],
+    "theme": "Beach & Weekend",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-karnataka-enthraling-kerala-getaway-6n7d-7d6n-mmt-662",
+    "name": "Enthraling Kerala Getaway (6N/7D)",
+    "slug": "karnataka-enthraling-kerala-getaway-6n7d-7d6n-mmt-662",
+    "destination": "Karnataka",
+    "destinationSlug": "karnataka",
+    "state": "Karnataka",
+    "stateSlug": "karnataka",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 47096,
+    "discountPrice": 49943,
+    "rating": 4.8,
+    "reviewsCount": 135,
+    "heroImage": "/destinations/karnataka.jpg",
+    "gallery": [
+      "/destinations/karnataka.jpg"
+    ],
+    "highlights": [
+      "6 Nights wildlife & hill circuit across Coorg (3N), Kabini (2N) & Wayanad (1N)",
+      "Namdroling Monastery, Raja Seat, Abbey Falls, Omkareshwara Temple, Dubare Elephant Camp & Mandalpatti Viewpoint",
+      "Kabini River, Nagarhole National Park & Kuruva Island (6 activities)"
+    ],
+    "inclusions": [
+      "6 Nights accommodation across Coorg, Kabini & Wayanad in 4-Star, 3-Star Hotels & 3-Star Homestay",
+      "Daily buffet breakfast & dinner at all stays (MAP plan)",
+      "Intercity Car Transfers, Airport Pickup & Drop and 6 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, Nagarhole safari/jeep charges, entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Drive to Coorg",
+        "description": "Pickup from airport/station, drive to Coorg, and check in at your stay.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop"
+        ],
+        "hotel": "Coorg Hotel (4-Star / 3-Star)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Namdroling Monastery, Raja Seat & Abbey Falls",
+        "description": "Visit Namdroling Monastery (Tibetan Temple), Raja Seat, and Abbey Falls.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Namdroling Monastery (Tibetan Temple)",
+          "Raja Seat",
+          "Abbey falls"
+        ],
+        "hotel": "Coorg Hotel (4-Star / 3-Star)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Omkareshwara Temple, Dubare Elephant Camp & Mandalpatti Viewpoint",
+        "description": "Explore Omkareshwara Temple, Dubare Elephant Camp, and Mandalpatti Viewpoint.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Omkareshwara Temple",
+          "Dubare Elephant Camp",
+          "Mandalpatti Viewpoint"
+        ],
+        "hotel": "Coorg Hotel (4-Star / 3-Star)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Drive to Kabini & Kabini River",
+        "description": "Drive to Kabini, check in, and enjoy views along the Kabini River.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Kabini River"
+        ],
+        "hotel": "Kabini Hotel / Homestay (4-Star / 3-Star)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Nagarhole National Park Excursion",
+        "description": "Experience the wilderness fringe of Nagarhole National Park.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Nagarhole National Park"
+        ],
+        "hotel": "Kabini Hotel / Homestay (4-Star / 3-Star)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Drive to Wayanad & Kuruva Island",
+        "description": "Drive to Wayanad, check in, and visit Kuruva Island.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kuruva Island"
+        ],
+        "hotel": "Wayanad Hotel / Homestay (3-Star)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Wayanad to Airport / Station Departure",
+        "description": "After breakfast, transfer back to the airport or station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Handpicked 4-Star / 3-Star Deluxe Hotel",
+        "category": "4-Star, 3-Star Hotels & 3-Star Homestay",
+        "nights": 6,
+        "city": "Karnataka"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Enthraling Kerala Getaway (6N/7D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, sightseeing activities, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Are cab transfers and sightseeing private?",
+        "answer": "Yes, private AC vehicles are provided for all included transfers and sightseeing as mentioned in the package."
+      }
+    ],
+    "theme": "Wildlife & Hills",
+    "hotelCategory": "4-Star, 3-Star Hotels & 3-Star Homestay",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-karnataka-scenic-south-india-holiday-8n9d-9d8n-mmt-664",
+    "name": "Scenic South India Holiday (8N/9D)",
+    "slug": "karnataka-scenic-south-india-holiday-8n9d-9d8n-mmt-664",
+    "destination": "Karnataka",
+    "destinationSlug": "karnataka",
+    "state": "Karnataka",
+    "stateSlug": "karnataka",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 9,
+    "durationNights": 8,
+    "startingPrice": 44481,
+    "discountPrice": 47170,
+    "rating": 4.8,
+    "reviewsCount": 135,
+    "heroImage": "/destinations/karnataka.jpg",
+    "gallery": [
+      "/destinations/karnataka.jpg"
+    ],
+    "highlights": [
+      "8 Nights grand circuit across Coorg (3N), Wayanad (2N), Ooty (2N) & Mysore (1N) with a 5-Star Farm Stay",
+      "Namdroling Monastery, Raja Seat, Abbey Falls, Omkareshwara Temple, Dubare Elephant Camp & Mandalpatti Viewpoint",
+      "Pookode Lake, Edakkal Caves, Soochipara Falls & Kalpetta (7 activities)"
+    ],
+    "inclusions": [
+      "8 Nights accommodation across Coorg, Wayanad, Ooty & Mysore in 3-Star Hotels & 5-Star Farm Stay",
+      "Daily buffet breakfast & dinner at all stays (MAP plan)",
+      "Intercity Car Transfers, Airport Pickup & Drop and 7 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, jeep/entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Drive to Coorg",
+        "description": "Pickup from airport/station, drive to Coorg, and check in at your stay.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop"
+        ],
+        "hotel": "Coorg 3-Star Hotel (3-Star Hotels & 5-Star Farm Stay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Namdroling Monastery, Raja Seat & Abbey Falls",
+        "description": "Visit Namdroling Monastery, Raja Seat, and Abbey Falls.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Namdroling Monastery (Tibetan Temple)",
+          "Raja Seat",
+          "Abbey Falls"
+        ],
+        "hotel": "Coorg 3-Star Hotel (3-Star Hotels & 5-Star Farm Stay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Omkareshwara Temple, Dubare Elephant Camp & Mandalpatti Viewpoint",
+        "description": "Visit Omkareshwara Temple, Dubare Elephant Camp, and Mandalpatti Viewpoint.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Omkareshwara Temple",
+          "Dubare Elephant Camp",
+          "Mandalpatti Viewpoint"
+        ],
+        "hotel": "Coorg 3-Star Hotel (3-Star Hotels & 5-Star Farm Stay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Drive to Wayanad 5-Star Farm Stay & Pookode Lake",
+        "description": "Drive to Wayanad, check in at your 5-Star Farm Stay, and visit Pookode Lake.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Pookode Lake"
+        ],
+        "hotel": "Wayanad 5-Star Farm Stay (3-Star Hotels & 5-Star Farm Stay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Edakkal Caves, Soochipara Falls & Kalpetta",
+        "description": "Explore Edakkal Caves, Soochipara Falls, and Kalpetta.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Edakkal Caves",
+          "Soochipara Falls",
+          "Kalpetta"
+        ],
+        "hotel": "Wayanad 5-Star Farm Stay (3-Star Hotels & 5-Star Farm Stay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Drive from Wayanad to Ooty",
+        "description": "Drive up into the Nilgiris to Ooty and check in at your 3-star hotel.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ooty Transfer"
+        ],
+        "hotel": "Ooty 3-Star Hotel (3-Star Hotels & 5-Star Farm Stay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Ooty Hills & Botanical Gardens Leisure",
+        "description": "Explore Ooty Lake, Doddabetta Peak, and Botanical Gardens at leisure.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ooty Sightseeing"
+        ],
+        "hotel": "Ooty 3-Star Hotel (3-Star Hotels & 5-Star Farm Stay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Drive from Ooty to Mysore",
+        "description": "Drive down to Mysore and check in at your 3-star hotel.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Mysore Transfer"
+        ],
+        "hotel": "Mysore 3-Star Hotel (3-Star Hotels & 5-Star Farm Stay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Mysore to Airport / Station Departure",
+        "description": "After breakfast, transfer back to Bengaluru/Mysore Airport or Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Luxury 5-Star Stay / Farm Stay",
+        "category": "3-Star Hotels & 5-Star Farm Stay",
+        "nights": 8,
+        "city": "Karnataka"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Scenic South India Holiday (8N/9D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, sightseeing activities, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Are cab transfers and sightseeing private?",
+        "answer": "Yes, private AC vehicles are provided for all included transfers and sightseeing as mentioned in the package."
+      }
+    ],
+    "theme": "Grand Circuit & Luxury Farm Stay",
+    "hotelCategory": "3-Star Hotels & 5-Star Farm Stay",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-karnataka-fun-coorg-ooty-family-getaway-4n5d-5d4n-mmt-666",
+    "name": "Fun Coorg & Ooty - Family Getaway (4N/5D)",
+    "slug": "karnataka-fun-coorg-ooty-family-getaway-4n5d-5d4n-mmt-666",
+    "destination": "Karnataka",
+    "destinationSlug": "karnataka",
+    "state": "Karnataka",
+    "stateSlug": "karnataka",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 32809,
+    "discountPrice": 34793,
+    "rating": 4.8,
+    "reviewsCount": 135,
+    "heroImage": "/destinations/karnataka.jpg",
+    "gallery": [
+      "/destinations/karnataka.jpg"
+    ],
+    "highlights": [
+      "4 Nights family hill getaway across Coorg (2N) & Ooty (2N) in 4-Star Hotels",
+      "Tibetan Temple, Dubare Elephant Camp, Abbey Falls, Raja Seat, Omkareshwara Temple & Bandipur National Park",
+      "Ooty Lake, Doddabetta Peak & Sim's Park (4 activities)"
+    ],
+    "inclusions": [
+      "4 Nights accommodation (2N Coorg, 2N Ooty) in 4-Star Hotels",
+      "Daily buffet breakfast & dinner at both hotels (MAP plan)",
+      "Intercity Car Transfers, Airport Pickup & Drop and 4 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, safari/entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Drive to Coorg 4-Star Hotel",
+        "description": "Pickup from airport/station, drive to Coorg, and check in at your 4-star hotel.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop"
+        ],
+        "hotel": "Coorg 4-Star Hotel (4-Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Tibetan Temple, Dubare Elephant Camp, Abbey Falls, Raja Seat & Omkareshwara Temple",
+        "description": "Visit Tibetan Temple, Dubare Elephant Camp, Abbey Falls, Raja Seat, and Omkareshwara Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Tibetan Temple",
+          "Dubare Elephant Camp",
+          "Abbey Falls",
+          "Visit to Raja Seat",
+          "Omkareshwara Temple"
+        ],
+        "hotel": "Coorg 4-Star Hotel (4-Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Ooty via Bandipur National Park",
+        "description": "Drive through Bandipur National Park into the Nilgiris to Ooty and check in.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Bandipur National Park"
+        ],
+        "hotel": "Ooty 4-Star Hotel (4-Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Ooty Lake, Doddabetta Peak & Sim's Park",
+        "description": "Explore Ooty Lake, Doddabetta Peak, and Sim's Park in Coonoor.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Ooty Lake",
+          "Doddabetta Peak",
+          "Sim's Park"
+        ],
+        "hotel": "Ooty 4-Star Hotel (4-Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Ooty to Airport / Station Departure",
+        "description": "After breakfast, transfer back to the airport or station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Handpicked 4-Star / 3-Star Deluxe Hotel",
+        "category": "4-Star Hotels",
+        "nights": 4,
+        "city": "Karnataka"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Fun Coorg & Ooty - Family Getaway (4N/5D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, sightseeing activities, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Are cab transfers and sightseeing private?",
+        "answer": "Yes, private AC vehicles are provided for all included transfers and sightseeing as mentioned in the package."
+      }
+    ],
+    "theme": "Family, Hills & Wildlife",
+    "hotelCategory": "4-Star Hotels",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-karnataka-amazing-south-india-from-bengaluru-3n4d-4d3n-mmt-668",
+    "name": "Amazing South India from Bengaluru (3N/4D)",
+    "slug": "karnataka-amazing-south-india-from-bengaluru-3n4d-4d3n-mmt-668",
+    "destination": "Karnataka",
+    "destinationSlug": "karnataka",
+    "state": "Karnataka",
+    "stateSlug": "karnataka",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 17767,
+    "discountPrice": 18841,
+    "rating": 4.8,
+    "reviewsCount": 135,
+    "heroImage": "/destinations/karnataka.jpg",
+    "gallery": [
+      "/destinations/karnataka.jpg"
+    ],
+    "highlights": [
+      "3 Nights circuit from Bengaluru across Ooty (2N) & Mysore (1N) in 3-Star Hotels",
+      "Safari in Mudumalai National Park included",
+      "Doddabetta Peak, Ooty Botanical Gardens, Sim's Park, Dolphin's Nose, Lamb's Rock & Tea Museum (3 activities)"
+    ],
+    "inclusions": [
+      "3 Nights accommodation (2N Ooty, 1N Mysore) in 3-Star Hotels",
+      "Daily buffet breakfast & dinner + Safari in Mudumalai National Park",
+      "Intercity Car Transfers, Airport Pickup & Drop and 3 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, garden entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Bengaluru Arrival, Safari in Mudumalai National Park & Drive to Ooty",
+        "description": "Pickup from Bengaluru, enjoy a Safari in Mudumalai National Park en route to Ooty, and check in.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Safari in Mudumalai National Park"
+        ],
+        "hotel": "Ooty 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Doddabetta Peak, Ooty Botanical Gardens, Sim's Park, Dolphin's Nose, Lamb's Rock & Tea Museum",
+        "description": "Visit Doddabetta Peak, Ooty Botanical Gardens, Sim's Park, Dolphin's Nose, Lamb's Rock, and Tea Museum.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Doddabetta Peak",
+          "Ooty Botanical Gardens",
+          "Sim's Park",
+          "Visit to Dolphin's Nose",
+          "Lamb's Rock",
+          "Tea Museum"
+        ],
+        "hotel": "Ooty 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive from Ooty to Mysore",
+        "description": "Drive down to Mysore and check in at your 3-star hotel.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Mysore Transfer"
+        ],
+        "hotel": "Mysore 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mysore to Bengaluru Departure",
+        "description": "After breakfast, transfer back to Bengaluru Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Handpicked 4-Star / 3-Star Deluxe Hotel",
+        "category": "3-Star Deluxe",
+        "nights": 3,
+        "city": "Karnataka"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Amazing South India from Bengaluru (3N/4D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, sightseeing activities, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Are cab transfers and sightseeing private?",
+        "answer": "Yes, private AC vehicles are provided for all included transfers and sightseeing as mentioned in the package."
+      }
+    ],
+    "theme": "Hills & Wildlife",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-karnataka-3n-gokarna-hotel-deal-3n4d-4d3n-mmt-670",
+    "name": "3N Gokarna - Hotel Deal (3N/4D)",
+    "slug": "karnataka-3n-gokarna-hotel-deal-3n4d-4d3n-mmt-670",
+    "destination": "Karnataka",
+    "destinationSlug": "karnataka",
+    "state": "Karnataka",
+    "stateSlug": "karnataka",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 10963,
+    "discountPrice": 11700,
+    "rating": 4.8,
+    "reviewsCount": 135,
+    "heroImage": "/destinations/karnataka.jpg",
+    "gallery": [
+      "/destinations/karnataka.jpg"
+    ],
+    "highlights": [
+      "3 Nights beach stay in Gokarna at a 3-Star Hotel",
+      "Daily breakfast & dinner included (MAP plan)",
+      "Relaxed 4-day coastal base for beach hopping & temples"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in a 3-Star Hotel in Gokarna",
+      "Daily breakfast & dinner at the hotel (MAP plan)",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Transfers, local sightseeing cabs, water sports, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Gokarna Arrival & 3-Star Hotel Check-in",
+        "description": "Arrive in Gokarna, check in at your 3-star hotel, and relax by the beach.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Hotel Check-in"
+        ],
+        "hotel": "Gokarna 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Om Beach, Kudle Beach & Paradise Beach Leisure Day",
+        "description": "Enjoy breakfast and spend the day beach-hopping around Gokarna at leisure.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Beach Hopping Leisure"
+        ],
+        "hotel": "Gokarna 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mahabaleshwar Temple & Coastal Cafes Leisure",
+        "description": "Visit Mahabaleshwar Temple and unwind at beachside cafes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gokarna Leisure"
+        ],
+        "hotel": "Gokarna 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Breakfast & Hotel Check-out",
+        "description": "After breakfast, check out from your hotel for your onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Self-arranged"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Handpicked 4-Star / 3-Star Deluxe Hotel",
+        "category": "3-Star Deluxe",
+        "nights": 3,
+        "city": "Karnataka"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this 3N Gokarna - Hotel Deal (3N/4D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, sightseeing activities, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Are cab transfers and sightseeing private?",
+        "answer": "Yes, private AC vehicles are provided for all included transfers and sightseeing as mentioned in the package."
+      }
+    ],
+    "theme": "Beach & Leisure",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-karnataka-short-gokarna-getaway-3n4d-4d3n-mmt-672",
+    "name": "Short Gokarna Getaway (3N/4D)",
+    "slug": "karnataka-short-gokarna-getaway-3n4d-4d3n-mmt-672",
+    "destination": "Karnataka",
+    "destinationSlug": "karnataka",
+    "state": "Karnataka",
+    "stateSlug": "karnataka",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 39406,
+    "discountPrice": 41727,
+    "rating": 4.8,
+    "reviewsCount": 135,
+    "heroImage": "/destinations/karnataka.jpg",
+    "gallery": [
+      "/destinations/karnataka.jpg"
+    ],
+    "highlights": [
+      "Round Trip Flights included with 3 Nights stay in Gokarna at a 3-Star Hotel",
+      "Maha Ganapathi Temple, Mahabaleshwar Temple & Mirjan Fort",
+      "Kudle Beach & Om Beach sightseeing (3 activities)"
+    ],
+    "inclusions": [
+      "Round Trip Economy Class Flights",
+      "3 Nights accommodation in a 3-Star Hotel in Gokarna",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Private AC Cab for Airport Transfers and 3 sightseeing days"
+    ],
+    "exclusions": [
+      "Monument entry tickets, water sports, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Flight Arrival, Gokarna Check-in, Maha Ganapathi Temple & Mahabaleshwar Temple",
+        "description": "Arrive via included flight, transfer to Gokarna, check in, and visit Maha Ganapathi Temple and Mahabaleshwar Temple.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Transfers",
+          "Visit to Maha Ganapathi Temple",
+          "Mahabaleshwar Temple"
+        ],
+        "hotel": "Gokarna 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Private AC Cab & Flight"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kudle Beach & Om Beach Tour",
+        "description": "Spend the day enjoying scenic Kudle Beach and Om Beach.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Kudle Beach",
+          "Om Beach"
+        ],
+        "hotel": "Gokarna 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mirjan Fort Excursion",
+        "description": "Visit historic Mirjan Fort and enjoy Gokarna's coastal scenery.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Mirjan Fort"
+        ],
+        "hotel": "Gokarna 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Airport Transfer & Return Flight Departure",
+        "description": "After breakfast, transfer to the airport for your included return flight home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Cab & Flight"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Handpicked 4-Star / 3-Star Deluxe Hotel",
+        "category": "3-Star Deluxe",
+        "nights": 3,
+        "city": "Karnataka"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Short Gokarna Getaway (3N/4D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, sightseeing activities, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Are cab transfers and sightseeing private?",
+        "answer": "Yes, private AC vehicles are provided for all included transfers and sightseeing as mentioned in the package."
+      }
+    ],
+    "theme": "Beach, Spiritual & Heritage",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
   }
 ]
