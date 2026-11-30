@@ -24,7 +24,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
   ].some((s) => rawSlug.includes(s));
 
   const isDomesticSlug = [
-    'india', 'auli', 'chopta', 'tungnath', 'nainital', 'manali', 'shimla', 'kashmir',
+    'india', 'auli', 'chopta', 'tungnath', 'nainital', 'manali', 'shimla', 'kashmir', 'srinagar', 'gulmarg', 'pahalgam', 'sonmarg', 'patnitop',
     'leh', 'ladakh', 'nubra', 'nubra-valley', 'pangong', 'pangong-tso', 'zanskar', 'kargil', 'khardungla', 'ayodhya', 'varanasi', 'kedarnath', 'badrinath', 'char-dham',
     'rajasthan', 'jaipur', 'udaipur', 'jodhpur', 'jaisalmer', 'mount-abu', 'mountabu', 'pushkar', 'ajmer', 'ranthambore', 'ranthambhore', 'kumbhalgarh', 'kumbalgarh', 'khatu', 'khatu-shyam', 'khatushyam', 'jawai', 'bikaner', 'chittorgarh', 'nathdwara', 'neemrana', 'sariska', 'alwar', 'bharatpur', 'goa', 'kerala', 'munnar', 'alleppey', 'alappuzha', 'thekkady', 'wayanad', 'kovalam', 'poovar', 'varkala', 'kumarakom', 'cochin', 'kochi', 'athirappilly', 'guruvayur', 'guruvayoor', 'trivandrum', 'thiruvananthapuram', 'marari', 'vagamon', 'bekal', 'coorg',
     'meghalaya', 'shillong', 'kaziranga', 'sikkim', 'darjeeling', 'kutch', 'dwarka',
@@ -255,6 +255,34 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
         name.includes('uttarakhand'))
     ) {
       return true;
+    }
+
+    if (
+      rawSlug === 'kashmir' &&
+      (dest.includes('kashmir') ||
+        dest.includes('srinagar') ||
+        dest.includes('gulmarg') ||
+        dest.includes('pahalgam') ||
+        dest.includes('sonmarg') ||
+        name.includes('kashmir') ||
+        (p.state && p.state.toLowerCase().includes('kashmir')))
+    ) {
+      return true;
+    }
+
+    if (['srinagar', 'gulmarg', 'pahalgam', 'sonmarg', 'patnitop'].includes(rawSlug)) {
+      if (
+        dSlug === rawSlug ||
+        dest.includes(rawSlug) ||
+        name.includes(rawSlug) ||
+        (p.citySlugs && p.citySlugs.includes(rawSlug)) ||
+        (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(rawSlug))) ||
+        (p.highlights && p.highlights.some(h => h.toLowerCase().includes(rawSlug))) ||
+        (p.itinerary && p.itinerary.some(day => {
+          const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
+          return dt.includes(rawSlug);
+        }))
+      ) return true;
     }
 
     const rjKeywords = [
