@@ -92162,5 +92162,291 @@
     "transfersIncluded": true,
     "departureCity": "Flexible Origin",
     "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-karnataka-romantic-ooty-coorg-vacay-land-only-4n5d-5d4n-mmt-674",
+    "name": "Romantic Ooty & Coorg Vacay - Land Only (4N/5D)",
+    "slug": "karnataka-romantic-ooty-coorg-vacay-land-only-4n5d-5d4n-mmt-674",
+    "destination": "Karnataka",
+    "destinationSlug": "karnataka",
+    "state": "Karnataka",
+    "stateSlug": "karnataka",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 17969,
+    "discountPrice": 19048,
+    "rating": 4.8,
+    "reviewsCount": 130,
+    "heroImage": "/destinations/karnataka.jpg",
+    "gallery": [
+      "/destinations/karnataka.jpg"
+    ],
+    "highlights": [
+      "4 Nights land-only romantic getaway across Ooty (2N) & Coorg (2N) in 3-Star Hotels",
+      "Pykara Waterfalls, Ooty Lake, Sim's Park & Ooty Botanical Gardens",
+      "Abbey Falls, Raja Seat, Dubare Elephant Camp, Namdroling Monastery & Omkareshwara Temple (4 activities)"
+    ],
+    "inclusions": [
+      "4 Nights accommodation (2N Ooty, 2N Coorg) in 3-Star Hotels",
+      "Daily buffet breakfast & dinner at both hotels (MAP plan)",
+      "Intercity Car Transfers, Airport Pickup & Drop and 4 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Drive to Ooty: Pykara Waterfalls & Ooty Lake",
+        "description": "Pickup from airport/station, drive to Ooty, check in at your 3-star hotel, and visit Pykara Waterfalls and Ooty Lake.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Pykara Waterfalls",
+          "Ooty Lake"
+        ],
+        "hotel": "Ooty 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Sim's Park & Ooty Botanical Gardens",
+        "description": "Visit Sim's Park in Coonoor and Ooty Botanical Gardens.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Sim's Park",
+          "Ooty Botanical Gardens"
+        ],
+        "hotel": "Ooty 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Coorg: Abbey Falls & Raja Seat",
+        "description": "Drive to Coorg, check in, and visit Abbey Falls and Raja Seat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Abbey Falls",
+          "Raja Seat"
+        ],
+        "hotel": "Coorg 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Dubare Elephant Camp, Namdroling Monastery (Tibetan Temple) & Omkareshwara Temple",
+        "description": "Explore Dubare Elephant Camp, Namdroling Monastery, and Omkareshwara Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Dubare Elephant Camp",
+          "Namdroling Monastery (Tibetan Temple)",
+          "Omkareshwara Temple"
+        ],
+        "hotel": "Coorg 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Coorg to Airport / Station Departure",
+        "description": "After breakfast, transfer back to the airport or station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Handpicked 3-Star Deluxe Hotel / Hill Resort",
+        "category": "3-Star Deluxe",
+        "nights": 4,
+        "city": "Karnataka"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Romantic Ooty & Coorg Vacay - Land Only (4N/5D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, sightseeing activities, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Are cab transfers and sightseeing private?",
+        "answer": "Yes, private AC vehicles are provided for all included transfers and sightseeing as mentioned in the package."
+      }
+    ],
+    "theme": "Honeymoon & Hills",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-karnataka-majestic-mysore-ooty-getaway-5n6d-6d5n-mmt-676",
+    "name": "Majestic Mysore & Ooty Getaway (5N/6D)",
+    "slug": "karnataka-majestic-mysore-ooty-getaway-5n6d-6d5n-mmt-676",
+    "destination": "Karnataka",
+    "destinationSlug": "karnataka",
+    "state": "Karnataka",
+    "stateSlug": "karnataka",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 18713,
+    "discountPrice": 19838,
+    "rating": 4.8,
+    "reviewsCount": 130,
+    "heroImage": "/destinations/karnataka.jpg",
+    "gallery": [
+      "/destinations/karnataka.jpg"
+    ],
+    "highlights": [
+      "5 Nights getaway across Mysore (2N) & Ooty (3N) in 3-Star Hotels",
+      "Chamundi Hills, Mysore Zoo, St. Philomena's Church, Brindavan Gardens & Bandipur National Park",
+      "Pykara Waterfalls, Coonoor, Lamb's Rock & Dolphin's Nose (3 activities)"
+    ],
+    "inclusions": [
+      "5 Nights accommodation (2N Mysore, 3N Ooty) in 3-Star Hotels",
+      "Daily buffet breakfast & dinner at both hotels (MAP plan)",
+      "Intercity Car Transfers, Airport Pickup & Drop and 3 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, safari/entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Drive to Mysore: Chamundi Hills, Mysore Zoo & St. Philomena Church",
+        "description": "Pickup from airport/station, drive to Mysore, check in, and visit Chamundi Hills, Mysore Zoo, and St. Philomena's Church.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Chamundi Hills",
+          "Mysore Zoo",
+          "St. Philomena Church"
+        ],
+        "hotel": "Mysore 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Mysore Palace & Brindavan Gardens",
+        "description": "Explore Mysore's royal landmarks and evening musical fountains at Brindavan Gardens.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Brindavan Gardens"
+        ],
+        "hotel": "Mysore 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Ooty via Bandipur National Park & Pykara Waterfalls",
+        "description": "Drive through Bandipur National Park to Ooty, check in, and visit Pykara Waterfalls.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Bandipur National Park",
+          "Pykara Waterfalls"
+        ],
+        "hotel": "Ooty 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Coonoor, Lamb's Rock & Dolphin's Nose",
+        "description": "Visit Coonoor, Lamb's Rock, and Dolphin's Nose viewpoint.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Coonoor",
+          "Lamb's Rock",
+          "Dolphin's Nose"
+        ],
+        "hotel": "Ooty 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Ooty Hills & Tea Estates Leisure Day",
+        "description": "Enjoy breakfast and explore Ooty Lake and Botanical Gardens at leisure.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ooty Leisure"
+        ],
+        "hotel": "Ooty 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Ooty to Airport / Station Departure",
+        "description": "After breakfast, check out and transfer to Coimbatore / Bengaluru airport or railway station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Handpicked 3-Star Deluxe Hotel / Hill Resort",
+        "category": "3-Star Deluxe",
+        "nights": 5,
+        "city": "Karnataka"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Majestic Mysore & Ooty Getaway (5N/6D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, sightseeing activities, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Are cab transfers and sightseeing private?",
+        "answer": "Yes, private AC vehicles are provided for all included transfers and sightseeing as mentioned in the package."
+      }
+    ],
+    "theme": "Heritage, Wildlife & Hills",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
   }
 ]
