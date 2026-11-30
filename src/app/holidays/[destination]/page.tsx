@@ -39,7 +39,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'odisha', 'orissa', 'bhubaneswar', 'konark', 'chilika', 'mizoram', 'aizawl', 'cherrapunji', 'dawki', 'mawlynnong',
     'punjab', 'amritsar', 'chandigarh', 'ludhiana', 'patiala', 'tripura', 'agartala', 'assam', 'guwahati', 'majuli', 'manas',
     'bihar', 'patna', 'bodh-gaya', 'rajgir', 'nalanda', 'jharkhand', 'ranchi', 'telangana', 'hyderabad',
-    'west-bengal', 'kolkata', 'digha', 'sundarbans', 'siliguri', 'kalimpong', 'bengal', 'gangtok', 'pelling', 'lachung', 'lachen', 'zuluk', 'namchi', 'kurseong', 'delhi', 'new-delhi', 'newdelhi', 'gurgaon', 'gurugram', 'ncr', 'noida', 'lakshadweep', 'agatti', 'bangaram', 'thinnakara', 'kavaratti', 'minicoy', 'kadmat', 'daman', 'diu', 'daman-and-diu', 'daman-diu', 'silvassa'
+    'west-bengal', 'kolkata', 'digha', 'sundarbans', 'siliguri', 'kalimpong', 'bengal', 'gangtok', 'pelling', 'lachung', 'lachen', 'zuluk', 'namchi', 'kurseong', 'delhi', 'new-delhi', 'newdelhi', 'gurgaon', 'gurugram', 'ncr', 'noida', 'lakshadweep', 'agatti', 'bangaram', 'thinnakara', 'kavaratti', 'minicoy', 'kadmat', 'daman', 'diu', 'daman-and-diu', 'daman-diu', 'silvassa', 'corbett', 'jim-corbett', 'ranikhet', 'kausani', 'almora', 'kainchi-dham', 'kainchidham', 'dehradun'
   ].some((s) => rawSlug.includes(s));
 
   return allCatalog.filter((p) => {
@@ -115,8 +115,33 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     }
 
     // 12. Uttarakhand Hill Stations & Excursions
-    if (['nainital', 'mussoorie', 'rishikesh', 'auli', 'chopta', 'corbett'].includes(rawSlug)) {
-      if (dSlug === 'uttarakhand' || dest.includes('uttarakhand') || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(rawSlug)))) return true;
+    const ukCities = ['nainital', 'mussoorie', 'rishikesh', 'haridwar', 'auli', 'chopta', 'corbett', 'jim-corbett', 'ranikhet', 'kausani', 'almora', 'mukteshwar', 'kainchi-dham', 'kainchidham', 'dehradun'];
+    if (ukCities.includes(rawSlug)) {
+      const cleanSlug = rawSlug.replace(/-/g, '');
+      const slugSpaced = rawSlug.replace(/-/g, ' ');
+      if (rawSlug === 'corbett' || rawSlug === 'jim-corbett') {
+        if (dest.includes('corbett') || name.includes('corbett') || p.slug.includes('corbett')) return true;
+        if (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes('corbett'))) return true;
+      }
+      if (rawSlug === 'kainchi-dham' || rawSlug === 'kainchidham') {
+        if (name.includes('kainchi') || p.slug.includes('kainchi')) return true;
+        if (p.highlights && p.highlights.some(h => h.toLowerCase().includes('kainchi'))) return true;
+        if (p.itinerary && p.itinerary.some(day => {
+          const dt = ((day.title || '') + ' ' + (day.description || '')).toLowerCase();
+          return dt.includes('kainchi');
+        })) return true;
+      }
+      if (
+        dSlug === rawSlug || dSlug === cleanSlug || dest.includes(slugSpaced) || dest.includes(rawSlug) ||
+        name.includes(slugSpaced) || name.includes(rawSlug) || p.slug.includes(cleanSlug) ||
+        (p.citySlugs && (p.citySlugs.includes(rawSlug) || p.citySlugs.includes(cleanSlug))) ||
+        (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(slugSpaced) || c.toLowerCase().includes(cleanSlug))) ||
+        (p.highlights && p.highlights.some(h => h.toLowerCase().includes(slugSpaced) || h.toLowerCase().includes(cleanSlug))) ||
+        (p.itinerary && p.itinerary.some(day => {
+          const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
+          return dt.includes(slugSpaced) || dt.includes(cleanSlug);
+        }))
+      ) return true;
     }
 
     // 13. Himachal Valleys & Hill Stations
@@ -246,13 +271,23 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
 
     if (
       rawSlug === 'uttarakhand' &&
-      (dest.includes('nainital') ||
+      (dSlug === 'uttarakhand' ||
+        dest.includes('uttarakhand') ||
+        state.includes('uttarakhand') ||
+        stateSlug.includes('uttarakhand') ||
+        dest.includes('nainital') ||
         dest.includes('mussoorie') ||
         dest.includes('rishikesh') ||
         dest.includes('corbett') ||
         dest.includes('auli') ||
         dest.includes('char dham') ||
-        name.includes('uttarakhand'))
+        dest.includes('ranikhet') ||
+        dest.includes('kausani') ||
+        name.includes('uttarakhand') ||
+        name.includes('nainital') ||
+        name.includes('mussoorie') ||
+        name.includes('corbett') ||
+        (p.coveredCities && p.coveredCities.some(c => ['nainital', 'mussoorie', 'corbett', 'rishikesh', 'ranikhet', 'kausani'].includes(c.toLowerCase()))))
     ) {
       return true;
     }
