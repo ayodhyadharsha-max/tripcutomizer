@@ -664,6 +664,10 @@ export const cloudStore = {
 
   syncCustomPackagesFromServer: async (): Promise<HolidayPackage[]> => {
     if (typeof window === 'undefined') return [];
+    // Only execute on /admin routes to save Vercel Fast Origin bandwidth
+    if (!window.location.pathname.startsWith('/admin')) {
+      return cloudStore.getCustomPackages();
+    }
     try {
       // 1. First retrieve any large local dataset stored in IndexedDB
       const idbList = await idbGet<HolidayPackage[]>(STORAGE_KEYS.CUSTOM_PACKAGES);

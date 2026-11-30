@@ -129,35 +129,6 @@ export default function AdminPackagesPage() {
 
     const activeList = Array.from(activeMap.values());
     setPackages(activeList);
-
-    // Also fetch latest server packages asynchronously to keep table perfectly in sync
-    if (typeof window !== 'undefined') {
-      fetch(`/api/packages?t=${Date.now()}`, { cache: 'no-store' })
-        .then((res) => res.json())
-        .then((data) => {
-          if (data.success && Array.isArray(data.packages) && data.packages.length > 0) {
-            const sMap = new Map<string, HolidayPackage>();
-            data.packages.forEach((p: HolidayPackage) => {
-              const cleanId = (p.id || '').toLowerCase().trim();
-              const cleanSlug = (p.slug || '').toLowerCase().trim();
-              if (!deletedIds.has(cleanId) && !deletedIds.has(cleanSlug)) {
-                sMap.set(cleanId || cleanSlug, { ...p, batch_source: 'mmt_sync' });
-              }
-            });
-            customMmt.forEach((p) => {
-              const cleanId = (p.id || '').toLowerCase().trim();
-              const cleanSlug = (p.slug || '').toLowerCase().trim();
-              if (!deletedIds.has(cleanId) && !deletedIds.has(cleanSlug)) {
-                sMap.set(cleanId || cleanSlug, { ...p, batch_source: 'mmt_sync' });
-              }
-            });
-            const fullList = Array.from(sMap.values());
-            setPackages(fullList);
-            cloudStore.setAllCustomPackages(fullList);
-          }
-        })
-        .catch(() => {});
-    }
   };
 
   const [isSyncingToCloud, setIsSyncingToCloud] = useState(false);
@@ -196,11 +167,6 @@ export default function AdminPackagesPage() {
     cloudStore.initCustomPackagesFromIdb().then((idbList) => {
       if (idbList && idbList.length > 0) {
         refreshCatalogData(idbList);
-      }
-      return cloudStore.syncCustomPackagesFromServer();
-    }).then((serverList) => {
-      if (serverList && serverList.length > 0) {
-        refreshCatalogData(serverList);
       }
     });
 

@@ -184,11 +184,6 @@ export function HolidayListingView({
   const [liveCatalogVersion, setLiveCatalogVersion] = useState(0);
 
   React.useEffect(() => {
-    // Sync packages from Cloud Firestore / Server on mount
-    cloudStore.syncCustomPackagesFromServer().then(() => {
-      setLiveCatalogVersion((v) => v + 1);
-    });
-
     const handleUpdate = () => {
       setLiveCatalogVersion((v) => v + 1);
     };
