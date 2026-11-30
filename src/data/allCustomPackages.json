@@ -196045,5 +196045,981 @@
     "transfersIncluded": true,
     "departureCity": "Port Blair",
     "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-ladakh-picturesque-ladakh-7d6n-mmt-691",
+    "name": "Picturesque Ladakh (6N/7D)",
+    "slug": "ladakh-picturesque-ladakh-7d6n-mmt-691",
+    "destination": "Ladakh",
+    "destinationSlug": "ladakh",
+    "state": "Ladakh",
+    "stateSlug": "ladakh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 49081,
+    "discountPrice": 52762,
+    "rating": 4.9,
+    "reviewsCount": 197,
+    "heroImage": "/destinations/ladakh.jpg",
+    "gallery": [
+      "/destinations/ladakh.jpg"
+    ],
+    "highlights": [
+      "6 Nights high-altitude Himalayan stay across 2N Leh, 1N Nubra Valley, 1N Pangong, 2N Leh in 4 Star Hotel & 4 Star Cottage & 3 Star Homestay",
+      "Inner Line Permit",
+      "Tour Manager",
+      "Visit to Gurudwara Pathar Sahib, Magnetic Hill, Hall of Fame"
+    ],
+    "inclusions": [
+      "6 Nights accommodation across 2N Leh, 1N Nubra Valley, 1N Pangong, 2N Leh in 4 Star Hotel & 4 Star Cottage & 3 Star Homestay",
+      "Daily buffet breakfast & dinner at all hotels & Swiss camps (MAP plan)",
+      "Inner Line Permits (ILP), Wildlife & Environmental protection fees",
+      "Private AC / Non-AC Tourist Vehicle with oxygen cylinder assistance",
+      "Airport Pickup & Drop at Kushok Bakula Rimpochee Airport, Leh",
+      "All tolls, parking, driver allowance, state permits & GST"
+    ],
+    "exclusions": [
+      "Airfare to/from Leh, camel safari charges in Hunder, monument/monastery entry tickets & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Leh & Essential High-Altitude Acclimatization",
+        "description": "Arrive at Kushok Bakula Rimpochee Airport, Leh (3,500m). Meet our representative, transfer to hotel. Rest completely for mandatory acclimatization. In the evening, take a gentle walk to Leh Main Market or Shanti Stupa for sunset.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup",
+          "Acclimatization Rest",
+          "Shanti Stupa Sunset",
+          "Inner Line Permit"
+        ],
+        "hotel": "Leh Stay (4 Star Hotel & 4 Star Cottage & 3 Star Homestay)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Sham Valley Tour: Magnetic Hill, Sangam & Pathar Sahib",
+        "description": "Excursion along the Leh-Srinagar Highway. Visit Hall of Fame War Memorial, Gurudwara Pathar Sahib, Magnetic Hill (defying gravity), and Sangam Point (confluence of Indus & Zanskar rivers).",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Magnetic Hill",
+          "Gurudwara Pathar Sahib",
+          "Sangam Point",
+          "Hall of Fame"
+        ],
+        "hotel": "Leh Stay (4 Star Hotel & 4 Star Cottage & 3 Star Homestay)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Leh to Nubra Valley via Khardung La Pass (17,582 ft)",
+        "description": "Drive across the world-famous Khardung La Pass (one of the world's highest motorable roads). Descend into Nubra Valley, visit Diskit Monastery and the 106 ft Maitreya Buddha. Enjoy double-humped Bactrian camel ride at Hunder sand dunes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Khardung La Pass Crossing",
+          "Diskit Monastery",
+          "Hunder Sand Dunes Camel Safari",
+          "Visit to Gurudwara Pathar Sahib, Magnetic Hill, Hall of Fame"
+        ],
+        "hotel": "Nubra Valley Stay (4 Star Hotel & 4 Star Cottage & 3 Star Homestay)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Journey to Pangong Tso Lake via Scenic Shyok Valley",
+        "description": "Travel along the rugged Shyok River to the mesmerizing Pangong Tso Lake (14,270 ft). Watch the breathtaking turquoise blue waters shift colors against the barren mountains. Enjoy stargazing by the lake.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Shyok Route Drive",
+          "Pangong Tso Exploration",
+          "Lakeside Stargazing"
+        ],
+        "hotel": "Pangong Stay (4 Star Hotel & 4 Star Cottage & 3 Star Homestay)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Scenic Return Drive to Leh via High Mountain Passes",
+        "description": "Drive back to Leh crossing Chang La Pass (17,590 ft). En route visit Thiksey Monastery, Rancho's School, and Shey Palace. Check in at Leh hotel and relax.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Chang La Pass Crossing",
+          "Thiksey Monastery",
+          "Shey Palace"
+        ],
+        "hotel": "Leh Stay (4 Star Hotel & 4 Star Cottage & 3 Star Homestay)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Sham Valley Tour: Magnetic Hill, Sangam & Pathar Sahib",
+        "description": "Excursion along the Leh-Srinagar Highway. Visit Hall of Fame War Memorial, Gurudwara Pathar Sahib, Magnetic Hill (defying gravity), and Sangam Point (confluence of Indus & Zanskar rivers).",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Magnetic Hill",
+          "Gurudwara Pathar Sahib",
+          "Sangam Point",
+          "Hall of Fame"
+        ],
+        "hotel": "Leh Stay (4 Star Hotel & 4 Star Cottage & 3 Star Homestay)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Leh Airport Departure Transfer",
+        "description": "After breakfast, check out from your hotel with breathtaking memories of the Land of High Passes and transfer to Leh Airport for your return flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Leh Selected Hotel / Camp",
+        "category": "4 Star Hotel & 4 Star Cottage & 3 Star Homestay",
+        "nights": 2,
+        "city": "Leh"
+      },
+      {
+        "name": "Nubra Valley Selected Hotel / Camp",
+        "category": "4 Star Hotel & 4 Star Cottage & 3 Star Homestay",
+        "nights": 1,
+        "city": "Nubra Valley"
+      },
+      {
+        "name": "Pangong Selected Hotel / Camp",
+        "category": "4 Star Hotel & 4 Star Cottage & 3 Star Homestay",
+        "nights": 1,
+        "city": "Pangong"
+      },
+      {
+        "name": "Leh Selected Hotel / Camp",
+        "category": "4 Star Hotel & 4 Star Cottage & 3 Star Homestay",
+        "nights": 2,
+        "city": "Leh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is acclimatization required for this Picturesque Ladakh (6N/7D) trip?",
+        "answer": "Leh is located at 11,500 feet above sea level. Complete rest on Day 1 is mandatory to let your body adjust to the thinner mountain air and prevent AMS (Acute Mountain Sickness)."
+      },
+      {
+        "question": "Are Inner Line Permits (ILP) and oxygen cylinder support included?",
+        "answer": "Yes, official Inner Line Permits for Nubra Valley and Pangong Lake are pre-arranged, and our touring vehicles are equipped with an emergency oxygen cylinder."
+      }
+    ],
+    "theme": "Adventure & High Altitude",
+    "hotelCategory": "4 Star Hotel & 4 Star Cottage & 3 Star Homestay",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Leh",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-ladakh-discover-ladakh-with-pangong-excursion-6d5n-mmt-800",
+    "name": "Discover Ladakh with Pangong Excursion (5N/6D)",
+    "slug": "ladakh-discover-ladakh-with-pangong-excursion-6d5n-mmt-800",
+    "destination": "Ladakh",
+    "destinationSlug": "ladakh",
+    "state": "Ladakh",
+    "stateSlug": "ladakh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 46308,
+    "discountPrice": 49781,
+    "rating": 4.9,
+    "reviewsCount": 192,
+    "heroImage": "/destinations/ladakh.jpg",
+    "gallery": [
+      "/destinations/ladakh.jpg"
+    ],
+    "highlights": [
+      "5 Nights high-altitude Himalayan stay across 2N Leh, 1N Nubra Valley, 2N Leh in 4 Star Hotel & 3 Star Homestay",
+      "Inner Line Permit",
+      "Tour Manager",
+      "Visit to Gurudwara Pathar Sahib, Hall of Fame, Magnetic Hill"
+    ],
+    "inclusions": [
+      "5 Nights accommodation across 2N Leh, 1N Nubra Valley, 2N Leh in 4 Star Hotel & 3 Star Homestay",
+      "Daily buffet breakfast & dinner at all hotels & Swiss camps (MAP plan)",
+      "Inner Line Permits (ILP), Wildlife & Environmental protection fees",
+      "Private AC / Non-AC Tourist Vehicle with oxygen cylinder assistance",
+      "Airport Pickup & Drop at Kushok Bakula Rimpochee Airport, Leh",
+      "All tolls, parking, driver allowance, state permits & GST"
+    ],
+    "exclusions": [
+      "Airfare to/from Leh, camel safari charges in Hunder, monument/monastery entry tickets & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Leh & Essential High-Altitude Acclimatization",
+        "description": "Arrive at Kushok Bakula Rimpochee Airport, Leh (3,500m). Meet our representative, transfer to hotel. Rest completely for mandatory acclimatization. In the evening, take a gentle walk to Leh Main Market or Shanti Stupa for sunset.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup",
+          "Acclimatization Rest",
+          "Shanti Stupa Sunset",
+          "Inner Line Permit"
+        ],
+        "hotel": "Leh Stay (4 Star Hotel & 3 Star Homestay)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Sham Valley Tour: Magnetic Hill, Sangam & Pathar Sahib",
+        "description": "Excursion along the Leh-Srinagar Highway. Visit Hall of Fame War Memorial, Gurudwara Pathar Sahib, Magnetic Hill (defying gravity), and Sangam Point (confluence of Indus & Zanskar rivers).",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Magnetic Hill",
+          "Gurudwara Pathar Sahib",
+          "Sangam Point",
+          "Hall of Fame"
+        ],
+        "hotel": "Leh Stay (4 Star Hotel & 3 Star Homestay)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Leh to Nubra Valley via Khardung La Pass (17,582 ft)",
+        "description": "Drive across the world-famous Khardung La Pass (one of the world's highest motorable roads). Descend into Nubra Valley, visit Diskit Monastery and the 106 ft Maitreya Buddha. Enjoy double-humped Bactrian camel ride at Hunder sand dunes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Khardung La Pass Crossing",
+          "Diskit Monastery",
+          "Hunder Sand Dunes Camel Safari",
+          "Visit to Gurudwara Pathar Sahib, Hall of Fame, Magnetic Hill"
+        ],
+        "hotel": "Nubra Valley Stay (4 Star Hotel & 3 Star Homestay)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Scenic Return Drive to Leh via High Mountain Passes",
+        "description": "Drive back to Leh crossing Chang La Pass (17,590 ft). En route visit Thiksey Monastery, Rancho's School, and Shey Palace. Check in at Leh hotel and relax.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Chang La Pass Crossing",
+          "Thiksey Monastery",
+          "Shey Palace"
+        ],
+        "hotel": "Leh Stay (4 Star Hotel & 3 Star Homestay)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Sham Valley Tour: Magnetic Hill, Sangam & Pathar Sahib",
+        "description": "Excursion along the Leh-Srinagar Highway. Visit Hall of Fame War Memorial, Gurudwara Pathar Sahib, Magnetic Hill (defying gravity), and Sangam Point (confluence of Indus & Zanskar rivers).",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Magnetic Hill",
+          "Gurudwara Pathar Sahib",
+          "Sangam Point",
+          "Hall of Fame"
+        ],
+        "hotel": "Leh Stay (4 Star Hotel & 3 Star Homestay)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Leh Airport Departure Transfer",
+        "description": "After breakfast, check out from your hotel with breathtaking memories of the Land of High Passes and transfer to Leh Airport for your return flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Leh Selected Hotel / Camp",
+        "category": "4 Star Hotel & 3 Star Homestay",
+        "nights": 2,
+        "city": "Leh"
+      },
+      {
+        "name": "Nubra Valley Selected Hotel / Camp",
+        "category": "4 Star Hotel & 3 Star Homestay",
+        "nights": 1,
+        "city": "Nubra Valley"
+      },
+      {
+        "name": "Leh Selected Hotel / Camp",
+        "category": "4 Star Hotel & 3 Star Homestay",
+        "nights": 2,
+        "city": "Leh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is acclimatization required for this Discover Ladakh with Pangong Excursion (5N/6D) trip?",
+        "answer": "Leh is located at 11,500 feet above sea level. Complete rest on Day 1 is mandatory to let your body adjust to the thinner mountain air and prevent AMS (Acute Mountain Sickness)."
+      },
+      {
+        "question": "Are Inner Line Permits (ILP) and oxygen cylinder support included?",
+        "answer": "Yes, official Inner Line Permits for Nubra Valley and Pangong Lake are pre-arranged, and our touring vehicles are equipped with an emergency oxygen cylinder."
+      }
+    ],
+    "theme": "Lakes & High Passes",
+    "hotelCategory": "4 Star Hotel & 3 Star Homestay",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Leh",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-ladakh-experience-the-land-of-high-passes-couple-special-7d6n-mmt-220",
+    "name": "Experience the Land of High Passes - Couple Special (6N/7D)",
+    "slug": "ladakh-experience-the-land-of-high-passes-couple-special-7d6n-mmt-220",
+    "destination": "Ladakh",
+    "destinationSlug": "ladakh",
+    "state": "Ladakh",
+    "stateSlug": "ladakh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 88940,
+    "discountPrice": 95611,
+    "rating": 4.9,
+    "reviewsCount": 194,
+    "heroImage": "/destinations/ladakh.jpg",
+    "gallery": [
+      "/destinations/ladakh.jpg"
+    ],
+    "highlights": [
+      "6 Nights high-altitude Himalayan stay across 2N Leh, 1N Nubra Valley, 1N Pangong, 2N Leh in 5 Star Hotels & 4 Star Cottage",
+      "Picnic in Leh",
+      "Make My Day Experience",
+      "Sunset at Shanti Stupa"
+    ],
+    "inclusions": [
+      "6 Nights accommodation across 2N Leh, 1N Nubra Valley, 1N Pangong, 2N Leh in 5 Star Hotels & 4 Star Cottage",
+      "Daily buffet breakfast & dinner at all hotels & Swiss camps (MAP plan)",
+      "Inner Line Permits (ILP), Wildlife & Environmental protection fees",
+      "Private AC / Non-AC Tourist Vehicle with oxygen cylinder assistance",
+      "Airport Pickup & Drop at Kushok Bakula Rimpochee Airport, Leh",
+      "All tolls, parking, driver allowance, state permits & GST"
+    ],
+    "exclusions": [
+      "Airfare to/from Leh, camel safari charges in Hunder, monument/monastery entry tickets & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Leh & Essential High-Altitude Acclimatization",
+        "description": "Arrive at Kushok Bakula Rimpochee Airport, Leh (3,500m). Meet our representative, transfer to hotel. Rest completely for mandatory acclimatization. In the evening, take a gentle walk to Leh Main Market or Shanti Stupa for sunset.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup",
+          "Acclimatization Rest",
+          "Shanti Stupa Sunset",
+          "Picnic in Leh"
+        ],
+        "hotel": "Leh Stay (5 Star Hotels & 4 Star Cottage)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Sham Valley Tour: Magnetic Hill, Sangam & Pathar Sahib",
+        "description": "Excursion along the Leh-Srinagar Highway. Visit Hall of Fame War Memorial, Gurudwara Pathar Sahib, Magnetic Hill (defying gravity), and Sangam Point (confluence of Indus & Zanskar rivers).",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Magnetic Hill",
+          "Gurudwara Pathar Sahib",
+          "Sangam Point",
+          "Hall of Fame"
+        ],
+        "hotel": "Leh Stay (5 Star Hotels & 4 Star Cottage)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Leh to Nubra Valley via Khardung La Pass (17,582 ft)",
+        "description": "Drive across the world-famous Khardung La Pass (one of the world's highest motorable roads). Descend into Nubra Valley, visit Diskit Monastery and the 106 ft Maitreya Buddha. Enjoy double-humped Bactrian camel ride at Hunder sand dunes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Khardung La Pass Crossing",
+          "Diskit Monastery",
+          "Hunder Sand Dunes Camel Safari",
+          "Sunset at Shanti Stupa"
+        ],
+        "hotel": "Nubra Valley Stay (5 Star Hotels & 4 Star Cottage)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Journey to Pangong Tso Lake via Scenic Shyok Valley",
+        "description": "Travel along the rugged Shyok River to the mesmerizing Pangong Tso Lake (14,270 ft). Watch the breathtaking turquoise blue waters shift colors against the barren mountains. Enjoy stargazing by the lake.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Shyok Route Drive",
+          "Pangong Tso Exploration",
+          "Lakeside Stargazing"
+        ],
+        "hotel": "Pangong Stay (5 Star Hotels & 4 Star Cottage)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Scenic Return Drive to Leh via High Mountain Passes",
+        "description": "Drive back to Leh crossing Chang La Pass (17,590 ft). En route visit Thiksey Monastery, Rancho's School, and Shey Palace. Check in at Leh hotel and relax.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Chang La Pass Crossing",
+          "Thiksey Monastery",
+          "Shey Palace"
+        ],
+        "hotel": "Leh Stay (5 Star Hotels & 4 Star Cottage)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Sham Valley Tour: Magnetic Hill, Sangam & Pathar Sahib",
+        "description": "Excursion along the Leh-Srinagar Highway. Visit Hall of Fame War Memorial, Gurudwara Pathar Sahib, Magnetic Hill (defying gravity), and Sangam Point (confluence of Indus & Zanskar rivers).",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Magnetic Hill",
+          "Gurudwara Pathar Sahib",
+          "Sangam Point",
+          "Hall of Fame"
+        ],
+        "hotel": "Leh Stay (5 Star Hotels & 4 Star Cottage)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Leh Airport Departure Transfer",
+        "description": "After breakfast, check out from your hotel with breathtaking memories of the Land of High Passes and transfer to Leh Airport for your return flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Leh Selected Hotel / Camp",
+        "category": "5 Star Hotels & 4 Star Cottage",
+        "nights": 2,
+        "city": "Leh"
+      },
+      {
+        "name": "Nubra Valley Selected Hotel / Camp",
+        "category": "5 Star Hotels & 4 Star Cottage",
+        "nights": 1,
+        "city": "Nubra Valley"
+      },
+      {
+        "name": "Pangong Selected Hotel / Camp",
+        "category": "5 Star Hotels & 4 Star Cottage",
+        "nights": 1,
+        "city": "Pangong"
+      },
+      {
+        "name": "Leh Selected Hotel / Camp",
+        "category": "5 Star Hotels & 4 Star Cottage",
+        "nights": 2,
+        "city": "Leh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is acclimatization required for this Experience the Land of High Passes - Couple Special (6N/7D) trip?",
+        "answer": "Leh is located at 11,500 feet above sea level. Complete rest on Day 1 is mandatory to let your body adjust to the thinner mountain air and prevent AMS (Acute Mountain Sickness)."
+      },
+      {
+        "question": "Are Inner Line Permits (ILP) and oxygen cylinder support included?",
+        "answer": "Yes, official Inner Line Permits for Nubra Valley and Pangong Lake are pre-arranged, and our touring vehicles are equipped with an emergency oxygen cylinder."
+      }
+    ],
+    "theme": "Honeymoon & Mountains",
+    "hotelCategory": "5 Star Hotels & 4 Star Cottage",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Leh",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-ladakh-picturesque-leh-with-pangong-excursion-4d3n-mmt-284",
+    "name": "Picturesque Leh with Pangong Excursion (3N/4D)",
+    "slug": "ladakh-picturesque-leh-with-pangong-excursion-4d3n-mmt-284",
+    "destination": "Ladakh",
+    "destinationSlug": "ladakh",
+    "state": "Ladakh",
+    "stateSlug": "ladakh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 32260,
+    "discountPrice": 34680,
+    "rating": 4.9,
+    "reviewsCount": 191,
+    "heroImage": "/destinations/ladakh.jpg",
+    "gallery": [
+      "/destinations/ladakh.jpg"
+    ],
+    "highlights": [
+      "3 Nights high-altitude Himalayan stay across 3N Leh in 4 Star Hotel",
+      "Inner Line Permit",
+      "Visit to Shanti Stupa, Magnetic Hill, Gurudwara Pathar Sahib",
+      "Visit to Hall of Fame, Sangam Point, Leh Palace"
+    ],
+    "inclusions": [
+      "3 Nights accommodation across 3N Leh in 4 Star Hotel",
+      "Daily buffet breakfast & dinner at all hotels & Swiss camps (MAP plan)",
+      "Inner Line Permits (ILP), Wildlife & Environmental protection fees",
+      "Private AC / Non-AC Tourist Vehicle with oxygen cylinder assistance",
+      "Airport Pickup & Drop at Kushok Bakula Rimpochee Airport, Leh",
+      "All tolls, parking, driver allowance, state permits & GST"
+    ],
+    "exclusions": [
+      "Airfare to/from Leh, camel safari charges in Hunder, monument/monastery entry tickets & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Leh & Essential High-Altitude Acclimatization",
+        "description": "Arrive at Kushok Bakula Rimpochee Airport, Leh (3,500m). Meet our representative, transfer to hotel. Rest completely for mandatory acclimatization. In the evening, take a gentle walk to Leh Main Market or Shanti Stupa for sunset.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup",
+          "Acclimatization Rest",
+          "Shanti Stupa Sunset",
+          "Inner Line Permit"
+        ],
+        "hotel": "Leh Stay (4 Star Hotel)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Sham Valley Tour: Magnetic Hill, Sangam & Pathar Sahib",
+        "description": "Excursion along the Leh-Srinagar Highway. Visit Hall of Fame War Memorial, Gurudwara Pathar Sahib, Magnetic Hill (defying gravity), and Sangam Point (confluence of Indus & Zanskar rivers).",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Magnetic Hill",
+          "Gurudwara Pathar Sahib",
+          "Sangam Point",
+          "Hall of Fame"
+        ],
+        "hotel": "Leh Stay (4 Star Hotel)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Sham Valley Tour: Magnetic Hill, Sangam & Pathar Sahib",
+        "description": "Excursion along the Leh-Srinagar Highway. Visit Hall of Fame War Memorial, Gurudwara Pathar Sahib, Magnetic Hill (defying gravity), and Sangam Point (confluence of Indus & Zanskar rivers).",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Magnetic Hill",
+          "Gurudwara Pathar Sahib",
+          "Sangam Point",
+          "Hall of Fame"
+        ],
+        "hotel": "Leh Stay (4 Star Hotel)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Leh Airport Departure Transfer",
+        "description": "After breakfast, check out from your hotel with breathtaking memories of the Land of High Passes and transfer to Leh Airport for your return flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Leh Selected Hotel / Camp",
+        "category": "4 Star Hotel",
+        "nights": 3,
+        "city": "Leh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is acclimatization required for this Picturesque Leh with Pangong Excursion (3N/4D) trip?",
+        "answer": "Leh is located at 11,500 feet above sea level. Complete rest on Day 1 is mandatory to let your body adjust to the thinner mountain air and prevent AMS (Acute Mountain Sickness)."
+      },
+      {
+        "question": "Are Inner Line Permits (ILP) and oxygen cylinder support included?",
+        "answer": "Yes, official Inner Line Permits for Nubra Valley and Pangong Lake are pre-arranged, and our touring vehicles are equipped with an emergency oxygen cylinder."
+      }
+    ],
+    "theme": "Lakes & High Passes",
+    "hotelCategory": "4 Star Hotel",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Leh",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-ladakh-explore-the-monasteries-in-leh-with-pangong-excursion-4d3n-mmt-925",
+    "name": "Explore the Monasteries in Leh with Pangong Excursion (3N/4D)",
+    "slug": "ladakh-explore-the-monasteries-in-leh-with-pangong-excursion-4d3n-mmt-925",
+    "destination": "Ladakh",
+    "destinationSlug": "ladakh",
+    "state": "Ladakh",
+    "stateSlug": "ladakh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 28297,
+    "discountPrice": 30419,
+    "rating": 4.9,
+    "reviewsCount": 236,
+    "heroImage": "/destinations/ladakh.jpg",
+    "gallery": [
+      "/destinations/ladakh.jpg"
+    ],
+    "highlights": [
+      "3 Nights high-altitude Himalayan stay across 3N Leh in 5 Star Hotel",
+      "Guided Tour to The Monastery",
+      "Inner Line Permit",
+      "Tour Manager"
+    ],
+    "inclusions": [
+      "3 Nights accommodation across 3N Leh in 5 Star Hotel",
+      "Daily buffet breakfast & dinner at all hotels & Swiss camps (MAP plan)",
+      "Inner Line Permits (ILP), Wildlife & Environmental protection fees",
+      "Private AC / Non-AC Tourist Vehicle with oxygen cylinder assistance",
+      "Airport Pickup & Drop at Kushok Bakula Rimpochee Airport, Leh",
+      "All tolls, parking, driver allowance, state permits & GST"
+    ],
+    "exclusions": [
+      "Airfare to/from Leh, camel safari charges in Hunder, monument/monastery entry tickets & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Leh & Essential High-Altitude Acclimatization",
+        "description": "Arrive at Kushok Bakula Rimpochee Airport, Leh (3,500m). Meet our representative, transfer to hotel. Rest completely for mandatory acclimatization. In the evening, take a gentle walk to Leh Main Market or Shanti Stupa for sunset.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup",
+          "Acclimatization Rest",
+          "Shanti Stupa Sunset",
+          "Guided Tour to The Monastery"
+        ],
+        "hotel": "Leh Stay (5 Star Hotel)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Sham Valley Tour: Magnetic Hill, Sangam & Pathar Sahib",
+        "description": "Excursion along the Leh-Srinagar Highway. Visit Hall of Fame War Memorial, Gurudwara Pathar Sahib, Magnetic Hill (defying gravity), and Sangam Point (confluence of Indus & Zanskar rivers).",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Magnetic Hill",
+          "Gurudwara Pathar Sahib",
+          "Sangam Point",
+          "Hall of Fame"
+        ],
+        "hotel": "Leh Stay (5 Star Hotel)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Sham Valley Tour: Magnetic Hill, Sangam & Pathar Sahib",
+        "description": "Excursion along the Leh-Srinagar Highway. Visit Hall of Fame War Memorial, Gurudwara Pathar Sahib, Magnetic Hill (defying gravity), and Sangam Point (confluence of Indus & Zanskar rivers).",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Magnetic Hill",
+          "Gurudwara Pathar Sahib",
+          "Sangam Point",
+          "Hall of Fame"
+        ],
+        "hotel": "Leh Stay (5 Star Hotel)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Leh Airport Departure Transfer",
+        "description": "After breakfast, check out from your hotel with breathtaking memories of the Land of High Passes and transfer to Leh Airport for your return flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Leh Selected Hotel / Camp",
+        "category": "5 Star Hotel",
+        "nights": 3,
+        "city": "Leh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is acclimatization required for this Explore the Monasteries in Leh with Pangong Excursion (3N/4D) trip?",
+        "answer": "Leh is located at 11,500 feet above sea level. Complete rest on Day 1 is mandatory to let your body adjust to the thinner mountain air and prevent AMS (Acute Mountain Sickness)."
+      },
+      {
+        "question": "Are Inner Line Permits (ILP) and oxygen cylinder support included?",
+        "answer": "Yes, official Inner Line Permits for Nubra Valley and Pangong Lake are pre-arranged, and our touring vehicles are equipped with an emergency oxygen cylinder."
+      }
+    ],
+    "theme": "Monasteries & Culture",
+    "hotelCategory": "5 Star Hotel",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Leh",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-ladakh-alluring-ladakh-getaway-5d4n-mmt-720",
+    "name": "Alluring Ladakh Getaway (4N/5D)",
+    "slug": "ladakh-alluring-ladakh-getaway-5d4n-mmt-720",
+    "destination": "Ladakh",
+    "destinationSlug": "ladakh",
+    "state": "Ladakh",
+    "stateSlug": "ladakh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 34127,
+    "discountPrice": 36687,
+    "rating": 4.9,
+    "reviewsCount": 239,
+    "heroImage": "/destinations/ladakh.jpg",
+    "gallery": [
+      "/destinations/ladakh.jpg"
+    ],
+    "highlights": [
+      "4 Nights high-altitude Himalayan stay across 4N Leh in 5 Star Hotel",
+      "Inner Line Permit",
+      "Tour Manager",
+      "Visit to Hall of Fame, Magnetic Hill, Gurudwara Pathar Sahib"
+    ],
+    "inclusions": [
+      "4 Nights accommodation across 4N Leh in 5 Star Hotel",
+      "Daily buffet breakfast & dinner at all hotels & Swiss camps (MAP plan)",
+      "Inner Line Permits (ILP), Wildlife & Environmental protection fees",
+      "Private AC / Non-AC Tourist Vehicle with oxygen cylinder assistance",
+      "Airport Pickup & Drop at Kushok Bakula Rimpochee Airport, Leh",
+      "All tolls, parking, driver allowance, state permits & GST"
+    ],
+    "exclusions": [
+      "Airfare to/from Leh, camel safari charges in Hunder, monument/monastery entry tickets & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Leh & Essential High-Altitude Acclimatization",
+        "description": "Arrive at Kushok Bakula Rimpochee Airport, Leh (3,500m). Meet our representative, transfer to hotel. Rest completely for mandatory acclimatization. In the evening, take a gentle walk to Leh Main Market or Shanti Stupa for sunset.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup",
+          "Acclimatization Rest",
+          "Shanti Stupa Sunset",
+          "Inner Line Permit"
+        ],
+        "hotel": "Leh Stay (5 Star Hotel)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Sham Valley Tour: Magnetic Hill, Sangam & Pathar Sahib",
+        "description": "Excursion along the Leh-Srinagar Highway. Visit Hall of Fame War Memorial, Gurudwara Pathar Sahib, Magnetic Hill (defying gravity), and Sangam Point (confluence of Indus & Zanskar rivers).",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Magnetic Hill",
+          "Gurudwara Pathar Sahib",
+          "Sangam Point",
+          "Hall of Fame"
+        ],
+        "hotel": "Leh Stay (5 Star Hotel)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Sham Valley Tour: Magnetic Hill, Sangam & Pathar Sahib",
+        "description": "Excursion along the Leh-Srinagar Highway. Visit Hall of Fame War Memorial, Gurudwara Pathar Sahib, Magnetic Hill (defying gravity), and Sangam Point (confluence of Indus & Zanskar rivers).",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Magnetic Hill",
+          "Gurudwara Pathar Sahib",
+          "Sangam Point",
+          "Hall of Fame"
+        ],
+        "hotel": "Leh Stay (5 Star Hotel)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Sham Valley Tour: Magnetic Hill, Sangam & Pathar Sahib",
+        "description": "Excursion along the Leh-Srinagar Highway. Visit Hall of Fame War Memorial, Gurudwara Pathar Sahib, Magnetic Hill (defying gravity), and Sangam Point (confluence of Indus & Zanskar rivers).",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Magnetic Hill",
+          "Gurudwara Pathar Sahib",
+          "Sangam Point",
+          "Hall of Fame"
+        ],
+        "hotel": "Leh Stay (5 Star Hotel)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Leh Airport Departure Transfer",
+        "description": "After breakfast, check out from your hotel with breathtaking memories of the Land of High Passes and transfer to Leh Airport for your return flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC / Non-AC Tourist Vehicle"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Leh Selected Hotel / Camp",
+        "category": "5 Star Hotel",
+        "nights": 4,
+        "city": "Leh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why is acclimatization required for this Alluring Ladakh Getaway (4N/5D) trip?",
+        "answer": "Leh is located at 11,500 feet above sea level. Complete rest on Day 1 is mandatory to let your body adjust to the thinner mountain air and prevent AMS (Acute Mountain Sickness)."
+      },
+      {
+        "question": "Are Inner Line Permits (ILP) and oxygen cylinder support included?",
+        "answer": "Yes, official Inner Line Permits for Nubra Valley and Pangong Lake are pre-arranged, and our touring vehicles are equipped with an emergency oxygen cylinder."
+      }
+    ],
+    "theme": "Adventure & High Altitude",
+    "hotelCategory": "5 Star Hotel",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Leh",
+    "batch_source": "mmt_sync"
   }
 ]
