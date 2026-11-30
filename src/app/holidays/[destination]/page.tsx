@@ -26,7 +26,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
   const isDomesticSlug = [
     'india', 'auli', 'chopta', 'tungnath', 'nainital', 'manali', 'shimla', 'kashmir',
     'leh', 'ladakh', 'ayodhya', 'varanasi', 'kedarnath', 'badrinath', 'char-dham',
-    'rajasthan', 'jaipur', 'udaipur', 'jaisalmer', 'goa', 'kerala', 'coorg', 'munnar',
+    'rajasthan', 'jaipur', 'udaipur', 'jodhpur', 'jaisalmer', 'mount-abu', 'mountabu', 'pushkar', 'ajmer', 'ranthambore', 'ranthambhore', 'kumbhalgarh', 'kumbalgarh', 'khatu', 'khatu-shyam', 'khatushyam', 'jawai', 'bikaner', 'chittorgarh', 'nathdwara', 'neemrana', 'sariska', 'alwar', 'bharatpur', 'goa', 'kerala', 'coorg', 'munnar',
     'meghalaya', 'shillong', 'kaziranga', 'sikkim', 'darjeeling', 'kutch', 'dwarka',
     'somnath', 'amritsar', 'puri', 'rameshwaram', 'tirupati', 'shirdi', 'vaishno-devi',
     'himachal', 'uttarakhand', 'gujarat', 'up', 'uttar-pradesh', 'north-east', 'himalayas',
@@ -252,16 +252,40 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       return true;
     }
 
-    if (
-      rawSlug === 'rajasthan' &&
-      (dest.includes('jaisalmer') ||
-        dest.includes('khatu') ||
-        dest.includes('ranthambore') ||
-        dest.includes('mount abu') ||
-        dest.includes('rajasthan') ||
-        name.includes('rajasthan'))
-    ) {
-      return true;
+    const rjKeywords = [
+      'jaipur', 'udaipur', 'jodhpur', 'jaisalmer', 'mount-abu', 'mountabu',
+      'pushkar', 'ajmer', 'ranthambore', 'ranthambhore', 'kumbhalgarh', 'kumbalgarh',
+      'khatu', 'khatu-shyam', 'khatushyam', 'jawai', 'bikaner', 'chittorgarh',
+      'nathdwara', 'neemrana', 'sariska', 'alwar', 'bharatpur', 'mandawa', 'shekhawati'
+    ];
+    const isRJStateSlug = (rawSlug === 'rajasthan');
+    const isRJCitySlug = rjKeywords.some(kw => rawSlug === kw || rawSlug.replace(/-/g, '') === kw.replace(/-/g, ''));
+
+    if (isRJStateSlug || isRJCitySlug) {
+      const hasRJConnection = (
+        state.includes('rajasthan') || stateSlug.includes('rajasthan') || dSlug === 'rajasthan' || dest.includes('rajasthan') ||
+        rjKeywords.some(kw => dest.includes(kw) || name.includes(kw) || p.slug.includes(kw)) ||
+        (p.highlights && p.highlights.some(h => rjKeywords.some(kw => h.toLowerCase().includes(kw)))) ||
+        (p.itinerary && p.itinerary.some(day => {
+          const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
+          return rjKeywords.some(kw => dt.includes(kw));
+        }))
+      );
+
+      if (isRJStateSlug && hasRJConnection) return true;
+
+      if (isRJCitySlug) {
+        const cleanSlug = rawSlug.replace(/-/g, '');
+        const matchedKw = rjKeywords.find(kw => rawSlug === kw || cleanSlug === kw.replace(/-/g, '')) || rawSlug;
+        const kwSpaced = matchedKw.replace(/-/g, ' ');
+        if (dest.includes(kwSpaced) || dest.includes(matchedKw) || name.includes(kwSpaced) || name.includes(matchedKw) || p.slug.includes(matchedKw)) return true;
+        if (p.highlights && p.highlights.some(h => h.toLowerCase().includes(kwSpaced) || h.toLowerCase().includes(matchedKw))) return true;
+        if (p.itinerary && p.itinerary.some(day => {
+          const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
+          return dt.includes(kwSpaced) || dt.includes(matchedKw);
+        })) return true;
+        if (p.hotels && p.hotels.some(h => (h.city && (h.city.toLowerCase().includes(kwSpaced) || h.city.toLowerCase().includes(matchedKw))))) return true;
+      }
     }
 
     if (
