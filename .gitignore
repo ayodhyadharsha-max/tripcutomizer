@@ -71,3 +71,4 @@ data/*.json
 /gradlew
 /gradlew.bat
 /gradle/
+src/data/allCustomPackages.backup.json
