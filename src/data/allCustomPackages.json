@@ -34516,9 +34516,9 @@
     "flightsIncluded": false,
     "departureCity": "Flexible Origin",
     "region": "India",
-    "state": "Gujarat",
+    "state": "Daman and Diu",
     "theme": "Weekend & Beach",
-    "stateSlug": "gujarat",
+    "stateSlug": "daman-and-diu",
     "transfersIncluded": true,
     "slug": "gujarat-weekend-retreat-to-daman-from-mumbai-2n3d-3d2n-mmt-8",
     "destinationSlug": "gujarat",
@@ -34611,14 +34611,14 @@
         "answer": "Yes, 100%! All our packages are fully customizable. You can modify hotel choices, add extra nights, or add custom sightseeing activities with our travel desk."
       }
     ],
-    "heroImage": "/destinations/gujarat.jpg",
-    "startingPrice": 10328,
+    "heroImage": "/destinations/daman.jpg",
+    "startingPrice": 11427,
     "hotelCategory": "3-Star Deluxe",
     "name": "Weekend Retreat to Daman - From Mumbai (2N/3D)",
     "rating": 4.8,
     "durationDays": 3,
     "reviewsCount": 120,
-    "discountPrice": 11500,
+    "discountPrice": 12284,
     "destination": "Gujarat"
   },
   {
@@ -34708,7 +34708,7 @@
     ],
     "durationNights": 3,
     "updated_at": "2026-11-27T22:38:40.882Z",
-    "stateSlug": "gujarat",
+    "stateSlug": "daman-and-diu",
     "exclusions": [
       "Monument entry fees & water sports",
       "Personal expenses"
@@ -34737,13 +34737,13 @@
     "slug": "gujarat-weekend-retreat-to-daman-from-mumbai-3n4d-4d3n-mmt-14",
     "gallery": [],
     "theme": "Weekend & Beach",
-    "state": "Gujarat",
-    "startingPrice": 13978,
+    "state": "Daman and Diu",
+    "startingPrice": 14436,
     "hotelCategory": "3-Star Deluxe",
     "transfersIncluded": true,
-    "discountPrice": 15570,
+    "discountPrice": 15519,
     "rating": 4.8,
-    "heroImage": "/destinations/gujarat.jpg"
+    "heroImage": "/destinations/daman.jpg"
   },
   {
     "flightsIncluded": false,
@@ -197915,6 +197915,251 @@
     "flightsIncluded": true,
     "transfersIncluded": true,
     "departureCity": "Agatti (Kochi Flight Origin)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-daman-weekend-retreat-to-daman-from-mumbai-2n3d",
+    "name": "Weekend Retreat to Daman - From Mumbai (2N/3D)",
+    "slug": "daman-weekend-retreat-from-mumbai-2n3d",
+    "destination": "Daman",
+    "destinationSlug": "daman",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 11427,
+    "discountPrice": 12285,
+    "rating": 4.8,
+    "reviewsCount": 124,
+    "heroImage": "/destinations/daman.jpg",
+    "gallery": [
+      "/destinations/daman.jpg"
+    ],
+    "highlights": [
+      "Visit to Devka Beach",
+      "Intercity Private AC Car Transfers from Mumbai",
+      "3-Star Beach Hotel / Resort Stay in Daman (2N)",
+      "Explore Portuguese Heritage: Moti Daman Fort & Church of Bom Jesus",
+      "Selected Meals Included (Daily Breakfast & Dinner)",
+      "24x7 TripCustomizer On-Trip Concierge Assistance"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in Daman at verified 3-Star Beach Resort (Hotel Sea View / Sovereign)",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all Mumbai transfers & complete Daman sightseeing itinerary",
+      "Devka Beach, Moti Daman Fort, Church of Bom Jesus & Jampore Beach excursions",
+      "Driver night allowance, interstate border taxes, toll fees, parking charges & 5% GST included",
+      "24x7 dedicated emergency on-trip support"
+    ],
+    "exclusions": [
+      "Personal expenses, room service, alcoholic beverages & laundry",
+      "Water sports activities at Jampore Beach & monument entry tickets (if any)",
+      "Anything not specifically mentioned in inclusions"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mumbai Pickup, Scenic Coastal Drive to Daman & Devka Beach Sunset (175 km / 3.5 hrs)",
+        "description": "Meet your private chauffeur at your Mumbai residence or airport. Embark on a smooth morning drive along NH-48 towards the sun-soaked coast of Daman. Check in at your verified 3-star beach resort, freshen up, and head to Devka Beach. Stroll along the seaside promenade, take in the sunset breeze over the Arabian Sea, and savor local coastal delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Devka Beach",
+          "Coastal Sunset Promenade"
+        ],
+        "hotel": "Hotel Sea View / Sovereign Daman (3-Star Beach Resort)",
+        "transfers": "Private AC Intercity Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Portuguese Forts of Moti Daman, Church of Bom Jesus & Jampore Beach Leisure",
+        "description": "After a hearty breakfast, explore Daman's colonial heritage. Visit the 16th-century Moti Daman Fort with its massive stone ramparts and historic moat, followed by the ornate Church of Bom Jesus. In the afternoon, head south to Jampore Beach, known for its tranquil casuarina trees, clean shallow waters, and seaside beach shacks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Moti Daman Fort Heritage Walk",
+          "Church of Bom Jesus Visit",
+          "Jampore Beach Relaxation"
+        ],
+        "hotel": "Hotel Sea View / Sovereign Daman (3-Star Beach Resort)",
+        "transfers": "Private AC Sightseeing Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Morning Beach Walk & Daman to Mumbai Return Drop (175 km / 3.5 hrs)",
+        "description": "Wake up to gentle ocean sounds and enjoy a leisurely breakfast. Complete check-out formalities by 11:00 AM. Meet your driver for the comfortable drive back to Mumbai. Chauffeur drops you safely at your home, railway station, or airport.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Seaside Walk",
+          "Mumbai Doorstep Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Intercity Car"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Hotel Sea View / Sovereign Daman",
+        "category": "3-Star Hotel",
+        "nights": 2,
+        "city": "Daman",
+        "rating": "4.7"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is private car transfer from Mumbai included in this Daman package?",
+        "answer": "Yes! A dedicated private AC vehicle is provided for doorstep pickup in Mumbai, all intercity travel, sightseeing in Daman, and return drop to Mumbai."
+      },
+      {
+        "question": "Can we customize hotel category or upgrade to a 4-star resort?",
+        "answer": "Yes, absolutely! All our packages can be customized. You can upgrade to a beachfront 4-star resort such as The Deltin or Mirasol Resort upon request."
+      }
+    ],
+    "theme": "Weekend & Beach",
+    "hotelCategory": "3-Star Hotel",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Mumbai (Flexible Origin)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-daman-weekend-retreat-to-daman-from-mumbai-3n4d",
+    "name": "Weekend Retreat to Daman - From Mumbai (3N/4D)",
+    "slug": "daman-weekend-retreat-from-mumbai-3n4d",
+    "destination": "Daman",
+    "destinationSlug": "daman",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 14436,
+    "discountPrice": 15519,
+    "rating": 4.8,
+    "reviewsCount": 136,
+    "heroImage": "/destinations/daman.jpg",
+    "gallery": [
+      "/destinations/daman.jpg"
+    ],
+    "highlights": [
+      "Visit to Devka Beach",
+      "Intercity Private AC Car Transfers from Mumbai",
+      "3-Star Beach Hotel / Resort Stay in Daman (3N)",
+      "Explore Portuguese Heritage: Moti Daman & Nani Daman Forts",
+      "Full Day Leisure at Jampore Beach & Mirasol Lake Garden",
+      "Selected Meals Included (Daily Breakfast & Dinner)",
+      "24x7 TripCustomizer On-Trip Concierge Assistance"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in Daman at verified 3-Star Beach Resort (Hotel Sea View / Sovereign)",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all Mumbai transfers & complete Daman sightseeing itinerary",
+      "Devka Beach, Moti Daman Fort, Nani Daman, Church of Bom Jesus, Mirasol Lake Garden & Jampore Beach",
+      "Driver night allowance, interstate border taxes, toll fees, parking charges & 5% GST included",
+      "24x7 dedicated emergency on-trip support"
+    ],
+    "exclusions": [
+      "Personal expenses, water sports at Jampore Beach & boating at Mirasol Lake",
+      "Anything not specifically mentioned in inclusions"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mumbai Pickup, Scenic Coastal Drive to Daman & Devka Beach Sunset (175 km / 3.5 hrs)",
+        "description": "Meet your private chauffeur at your Mumbai residence or airport. Enjoy an easy 3.5-hour highway drive to Daman. Check in at your 3-star beach resort and spend your evening exploring Devka Beach with sunset sea breezes and local coastal street snacks.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Devka Beach",
+          "Coastal Sunset Promenade"
+        ],
+        "hotel": "Hotel Sea View / Sovereign Daman (3-Star Beach Resort)",
+        "transfers": "Private AC Intercity Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Portuguese Forts of Moti Daman, Church of Bom Jesus & Lighthouse",
+        "description": "After breakfast, delve into Daman's vibrant history. Explore the Portuguese ramparts of Moti Daman Fort, Church of Bom Jesus, and the scenic lighthouse promenade overlooking the estuary of the Daman Ganga river.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Moti Daman Fort Exploration",
+          "Church of Bom Jesus Visit",
+          "Daman Lighthouse Promenade"
+        ],
+        "hotel": "Hotel Sea View / Sovereign Daman (3-Star Beach Resort)",
+        "transfers": "Private AC Sightseeing Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Jampore Beach Leisure, Water Sports & Mirasol Lake Garden Excursion",
+        "description": "Enjoy a leisurely morning on the black sands of Jampore Beach, framed by shady casuarina groves. Try parasailing or ATV quad biking (optional). In the afternoon, visit Mirasol Lake Garden, a picturesque park with pedal boating and beautiful lotus ponds.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Jampore Beach Leisure",
+          "Mirasol Lake Garden Visit"
+        ],
+        "hotel": "Hotel Sea View / Sovereign Daman (3-Star Beach Resort)",
+        "transfers": "Private AC Sightseeing Cab"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Morning Beach Stroll & Daman to Mumbai Return Drop (175 km / 3.5 hrs)",
+        "description": "Enjoy a relaxed breakfast overlooking the sea. Check out and begin your return drive to Mumbai in your private AC cab. Your driver drops you safely at your doorstep or Mumbai airport.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Seaside Leisure",
+          "Mumbai Doorstep Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Intercity Car"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Hotel Sea View / Sovereign Daman",
+        "category": "3-Star Hotel",
+        "nights": 3,
+        "city": "Daman",
+        "rating": "4.7"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which activities are included in this 3N/4D Daman vacation?",
+        "answer": "This package includes visits to Devka Beach, Moti Daman Fort, Church of Bom Jesus, Daman Lighthouse promenade, Jampore Beach, and Mirasol Lake Garden."
+      },
+      {
+        "question": "Can we request pickup from Pune, Thane, or Navi Mumbai instead of Mumbai central?",
+        "answer": "Yes! Doorstep pickup can be arranged from Pune, Thane, Navi Mumbai, or Mumbai Airport with adjusted transfer routing."
+      }
+    ],
+    "theme": "Weekend & Beach",
+    "hotelCategory": "3-Star Hotel",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Mumbai (Flexible Origin)",
     "batch_source": "mmt_sync"
   }
 ]

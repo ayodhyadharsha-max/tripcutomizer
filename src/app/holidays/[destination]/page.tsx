@@ -39,7 +39,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'odisha', 'orissa', 'bhubaneswar', 'konark', 'chilika', 'mizoram', 'aizawl', 'cherrapunji', 'dawki', 'mawlynnong',
     'punjab', 'amritsar', 'chandigarh', 'ludhiana', 'patiala', 'tripura', 'agartala', 'assam', 'guwahati', 'majuli', 'manas',
     'bihar', 'patna', 'bodh-gaya', 'rajgir', 'nalanda', 'jharkhand', 'ranchi', 'telangana', 'hyderabad',
-    'west-bengal', 'kolkata', 'digha', 'sundarbans', 'siliguri', 'kalimpong', 'bengal', 'gangtok', 'pelling', 'lachung', 'lachen', 'zuluk', 'namchi', 'kurseong', 'delhi', 'new-delhi', 'newdelhi', 'gurgaon', 'gurugram', 'ncr', 'noida', 'lakshadweep', 'agatti', 'bangaram', 'thinnakara', 'kavaratti', 'minicoy', 'kadmat'
+    'west-bengal', 'kolkata', 'digha', 'sundarbans', 'siliguri', 'kalimpong', 'bengal', 'gangtok', 'pelling', 'lachung', 'lachen', 'zuluk', 'namchi', 'kurseong', 'delhi', 'new-delhi', 'newdelhi', 'gurgaon', 'gurugram', 'ncr', 'noida', 'lakshadweep', 'agatti', 'bangaram', 'thinnakara', 'kavaratti', 'minicoy', 'kadmat', 'daman', 'diu', 'daman-and-diu', 'daman-diu', 'silvassa'
   ].some((s) => rawSlug.includes(s));
 
   return allCatalog.filter((p) => {
@@ -201,6 +201,11 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       ) {
         return true;
       }
+    }
+
+    // Daman safeguard: prevent "daman" from matching "andaman"
+    if (rawSlug === 'daman' && (dSlug.includes('andaman') || dest.includes('andaman') || name.includes('andaman'))) {
+      return false;
     }
 
     // Direct Destination / Country / Multi-City Circuit Match
@@ -469,6 +474,26 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
         })) return true;
         if (p.hotels && p.hotels.some(h => (h.city && (h.city.toLowerCase().includes(kwSpaced) || h.city.toLowerCase().includes(matchedKw))))) return true;
       }
+    }
+
+    const dmKeywords = ['daman', 'diu', 'daman-and-diu', 'daman-diu', 'silvassa', 'dadra'];
+    const isDMStateSlug = ['daman', 'diu', 'daman-and-diu', 'daman-diu', 'silvassa'].includes(rawSlug);
+
+    if (isDMStateSlug) {
+      if (dSlug.includes('andaman') || dest.includes('andaman') || name.includes('andaman')) {
+        return false;
+      }
+      if (
+        state.includes('daman') || stateSlug.includes('daman') || dSlug === 'daman' || dest.includes('daman') ||
+        dest.includes('diu') || state.includes('diu') || dSlug === 'diu' ||
+        (name.includes('daman') && !name.includes('andaman')) ||
+        (p.highlights && p.highlights.some(h => dmKeywords.some(kw => h.toLowerCase().includes(kw)))) ||
+        (p.itinerary && p.itinerary.some(day => {
+          const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
+          return dmKeywords.some(kw => dt.includes(kw));
+        })) ||
+        (p.hotels && p.hotels.some(h => (h.city && dmKeywords.some(kw => h.city.toLowerCase().includes(kw)))))
+      ) return true;
     }
 
     if (
