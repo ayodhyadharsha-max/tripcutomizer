@@ -104,26 +104,12 @@ export default function AdminPackagesPage() {
 
     const baseCatalog = getAllCatalogPackages();
 
-    // Use clean master catalog, merging any freshly user-edited items
-    const customMmt = cloudStore.getCustomPackages().filter(
-      (p) => !deletedIds.has(p.id.toLowerCase().trim()) && !deletedIds.has(p.slug.toLowerCase().trim())
-    );
-
     const activeMap = new Map<string, HolidayPackage>();
     baseCatalog.forEach((p) => {
       const cleanId = (p.id || '').toLowerCase().trim();
       const cleanSlug = (p.slug || '').toLowerCase().trim();
       if (!deletedIds.has(cleanId) && !deletedIds.has(cleanSlug)) {
         activeMap.set(cleanId || cleanSlug, p);
-      }
-    });
-
-    // Overlay all custom and imported packages
-    customMmt.forEach((p) => {
-      const cleanId = (p.id || '').toLowerCase().trim();
-      const cleanSlug = (p.slug || '').toLowerCase().trim();
-      if (!deletedIds.has(cleanId) && !deletedIds.has(cleanSlug)) {
-        activeMap.set(cleanId || cleanSlug, { ...p, batch_source: 'mmt_sync' });
       }
     });
 
@@ -163,12 +149,13 @@ export default function AdminPackagesPage() {
   };
 
   useEffect(() => {
+    // Purge obsolete localstorage custom packages so the admin panel ALWAYS stays strictly locked to the 523 codebase packages
+    if (typeof window !== 'undefined') {
+      try {
+        localStorage.removeItem('tc_cloud_custom_packages_v1');
+      } catch (e) {}
+    }
     refreshCatalogData();
-    cloudStore.initCustomPackagesFromIdb().then((idbList) => {
-      if (idbList && idbList.length > 0) {
-        refreshCatalogData(idbList);
-      }
-    });
 
     // Listen to storage events across tabs
     const handleStorageUpdate = () => refreshCatalogData();

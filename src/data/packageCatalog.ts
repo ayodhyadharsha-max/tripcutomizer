@@ -1218,42 +1218,24 @@ function initializeCatalog(): { all: HolidayPackage[]; lookup: Map<string, Holid
 export function getAllCatalogPackages(): HolidayPackage[] {
   const baseCatalog = initializeCatalog().all;
 
-  // In browser runtime, filter deleted packages and overlay locally customized packages
+  // In browser runtime, filter deleted packages if any
   if (typeof window !== 'undefined') {
     try {
       const rawDeleted = localStorage.getItem('tc_cloud_deleted_packages_v1');
-      const deletedIds = new Set<string>(
-        rawDeleted ? (JSON.parse(rawDeleted) as string[]).map((s) => s.toLowerCase().trim()) : []
-      );
-
-      const map = new Map<string, HolidayPackage>();
-      baseCatalog.forEach((cp) => {
-        const k = (cp.id || cp.slug || '').toLowerCase().trim();
-        if (k && !deletedIds.has(k)) {
-          map.set(k, cp);
-        }
-      });
-
-      const rawCustom = localStorage.getItem('tc_cloud_custom_packages_v1');
-      if (rawCustom) {
-        const customList = JSON.parse(rawCustom);
-        if (Array.isArray(customList)) {
-          customList.forEach((cp: HolidayPackage) => {
-            const k = (cp.id || cp.slug || '').toLowerCase().trim();
-            if (k && !deletedIds.has(k)) {
-              map.set(k, cp);
-            }
-          });
+      if (rawDeleted) {
+        const deletedIds = new Set<string>(
+          (JSON.parse(rawDeleted) as string[]).map((s) => s.toLowerCase().trim())
+        );
+        if (deletedIds.size > 0) {
+          return baseCatalog.filter(
+            (cp) => !deletedIds.has((cp.id || '').toLowerCase().trim()) && !deletedIds.has((cp.slug || '').toLowerCase().trim())
+          );
         }
       }
-
-      return Array.from(map.values());
-    } catch (e) {
-      return baseCatalog;
-    }
+    } catch (e) {}
   }
 
-  // Server runtime: Return clean bundled master packages
+  // Return clean bundled master packages from codebase
   return baseCatalog;
 }
 
