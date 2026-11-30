@@ -182,14 +182,20 @@ export default function AdminPackagesPage() {
     };
   }, [packages]);
 
-  // Unique destinations list for dropdown
-  const destinationsList = useMemo(() => {
-    const set = new Set<string>();
+  // Unique destinations list for dropdown with counts
+  const destinationCounts = useMemo(() => {
+    const counts: Record<string, number> = {};
     packages.forEach((p) => {
-      if (p.destination) set.add(p.destination);
+      if (p.destination) {
+        counts[p.destination] = (counts[p.destination] || 0) + 1;
+      }
     });
-    return Array.from(set).sort();
+    return counts;
   }, [packages]);
+
+  const destinationsList = useMemo(() => {
+    return Object.keys(destinationCounts).sort();
+  }, [destinationCounts]);
 
   // Filtered & Sorted packages
   const filteredPackages = useMemo(() => {
@@ -696,10 +702,10 @@ export default function AdminPackagesPage() {
               }}
               className="text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-700 font-bold focus:outline-none focus:ring-1 focus:ring-brand-500"
             >
-              <option value="all">All Destinations ({destinationsList.length})</option>
+              <option value="all">All Destinations ({packages.length})</option>
               {destinationsList.map((dest) => (
                 <option key={dest} value={dest}>
-                  {dest}
+                  {dest} ({destinationCounts[dest] || 0})
                 </option>
               ))}
             </select>
