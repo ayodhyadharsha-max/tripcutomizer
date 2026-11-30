@@ -511,6 +511,23 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       }
     }
 
+    const isPondicherrySlug = (rawSlug === 'puducherry' || rawSlug === 'pondicherry' || rawSlug === 'pondy');
+    if (isPondicherrySlug) {
+      if (
+        dSlug === 'puducherry' || dSlug === 'pondicherry' ||
+        dest.includes('puducherry') || dest.includes('pondicherry') ||
+        state.includes('puducherry') || state.includes('pondicherry') ||
+        stateSlug.includes('puducherry') || stateSlug.includes('pondicherry') ||
+        name.includes('puducherry') || name.includes('pondicherry') ||
+        (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes('puducherry') || c.toLowerCase().includes('pondicherry'))) ||
+        (p.highlights && p.highlights.some(h => h.toLowerCase().includes('puducherry') || h.toLowerCase().includes('pondicherry') || h.toLowerCase().includes('auroville') || h.toLowerCase().includes('aurobindo'))) ||
+        (p.itinerary && p.itinerary.some(day => {
+          const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
+          return dt.includes('puducherry') || dt.includes('pondicherry') || dt.includes('auroville');
+        }))
+      ) return true;
+    }
+
     if (
       (rawSlug === 'north-east' || rawSlug === 'northeast' || rawSlug === 'sikkim') &&
       (dest.includes('meghalaya') ||

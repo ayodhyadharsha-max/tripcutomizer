@@ -103334,10 +103334,10 @@
     "id": "pkg-mmt-puducherry-epic-puducherry-vacation-4d3n-mmt-726",
     "name": "Epic Puducherry Vacation (3N/4D)",
     "slug": "puducherry-epic-puducherry-vacation-4d3n-mmt-726",
-    "destination": "Tamil Nadu",
-    "destinationSlug": "tamilnadu",
-    "state": "Tamil Nadu",
-    "stateSlug": "tamilnadu",
+    "destination": "Puducherry",
+    "destinationSlug": "puducherry",
+    "state": "Puducherry",
+    "stateSlug": "puducherry",
     "country": "India",
     "region": "South India",
     "isInternational": false,
@@ -103347,8 +103347,10 @@
     "discountPrice": 15156,
     "rating": 4.8,
     "reviewsCount": 150,
-    "heroImage": "/destinations/tamilnadu.jpg",
+    "heroImage": "/destinations/puducherry.jpg",
     "gallery": [
+      "/destinations/puducherry.jpg",
+      "/destinations/pondicherry.jpg",
       "/destinations/tamilnadu.jpg"
     ],
     "highlights": [
@@ -103453,7 +103455,15 @@
     "flightsIncluded": false,
     "transfersIncluded": true,
     "departureCity": "Flexible Origin",
-    "batch_source": "mmt_sync"
+    "batch_source": "mmt_sync",
+    "coveredCities": [
+      "Puducherry",
+      "Pondicherry"
+    ],
+    "citySlugs": [
+      "puducherry",
+      "pondicherry"
+    ]
   },
   {
     "id": "pkg-mmt-south-india-fantastic-ooty-wayanad-vacay-5d4n-mmt-202",
@@ -103713,10 +103723,10 @@
     "id": "pkg-mmt-puducherry-exciting-puducherry-trip-4d3n-mmt-886",
     "name": "Exciting Puducherry Trip (3N/4D)",
     "slug": "puducherry-exciting-puducherry-trip-4d3n-mmt-886",
-    "destination": "Tamil Nadu",
-    "destinationSlug": "tamilnadu",
-    "state": "Tamil Nadu",
-    "stateSlug": "tamilnadu",
+    "destination": "Puducherry",
+    "destinationSlug": "puducherry",
+    "state": "Puducherry",
+    "stateSlug": "puducherry",
     "country": "India",
     "region": "South India",
     "isInternational": false,
@@ -103726,8 +103736,10 @@
     "discountPrice": 15156,
     "rating": 4.8,
     "reviewsCount": 151,
-    "heroImage": "/destinations/tamilnadu.jpg",
+    "heroImage": "/destinations/puducherry.jpg",
     "gallery": [
+      "/destinations/puducherry.jpg",
+      "/destinations/pondicherry.jpg",
       "/destinations/tamilnadu.jpg"
     ],
     "highlights": [
@@ -103832,7 +103844,15 @@
     "flightsIncluded": false,
     "transfersIncluded": true,
     "departureCity": "Flexible Origin",
-    "batch_source": "mmt_sync"
+    "batch_source": "mmt_sync",
+    "coveredCities": [
+      "Puducherry",
+      "Pondicherry"
+    ],
+    "citySlugs": [
+      "puducherry",
+      "pondicherry"
+    ]
   },
   {
     "id": "pkg-mmt-ooty-ooty-getaway-from-bangalore-4d3n-mmt-398",
@@ -104758,21 +104778,23 @@
     "id": "pkg-mmt-puducherry-luxe-puducherry-getaway-4d3n-mmt-927",
     "name": "Luxe Puducherry Getaway (3N/4D)",
     "slug": "puducherry-luxe-puducherry-getaway-4d3n-mmt-927",
-    "destination": "Tamil Nadu",
-    "destinationSlug": "tamilnadu",
-    "state": "Tamil Nadu",
-    "stateSlug": "tamilnadu",
+    "destination": "Puducherry",
+    "destinationSlug": "puducherry",
+    "state": "Puducherry",
+    "stateSlug": "puducherry",
     "country": "India",
     "region": "South India",
     "isInternational": false,
     "durationDays": 4,
     "durationNights": 3,
-    "startingPrice": 31653,
-    "discountPrice": 34027,
+    "startingPrice": 31850,
+    "discountPrice": 34239,
     "rating": 4.8,
     "reviewsCount": 139,
-    "heroImage": "/destinations/tamilnadu.jpg",
+    "heroImage": "/destinations/puducherry.jpg",
     "gallery": [
+      "/destinations/puducherry.jpg",
+      "/destinations/pondicherry.jpg",
       "/destinations/tamilnadu.jpg"
     ],
     "highlights": [
@@ -104877,7 +104899,15 @@
     "flightsIncluded": false,
     "transfersIncluded": true,
     "departureCity": "Flexible Origin",
-    "batch_source": "mmt_sync"
+    "batch_source": "mmt_sync",
+    "coveredCities": [
+      "Puducherry",
+      "Pondicherry"
+    ],
+    "citySlugs": [
+      "puducherry",
+      "pondicherry"
+    ]
   },
   {
     "id": "pkg-mmt-south-india-fun-ooty-wayanad-trip-5d4n-mmt-403",
@@ -107846,21 +107876,23 @@
     "id": "pkg-mmt-puducherry-south-india-with-church-visits-6d5n-mmt-342",
     "name": "South India with Church Visits (5N/6D)",
     "slug": "puducherry-south-india-with-church-visits-6d5n-mmt-342",
-    "destination": "Tamil Nadu",
-    "destinationSlug": "tamilnadu",
-    "state": "Tamil Nadu",
-    "stateSlug": "tamilnadu",
+    "destination": "Puducherry",
+    "destinationSlug": "puducherry",
+    "state": "Puducherry",
+    "stateSlug": "puducherry",
     "country": "India",
     "region": "South India",
     "isInternational": false,
     "durationDays": 6,
     "durationNights": 5,
-    "startingPrice": 25072,
-    "discountPrice": 26952,
+    "startingPrice": 25228,
+    "discountPrice": 27120,
     "rating": 4.8,
     "reviewsCount": 132,
-    "heroImage": "/destinations/tamilnadu.jpg",
+    "heroImage": "/destinations/puducherry.jpg",
     "gallery": [
+      "/destinations/puducherry.jpg",
+      "/destinations/pondicherry.jpg",
       "/destinations/tamilnadu.jpg"
     ],
     "highlights": [
@@ -108013,7 +108045,15 @@
     "flightsIncluded": false,
     "transfersIncluded": true,
     "departureCity": "Flexible Origin",
-    "batch_source": "mmt_sync"
+    "batch_source": "mmt_sync",
+    "coveredCities": [
+      "Puducherry",
+      "Pondicherry"
+    ],
+    "citySlugs": [
+      "puducherry",
+      "pondicherry"
+    ]
   },
   {
     "id": "pkg-mmt-tamilnadu-spiritual-madurai-rameshwaram-kanyakumari-trip-5d4n-mmt-189",
@@ -109946,10 +109986,10 @@
     "id": "pkg-mmt-puducherry-chennai-to-puducherry-beach-getaway-3d2n-mmt-369",
     "name": "Chennai to Puducherry - Beach Getaway (2N/3D)",
     "slug": "puducherry-chennai-to-puducherry-beach-getaway-3d2n-mmt-369",
-    "destination": "Tamil Nadu",
-    "destinationSlug": "tamilnadu",
-    "state": "Tamil Nadu",
-    "stateSlug": "tamilnadu",
+    "destination": "Puducherry",
+    "destinationSlug": "puducherry",
+    "state": "Puducherry",
+    "stateSlug": "puducherry",
     "country": "India",
     "region": "South India",
     "isInternational": false,
@@ -109959,8 +109999,10 @@
     "discountPrice": 12338,
     "rating": 4.8,
     "reviewsCount": 174,
-    "heroImage": "/destinations/tamilnadu.jpg",
+    "heroImage": "/destinations/puducherry.jpg",
     "gallery": [
+      "/destinations/puducherry.jpg",
+      "/destinations/pondicherry.jpg",
       "/destinations/tamilnadu.jpg"
     ],
     "highlights": [
@@ -110048,7 +110090,15 @@
     "flightsIncluded": false,
     "transfersIncluded": true,
     "departureCity": "Flexible Origin",
-    "batch_source": "mmt_sync"
+    "batch_source": "mmt_sync",
+    "coveredCities": [
+      "Puducherry",
+      "Pondicherry"
+    ],
+    "citySlugs": [
+      "puducherry",
+      "pondicherry"
+    ]
   },
   {
     "id": "pkg-mmt-tamilnadu-tiruchirapalli-1n-bus-package-2d1n-mmt-894",
@@ -112121,21 +112171,23 @@
     "id": "pkg-mmt-puducherry-mahabalipuram-puducherry-vacay-5d4n-mmt-784",
     "name": "Mahabalipuram & Puducherry Vacay (4N/5D)",
     "slug": "puducherry-mahabalipuram-puducherry-vacay-5d4n-mmt-784",
-    "destination": "Tamil Nadu",
-    "destinationSlug": "tamilnadu",
-    "state": "Tamil Nadu",
-    "stateSlug": "tamilnadu",
+    "destination": "Puducherry",
+    "destinationSlug": "puducherry",
+    "state": "Puducherry",
+    "stateSlug": "puducherry",
     "country": "India",
     "region": "South India",
     "isInternational": false,
     "durationDays": 5,
     "durationNights": 4,
-    "startingPrice": 20827,
-    "discountPrice": 22389,
+    "startingPrice": 20957,
+    "discountPrice": 22529,
     "rating": 4.8,
     "reviewsCount": 149,
-    "heroImage": "/destinations/tamilnadu.jpg",
+    "heroImage": "/destinations/puducherry.jpg",
     "gallery": [
+      "/destinations/puducherry.jpg",
+      "/destinations/pondicherry.jpg",
       "/destinations/tamilnadu.jpg"
     ],
     "highlights": [
@@ -112261,7 +112313,15 @@
     "flightsIncluded": false,
     "transfersIncluded": true,
     "departureCity": "Flexible Origin",
-    "batch_source": "mmt_sync"
+    "batch_source": "mmt_sync",
+    "coveredCities": [
+      "Puducherry",
+      "Pondicherry"
+    ],
+    "citySlugs": [
+      "puducherry",
+      "pondicherry"
+    ]
   },
   {
     "id": "pkg-mmt-south-india-amazing-ooty-coorg-holiday-5d4n-mmt-262",
@@ -113033,21 +113093,23 @@
     "id": "pkg-mmt-puducherry-relaxing-holiday-to-mahabalipuram-and-pondicherry-5d4n-mmt-358",
     "name": "Relaxing Holiday to Mahabalipuram and Pondicherry (4N/5D)",
     "slug": "puducherry-relaxing-holiday-to-mahabalipuram-and-pondicherry-5d4n-mmt-358",
-    "destination": "Tamil Nadu",
-    "destinationSlug": "tamilnadu",
-    "state": "Tamil Nadu",
-    "stateSlug": "tamilnadu",
+    "destination": "Puducherry",
+    "destinationSlug": "puducherry",
+    "state": "Puducherry",
+    "stateSlug": "puducherry",
     "country": "India",
     "region": "South India",
     "isInternational": false,
     "durationDays": 5,
     "durationNights": 4,
-    "startingPrice": 42576,
-    "discountPrice": 45769,
+    "startingPrice": 42313,
+    "discountPrice": 45486,
     "rating": 4.8,
     "reviewsCount": 196,
-    "heroImage": "/destinations/tamilnadu.jpg",
+    "heroImage": "/destinations/puducherry.jpg",
     "gallery": [
+      "/destinations/puducherry.jpg",
+      "/destinations/pondicherry.jpg",
       "/destinations/tamilnadu.jpg"
     ],
     "highlights": [
@@ -113173,7 +113235,15 @@
     "flightsIncluded": false,
     "transfersIncluded": true,
     "departureCity": "Flexible Origin",
-    "batch_source": "mmt_sync"
+    "batch_source": "mmt_sync",
+    "coveredCities": [
+      "Puducherry",
+      "Pondicherry"
+    ],
+    "citySlugs": [
+      "puducherry",
+      "pondicherry"
+    ]
   },
   {
     "id": "pkg-mmt-west-bengal-family-trip-to-darjeeling-experience-a-heritage-toy-train-4d3n-mmt-282",
