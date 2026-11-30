@@ -160,28 +160,6 @@ export default function AdminPackagesPage() {
     }
   };
 
-  const [isReloading, setIsReloading] = useState(false);
-
-  const handleForceReload = async () => {
-    setIsReloading(true);
-    try {
-      if (typeof window !== 'undefined') {
-        localStorage.removeItem('tc_cloud_custom_packages_v1');
-      }
-      const res = await fetch(`/api/packages?t=${Date.now()}`, { cache: 'no-store' });
-      const data = await res.json();
-      if (data.success && Array.isArray(data.packages)) {
-        setPackages(data.packages);
-        cloudStore.setAllCustomPackages(data.packages);
-        triggerNotification(`⚡ Live Catalog Synced! Loaded all ${data.packages.length} verified packages.`, 'success');
-      }
-    } catch (e: any) {
-      triggerNotification('Failed to reload live catalog', 'error');
-    } finally {
-      setIsReloading(false);
-    }
-  };
-
   const [isSyncingToCloud, setIsSyncingToCloud] = useState(false);
 
   // Sync all local packages and bookings to Firebase Firestore so other devices get them immediately
@@ -620,21 +598,6 @@ export default function AdminPackagesPage() {
               </div>
             )}
           </div>
-
-          {/* Force Reload Live Catalog Button */}
-          <Button
-            size="sm"
-            onClick={handleForceReload}
-            disabled={isReloading}
-            className="text-xs font-bold bg-blue-600 hover:bg-blue-700 text-white flex items-center space-x-1.5 shadow-sm cursor-pointer"
-          >
-            {isReloading ? (
-              <Loader2 className="w-3.5 h-3.5 animate-spin text-white" />
-            ) : (
-              <RefreshCw className="w-3.5 h-3.5 text-white" />
-            )}
-            <span>{isReloading ? 'Syncing...' : '🔄 Live Sync (485)'}</span>
-          </Button>
 
           {/* Cloud Sync Button */}
           <Button
