@@ -671,7 +671,7 @@ export const cloudStore = {
         inMemoryCustomPackages = idbList;
       }
 
-      const res = await fetch('/api/packages');
+      const res = await fetch('/api/packages?t=' + Date.now(), { cache: 'no-store' });
       if (res.ok) {
         const data = await res.json();
         if (data.success && Array.isArray(data.packages)) {

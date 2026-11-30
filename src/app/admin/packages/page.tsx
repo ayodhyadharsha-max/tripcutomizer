@@ -132,10 +132,10 @@ export default function AdminPackagesPage() {
 
     // Also fetch latest server packages asynchronously to keep table perfectly in sync
     if (typeof window !== 'undefined') {
-      fetch('/api/packages')
+      fetch(`/api/packages?t=${Date.now()}`, { cache: 'no-store' })
         .then((res) => res.json())
         .then((data) => {
-          if (data.success && Array.isArray(data.packages)) {
+          if (data.success && Array.isArray(data.packages) && data.packages.length > 0) {
             const sMap = new Map<string, HolidayPackage>();
             data.packages.forEach((p: HolidayPackage) => {
               const cleanId = (p.id || '').toLowerCase().trim();
@@ -151,21 +151,34 @@ export default function AdminPackagesPage() {
                 sMap.set(cleanId || cleanSlug, { ...p, batch_source: 'mmt_sync' });
               }
             });
-            setPackages((prev) => {
-              // Merge server packages with existing state so newly added packages NEVER disappear!
-              const combined = new Map<string, HolidayPackage>();
-              sMap.forEach((v, k) => combined.set(k, v));
-              prev.forEach((p) => {
-                const k = (p.id || p.slug || '').toLowerCase().trim();
-                if (k && !deletedIds.has(k)) {
-                  combined.set(k, p);
-                }
-              });
-              return Array.from(combined.values());
-            });
+            const fullList = Array.from(sMap.values());
+            setPackages(fullList);
+            cloudStore.setAllCustomPackages(fullList);
           }
         })
         .catch(() => {});
+    }
+  };
+
+  const [isReloading, setIsReloading] = useState(false);
+
+  const handleForceReload = async () => {
+    setIsReloading(true);
+    try {
+      if (typeof window !== 'undefined') {
+        localStorage.removeItem('tc_cloud_custom_packages_v1');
+      }
+      const res = await fetch(`/api/packages?t=${Date.now()}`, { cache: 'no-store' });
+      const data = await res.json();
+      if (data.success && Array.isArray(data.packages)) {
+        setPackages(data.packages);
+        cloudStore.setAllCustomPackages(data.packages);
+        triggerNotification(`⚡ Live Catalog Synced! Loaded all ${data.packages.length} verified packages.`, 'success');
+      }
+    } catch (e: any) {
+      triggerNotification('Failed to reload live catalog', 'error');
+    } finally {
+      setIsReloading(false);
     }
   };
 
@@ -607,6 +620,21 @@ export default function AdminPackagesPage() {
               </div>
             )}
           </div>
+
+          {/* Force Reload Live Catalog Button */}
+          <Button
+            size="sm"
+            onClick={handleForceReload}
+            disabled={isReloading}
+            className="text-xs font-bold bg-blue-600 hover:bg-blue-700 text-white flex items-center space-x-1.5 shadow-sm cursor-pointer"
+          >
+            {isReloading ? (
+              <Loader2 className="w-3.5 h-3.5 animate-spin text-white" />
+            ) : (
+              <RefreshCw className="w-3.5 h-3.5 text-white" />
+            )}
+            <span>{isReloading ? 'Syncing...' : '🔄 Live Sync (485)'}</span>
+          </Button>
 
           {/* Cloud Sync Button */}
           <Button

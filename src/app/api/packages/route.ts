@@ -49,13 +49,22 @@ export async function GET(req: Request) {
     // 2. Query all packages (master 338 packages directly from GitHub code file)
     const masterList = getServerCustomPackages();
 
-    return NextResponse.json({
-      success: true,
-      packages: masterList,
-      isLegacyDeleted: true,
-      total: masterList.length,
-      source: 'server_store',
-    });
+    return NextResponse.json(
+      {
+        success: true,
+        packages: masterList,
+        isLegacyDeleted: true,
+        total: masterList.length,
+        source: 'server_store',
+      },
+      {
+        headers: {
+          'Cache-Control': 'no-store, no-cache, must-revalidate, proxy-revalidate',
+          'Pragma': 'no-cache',
+          'Expires': '0',
+        },
+      }
+    );
   } catch (error: any) {
     return NextResponse.json(
       { success: false, error: error?.message || 'Failed to fetch packages' },

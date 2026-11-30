@@ -3,9 +3,9 @@
  * Optimized for Instant APK Launch, Offline Resiliency & Fast Photo Delivery
  */
 
-const STATIC_CACHE = 'tripcustomizer-static-v8';
-const IMAGE_CACHE = 'tripcustomizer-images-v8';
-const PAGES_CACHE = 'tripcustomizer-pages-v8';
+const STATIC_CACHE = 'tripcustomizer-static-v9';
+const IMAGE_CACHE = 'tripcustomizer-images-v9';
+const PAGES_CACHE = 'tripcustomizer-pages-v9';
 
 const PRECACHE_ASSETS = [
   '/',
@@ -72,9 +72,10 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
 
-  // Bypass API calls, auth, and analytics from caching
+  // Bypass API calls, admin dashboard, auth, and analytics from caching
   if (
     url.pathname.startsWith('/api/') ||
+    url.pathname.startsWith('/admin') ||
     url.hostname.includes('razorpay.com') ||
     url.hostname.includes('supabase.co') ||
     url.hostname.includes('firebaseio.com') ||
