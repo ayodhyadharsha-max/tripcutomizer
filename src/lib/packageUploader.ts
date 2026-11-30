@@ -723,7 +723,10 @@ export function smartSanitizeAndRecoverJson(raw: string): { data: any; recovered
     .replace(/[\u201C\u201D\u201E\u201F\u00AB\u00BB]/g, '"') // double curly quotes
     .replace(/[\u2018\u2019\u201A\u201B]/g, "'");             // single curly quotes
 
-  // 3. Strip trailing commas before closing brackets or braces
+  // 3. Auto-merge multiple concatenated JSON arrays: e.g. [ ... ] \n\n [ ... ] -> [ ... , ... ]
+  text = text.replace(/\]\s*\[/g, ',');
+
+  // 4. Strip trailing commas before closing brackets or braces
   text = text.replace(/,\s*([\]}])/g, '$1');
 
   // Attempt direct parse first

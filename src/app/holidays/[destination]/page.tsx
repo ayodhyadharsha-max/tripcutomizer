@@ -37,7 +37,8 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'madhya-pradesh', 'mp', 'kanha', 'bandhavgarh', 'chitrakoot', 'khajuraho', 'panna', 'jabalpur',
     'odisha', 'orissa', 'bhubaneswar', 'konark', 'chilika', 'mizoram', 'aizawl', 'cherrapunji', 'dawki', 'mawlynnong',
     'punjab', 'amritsar', 'chandigarh', 'ludhiana', 'patiala', 'tripura', 'agartala', 'assam', 'guwahati', 'majuli', 'manas',
-    'bihar', 'patna', 'bodh-gaya', 'rajgir', 'nalanda', 'jharkhand', 'ranchi', 'telangana', 'hyderabad'
+    'bihar', 'patna', 'bodh-gaya', 'rajgir', 'nalanda', 'jharkhand', 'ranchi', 'telangana', 'hyderabad',
+    'west-bengal', 'kolkata', 'digha', 'sundarbans', 'siliguri', 'kalimpong', 'bengal'
   ].some((s) => rawSlug.includes(s));
 
   return allCatalog.filter((p) => {

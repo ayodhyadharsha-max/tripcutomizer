@@ -78693,5 +78693,3084 @@
     "batch_source": "mmt_sync",
     "updated_at": "2026-11-30T19:37:59.237Z",
     "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-sundarbans-national-park-2nights-2n-3d-1",
+    "slug": "sundarbans-national-park-2nights-2n-3d",
+    "name": "Sundarbans National Park - 2Nights (2N/3D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 49384,
+    "discountPrice": 52341,
+    "rating": 4.699999999999999,
+    "reviewsCount": 48,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "2 Nights stay in Sundarbans at a 4-Star Hotel with Airport Pickup & Drop",
+      "Mangrove delta & wildlife exploration near Sundarbans National Park",
+      "Curated meals and transfers included"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 4-Star Hotel in Sundarbans",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Airport Pickup & Drop and designated transfers",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, forest/boat safari permits & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Drive to Sundarbans 4-Star Hotel",
+        "description": "Pickup from airport/station, transfer toward the Sundarbans delta, and check in at your 4-star hotel.",
+        "hotel": "Sundarbans 4-Star Hotel (4-Star Hotel)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop"
+        ],
+        "transfers": "Intercity Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Sundarbans Delta & Wildlife Leisure Day",
+        "description": "Enjoy breakfast and explore the Sundarbans surroundings, creeks, and village trails at leisure.",
+        "hotel": "Sundarbans 4-Star Hotel (4-Star Hotel)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Sundarbans Delta Leisure"
+        ],
+        "transfers": "As per package"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Sundarbans to Airport / Station Departure",
+        "description": "After breakfast, check out and proceed for your return transfer.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "transfers": "Intercity Transfer"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Sundarbans 4-Star Hotel (4-Star Hotel)",
+        "city": "Sundarbans",
+        "nights": 2,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Sundarbans National Park - 2Nights (2N/3D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Wildlife & Nature",
+    "hotelCategory": "4-Star Hotel",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.025Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-beach-view-digha-retreat-2n-3d-2",
+    "slug": "beach-view-digha-retreat-2n-3d",
+    "name": "Beach View Digha Retreat (2N/3D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 10716,
+    "discountPrice": 11500,
+    "rating": 4.8999999999999995,
+    "reviewsCount": 59,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "2 Nights coastal stay in Digha at a 3-Star Hotel",
+      "Digha City Tour included (1 activity)",
+      "Breakfast & dinner included"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Hotel in Digha",
+      "Daily breakfast & dinner at the hotel (MAP plan)",
+      "Digha City Tour included",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Intercity transfers, lunches, water sports & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Digha Arrival & Beachfront Check-in",
+        "description": "Arrive in Digha, check in at your 3-star hotel, and relax by the coast.",
+        "hotel": "Digha 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Hotel Check-in"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Digha City Tour",
+        "description": "After breakfast, enjoy a guided Digha City Tour covering local beaches and attractions.",
+        "hotel": "Digha 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Digha City Tour"
+        ],
+        "transfers": "As per tour"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Breakfast & Check-out",
+        "description": "After breakfast, check out from your hotel for your onward journey.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "transfers": "Self-arranged"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Digha 3-Star Hotel (3-Star Deluxe)",
+        "city": "Digha",
+        "nights": 2,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Beach View Digha Retreat (2N/3D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Beach & Weekend",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.029Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-zone-by-the-park-retreat-in-digha-1n-2d-3",
+    "slug": "zone-by-the-park-retreat-in-digha-1n-2d",
+    "name": "Zone By The Park Retreat in Digha (1N/2D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 10540,
+    "discountPrice": 11200,
+    "rating": 4.699999999999999,
+    "reviewsCount": 45,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "1 Night stay in Digha at a 4-Star Hotel",
+      "Digha City Tour included (1 activity)",
+      "Breakfast & dinner included"
+    ],
+    "inclusions": [
+      "1 Night accommodation in a 4-Star Hotel in Digha",
+      "Breakfast & dinner at the hotel (MAP plan)",
+      "Digha City Tour included",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Intercity transfers, lunches, entry tickets & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Digha Arrival, Check-in & Digha City Tour",
+        "description": "Arrive in Digha, check in at your 4-star hotel, and take in the Digha City Tour.",
+        "hotel": "Zone By The Park Digha (4-Star Hotel)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Digha City Tour"
+        ],
+        "transfers": "As per tour"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Breakfast & Check-out",
+        "description": "After breakfast, check out from the hotel for your onward journey.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "transfers": "Self-arranged"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Zone By The Park Digha (4-Star Hotel)",
+        "city": "Digha",
+        "nights": 1,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Zone By The Park Retreat in Digha (1N/2D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Beach & Express",
+    "hotelCategory": "4-Star Hotel",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.029Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-digha-delight-2n-3d-4",
+    "slug": "digha-delight-2n-3d",
+    "name": "Digha Delight (2N/3D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 14717,
+    "discountPrice": 15598,
+    "rating": 4.699999999999999,
+    "reviewsCount": 57,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "2 Nights stay in Digha at a 3-Star Hotel with Airport Pickup & Drop and Intercity Car Transfers",
+      "New Digha Beach, Marine Aquarium, Udaipur Beach, Amarabati Park, Old Digha Beach & Digha Science Centre",
+      "Shankarpur Fishing Harbour & Shankarpur Beach (2 activities)"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Hotel in Digha",
+      "Daily breakfast & dinner at the hotel (MAP plan)",
+      "Intercity Car Transfers, Airport Pickup & Drop and 2 sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, attraction entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival, Drive to Digha: New Digha Beach, Marine Aquarium & Udaipur Beach",
+        "description": "Pickup from airport/station, drive to Digha, check in, and visit New Digha Beach, Marine Aquarium, and Udaipur Beach.",
+        "hotel": "Digha 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to New Digha Beach",
+          "Marine Aquarium",
+          "Udaipur Beach"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Amarabati Park, Old Digha Beach, Digha Science Centre, Shankarpur Harbour & Beach",
+        "description": "Visit Amarabati Park, Old Digha Beach, Digha Science Centre, Shankarpur Fishing Harbour, and Shankarpur Beach.",
+        "hotel": "Digha 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Amarabati Park",
+          "Old Digha Beach",
+          "Digha Science Centre",
+          "Visit to Shankarpur Fishing Harbour",
+          "Shankarpur Beach"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Return Transfer to Airport / Station",
+        "description": "After breakfast, check out and transfer back to the airport or station.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Digha 3-Star Hotel (3-Star Deluxe)",
+        "city": "Digha",
+        "nights": 2,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Digha Delight (2N/3D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Beach & Family",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.029Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-digha-getaway-3n-4d-5",
+    "slug": "digha-getaway-3n-4d",
+    "name": "Digha Getaway (3N/4D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 20902,
+    "discountPrice": 22154,
+    "rating": 4.6,
+    "reviewsCount": 92,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "3 Nights stay in Digha at a 3-Star Hotel with Airport Pickup & Drop and Intercity Car Transfers",
+      "Amarabati Park, Udaipur Beach, Marine Aquarium, Old Digha Beach & Digha Science Centre",
+      "Shankarpur Fishing Harbour & Shankarpur Beach (1 activity)"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in a 3-Star Hotel in Digha",
+      "Daily breakfast & dinner at the hotel (MAP plan)",
+      "Intercity Car Transfers, Airport Pickup & Drop and 1 sightseeing day",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, attraction entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Drive to Digha",
+        "description": "Pickup from airport/station, drive to Digha, and check in at your 3-star hotel.",
+        "hotel": "Digha 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Amarabati Park, Udaipur Beach, Marine Aquarium, Old Digha & Shankarpur Excursion",
+        "description": "Visit Amarabati Park, Udaipur Beach, Marine Aquarium, Old Digha Beach, Digha Science Centre, Shankarpur Fishing Harbour, and Shankarpur Beach.",
+        "hotel": "Digha 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Amarabati Park",
+          "Udaipur Beach",
+          "Marine Aquarium",
+          "Visit to Old Digha Beach",
+          "Digha Science Centre",
+          "Shankarpur Fishing Harbour",
+          "Visit to Shankarpur Beach"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Digha Beach Leisure Day",
+        "description": "Enjoy breakfast and spend a relaxed day along the Digha coast.",
+        "hotel": "Digha 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Digha Beach Leisure"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Return Transfer to Airport / Station",
+        "description": "After breakfast, check out and transfer back to the airport or station.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Digha 3-Star Hotel (3-Star Deluxe)",
+        "city": "Digha",
+        "nights": 3,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Digha Getaway (3N/4D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Beach & Leisure",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.029Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-digha-getaway-by-bus-2n-3d-6",
+    "slug": "digha-getaway-by-bus-2n-3d",
+    "name": "Digha Getaway By Bus (2N/3D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 15335,
+    "discountPrice": 16253,
+    "rating": 4.6,
+    "reviewsCount": 96,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "2 Nights stay in Digha at a 3-Star Hotel with Bus from Digha to Kolkata included",
+      "New Digha Beach, Marine Aquarium, Udaipur Beach, Amarabati Park, Old Digha Beach & Digha Science Centre",
+      "Airport Pickup & Drop and 3 activities"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Hotel in Digha",
+      "Daily breakfast & dinner at the hotel (MAP plan)",
+      "Bus from Digha to Kolkata, Intercity Car Transfers, Airport Pickup & Drop and 3 activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, attraction entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival, Drive to Digha: New Digha Beach, Marine Aquarium & Udaipur Beach",
+        "description": "Pickup from airport/station, drive to Digha, check in, and visit New Digha Beach, Marine Aquarium, and Udaipur Beach.",
+        "hotel": "Digha 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to New Digha Beach",
+          "Marine Aquarium",
+          "Udaipur Beach"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Amarabati Park, Old Digha Beach & Digha Science Centre",
+        "description": "Visit Amarabati Park, Old Digha Beach, and Digha Science Centre.",
+        "hotel": "Digha 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Amarabati Park",
+          "Old Digha Beach",
+          "Digha Science Centre"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Bus from Digha to Kolkata & Departure",
+        "description": "After breakfast, board the Bus from Digha to Kolkata for your onward journey.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Bus From Digha To Kolkata"
+        ],
+        "transfers": "Bus to Kolkata"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Digha 3-Star Hotel (3-Star Deluxe)",
+        "city": "Digha",
+        "nights": 2,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Digha Getaway By Bus (2N/3D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Beach & Budget",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.029Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-darjeeling-3n-3n-4d-7",
+    "slug": "darjeeling-3n-3n-4d",
+    "name": "Darjeeling 3N (3N/4D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 3810,
+    "discountPrice": 4400,
+    "rating": 4.6,
+    "reviewsCount": 66,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "3 Nights hill stay in Darjeeling at a 4-Star Hotel",
+      "Breakfast & dinner included",
+      "Flexible stay to explore tea estates & hill viewpoints"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in a 4-Star Hotel in Darjeeling",
+      "Daily breakfast & dinner at the hotel (MAP plan)",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Transfers, sightseeing cabs, entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Darjeeling Arrival & 4-Star Hotel Check-in",
+        "description": "Arrive in Darjeeling, check in at your 4-star hotel, and relax at leisure.",
+        "hotel": "Darjeeling 4-Star Hotel (4-Star Hotel)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Hotel Check-in"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Darjeeling Hills & Tea Gardens Leisure Day",
+        "description": "Enjoy breakfast and explore Darjeeling Mall Road, monasteries, or tea estates at your own pace.",
+        "hotel": "Darjeeling 4-Star Hotel (4-Star Hotel)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Darjeeling Leisure"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Darjeeling Morning Views & Leisure",
+        "description": "Enjoy breakfast and spend the day at leisure in the hills.",
+        "hotel": "Darjeeling 4-Star Hotel (4-Star Hotel)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Hill Leisure"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Breakfast & Check-out",
+        "description": "After breakfast, check out from your hotel for your onward journey.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "transfers": "Self-arranged"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Darjeeling 4-Star Hotel (4-Star Hotel)",
+        "city": "Darjeeling",
+        "nights": 3,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Darjeeling 3N (3N/4D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Hills & Leisure",
+    "hotelCategory": "4-Star Hotel",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.029Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-explore-4-cities-with-valmere-hotels-6n-7d-8",
+    "slug": "explore-4-cities-with-valmere-hotels-6n-7d",
+    "name": "Explore 4 Cities with Valmere Hotels (6N/7D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 32813,
+    "discountPrice": 34797,
+    "rating": 4.8,
+    "reviewsCount": 56,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "6 Nights circuit across Siliguri (1N), Gangtok (2N), Kalimpong (1N) & Darjeeling (2N) with Valmere Hotels",
+      "Honeymoon Hamper + Tea Tasting Session at Local Tea Lounge + Tour Manager included",
+      "Intercity Car Transfers, Airport Pickup & Drop and 7 activities"
+    ],
+    "inclusions": [
+      "6 Nights accommodation across Siliguri, Gangtok, Kalimpong & Darjeeling in 4-Star & 3-Star Hotels",
+      "Daily breakfast & dinner + Honeymoon Hamper + Tea Tasting Session at Local Tea Lounge",
+      "Intercity Car Transfers, Airport Pickup & Drop, Tour Manager and 7 activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, entry/permits & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival at Siliguri / Bagdogra & Check-in",
+        "description": "Pickup from airport/station, transfer to Siliguri, check in with Tour Manager, and receive your Honeymoon Hamper.",
+        "hotel": "Siliguri Hotel (4-Star / 3-Star)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Honeymoon Hamper",
+          "Tour Manager"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Drive from Siliguri to Gangtok",
+        "description": "Scenic drive up the Teesta valley to Gangtok and check in.",
+        "hotel": "Gangtok Hotel (4-Star / 3-Star)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gangtok Transfer"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Gangtok Sightseeing & Leisure",
+        "description": "Explore Gangtok viewpoints, monasteries, and MG Marg at leisure.",
+        "hotel": "Gangtok Hotel (4-Star / 3-Star)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gangtok Sightseeing"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Drive from Gangtok to Kalimpong",
+        "description": "Drive to Kalimpong, check in, and enjoy peaceful hill views.",
+        "hotel": "Kalimpong Hotel (4-Star / 3-Star)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kalimpong Transfer"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Drive from Kalimpong to Darjeeling & Tea Tasting Session",
+        "description": "Drive to Darjeeling, check in, and enjoy a Tea Tasting Session at a Local Tea Lounge.",
+        "hotel": "Darjeeling Hotel (4-Star / 3-Star)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Tea Tasting Session at Local Tea lounge"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Darjeeling Sunrise & Hill Leisure",
+        "description": "Enjoy breakfast and explore Darjeeling's hill spots at leisure.",
+        "hotel": "Darjeeling Hotel (4-Star / 3-Star)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Darjeeling Leisure"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Darjeeling to Bagdogra / NJP Departure",
+        "description": "After breakfast, transfer to Bagdogra Airport or NJP Station for your onward journey.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Departure Transfer"
+        ],
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Siliguri Hotel (4-Star / 3-Star)",
+        "city": "Kolkata",
+        "nights": 6,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Explore 4 Cities with Valmere Hotels (6N/7D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Hills, Honeymoon & Nature",
+    "hotelCategory": "4-Star & 3-Star Hotels",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.029Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-couples-special-explore-4-cities-6n-7d-9",
+    "slug": "couples-special-explore-4-cities-6n-7d",
+    "name": "Couples Special - Explore 4 Cities (6N/7D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 31995,
+    "discountPrice": 33929,
+    "rating": 4.8999999999999995,
+    "reviewsCount": 88,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "6 Nights couple circuit across Siliguri (1N), Gangtok (2N), Kalimpong (1N) & Darjeeling (2N) in 3-Star Hotels",
+      "Honeymoon Hamper + Tea Tasting Session at Local Tea Lounge + Tour Manager included",
+      "Intercity Car Transfers, Airport Pickup & Drop and 7 activities"
+    ],
+    "inclusions": [
+      "6 Nights accommodation across Siliguri, Gangtok, Kalimpong & Darjeeling in 3-Star Hotels",
+      "Daily breakfast & dinner + Honeymoon Hamper + Tea Tasting Session at Local Tea Lounge",
+      "Intercity Car Transfers, Airport Pickup & Drop, Tour Manager and 7 activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, entry/permits & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Siliguri Arrival & Honeymoon Hamper",
+        "description": "Pickup from airport/station, transfer to Siliguri, check in with Tour Manager, and receive your Honeymoon Hamper.",
+        "hotel": "Siliguri 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Honeymoon Hamper",
+          "Tour Manager"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Drive to Gangtok",
+        "description": "Drive along the Teesta River to Gangtok and check in at your 3-star hotel.",
+        "hotel": "Gangtok 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gangtok Transfer"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Gangtok Couple Sightseeing",
+        "description": "Explore Gangtok's scenic viewpoints and monasteries.",
+        "hotel": "Gangtok 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gangtok Sightseeing"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Drive to Kalimpong",
+        "description": "Drive to Kalimpong and check in at your 3-star hotel.",
+        "hotel": "Kalimpong 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kalimpong Transfer"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Drive to Darjeeling & Tea Tasting Session",
+        "description": "Drive to Darjeeling, check in, and enjoy a Tea Tasting Session at a Local Tea Lounge.",
+        "hotel": "Darjeeling 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Tea Tasting Session at Local Tea lounge"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Darjeeling Hill Leisure",
+        "description": "Enjoy breakfast and spend a relaxed day in Darjeeling.",
+        "hotel": "Darjeeling 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Darjeeling Leisure"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Darjeeling to Bagdogra / NJP Departure",
+        "description": "After breakfast, transfer back to Bagdogra Airport or NJP Station.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Departure Transfer"
+        ],
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Siliguri 3-Star Hotel (3-Star Deluxe)",
+        "city": "Kolkata",
+        "nights": 6,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Couples Special - Explore 4 Cities (6N/7D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Honeymoon & Hills",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.029Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-discover-digha-2n-3d-10",
+    "slug": "discover-digha-2n-3d",
+    "name": "Discover Digha (2N/3D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 15238,
+    "discountPrice": 16159,
+    "rating": 4.699999999999999,
+    "reviewsCount": 60,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "2 Nights stay in Digha at a 3-Star Hotel with Airport Pickup & Drop and Intercity Car Transfers",
+      "Amarabati Park & Chandaneswar Temple included",
+      "2 curated sightseeing activities"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Hotel in Digha",
+      "Daily breakfast & dinner at the hotel (MAP plan)",
+      "Intercity Car Transfers, Airport Pickup & Drop and 2 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival, Drive to Digha & Amarabati Park",
+        "description": "Pickup from airport/station, drive to Digha, check in, and visit Amarabati Park.",
+        "hotel": "Digha 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Amarabati Park"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Chandaneswar Temple & Coastal Leisure",
+        "description": "Visit Chandaneswar Temple and enjoy evening beach leisure in Digha.",
+        "hotel": "Digha 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Chandaneswar Temple"
+        ],
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Return Transfer to Airport / Station",
+        "description": "After breakfast, check out and transfer back to the airport or station.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Digha 3-Star Hotel (3-Star Deluxe)",
+        "city": "Digha",
+        "nights": 2,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Discover Digha (2N/3D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Beach & Spiritual",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.029Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-5-days-of-kolkata-charm-4n-5d-11",
+    "slug": "5-days-of-kolkata-charm-4n-5d",
+    "name": "5 Days Of Kolkata Charm (4N/5D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 22914,
+    "discountPrice": 24300,
+    "rating": 4.699999999999999,
+    "reviewsCount": 58,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "4 Nights stay in Kolkata at a 3-Star Hotel with Airport Pickup & Drop",
+      "Full-Day Excursion to Gangasagar included",
+      "Dalhousie Square, Flower Market, St. Paul's Cathedral, Victoria Memorial, Indian Museum & Mother House (3 activities)"
+    ],
+    "inclusions": [
+      "4 Nights accommodation in a 3-Star Hotel in Kolkata",
+      "Daily breakfast & dinner at the hotel (MAP plan)",
+      "Airport Pickup & Drop, Full-Day Excursion to Gangasagar and 3 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, ferry/entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Kolkata Arrival: Dalhousie Square, Flower Market & St. Paul's Cathedral",
+        "description": "Pickup from Kolkata Airport/Station, check in, and visit Dalhousie Square, Flower Market, and St. Paul's Cathedral.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Dalhousie Square",
+          "Flower Market",
+          "St. Paul Cathedral"
+        ],
+        "transfers": "As per tour"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Victoria Memorial, Indian Museum & Mother House",
+        "description": "Explore Victoria Memorial, Indian Museum, and Mother House in Kolkata.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Victoria Memorial",
+          "Indian Musuem",
+          "Mother House"
+        ],
+        "transfers": "As per tour"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Full-Day Excursion to Gangasagar",
+        "description": "Proceed on a full-day spiritual excursion to Gangasagar and return to Kolkata.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Full-Day Excursion to Gangasagar"
+        ],
+        "transfers": "As per tour"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Kolkata Heritage & Shopping Leisure Day",
+        "description": "Enjoy breakfast and explore Park Street, College Street, or local markets at leisure.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kolkata Leisure"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Kolkata Airport / Station Departure",
+        "description": "After breakfast, transfer to Kolkata Airport or Railway Station.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "transfers": "As per tour"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "city": "Kolkata",
+        "nights": 4,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this 5 Days Of Kolkata Charm (4N/5D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Heritage & Culture",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.030Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-kolkata-2-night-joyful-journey-2n-3d-12",
+    "slug": "kolkata-2-night-joyful-journey-2n-3d",
+    "name": "Kolkata 2 Night Joyful Journey (2N/3D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 17206,
+    "discountPrice": 18246,
+    "rating": 4.699999999999999,
+    "reviewsCount": 101,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "2 Nights stay in Kolkata at a 3-Star Hotel with Airport Pickup & Drop",
+      "Hooghly Dinner Cruise included",
+      "Howrah Bridge, Victoria Memorial, St. Paul's Cathedral, Dalhousie Square, Raj Bhavan & St. John's Church"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Hotel in Kolkata",
+      "Daily breakfast & dinner + Dinner Cruise",
+      "Airport Pickup & Drop and 2 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Kolkata Arrival: Howrah Bridge, Victoria Memorial, St. Paul's Cathedral & Dinner Cruise",
+        "description": "Pickup from Kolkata Airport/Station, check in, visit Howrah Bridge, Victoria Memorial, and St. Paul's Cathedral, and enjoy a Dinner Cruise.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Dinner Cruise",
+          "Visit to Howrah Bridge",
+          "Victoria Memorial",
+          "St. Paul Cathedral"
+        ],
+        "transfers": "As per tour"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Dalhousie Square, Raj Bhavan & St. John's Church",
+        "description": "Explore colonial landmarks including Dalhousie Square, Raj Bhavan, and St. John's Church.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Dalhousie Square",
+          "Raj Bhavan",
+          "St. John's Church"
+        ],
+        "transfers": "As per tour"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Kolkata Airport / Station Departure",
+        "description": "After breakfast, transfer to Kolkata Airport or Railway Station.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "transfers": "As per tour"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "city": "Kolkata",
+        "nights": 2,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Kolkata 2 Night Joyful Journey (2N/3D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Heritage & Cruise",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.030Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-mv-bengal-ganga-antara-cruise-from-kolkata-3n-4d-13",
+    "slug": "mv-bengal-ganga-antara-cruise-from-kolkata-3n-4d",
+    "name": "MV Bengal Ganga - Antara Cruise from Kolkata (3N/4D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 362616,
+    "discountPrice": 384329,
+    "rating": 4.8,
+    "reviewsCount": 65,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "3 Nights luxury experience in Kolkata with 5-Star stay & MV Bengal Ganga river cruise itinerary",
+      "Curated river & heritage hospitality",
+      "Premium onboard & onshore inclusions"
+    ],
+    "inclusions": [
+      "3 Nights 5-Star accommodation / MV Bengal Ganga cruise experience from Kolkata",
+      "Daily curated meals as per package",
+      "All applicable taxes and GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, optional shore excursions & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Kolkata Arrival & Luxury Check-in / Embarkation",
+        "description": "Arrive in Kolkata and check in for your luxury river & heritage itinerary.",
+        "hotel": "Kolkata 5-Star / MV Bengal Ganga (5-Star Luxury)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Luxury Check-in"
+        ],
+        "transfers": "As per cruise schedule"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Hooghly River & Heritage Sightseeing",
+        "description": "Enjoy scenic river cruising and curated cultural experiences along the Hooghly.",
+        "hotel": "Kolkata 5-Star / MV Bengal Ganga (5-Star Luxury)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "River Cruise Experience"
+        ],
+        "transfers": "As per cruise schedule"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Onboard & Heritage Leisure Day",
+        "description": "Relax with luxury hospitality and curated experiences.",
+        "hotel": "Kolkata 5-Star / MV Bengal Ganga (5-Star Luxury)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Luxury Leisure"
+        ],
+        "transfers": "As per cruise schedule"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Disembarkation & Kolkata Departure",
+        "description": "After breakfast, complete check-out/disembarkation in Kolkata for your onward journey.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Departure"
+        ],
+        "transfers": "As per cruise schedule"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Kolkata 5-Star / MV Bengal Ganga (5-Star Luxury)",
+        "city": "Kolkata",
+        "nights": 3,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this MV Bengal Ganga - Antara Cruise from Kolkata (3N/4D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Ultra Luxury & River Cruise",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.030Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-spiritual-sojourn-exploring-kolkata-3n-4d-14",
+    "slug": "spiritual-sojourn-exploring-kolkata-3n-4d",
+    "name": "Spiritual Sojourn - Exploring Kolkata (3N/4D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 18844,
+    "discountPrice": 19972,
+    "rating": 4.8,
+    "reviewsCount": 74,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "3 Nights stay in Kolkata at a 3-Star Hotel with Airport Pickup & Drop",
+      "Full-Day Excursion to Gangasagar included",
+      "Belur Math, Dakshineswar Temple, Howrah Bridge, Flower Market, Indian Museum & Victoria Memorial (3 activities)"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in a 3-Star Hotel in Kolkata",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Airport Pickup & Drop, Full-Day Excursion to Gangasagar and 3 sightseeing activities",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, ferry/entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Kolkata Arrival: Belur Math, Dakshineswar Temple & Howrah Bridge",
+        "description": "Pickup from Kolkata Airport/Station, check in at your 3-star hotel, and visit Belur Math, Dakshineswar Temple, and Howrah Bridge.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Belur Math",
+          "Dakshineswar Temple",
+          "Howrah Bridge"
+        ],
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Flower Market, Indian Museum & Victoria Memorial",
+        "description": "Explore Mullik Ghat Flower Market, Indian Museum, and iconic Victoria Memorial.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Flower Market",
+          "Indian Musuem",
+          "Victoria Memorial"
+        ],
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Full-Day Excursion to Gangasagar",
+        "description": "After breakfast, embark on a full-day spiritual excursion to Gangasagar and return to Kolkata.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Full-Day Excursion to Gangasagar"
+        ],
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Kolkata Airport / Station Departure",
+        "description": "After breakfast, transfer to Kolkata Airport or Railway Station for your onward journey home.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "transfers": "Private AC Cab"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "city": "Kolkata",
+        "nights": 3,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Spiritual Sojourn - Exploring Kolkata (3N/4D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Spiritual & Heritage",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.030Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-darjeeling-1n-1n-2d-15",
+    "slug": "darjeeling-1n-1n-2d",
+    "name": "Darjeeling 1N (1N/2D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 1464,
+    "discountPrice": 1800,
+    "rating": 4.699999999999999,
+    "reviewsCount": 95,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "1 Night hill stay in Darjeeling at a 4-Star Hotel",
+      "Breakfast & dinner included (MAP plan)",
+      "Ideal overnight stopover in the Queen of the Hills"
+    ],
+    "inclusions": [
+      "1 Night accommodation in a 4-Star Hotel in Darjeeling",
+      "Breakfast & dinner at the hotel (MAP plan)",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Transfers, sightseeing cabs, entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Darjeeling Arrival & 4-Star Hotel Check-in",
+        "description": "Arrive in Darjeeling, check in at your 4-star hotel, and stroll along Mall Road at leisure.",
+        "hotel": "Darjeeling 4-Star Hotel (4-Star Hotel)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Hotel Check-in"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Breakfast & Check-out",
+        "description": "After breakfast, check out from your hotel for your onward journey.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "transfers": "Self-arranged"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Darjeeling 4-Star Hotel (4-Star Hotel)",
+        "city": "Darjeeling",
+        "nights": 1,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Darjeeling 1N (1N/2D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Hills & Express",
+    "hotelCategory": "4-Star Hotel",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.030Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-darjeeling-2n-2n-3d-16",
+    "slug": "darjeeling-2n-2n-3d",
+    "name": "Darjeeling 2N (2N/3D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 2618,
+    "discountPrice": 3100,
+    "rating": 4.8,
+    "reviewsCount": 51,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "2 Nights weekend hill stay in Darjeeling at a 4-Star Hotel",
+      "Daily breakfast & dinner included (MAP plan)",
+      "Relaxed base for Tiger Hill sunrise, Batasia Loop & tea gardens"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 4-Star Hotel in Darjeeling",
+      "Daily breakfast & dinner at the hotel (MAP plan)",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Transfers, sightseeing cabs, entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Darjeeling Arrival & 4-Star Hotel Check-in",
+        "description": "Arrive in Darjeeling, check in at your 4-star hotel, and unwind in the cool mountain air.",
+        "hotel": "Darjeeling 4-Star Hotel (4-Star Hotel)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Hotel Check-in"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Darjeeling Tea Estates & Mall Road Leisure Day",
+        "description": "Enjoy breakfast and explore Darjeeling's tea estates, Ghoom Monastery, and Mall Road at your own pace.",
+        "hotel": "Darjeeling 4-Star Hotel (4-Star Hotel)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Darjeeling Leisure"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Breakfast & Check-out",
+        "description": "After breakfast, check out from your hotel for your onward journey.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "transfers": "Self-arranged"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Darjeeling 4-Star Hotel (4-Star Hotel)",
+        "city": "Darjeeling",
+        "nights": 2,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Darjeeling 2N (2N/3D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Hills & Weekend",
+    "hotelCategory": "4-Star Hotel",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.030Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-luxury-stay-in-siliguri-3n-4d-17",
+    "slug": "luxury-stay-in-siliguri-3n-4d",
+    "name": "Luxury Stay in Siliguri (3N/4D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 18849,
+    "discountPrice": 19978,
+    "rating": 4.699999999999999,
+    "reviewsCount": 63,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "3 Nights 5-Star Luxury stay in Siliguri",
+      "Daily buffet breakfast & dinner included (MAP plan)",
+      "Ideal luxury gateway for Dooars, Darjeeling & Sikkim"
+    ],
+    "inclusions": [
+      "3 Nights luxury accommodation in a 5-Star Hotel in Siliguri",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Transfers, local sightseeing cabs, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Siliguri Arrival & 5-Star Hotel Check-in",
+        "description": "Arrive in Siliguri, check in at your 5-star hotel, and relax with luxury amenities.",
+        "hotel": "Siliguri 5-Star Hotel (5-Star Luxury)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Luxury Check-in"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Siliguri & Mahananda Foothills Leisure Day",
+        "description": "Enjoy breakfast and explore Sevoke Coronation Bridge, Bengal Safari, or city malls at your own pace.",
+        "hotel": "Siliguri 5-Star Hotel (5-Star Luxury)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Siliguri Leisure"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Resort Relaxation & Dining",
+        "description": "Unwind at the hotel spa/pool and enjoy curated dining.",
+        "hotel": "Siliguri 5-Star Hotel (5-Star Luxury)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Resort Leisure"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Breakfast & Check-out",
+        "description": "After breakfast, check out from your hotel for your onward journey.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "transfers": "Self-arranged"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Siliguri 5-Star Hotel (5-Star Luxury)",
+        "city": "Kolkata",
+        "nights": 3,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Luxury Stay in Siliguri (3N/4D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Luxury & Leisure",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.030Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-trip-to-kolkata-for-2n-with-stay-at-taj-bengal-2n-3d-18",
+    "slug": "trip-to-kolkata-for-2n-with-stay-at-taj-bengal-2n-3d",
+    "name": "Trip to Kolkata for 2N with stay at Taj Bengal (2N/3D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 21290,
+    "discountPrice": 22565,
+    "rating": 4.8,
+    "reviewsCount": 106,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "2 Nights iconic luxury stay at Taj Bengal Kolkata (5-Star)",
+      "Private Airport Pickup & Drop included",
+      "Daily buffet breakfast & dinner included"
+    ],
+    "inclusions": [
+      "2 Nights luxury accommodation at Taj Bengal, Kolkata (5-Star)",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Private Airport Pickup & Drop transfers",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, local sightseeing cabs, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Kolkata Arrival & Taj Bengal Check-in",
+        "description": "Pickup from Kolkata Airport/Station, transfer to Taj Bengal in Alipore, and check in.",
+        "hotel": "Taj Bengal, Kolkata (5-Star Luxury)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop"
+        ],
+        "transfers": "Private AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kolkata Heritage & Luxury Leisure Day",
+        "description": "Enjoy a lavish breakfast and explore Victoria Memorial, Park Street, or relax at Taj Bengal at leisure.",
+        "hotel": "Taj Bengal, Kolkata (5-Star Luxury)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Luxury Hotel Leisure"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Kolkata Airport / Station Departure",
+        "description": "After breakfast, transfer to Kolkata Airport or Railway Station.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "transfers": "Private AC Car"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Taj Bengal, Kolkata (5-Star Luxury)",
+        "city": "Kolkata",
+        "nights": 2,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Trip to Kolkata for 2N with stay at Taj Bengal (2N/3D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Ultra Luxury & City Break",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.030Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-3-nights-kolkata-with-city-temple-tour-3n-4d-19",
+    "slug": "3-nights-kolkata-with-city-temple-tour-3n-4d",
+    "name": "3 Nights Kolkata with City Temple tour (3N/4D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 14832,
+    "discountPrice": 15720,
+    "rating": 4.8999999999999995,
+    "reviewsCount": 98,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "3 Nights stay in Kolkata at a 3-Star Hotel with Airport Pickup & Drop",
+      "Belur Math, Dakshineswar Temple, Howrah Bridge & Pareshnath Jain Temple",
+      "Flower Market, Indian Museum, Victoria Memorial & Mother House (2 activities)"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in a 3-Star Hotel in Kolkata",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Private AC Cab for Airport Pickup & Drop and 2 full sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, monument/museum entry fees, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Kolkata Arrival: Belur Math, Dakshineswar Temple & Howrah Bridge",
+        "description": "Pickup from Kolkata Airport/Station, check in at your 3-star hotel, and visit Belur Math, Dakshineswar Temple, and Howrah Bridge.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Belur Math",
+          "Dakshineswar Temple",
+          "Howrah Bridge"
+        ],
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Flower Market, Indian Museum, Victoria Memorial, Mother House & Pareshnath Jain Temple",
+        "description": "Explore Mullik Ghat Flower Market, Indian Museum, Victoria Memorial, Mother House, and Pareshnath Jain Temple.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Flower Market",
+          "Indian Musuem",
+          "Victoria Memorial",
+          "Visit to Mother House",
+          "Pareshnath Jain Temple"
+        ],
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Kolkata Culinary & Shopping Leisure Day",
+        "description": "Enjoy breakfast and explore New Market, Park Street, or South Kolkata temples at your own pace.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kolkata Leisure"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Kolkata Airport / Station Departure",
+        "description": "After breakfast, transfer to Kolkata Airport or Railway Station.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "transfers": "Private AC Cab"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "city": "Kolkata",
+        "nights": 3,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this 3 Nights Kolkata with City Temple tour (3N/4D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Spiritual & Heritage",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.030Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-3-nights-kolkata-with-city-temple-tour-luxury-3n-4d-20",
+    "slug": "3-nights-kolkata-with-city-temple-tour-luxury-3n-4d",
+    "name": "3 Nights Kolkata with City Temple tour - Luxury (3N/4D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 28828,
+    "discountPrice": 30554,
+    "rating": 4.8999999999999995,
+    "reviewsCount": 56,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "3 Nights 5-Star Luxury stay in Kolkata with Airport Pickup & Drop",
+      "Belur Math, Dakshineswar Temple, Howrah Bridge & Pareshnath Jain Temple",
+      "Flower Market, Indian Museum, Victoria Memorial & Mother House (2 activities)"
+    ],
+    "inclusions": [
+      "3 Nights luxury accommodation in a 5-Star Hotel in Kolkata",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Private AC Cab for Airport Pickup & Drop and 2 full sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, monument/museum entry fees, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Kolkata Arrival: Belur Math, Dakshineswar Temple & Howrah Bridge",
+        "description": "Pickup from Kolkata Airport/Station, check in at your 5-star hotel, and visit Belur Math, Dakshineswar Temple, and Howrah Bridge.",
+        "hotel": "Kolkata 5-Star Hotel (5-Star Luxury)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Belur Math",
+          "Dakshineswar Temple",
+          "Howrah Bridge"
+        ],
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Flower Market, Indian Museum, Victoria Memorial, Mother House & Pareshnath Jain Temple",
+        "description": "Tour Flower Market, Indian Museum, Victoria Memorial, Mother House, and Pareshnath Jain Temple.",
+        "hotel": "Kolkata 5-Star Hotel (5-Star Luxury)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Flower Market",
+          "Indian Musuem",
+          "Victoria Memorial",
+          "Visit to Mother House",
+          "Pareshnath Jain Temple"
+        ],
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Kolkata Luxury & Heritage Leisure Day",
+        "description": "Enjoy breakfast and explore Park Street or relax at your 5-star property at leisure.",
+        "hotel": "Kolkata 5-Star Hotel (5-Star Luxury)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kolkata Luxury Leisure"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Kolkata Airport / Station Departure",
+        "description": "After breakfast, transfer to Kolkata Airport or Railway Station.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "transfers": "Private AC Cab"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Kolkata 5-Star Hotel (5-Star Luxury)",
+        "city": "Kolkata",
+        "nights": 3,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this 3 Nights Kolkata with City Temple tour - Luxury (3N/4D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Luxury, Spiritual & Heritage",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.030Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-itc-royal-bengal-a-luxury-collection-2n-3d-21",
+    "slug": "itc-royal-bengal-a-luxury-collection-2n-3d",
+    "name": "ITC Royal Bengal - A Luxury Collection (2N/3D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 27228,
+    "discountPrice": 28859,
+    "rating": 4.699999999999999,
+    "reviewsCount": 98,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "2 Nights ultra-luxury stay at ITC Royal Bengal - A Luxury Collection Hotel, Kolkata",
+      "Daily buffet breakfast & dinner included (MAP plan)",
+      "Signature Bengali architectural grandeur & fine dining"
+    ],
+    "inclusions": [
+      "2 Nights luxury accommodation at ITC Royal Bengal, Kolkata (5-Star)",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Transfers, local sightseeing cabs, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Kolkata Arrival & ITC Royal Bengal Check-in",
+        "description": "Arrive in Kolkata, check in at ITC Royal Bengal, and experience signature Luxury Collection hospitality.",
+        "hotel": "ITC Royal Bengal, Kolkata (5-Star Luxury)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Luxury Check-in"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kolkata City & Luxury Hotel Leisure Day",
+        "description": "Enjoy breakfast and explore Kolkata's cultural landmarks or indulge in spa and dining at ITC Royal Bengal.",
+        "hotel": "ITC Royal Bengal, Kolkata (5-Star Luxury)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Luxury Staycation Leisure"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Breakfast & Check-out",
+        "description": "After breakfast, check out from ITC Royal Bengal for your onward journey.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "transfers": "Self-arranged"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "ITC Royal Bengal, Kolkata (5-Star Luxury)",
+        "city": "Kolkata",
+        "nights": 2,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this ITC Royal Bengal - A Luxury Collection (2N/3D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Ultra Luxury & Staycation",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.030Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-itc-sonar-a-luxury-collection-hotel-2n-3d-22",
+    "slug": "itc-sonar-a-luxury-collection-hotel-2n-3d",
+    "name": "ITC Sonar - A Luxury Collection Hotel (2N/3D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 25643,
+    "discountPrice": 27178,
+    "rating": 4.6,
+    "reviewsCount": 58,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "2 Nights resort-style 5-Star Luxury stay at ITC Sonar, Kolkata",
+      "Daily buffet breakfast & dinner included (MAP plan)",
+      "Lush water gardens & award-winning dining"
+    ],
+    "inclusions": [
+      "2 Nights luxury accommodation at ITC Sonar, Kolkata (5-Star)",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Transfers, local sightseeing cabs, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Kolkata Arrival & ITC Sonar Check-in",
+        "description": "Arrive in Kolkata, check in at ITC Sonar, and unwind amidst serene landscaped gardens.",
+        "hotel": "ITC Sonar, Kolkata (5-Star Luxury)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Luxury Check-in"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kolkata Heritage & Resort Leisure Day",
+        "description": "Enjoy breakfast and explore Kolkata's sights or relax at ITC Sonar at your own pace.",
+        "hotel": "ITC Sonar, Kolkata (5-Star Luxury)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Resort Staycation Leisure"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Breakfast & Check-out",
+        "description": "After breakfast, check out from ITC Sonar for your onward journey.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "transfers": "Self-arranged"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "ITC Sonar, Kolkata (5-Star Luxury)",
+        "city": "Kolkata",
+        "nights": 2,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this ITC Sonar - A Luxury Collection Hotel (2N/3D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Ultra Luxury & Staycation",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.030Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-5-days-holiday-in-kolkata-4n-5d-23",
+    "slug": "5-days-holiday-in-kolkata-4n-5d",
+    "name": "5 Days Holiday in Kolkata (4N/5D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 22687,
+    "discountPrice": 24045,
+    "rating": 4.8999999999999995,
+    "reviewsCount": 67,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "4 Nights stay in Kolkata at a 3-Star Hotel with Airport Pickup & Drop",
+      "Full-Day Excursion to Gangasagar included",
+      "Dalhousie Square, Flower Market, St. Paul's Cathedral, Victoria Memorial, Indian Museum & Mother House (3 activities)"
+    ],
+    "inclusions": [
+      "4 Nights accommodation in a 3-Star Hotel in Kolkata",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Private AC Cab for Airport Pickup & Drop, Full-Day Excursion to Gangasagar and 3 sightseeing activities",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, ferry/entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Kolkata Arrival: Dalhousie Square, Flower Market & St. Paul's Cathedral",
+        "description": "Pickup from Kolkata Airport/Station, check in, and visit Dalhousie Square, Flower Market, and St. Paul's Cathedral.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Dalhousie Square",
+          "Flower Market",
+          "St. Paul Cathedral"
+        ],
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Victoria Memorial, Indian Museum & Mother House",
+        "description": "Explore Victoria Memorial, Indian Museum, and Mother House in Kolkata.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Victoria Memorial",
+          "Indian Musuem",
+          "Mother House"
+        ],
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Full-Day Excursion to Gangasagar",
+        "description": "Proceed on a full-day excursion to sacred Gangasagar and return to Kolkata.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Full-Day Excursion to Gangasagar"
+        ],
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Kolkata Local Shopping & Leisure Day",
+        "description": "Enjoy breakfast and explore Park Street, College Street, or local markets at leisure.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kolkata Leisure"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Kolkata Airport / Station Departure",
+        "description": "After breakfast, transfer to Kolkata Airport or Railway Station.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "transfers": "Private AC Cab"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "city": "Kolkata",
+        "nights": 4,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this 5 Days Holiday in Kolkata (4N/5D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Heritage & Spiritual",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.030Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-luxury-escapade-to-taj-bengal-in-kolkata-2-nights-2n-3d-24",
+    "slug": "luxury-escapade-to-taj-bengal-in-kolkata-2-nights-2n-3d",
+    "name": "Luxury Escapade to Taj Bengal in Kolkata - 2 Nights (2N/3D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 37745,
+    "discountPrice": 40005,
+    "rating": 4.699999999999999,
+    "reviewsCount": 107,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "2 Nights premier luxury suite/club-tier stay at Taj Bengal, Kolkata (5-Star)",
+      "Private Airport Pickup & Drop included",
+      "Daily buffet breakfast & dinner included"
+    ],
+    "inclusions": [
+      "2 Nights luxury accommodation at Taj Bengal, Kolkata (5-Star)",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Private AC Car for Airport Pickup & Drop transfers",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, local sightseeing cabs, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Kolkata Arrival & Taj Bengal Luxury Check-in",
+        "description": "Pickup from Kolkata Airport/Station, transfer to Taj Bengal in Alipore, and check in.",
+        "hotel": "Taj Bengal, Kolkata (5-Star Luxury)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop"
+        ],
+        "transfers": "Private AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kolkata Heritage & Taj Bengal Leisure Day",
+        "description": "Enjoy breakfast and explore Victoria Memorial, Alipore Zoo, or relax at Taj Bengal at leisure.",
+        "hotel": "Taj Bengal, Kolkata (5-Star Luxury)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Luxury Stay Leisure"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Kolkata Airport / Station Departure",
+        "description": "After breakfast, transfer to Kolkata Airport or Railway Station.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "transfers": "Private AC Car"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Taj Bengal, Kolkata (5-Star Luxury)",
+        "city": "Kolkata",
+        "nights": 2,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Luxury Escapade to Taj Bengal in Kolkata - 2 Nights (2N/3D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Ultra Luxury & City Break",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.030Z",
+    "user_edited": true
+  },
+  {
+    "id": "pkg-mmt-west-bengal-explore-kolkata-the-cultural-hub-of-india-3n-4d-25",
+    "slug": "explore-kolkata-the-cultural-hub-of-india-3n-4d",
+    "name": "Explore Kolkata - The Cultural Hub of India (3N/4D)",
+    "destination": "West Bengal",
+    "destinationSlug": "west-bengal",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "country": "India",
+    "region": "East India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 33589,
+    "discountPrice": 35600,
+    "rating": 4.8999999999999995,
+    "reviewsCount": 74,
+    "heroImage": "/destinations/west-bengal.jpg",
+    "gallery": [
+      "/destinations/west-bengal.jpg",
+      "https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "highlights": [
+      "3 Nights stay in Kolkata at a 3-Star Hotel with Airport Transfers",
+      "Belur Math, Dakshineswar Temple, Howrah Bridge & Pareshnath Jain Temple",
+      "Flower Market, Indian Museum, Victoria Memorial & Mother House (2 activities)"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in a 3-Star Hotel in Kolkata",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Private AC Cab for Airport Transfers and 2 full sightseeing days",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, monument/museum entry fees, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Kolkata Arrival: Belur Math, Dakshineswar Temple & Howrah Bridge",
+        "description": "Pickup from Kolkata Airport/Station, check in at your 3-star hotel, and visit Belur Math, Dakshineswar Temple, and Howrah Bridge.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Transfers",
+          "Visit to Belur Math",
+          "Dakshineswar Temple",
+          "Howrah Bridge"
+        ],
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Flower Market, Indian Museum, Victoria Memorial, Mother House & Pareshnath Jain Temple",
+        "description": "Explore Mullik Ghat Flower Market, Indian Museum, Victoria Memorial, Mother House, and Pareshnath Jain Temple.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Flower Market",
+          "Indian Musuem",
+          "Victoria Memorial",
+          "Visit to Mother House",
+          "Pareshnath Jain Temple"
+        ],
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Kolkata Art, Literature & Cafe Leisure Day",
+        "description": "Enjoy breakfast and explore College Street, Indian Coffee House, or Park Street at your own pace.",
+        "hotel": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kolkata Cultural Leisure"
+        ],
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Kolkata Airport / Station Departure",
+        "description": "After breakfast, transfer to Kolkata Airport or Railway Station.",
+        "hotel": "Check-out (Departure Day)",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "transfers": "Private AC Cab"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Kolkata 3-Star Hotel (3-Star Deluxe)",
+        "city": "Kolkata",
+        "nights": 3,
+        "rating": "4.6"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Explore Kolkata - The Cultural Hub of India (3N/4D) package be customized?",
+        "answer": "Yes! All travel dates, hotel categories (3★, 4★, or 5★), private vehicle options, and sightseeing additions are 100% customizable."
+      },
+      {
+        "question": "Are private transfers included in this tour?",
+        "answer": "Yes, designated transfers and sightseeing excursions as listed in the inclusions are provided via dedicated vehicle."
+      },
+      {
+        "question": "What is the check-in and check-out timing?",
+        "answer": "Standard check-in time across hotels is 12:00 PM / 2:00 PM, and check-out is 11:00 AM. Early check-in is subject to room availability."
+      }
+    ],
+    "theme": "Heritage & Culture",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync",
+    "updated_at": "2026-11-30T20:00:37.030Z",
+    "user_edited": true
   }
 ]
