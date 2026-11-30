@@ -81,6 +81,62 @@ const STORAGE_KEYS = {
 
 let inMemoryCustomPackages: HolidayPackage[] | null = null;
 
+// IndexedDB Helper for Large Datasets (Bypasses 5MB browser localStorage limits)
+const IDB_NAME = 'tc_travel_platform_db';
+const IDB_STORE = 'keyval';
+const IDB_VERSION = 1;
+
+function openIdb(): Promise<IDBDatabase | null> {
+  if (typeof window === 'undefined' || !window.indexedDB) return Promise.resolve(null);
+  return new Promise((resolve) => {
+    try {
+      const req = window.indexedDB.open(IDB_NAME, IDB_VERSION);
+      req.onupgradeneeded = () => {
+        const db = req.result;
+        if (!db.objectStoreNames.contains(IDB_STORE)) {
+          db.createObjectStore(IDB_STORE);
+        }
+      };
+      req.onsuccess = () => resolve(req.result);
+      req.onerror = () => resolve(null);
+    } catch {
+      resolve(null);
+    }
+  });
+}
+
+export async function idbGet<T>(key: string): Promise<T | null> {
+  const db = await openIdb();
+  if (!db) return null;
+  return new Promise((resolve) => {
+    try {
+      const tx = db.transaction(IDB_STORE, 'readonly');
+      const store = tx.objectStore(IDB_STORE);
+      const req = store.get(key);
+      req.onsuccess = () => resolve((req.result as T) ?? null);
+      req.onerror = () => resolve(null);
+    } catch {
+      resolve(null);
+    }
+  });
+}
+
+export async function idbSet<T>(key: string, val: T): Promise<boolean> {
+  const db = await openIdb();
+  if (!db) return false;
+  return new Promise((resolve) => {
+    try {
+      const tx = db.transaction(IDB_STORE, 'readwrite');
+      const store = tx.objectStore(IDB_STORE);
+      const req = store.put(val, key);
+      req.onsuccess = () => resolve(true);
+      req.onerror = () => resolve(false);
+    } catch {
+      resolve(false);
+    }
+  });
+}
+
 // Initial Seed Data
 const DEFAULT_BOOKINGS: CustomerBooking[] = [];
 const DEFAULT_LEADS: CustomerLead[] = [];
@@ -580,6 +636,18 @@ export const cloudStore = {
     return getStoredData<string[]>(STORAGE_KEYS.DELETED_PACKAGES, []);
   },
 
+  initCustomPackagesFromIdb: async (): Promise<HolidayPackage[]> => {
+    if (typeof window === 'undefined') return [];
+    try {
+      const saved = await idbGet<HolidayPackage[]>(STORAGE_KEYS.CUSTOM_PACKAGES);
+      if (saved && Array.isArray(saved) && saved.length > 0) {
+        inMemoryCustomPackages = saved;
+        return saved;
+      }
+    } catch {}
+    return inMemoryCustomPackages || [];
+  },
+
   getCustomPackages: (): HolidayPackage[] => {
     if (typeof window !== 'undefined') {
       initCloudListeners();
@@ -597,6 +665,12 @@ export const cloudStore = {
   syncCustomPackagesFromServer: async (): Promise<HolidayPackage[]> => {
     if (typeof window === 'undefined') return [];
     try {
+      // 1. First retrieve any large local dataset stored in IndexedDB
+      const idbList = await idbGet<HolidayPackage[]>(STORAGE_KEYS.CUSTOM_PACKAGES);
+      if (idbList && Array.isArray(idbList) && idbList.length > 0) {
+        inMemoryCustomPackages = idbList;
+      }
+
       const res = await fetch('/api/packages');
       if (res.ok) {
         const data = await res.json();
@@ -612,6 +686,8 @@ export const cloudStore = {
             }
           });
           const merged = Array.from(map.values());
+          inMemoryCustomPackages = merged;
+          idbSet(STORAGE_KEYS.CUSTOM_PACKAGES, merged).catch(() => {});
           setStoredData(STORAGE_KEYS.CUSTOM_PACKAGES, merged);
 
           // Only accept server's legacy deleted if explicitly true; never overwrite local true with false
@@ -664,6 +740,8 @@ export const cloudStore = {
     });
 
     inMemoryCustomPackages = updated;
+    // Persist to IndexedDB (unlimited storage quota)
+    idbSet(STORAGE_KEYS.CUSTOM_PACKAGES, updated).catch(() => {});
     setStoredData(STORAGE_KEYS.CUSTOM_PACKAGES, updated);
     if (typeof window !== 'undefined') {
       window.dispatchEvent(new Event('cloudstore_update'));
@@ -682,6 +760,8 @@ export const cloudStore = {
   },
 
   setAllCustomPackages: (packages: HolidayPackage[]): void => {
+    inMemoryCustomPackages = packages;
+    idbSet(STORAGE_KEYS.CUSTOM_PACKAGES, packages).catch(() => {});
     setStoredData(STORAGE_KEYS.CUSTOM_PACKAGES, packages);
     if (typeof window !== 'undefined') {
       try {

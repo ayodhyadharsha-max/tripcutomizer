@@ -202,8 +202,15 @@ export default function AdminPackagesPage() {
 
   useEffect(() => {
     refreshCatalogData();
-    cloudStore.syncCustomPackagesFromServer().then(() => {
-      refreshCatalogData();
+    cloudStore.initCustomPackagesFromIdb().then((idbList) => {
+      if (idbList && idbList.length > 0) {
+        refreshCatalogData(idbList);
+      }
+      return cloudStore.syncCustomPackagesFromServer();
+    }).then((serverList) => {
+      if (serverList && serverList.length > 0) {
+        refreshCatalogData(serverList);
+      }
     });
 
     // Listen to storage events across tabs
