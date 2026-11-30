@@ -39,7 +39,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'odisha', 'orissa', 'bhubaneswar', 'konark', 'chilika', 'mizoram', 'aizawl', 'cherrapunji', 'dawki', 'mawlynnong',
     'punjab', 'amritsar', 'chandigarh', 'ludhiana', 'patiala', 'tripura', 'agartala', 'assam', 'guwahati', 'majuli', 'manas',
     'bihar', 'patna', 'bodh-gaya', 'rajgir', 'nalanda', 'jharkhand', 'ranchi', 'telangana', 'hyderabad',
-    'west-bengal', 'kolkata', 'digha', 'sundarbans', 'siliguri', 'kalimpong', 'bengal'
+    'west-bengal', 'kolkata', 'digha', 'sundarbans', 'siliguri', 'kalimpong', 'bengal', 'gangtok', 'pelling', 'lachung', 'lachen', 'zuluk', 'namchi', 'kurseong'
   ].some((s) => rawSlug.includes(s));
 
   return allCatalog.filter((p) => {
@@ -341,6 +341,46 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
           return kaKeywords.some(kw => dt.includes(kw));
         }))
       ) return true;
+    }
+
+    const wbKeywords = ['darjeeling', 'kalimpong', 'kurseong', 'siliguri', 'sundarbans', 'digha', 'kolkata', 'bengal'];
+    const sikkimKeywords = ['gangtok', 'pelling', 'lachung', 'lachen', 'zuluk', 'namchi', 'sikkim', 'changu', 'gurudongmar', 'yumthang'];
+
+    const isWBStateSlug = (rawSlug === 'west-bengal' || rawSlug === 'bengal');
+    const isSikkimStateSlug = (rawSlug === 'sikkim' || rawSlug === 'north-east' || rawSlug === 'northeast');
+    const isWBCitySlug = wbKeywords.includes(rawSlug);
+    const isSikkimCitySlug = sikkimKeywords.includes(rawSlug);
+
+    if (isWBStateSlug || isSikkimStateSlug || isWBCitySlug || isSikkimCitySlug) {
+      if (isWBStateSlug) {
+        if (
+          state.includes('bengal') || stateSlug.includes('bengal') || dSlug === 'west-bengal' || dest.includes('bengal') ||
+          wbKeywords.some(kw => dest.includes(kw) || name.includes(kw) || p.slug.includes(kw)) ||
+          (p.highlights && p.highlights.some(h => wbKeywords.some(kw => h.toLowerCase().includes(kw)))) ||
+          (p.itinerary && p.itinerary.some(day => {
+            const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
+            return wbKeywords.some(kw => dt.includes(kw));
+          }))
+        ) return true;
+      }
+
+      if (isSikkimStateSlug) {
+        if (
+          state.includes('sikkim') || stateSlug.includes('sikkim') || dSlug === 'sikkim' || dest.includes('sikkim') ||
+          sikkimKeywords.some(kw => dest.includes(kw) || name.includes(kw) || p.slug.includes(kw)) ||
+          (p.highlights && p.highlights.some(h => sikkimKeywords.some(kw => h.toLowerCase().includes(kw)))) ||
+          (p.itinerary && p.itinerary.some(day => {
+            const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
+            return sikkimKeywords.some(kw => dt.includes(kw));
+          }))
+        ) return true;
+      }
+
+      if (isWBCitySlug || isSikkimCitySlug) {
+        if (dest.includes(rawSlug) || name.includes(rawSlug) || p.slug.includes(rawSlug)) return true;
+        if (p.highlights && p.highlights.some(h => h.toLowerCase().includes(rawSlug))) return true;
+        if (p.itinerary && p.itinerary.some(day => ((day.title || '') + ' ' + (day.description || '')).toLowerCase().includes(rawSlug))) return true;
+      }
     }
 
     // Direct match for MMT Sync bulk-uploaded packages
