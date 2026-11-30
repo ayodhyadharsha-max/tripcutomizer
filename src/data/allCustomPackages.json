@@ -96651,5 +96651,3833 @@
     "transfersIncluded": true,
     "departureCity": "Flexible Origin",
     "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-holiday-in-delhi-and-agra-4n-5d-5d4n-mmt-779",
+    "name": "Holiday in Delhi and Agra (4N/5D)",
+    "slug": "uttar-pradesh-holiday-in-delhi-and-agra-4n-5d-5d4n-mmt-779",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 16176,
+    "discountPrice": 17154,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "4 Nights heritage circuit across New Delhi (3N) & Agra (1N) in 3-Star Hotels",
+      "Raj Ghat, Red Fort, Jantar Mantar, India Gate, Akshardham & Humayun's Tomb",
+      "Qutub Minar, Lotus Temple & Sikandra (3 activities)"
+    ],
+    "inclusions": [
+      "4 Nights accommodation (3N New Delhi, 1N Agra) in 3-Star Hotels",
+      "Daily buffet breakfast & dinner at both hotels (MAP plan)",
+      "Intercity Car Transfers, Airport Pickup & Drop and 3 sightseeing activities",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, monument entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "New Delhi Arrival: Raj Ghat, Red Fort & Jantar Mantar",
+        "description": "Pickup from Delhi Airport/Station, check in at your 3-star hotel, and visit Raj Ghat, Red Fort, and Jantar Mantar.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Raj Ghat",
+          "Red Fort",
+          "Jantar Mantar"
+        ],
+        "hotel": "New Delhi 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "India Gate, Akshardham & Humayun's Tomb",
+        "description": "Explore India Gate, Swaminarayan Akshardham, and Humayun's Tomb in New Delhi.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to India Gate",
+          "Akshardham",
+          "Humayun's Tomb"
+        ],
+        "hotel": "New Delhi 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Qutub Minar & Lotus Temple",
+        "description": "Visit Qutub Minar and the Lotus Temple, with evening free for Delhi markets.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Qutub Minar",
+          "Lotus Temple"
+        ],
+        "hotel": "New Delhi 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Drive to Agra: Sikandra & Taj Mahal",
+        "description": "Drive to Agra, check in, and visit Sikandra and Agra's Mughal monuments.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Sikandara"
+        ],
+        "hotel": "Agra 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Agra to Delhi Airport / Station Departure",
+        "description": "After breakfast, transfer back to Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 4,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Holiday in Delhi and Agra (4N/5D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Heritage & Golden Triangle",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-3-nights-holiday-in-delhi-and-agra-3n-4d-4d3n-mmt-913",
+    "name": "3 Nights Holiday in Delhi and Agra (3N/4D)",
+    "slug": "uttar-pradesh-3-nights-holiday-in-delhi-and-agra-3n-4d-4d3n-mmt-913",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 14331,
+    "discountPrice": 15197,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "3 Nights heritage getaway across New Delhi (2N) & Agra (1N) in 3-Star Hotels",
+      "Hassle-Free Airport Help + India Gate, Qutub Minar & Lotus Temple",
+      "Sikandra, Taj Mahal & Agra Fort (4 activities)"
+    ],
+    "inclusions": [
+      "3 Nights accommodation (2N New Delhi, 1N Agra) in 3-Star Hotels",
+      "Daily buffet breakfast & dinner + Hassle-Free Airport Help",
+      "Intercity Car Transfers, Airport Pickup & Drop and 4 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, monument entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "New Delhi Arrival with Hassle-Free Airport Help",
+        "description": "Arrive at New Delhi Airport with Hassle-Free Airport Help and transfer to your 3-star hotel.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Hassle-Free Airport Help"
+        ],
+        "hotel": "New Delhi 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Sightseeing: India Gate, Qutub Minar & Lotus Temple",
+        "description": "Explore India Gate, Qutub Minar, and Lotus Temple in New Delhi.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to India Gate",
+          "Qutub Minar",
+          "Lotus Temple"
+        ],
+        "hotel": "New Delhi 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Agra: Sikandra, Taj Mahal & Agra Fort",
+        "description": "Drive to Agra, check in, and visit Sikandra, Taj Mahal, and Agra Fort.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Sikandara",
+          "Taj Mahal",
+          "Agra fort"
+        ],
+        "hotel": "Agra 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Agra to Delhi Airport / Station Departure",
+        "description": "After breakfast, transfer back to Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 3,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this 3 Nights Holiday in Delhi and Agra (3N/4D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Heritage & Golden Triangle",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-premium-holiday-to-agra-delhi-3n-4d-4d3n-mmt-839",
+    "name": "Premium Holiday to Agra & Delhi (3N/4D)",
+    "slug": "uttar-pradesh-premium-holiday-to-agra-delhi-3n-4d-4d3n-mmt-839",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 30659,
+    "discountPrice": 32512,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "3 Nights 5-Star Luxury stays across New Delhi (2N) & Agra (1N)",
+      "Hassle-Free Airport Help + India Gate, Qutub Minar & Lotus Temple",
+      "Sikandra, Taj Mahal & Agra Fort (4 activities)"
+    ],
+    "inclusions": [
+      "3 Nights luxury accommodation (2N New Delhi, 1N Agra) in 5-Star Hotels",
+      "Daily buffet breakfast & dinner + Hassle-Free Airport Help",
+      "Intercity Car Transfers, Airport Pickup & Drop and 4 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, monument entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "New Delhi Arrival with Hassle-Free Airport Help",
+        "description": "Arrive at New Delhi Airport with Hassle-Free Airport Help and transfer to your 5-star hotel.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Hassle-Free Airport Help"
+        ],
+        "hotel": "New Delhi 5-Star Hotel (5-Star Luxury)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Sightseeing: India Gate, Qutub Minar & Lotus Temple",
+        "description": "Visit India Gate, Qutub Minar, and Lotus Temple in New Delhi.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to India Gate",
+          "Qutub Minar",
+          "Lotus Temple"
+        ],
+        "hotel": "New Delhi 5-Star Hotel (5-Star Luxury)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Agra 5-Star Hotel: Sikandra, Taj Mahal & Agra Fort",
+        "description": "Drive to Agra, check in at your 5-star hotel, and visit Sikandra, Taj Mahal, and Agra Fort.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Sikandara",
+          "Taj Mahal",
+          "Agra fort"
+        ],
+        "hotel": "Agra 5-Star Hotel (5-Star Luxury)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Agra to Delhi Airport / Station Departure",
+        "description": "After breakfast, transfer back to Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "5-Star Luxury Heritage Hotel",
+        "category": "5-Star Luxury",
+        "nights": 3,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Premium Holiday to Agra & Delhi (3N/4D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Luxury & Heritage",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-premium-vacay-in-delhi-and-agra-4n-5d-5d4n-mmt-781",
+    "name": "Premium Vacay in Delhi and Agra (4N/5D)",
+    "slug": "uttar-pradesh-premium-vacay-in-delhi-and-agra-4n-5d-5d4n-mmt-781",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 38277,
+    "discountPrice": 40592,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "4 Nights 5-Star Luxury stays across New Delhi (3N) & Agra (1N)",
+      "Hassle-Free Airport Help + Raj Ghat, Red Fort, Jantar Mantar, India Gate, Akshardham & Humayun's Tomb",
+      "Intercity Car Transfers & 4 sightseeing activities"
+    ],
+    "inclusions": [
+      "4 Nights luxury accommodation (3N New Delhi, 1N Agra) in 5-Star Hotels",
+      "Daily buffet breakfast & dinner + Hassle-Free Airport Help",
+      "Intercity Car Transfers, Airport Pickup & Drop and 4 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, monument entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "New Delhi Arrival with Hassle-Free Airport Help",
+        "description": "Arrive at New Delhi Airport with Hassle-Free Airport Help and transfer to your 5-star hotel.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Hassle-Free Airport Help"
+        ],
+        "hotel": "New Delhi 5-Star Hotel (5-Star Luxury)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Raj Ghat, Red Fort & Jantar Mantar",
+        "description": "Visit Raj Ghat, Red Fort, and Jantar Mantar in New Delhi.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Raj Ghat",
+          "Red Fort",
+          "Jantar Mantar"
+        ],
+        "hotel": "New Delhi 5-Star Hotel (5-Star Luxury)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "India Gate, Akshardham & Humayun's Tomb",
+        "description": "Explore India Gate, Swaminarayan Akshardham, and Humayun's Tomb.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to India Gate",
+          "Akshardham",
+          "Humayun's Tomb"
+        ],
+        "hotel": "New Delhi 5-Star Hotel (5-Star Luxury)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Drive to Agra 5-Star Hotel & Taj Mahal",
+        "description": "Drive to Agra, check in at your 5-star hotel, and visit the Taj Mahal and Agra Fort.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Agra Mughal Sightseeing"
+        ],
+        "hotel": "Agra 5-Star Hotel (5-Star Luxury)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Agra to Delhi Airport / Station Departure",
+        "description": "After breakfast, transfer back to Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "5-Star Luxury Heritage Hotel",
+        "category": "5-Star Luxury",
+        "nights": 4,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Premium Vacay in Delhi and Agra (4N/5D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Luxury & Heritage",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-3n-mathura-escape-3n-4d-4d3n-mmt-794",
+    "name": "3N Mathura Escape (3N/4D)",
+    "slug": "uttar-pradesh-3n-mathura-escape-3n-4d-4d3n-mmt-794",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 14153,
+    "discountPrice": 15009,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "3 Nights stay in Mathura at a 3-Star Hotel with Airport Pickup & Drop",
+      "Krishna Janmasthan Temple, Dwarkadhish Temple & Kusum Sarovar",
+      "Radha Kund & Vishram Ghat sightseeing (2 activities)"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in a 3-Star Hotel in Mathura",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Intercity Car Transfers, Airport Pickup & Drop and 2 sightseeing days"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, local e-rickshaw/darshan fees, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mathura Arrival: Krishna Janmasthan Temple, Dwarkadish Temple & Kusum Sarovar",
+        "description": "Pickup and transfer to Mathura, check in, and visit Krishna Janmasthan Temple, Dwarkadhish Temple, and Kusum Sarovar.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Krishna Janmasthan Temple",
+          "Dwarkadish Temple",
+          "Kusum Sarovar"
+        ],
+        "hotel": "Mathura 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Radha Kund & Vishram Ghat",
+        "description": "Visit sacred Radha Kund in Govardhan and Vishram Ghat on the Yamuna riverfront.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Radha Kund",
+          "Vishram Ghat"
+        ],
+        "hotel": "Mathura 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Vrindavan Temples & Braj Leisure Day",
+        "description": "Enjoy breakfast and explore nearby Vrindavan shrines at your own pace.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Braj Leisure"
+        ],
+        "hotel": "Mathura 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mathura Departure Transfer",
+        "description": "After breakfast, check out and transfer back for your onward journey home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 3,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this 3N Mathura Escape (3N/4D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Braj Dham",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-3n-prayagraj-escape-3n-4d-4d3n-mmt-928",
+    "name": "3N Prayagraj Escape (3N/4D)",
+    "slug": "uttar-pradesh-3n-prayagraj-escape-3n-4d-4d3n-mmt-928",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 5690,
+    "discountPrice": 6300,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "3 Nights spiritual stay in Prayagraj at a 3-Star Hotel",
+      "Daily breakfast & dinner included (MAP plan)",
+      "Convenient base for Triveni Sangam, Bade Hanuman Ji & Anand Bhawan"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in a 3-Star Hotel in Prayagraj",
+      "Daily breakfast & dinner at the hotel (MAP plan)",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Transfers, local cabs/boat rides, entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Prayagraj Arrival & 3-Star Hotel Check-in",
+        "description": "Arrive in Prayagraj, check in at your 3-star hotel, and relax at leisure.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Hotel Check-in"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Triveni Sangam & Bade Hanuman Ji Temple Leisure Day",
+        "description": "Enjoy breakfast and visit Triveni Sangam and Lete Hue Hanuman Ji Temple at your own pace.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Sangam Spiritual Leisure"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Anand Bhawan & Khusro Bagh Leisure",
+        "description": "Explore Prayagraj's historic landmarks and local markets at leisure.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Prayagraj Heritage Leisure"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Breakfast & Hotel Check-out",
+        "description": "After breakfast, check out from your hotel for your onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Self-arranged"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 3,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this 3N Prayagraj Escape (3N/4D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Budget",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-mukteshwar-1n-escape-1n-2d-2d1n-mmt-937",
+    "name": "Mukteshwar 1N Escape (1N/2D)",
+    "slug": "uttar-pradesh-mukteshwar-1n-escape-1n-2d-2d1n-mmt-937",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 2870,
+    "discountPrice": 3400,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "1 Night hill cottage stay in Mukteshwar at a 4-Star Cottage",
+      "Breakfast & dinner included (MAP plan)",
+      "Quick Kumaon Himalayan weekend break"
+    ],
+    "inclusions": [
+      "1 Night accommodation in a 4-Star Cottage in Mukteshwar",
+      "Breakfast & dinner at the property (MAP plan)",
+      "All property taxes and GST"
+    ],
+    "exclusions": [
+      "Transfers, local sightseeing cabs, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mukteshwar Arrival & 4-Star Cottage Check-in",
+        "description": "Arrive in Mukteshwar, check in at your 4-star cottage, and enjoy Himalayan valley views.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Cottage Check-in"
+        ],
+        "hotel": "Mukteshwar 4-Star Cottage (4-Star Cottage)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Breakfast & Cottage Check-out",
+        "description": "After breakfast, check out from the cottage for your onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Self-arranged"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "4-Star Cottage",
+        "nights": 1,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Mukteshwar 1N Escape (1N/2D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Hills & Express",
+    "hotelCategory": "4-Star Cottage",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-mukteshwar-escape-2n-2n-3d-3d2n-mmt-813",
+    "name": "Mukteshwar Escape 2N (2N/3D)",
+    "slug": "uttar-pradesh-mukteshwar-escape-2n-2n-3d-3d2n-mmt-813",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 11227,
+    "discountPrice": 11900,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "2 Nights 5-Star Luxury hill stay in Mukteshwar",
+      "Daily buffet breakfast & dinner included (MAP plan)",
+      "Serene orchard & Himalayan peak views"
+    ],
+    "inclusions": [
+      "2 Nights luxury accommodation in a 5-Star Hotel in Mukteshwar",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Transfers, local sightseeing cabs, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mukteshwar Arrival & 5-Star Hotel Check-in",
+        "description": "Arrive in Mukteshwar, check in at your 5-star hotel, and relax amidst pine forests.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Luxury Check-in"
+        ],
+        "hotel": "Mukteshwar 5-Star Hotel (5-Star Luxury)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Chauli Ki Jali, Mukteshwar Dham & Orchard Leisure Day",
+        "description": "Enjoy breakfast and visit Chauli Ki Jali and Mukteshwar Dham at your own pace.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Mukteshwar Hill Leisure"
+        ],
+        "hotel": "Mukteshwar 5-Star Hotel (5-Star Luxury)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Breakfast & Hotel Check-out",
+        "description": "After breakfast, check out from your hotel for your onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Self-arranged"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "5-Star Luxury Heritage Hotel",
+        "category": "5-Star Luxury",
+        "nights": 2,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Mukteshwar Escape 2N (2N/3D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Luxury & Hills",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-mukteshwar-escape-2n-3d-3d2n-mmt-926",
+    "name": "Mukteshwar Escape (2N/3D)",
+    "slug": "uttar-pradesh-mukteshwar-escape-2n-3d-3d2n-mmt-926",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 13837,
+    "discountPrice": 14673,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "2 Nights 5-Star Luxury stay in Mukteshwar with Bus Ticket included",
+      "2 hill sightseeing activities + daily breakfast & dinner",
+      "Hassle-free bus-inclusive Kumaon hill retreat"
+    ],
+    "inclusions": [
+      "2 Nights luxury accommodation in a 5-Star Hotel in Mukteshwar",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Bus Ticket and 2 sightseeing activities"
+    ],
+    "exclusions": [
+      "Entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Bus Arrival in Mukteshwar & 5-Star Hotel Check-in",
+        "description": "Arrive via included bus transfer, check in at your 5-star hotel in Mukteshwar, and unwind.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Bus Ticket"
+        ],
+        "hotel": "Mukteshwar 5-Star Hotel (5-Star Luxury)",
+        "transfers": "Bus Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Mukteshwar Viewpoints & Temple Sightseeing",
+        "description": "Explore Mukteshwar Dham, Chauli Ki Jali, and scenic Himalayan viewpoints.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Mukteshwar Sightseeing"
+        ],
+        "hotel": "Mukteshwar 5-Star Hotel (5-Star Luxury)",
+        "transfers": "As per tour"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Breakfast & Return Bus Departure",
+        "description": "After breakfast, check out and board your return bus.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Return Bus"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Bus Transfer"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "5-Star Luxury Heritage Hotel",
+        "category": "5-Star Luxury",
+        "nights": 2,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Mukteshwar Escape (2N/3D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Luxury & Hills",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-splendid-himachal-holiday-8n-9d-9d8n-mmt-821",
+    "name": "Splendid Himachal Holiday (8N/9D)",
+    "slug": "uttar-pradesh-splendid-himachal-holiday-8n-9d-9d8n-mmt-821",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 9,
+    "durationNights": 8,
+    "startingPrice": 30268,
+    "discountPrice": 32098,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "8 Nights grand circuit across Agra (1N), New Delhi (1N), Shimla (2N), Manali (3N) & Chandigarh (1N)",
+      "MMT Tour Manager Assistance + Sikandra, Taj Mahal & Agra Fort",
+      "Raj Ghat, Jama Masjid & Red Fort (6 activities)"
+    ],
+    "inclusions": [
+      "8 Nights accommodation across Agra, New Delhi, Shimla, Manali & Chandigarh in 3-Star Hotels & 3-Star Homestay",
+      "Daily buffet breakfast & dinner at all stays (MAP plan)",
+      "Intercity Car Transfers, Airport Pickup & Drop, Tour Manager Assistance and 6 activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, Rohtang/Atal Tunnel permits, entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Agra Arrival: Sikandra, Taj Mahal & Agra Fort",
+        "description": "Pickup from airport/station, drive to Agra, check in, and visit Sikandra, Taj Mahal, and Agra Fort.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Sikandara",
+          "Taj Mahal",
+          "Agra fort",
+          "MMT Tour Manager Assistance"
+        ],
+        "hotel": "Agra 3-Star Hotel (3-Star Hotels & 3-Star Homestay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Drive to New Delhi: Raj Ghat, Jama Masjid & Red Fort",
+        "description": "Drive to New Delhi, check in, and visit Raj Ghat, Jama Masjid, and Red Fort.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Rajghat",
+          "Jama Masjid",
+          "Red fort"
+        ],
+        "hotel": "New Delhi 3-Star Hotel (3-Star Hotels & 3-Star Homestay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive from New Delhi to Shimla",
+        "description": "Drive up into the Himachal hills to Shimla and check in.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Shimla Transfer"
+        ],
+        "hotel": "Shimla 3-Star Homestay (3-Star Hotels & 3-Star Homestay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Kufri & Shimla Mall Road Sightseeing",
+        "description": "Explore Kufri viewpoints and Mall Road in Shimla.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Shimla Sightseeing"
+        ],
+        "hotel": "Shimla 3-Star Homestay (3-Star Hotels & 3-Star Homestay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Drive from Shimla to Manali via Kullu Valley",
+        "description": "Scenic drive along the Beas River to Manali and check in.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Manali Transfer"
+        ],
+        "hotel": "Manali 3-Star Hotel (3-Star Hotels & 3-Star Homestay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Solang Valley Snow & Adventure Excursion",
+        "description": "Proceed to Solang Valley for mountain views and snow activities.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Solang Valley Excursion"
+        ],
+        "hotel": "Manali 3-Star Hotel (3-Star Hotels & 3-Star Homestay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Manali Local Temples & Old Manali",
+        "description": "Visit Hadimba Devi Temple, Vashisht Hot Springs, and Mall Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Manali Local Tour"
+        ],
+        "hotel": "Manali 3-Star Hotel (3-Star Hotels & 3-Star Homestay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Drive from Manali to Chandigarh",
+        "description": "Drive down to Chandigarh and check in at your 3-star hotel.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Chandigarh Transfer"
+        ],
+        "hotel": "Chandigarh 3-Star Hotel (3-Star Hotels & 3-Star Homestay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Chandigarh / Delhi Airport Departure",
+        "description": "After breakfast, transfer to Chandigarh or Delhi Airport/Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Hotels & 3-Star Homestay",
+        "nights": 8,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Splendid Himachal Holiday (8N/9D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Heritage & Himalayan Circuit",
+    "hotelCategory": "3-Star Hotels & 3-Star Homestay",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-chitrakoot-3n-escape-3n-4d-4d3n-mmt-923",
+    "name": "Chitrakoot 3N Escape (3N/4D)",
+    "slug": "uttar-pradesh-chitrakoot-3n-escape-3n-4d-4d3n-mmt-923",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 12045,
+    "discountPrice": 12773,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "3 Nights pilgrimage stay in Chitrakoot at a 3-Star Hotel with Bus Tickets included",
+      "2 sightseeing activities + daily breakfast & dinner",
+      "Complete Ramayana heritage tour of Chitrakoot"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in a 3-Star Hotel in Chitrakoot",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Bus Tickets and 2 sightseeing activities"
+    ],
+    "exclusions": [
+      "Ropeway/entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Bus Arrival in Chitrakoot & Hotel Check-in",
+        "description": "Arrive in Chitrakoot via included bus tickets, check in at your 3-star hotel, and relax.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Bus Tickets"
+        ],
+        "hotel": "Chitrakoot 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Bus Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Ram Ghat, Kamadgiri & Hanuman Dhara Sightseeing",
+        "description": "Explore Ram Ghat, Kamadgiri, and Hanuman Dhara on your included sightseeing tour.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Chitrakoot Temple Tour"
+        ],
+        "hotel": "Chitrakoot 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "As per tour"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Gupt Godavari & Sati Anusuya Ashram",
+        "description": "Visit Gupt Godavari caves and Sati Anusuya Ashram.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gupt Godavari Sightseeing"
+        ],
+        "hotel": "Chitrakoot 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "As per tour"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Breakfast & Return Bus Departure",
+        "description": "After breakfast, check out and board your return bus.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Return Bus"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Bus Transfer"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 3,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Chitrakoot 3N Escape (3N/4D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-mathura-getaway-2n-3d-3d2n-mmt-915",
+    "name": "Mathura Getaway (2N/3D)",
+    "slug": "uttar-pradesh-mathura-getaway-2n-3d-3d2n-mmt-915",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 3191,
+    "discountPrice": 3800,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "2 Nights budget weekend stay in Mathura at a 3-Star Hotel",
+      "Daily breakfast & dinner included (MAP plan)",
+      "Convenient base for Krishna Janmabhoomi & Vrindavan temples"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Hotel in Mathura",
+      "Daily breakfast & dinner at the hotel (MAP plan)",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Transfers, local e-rickshaw/cab rides, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Mathura Arrival & 3-Star Hotel Check-in",
+        "description": "Arrive in Mathura, check in at your 3-star hotel, and visit Dwarkadhish Temple and Vishram Ghat.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Hotel Check-in"
+        ],
+        "hotel": "Mathura 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Krishna Janmasthan & Vrindavan Temples Leisure Day",
+        "description": "Enjoy breakfast and visit Krishna Janmasthan, Banke Bihari Temple, and Prem Mandir at your own pace.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Braj Temple Leisure"
+        ],
+        "hotel": "Mathura 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Breakfast & Hotel Check-out",
+        "description": "After breakfast, check out from your hotel for your onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Self-arranged"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 2,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Mathura Getaway (2N/3D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Budget",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-trip-to-varanasi-prayagraj-ayodhya-4n-5d-5d4n-mmt-761",
+    "name": "Trip to Varanasi, Prayagraj & Ayodhya (4N/5D)",
+    "slug": "uttar-pradesh-trip-to-varanasi-prayagraj-ayodhya-4n-5d-5d4n-mmt-761",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 20393,
+    "discountPrice": 21607,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "4 Nights sacred triangle circuit across Varanasi (2N), Prayagraj (1N) & Ayodhya (1N) in 3-Star Hotels",
+      "Darshan Assistance included + Kashi Vishwanath, Sankat Mochan & Annapurna Temples",
+      "Sarnath, Dashashwamedh Ghat & Manikarnika Ghat (6 activities)"
+    ],
+    "inclusions": [
+      "4 Nights accommodation (2N Varanasi, 1N Prayagraj, 1N Ayodhya) in 3-Star Hotels",
+      "Daily buffet breakfast & dinner + Darshan Assistance",
+      "Intercity Car Transfers, Airport Pickup & Drop and 6 sightseeing activities",
+      "All tolls, parking, driver allowance & GST"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, boat/entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Varanasi Arrival: Vishvanath Temple, Sankat Mochan Temple & Annapurna Temple",
+        "description": "Pickup from Varanasi Airport/Station, check in at your 3-star hotel, and visit Vishvanath Temple, Sankat Mochan Temple, and Annapurna Temple with darshan assistance.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Vishvanath Temple",
+          "Sankat Mochan Temple",
+          "Annapurna Temple",
+          "Darshan Assistance"
+        ],
+        "hotel": "Varanasi 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Sarnath, Dashashwamedh Ghat & Manikarnika Ghat",
+        "description": "Explore Sarnath, Dashashwamedh Ghat, and Manikarnika Ghat in Varanasi.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Sarnath",
+          "Dashsahwamedh Ghat",
+          "Manikarnika Ghat"
+        ],
+        "hotel": "Varanasi 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Prayagraj & Triveni Sangam",
+        "description": "Drive to Prayagraj, check in at your 3-star hotel, and visit Triveni Sangam.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Prayagraj Transfer"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Drive to Ayodhya & Temple Darshan",
+        "description": "Drive to Ayodhya, check in, and visit Ram Janmabhoomi Temple and Hanuman Garhi.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ayodhya Transfer"
+        ],
+        "hotel": "Ayodhya 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Ayodhya / Lucknow Airport Departure",
+        "description": "After breakfast, transfer to Ayodhya or Lucknow Airport/Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 4,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Trip to Varanasi, Prayagraj & Ayodhya (4N/5D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Sacred Triangle",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-luxury-by-the-ganges-2n-3d-3d2n-mmt-832",
+    "name": "Luxury by the Ganges (2N/3D)",
+    "slug": "uttar-pradesh-luxury-by-the-ganges-2n-3d-3d2n-mmt-832",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 34829,
+    "discountPrice": 36902,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "2 Nights 5-Star Luxury stay in Varanasi with Airport Pickup & Drop",
+      "Darshan Assistance included + Ganga Aarti, Dashashwamedh Ghat & Sankat Mochan Temple",
+      "Tulsi Manas Temple, Banaras Hindu University & Kashi Vishwanath Temple (3 activities)"
+    ],
+    "inclusions": [
+      "2 Nights luxury accommodation in a 5-Star Hotel in Varanasi",
+      "Daily buffet breakfast & dinner + Darshan Assistance",
+      "Private AC Cab for Airport Pickup & Drop and 3 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, boat rides, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Varanasi Arrival: Ganga Arti, Dashashwamedh Ghat & Sankat Mochan Temple",
+        "description": "Pickup from Varanasi Airport/Station, check in at your 5-star hotel, and visit Sankat Mochan Temple, Dashashwamedh Ghat, and evening Ganga Aarti with darshan assistance.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Darshan Assistance",
+          "Visit to Ganga Arti",
+          "Dashsahwamedh Ghat",
+          "Sankat Mochan Temple"
+        ],
+        "hotel": "Varanasi 5-Star Hotel (5-Star Luxury)",
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Tulsi Manas Temple, Benares Hindu University & Kashi Vishwanath Temple",
+        "description": "Visit Tulsi Manas Temple, Benares Hindu University, and Kashi Vishwanath Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Tulsi Manas Temple",
+          "Benares Hindu University",
+          "Kashi Vishwanath Temple"
+        ],
+        "hotel": "Varanasi 5-Star Hotel (5-Star Luxury)",
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Varanasi Airport / Station Departure",
+        "description": "After breakfast, transfer to Varanasi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Cab"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "5-Star Luxury Heritage Hotel",
+        "category": "5-Star Luxury",
+        "nights": 2,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Luxury by the Ganges (2N/3D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Luxury & Spiritual",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-sacred-prayagraj-trip-1n-2d-2d1n-mmt-936",
+    "name": "Sacred Prayagraj Trip (1N/2D)",
+    "slug": "uttar-pradesh-sacred-prayagraj-trip-1n-2d-2d1n-mmt-936",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 3483,
+    "discountPrice": 4100,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "1 Night express pilgrimage stay in Prayagraj at a 3-Star Hotel",
+      "Darshan Assistance included (1 activity)",
+      "Breakfast & dinner included (MAP plan)"
+    ],
+    "inclusions": [
+      "1 Night accommodation in a 3-Star Hotel in Prayagraj",
+      "Breakfast & dinner at the hotel (MAP plan)",
+      "Darshan Assistance included",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Intercity transfers, local boat/cab rides, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Prayagraj Arrival & Assisted Temple / Sangam Darshan",
+        "description": "Arrive in Prayagraj, check in at your 3-star hotel, and experience Triveni Sangam and Bade Hanuman Ji darshan with Darshan Assistance.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Darshan Assistance"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "As per tour"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Breakfast & Hotel Check-out",
+        "description": "After breakfast, check out from your hotel for your onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Self-arranged"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 1,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Sacred Prayagraj Trip (1N/2D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Express",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-prayagraj-with-bus-from-delhi-2n-3d-3d2n-mmt-771",
+    "name": "Prayagraj with Bus from Delhi (2N/3D)",
+    "slug": "uttar-pradesh-prayagraj-with-bus-from-delhi-2n-3d-3d2n-mmt-771",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 7455,
+    "discountPrice": 8200,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "2 Nights pilgrimage stay in Prayagraj at a 3-Star Hotel",
+      "Bus Tickets from Delhi included + 2 sightseeing activities",
+      "Daily breakfast & dinner included (MAP plan)"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Hotel in Prayagraj",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Bus Tickets from Delhi and 2 sightseeing activities",
+      "All hotel taxes and GST"
+    ],
+    "exclusions": [
+      "Boat rides, monument entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Bus from Delhi to Prayagraj & Hotel Check-in",
+        "description": "Travel from Delhi to Prayagraj via included bus tickets and check in at your 3-star hotel.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Bus Tickets"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Bus Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Triveni Sangam, Hanuman Temple & Anand Bhawan Sightseeing",
+        "description": "Explore Triveni Sangam, Lete Hue Hanuman Ji Temple, and Anand Bhawan on your included sightseeing tour.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Prayagraj Sightseeing"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "As per tour"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Return Bus to Delhi",
+        "description": "After breakfast, check out and board your return bus to Delhi.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Return Bus"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Bus Transfer"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 2,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Prayagraj with Bus from Delhi (2N/3D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Budget",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-delightful-agra-getaway-makemyday-special-2n-3d-3d2n-mmt-946",
+    "name": "Delightful Agra Getaway - MakeMyDay Special (2N/3D)",
+    "slug": "uttar-pradesh-delightful-agra-getaway-makemyday-special-2n-3d-3d2n-mmt-946",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 37219,
+    "discountPrice": 39434,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "2 Nights 5-Star Luxury stay in Agra with Airport/Station Pickup & Drop",
+      "Agra Fort, Taj Mahal & Fatehpur Sikri guided sightseeing",
+      "Intercity Car Transfers & daily buffet breakfast & dinner"
+    ],
+    "inclusions": [
+      "2 Nights luxury accommodation in a 5-Star Hotel in Agra",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Intercity Car Transfers, Airport Pickup & Drop and Agra heritage sightseeing"
+    ],
+    "exclusions": [
+      "Monument entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Agra Arrival & 5-Star Hotel Check-in",
+        "description": "Pickup and transfer to Agra, check in at your 5-star hotel, and relax in luxury.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop"
+        ],
+        "hotel": "Agra 5-Star Hotel (5-Star Luxury)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Agra Fort, Taj Mahal & Fatehpur Sikri Tour",
+        "description": "Visit Agra Fort, the Taj Mahal, and Fatehpur Sikri.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Agra fort",
+          "Taj Mahal",
+          "Fatehpur Sikri"
+        ],
+        "hotel": "Agra 5-Star Hotel (5-Star Luxury)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Agra Departure Transfer",
+        "description": "After breakfast, check out and transfer back for your onward journey home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "5-Star Luxury Heritage Hotel",
+        "category": "5-Star Luxury",
+        "nights": 2,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Delightful Agra Getaway - MakeMyDay Special (2N/3D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Ultra Luxury & Heritage",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-prayagraj-city-2n-3d-3d2n-mmt-885",
+    "name": "Prayagraj City! (2N/3D)",
+    "slug": "uttar-pradesh-prayagraj-city-2n-3d-3d2n-mmt-885",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 11827,
+    "discountPrice": 12531,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "2 Nights stay in Prayagraj at a 3-Star Hotel with Airport Pickup & Drop",
+      "Daily buffet breakfast & dinner included (MAP plan)",
+      "Comfortable base for Triveni Sangam & Prayagraj temples"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Hotel in Prayagraj",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Private AC Cab for Airport Pickup & Drop transfers"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, local sightseeing cabs, boat rides, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Prayagraj Arrival & 3-Star Hotel Check-in",
+        "description": "Pickup from Prayagraj Airport/Station, check in at your 3-star hotel, and relax at leisure.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Triveni Sangam & Prayagraj Shrines Leisure Day",
+        "description": "Enjoy breakfast and visit Triveni Sangam, Bade Hanuman Ji, and Anand Bhawan at your own pace.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Prayagraj Leisure"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Prayagraj Airport / Station Departure",
+        "description": "After breakfast, transfer to Prayagraj Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Cab"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 2,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Prayagraj City! (2N/3D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & City Break",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-sacred-ayodhya-with-varanasi-and-prayagraj-6n-7d-7d6n-mmt-938",
+    "name": "Sacred Ayodhya with Varanasi and Prayagraj! (6N/7D)",
+    "slug": "uttar-pradesh-sacred-ayodhya-with-varanasi-and-prayagraj-6n-7d-7d6n-mmt-938",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 28282,
+    "discountPrice": 29966,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "6 Nights sacred circuit across Ayodhya (2N), Prayagraj (2N) & Varanasi (2N) in 3-Star Hotels",
+      "Ganga Darshan by Private Boat + Sunrise Boat Tour included",
+      "Ram Janmabhoomi Temple, Ram Ki Paidi & Saryu Ghats (7 activities)"
+    ],
+    "inclusions": [
+      "6 Nights accommodation (2N Ayodhya, 2N Prayagraj, 2N Varanasi) in 3-Star Hotels",
+      "Daily buffet breakfast & dinner + Ganga Darshan by Private Boat + Sunrise Boat Tour",
+      "Intercity Car Transfers, Airport Pickup & Drop and 7 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, VIP temple tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Ayodhya Arrival: Ram Janmabhoomi Temple, Ram Ki Paidi & Ghats",
+        "description": "Pickup from Ayodhya/Lucknow Airport or Station, check in, and visit Ram Janmabhoomi Temple, Ram Ki Paidi, and Saryu ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Ram Janmabhoomi Temple",
+          "Ram Ki Paidi",
+          "Ghats"
+        ],
+        "hotel": "Ayodhya 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Hanuman Garhi & Kanak Bhawan Temple",
+        "description": "Visit Hanuman Garhi and Kanak Bhawan in Ayodhya.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ayodhya Temple Tour"
+        ],
+        "hotel": "Ayodhya 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Prayagraj & Triveni Sangam",
+        "description": "Drive to Prayagraj, check in at your 3-star hotel, and visit Triveni Sangam.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Prayagraj Transfer"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Prayagraj Shrines & Heritage Sightseeing",
+        "description": "Visit Bade Hanuman Ji Temple and Anand Bhawan in Prayagraj.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Prayagraj Sightseeing"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Drive to Varanasi & Ganga Darshan by Private Boat",
+        "description": "Drive to Varanasi, check in, and enjoy Ganga Darshan by Private Boat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ganga Darshan by Private Boat"
+        ],
+        "hotel": "Varanasi 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Sunrise Boat Tour & Kashi Vishwanath Darshan",
+        "description": "Experience a Sunrise Boat Tour on the Ganges followed by Kashi Vishwanath Temple darshan.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Sunrise Boat Tour"
+        ],
+        "hotel": "Varanasi 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Varanasi Airport / Station Departure",
+        "description": "After breakfast, transfer to Varanasi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 6,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Sacred Ayodhya with Varanasi and Prayagraj! (6N/7D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-luxurious-lucknow-2n-3d-3d2n-mmt-755",
+    "name": "Luxurious Lucknow! (2N/3D)",
+    "slug": "uttar-pradesh-luxurious-lucknow-2n-3d-3d2n-mmt-755",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 18106,
+    "discountPrice": 19184,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "2 Nights 5-Star Luxury stay in Lucknow with Airport Pickup & Drop",
+      "Daily buffet breakfast & dinner included (MAP plan)",
+      "Experience Nawabi hospitality & heritage in the City of Nawabs"
+    ],
+    "inclusions": [
+      "2 Nights luxury accommodation in a 5-Star Hotel in Lucknow",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Private AC Car for Airport Pickup & Drop transfers"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, local sightseeing cabs, monument entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Lucknow Arrival & 5-Star Hotel Check-in",
+        "description": "Pickup from Lucknow Airport/Station, check in at your 5-star hotel, and relax in luxury.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop"
+        ],
+        "hotel": "Lucknow 5-Star Hotel (5-Star Luxury)",
+        "transfers": "Private AC Car"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Bara Imambara, Rumi Darwaza & Hazratganj Leisure Day",
+        "description": "Enjoy breakfast and explore Lucknow's Nawabi monuments and culinary lanes at your own pace.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Lucknow Luxury Leisure"
+        ],
+        "hotel": "Lucknow 5-Star Hotel (5-Star Luxury)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Lucknow Airport / Station Departure",
+        "description": "After breakfast, transfer to Lucknow Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "5-Star Luxury Heritage Hotel",
+        "category": "5-Star Luxury",
+        "nights": 2,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Luxurious Lucknow! (2N/3D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Luxury & City Break",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-pilgrimage-trip-to-mathura-vrindavan-2n-3d-3d2n-mmt-755",
+    "name": "Pilgrimage trip to Mathura & Vrindavan (2N/3D)",
+    "slug": "uttar-pradesh-pilgrimage-trip-to-mathura-vrindavan-2n-3d-3d2n-mmt-755",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 9753,
+    "discountPrice": 10500,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "2 Nights Braj pilgrimage stay in Vrindavan at a 3-Star Hotel",
+      "ISKCON Vrindavan, Sri Sri Radha Madan Mohan, Banke Bihari Temple, Govind Dev Temple, Rangji Temple & Radha Vallabh Mandir",
+      "Govardhan Parvat, Janma Bhoomi Temple & Prem Mandir (2 activities)"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Hotel in Vrindavan",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Intercity Car Transfers, Airport/Station Pickup & Drop and 2 sightseeing days"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, local e-rickshaw/special darshan tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Vrindavan Arrival: ISKCON, Sri Sri Radha Madan Mohan, Banke Bihari, Govind Dev, Rangji & Radha Vallabh Mandir",
+        "description": "Pickup and transfer to Vrindavan, check in, and visit ISKCON Vrindawan, Sri Sri Radha Madan Mohan, Banke Bihari Temple, Govind Dev Temple, Rangji Temple, and Radha Vallabh Mandir.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Iskcon Vrindawan",
+          "Sri Sri Radha Madan Mohan",
+          "Mathura Banke Bihari Temple",
+          "Visit to Govind dev temple vrindavan",
+          "Rangji temple",
+          "Radha Vallabh Mandir"
+        ],
+        "hotel": "Vrindavan 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Govardhan Parvat, Janma Bhoomi Temple & Prem Mandir",
+        "description": "Visit Govardhan Parvat, Shri Krishna Janma Bhoomi Temple in Mathura, and illuminated Prem Mandir.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Govardhan Parvat",
+          "Janma Bhoomi Temple",
+          "Prem Mandir"
+        ],
+        "hotel": "Vrindavan 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Vrindavan Departure Transfer",
+        "description": "After breakfast, check out and transfer back for your onward journey home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 2,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Pilgrimage trip to Mathura & Vrindavan (2N/3D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Braj Dham",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-long-stays-at-ayodhya-with-varanasi-and-prayagraj-5n-6d-6d5n-mmt-767",
+    "name": "Long Stays at Ayodhya with Varanasi and Prayagraj! (5N/6D)",
+    "slug": "uttar-pradesh-long-stays-at-ayodhya-with-varanasi-and-prayagraj-5n-6d-6d5n-mmt-767",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 21920,
+    "discountPrice": 23225,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "5 Nights sacred circuit across Ayodhya (2N), Prayagraj (1N) & Varanasi (2N) in 3-Star Hotels",
+      "Ganga Darshan by Private Boat + Ram Janmabhoomi Temple, Ram Ki Paidi & Saryu Ghats",
+      "Hanuman Garhi, Kanak Bhawan & Triveni Sangam (6 activities)"
+    ],
+    "inclusions": [
+      "5 Nights accommodation (2N Ayodhya, 1N Prayagraj, 2N Varanasi) in 3-Star Hotels",
+      "Daily buffet breakfast & dinner + Ganga Darshan by Private Boat",
+      "Intercity Car Transfers, Airport Pickup & Drop and 6 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, VIP temple tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Ayodhya Arrival: Ram Janmabhoomi Temple, Ram Ki Paidi & Ghats",
+        "description": "Pickup from Ayodhya/Lucknow Airport or Station, check in, and visit Ram Janmabhoomi Temple, Ram Ki Paidi, and Saryu ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Ram Janmabhoomi Temple",
+          "Ram Ki Paidi",
+          "Ghats"
+        ],
+        "hotel": "Ayodhya 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Hanuman Garhi & Kanak Bhawan",
+        "description": "Visit Hanuman Garhi and Kanak Bhawan in Ayodhya.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Hanuman Garhi",
+          "Kanak Bhawan"
+        ],
+        "hotel": "Ayodhya 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Prayagraj & Triveni Sangam",
+        "description": "Drive to Prayagraj, check in at your 3-star hotel, and visit Triveni Sangam.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Triveni Sangam"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Drive to Varanasi & Ganga Darshan by Private Boat",
+        "description": "Drive to Varanasi, check in, and enjoy Ganga Darshan by Private Boat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ganga Darshan by Private Boat"
+        ],
+        "hotel": "Varanasi 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Kashi Vishwanath & Varanasi Temples",
+        "description": "Visit Kashi Vishwanath Temple, Sankat Mochan Temple, and Varanasi ghats.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Varanasi Temple Tour"
+        ],
+        "hotel": "Varanasi 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Varanasi Airport / Station Departure",
+        "description": "After breakfast, transfer to Varanasi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 5,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Long Stays at Ayodhya with Varanasi and Prayagraj! (5N/6D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-visit-to-prayagraj-3n-4d-4d3n-mmt-815",
+    "name": "Visit to Prayagraj! (3N/4D)",
+    "slug": "uttar-pradesh-visit-to-prayagraj-3n-4d-4d3n-mmt-815",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 15723,
+    "discountPrice": 16659,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "3 Nights stay in Prayagraj at a 3-Star Hotel with Airport Pickup & Drop",
+      "Triveni Sangam, Anand Bhawan & Khusro Bagh sightseeing included (1 activity)",
+      "Daily buffet breakfast & dinner included (MAP plan)"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in a 3-Star Hotel in Prayagraj",
+      "Daily buffet breakfast & dinner at the hotel (MAP plan)",
+      "Private AC Cab for Airport Pickup & Drop and Prayagraj sightseeing"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, Sangam boat rides, entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Prayagraj Arrival & 3-Star Hotel Check-in",
+        "description": "Pickup from Prayagraj Airport/Station, check in at your 3-star hotel, and relax at leisure.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Triveni Sangam, Anand Bhawan & Khusro Bagh Sightseeing",
+        "description": "Visit sacred Triveni Sangam, historic Anand Bhawan, and Mughal-era Khusro Bagh.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Triveni Sangam",
+          "Anand Bhawan",
+          "Khusro Bagh"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Bade Hanuman Ji Temple & Civil Lines Leisure Day",
+        "description": "Enjoy breakfast and explore Lete Hue Hanuman Ji Temple and local markets at your own pace.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Prayagraj Leisure"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Prayagraj Airport / Station Departure",
+        "description": "After breakfast, transfer to Prayagraj Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Cab"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 3,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Visit to Prayagraj! (3N/4D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Heritage",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-weekend-darshan-at-vrindavan-1n-2d-2d1n-mmt-932",
+    "name": "Weekend Darshan at Vrindavan! (1N/2D)",
+    "slug": "uttar-pradesh-weekend-darshan-at-vrindavan-1n-2d-2d1n-mmt-932",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 6270,
+    "discountPrice": 6900,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "1 Night express Braj darshan stay in Vrindavan at a 3-Star Hotel",
+      "ISKCON Vrindavan, Sri Sri Radha Madan Mohan, Nidhivan & Banke Bihari Temple",
+      "Intercity Car Transfers & Airport/Station Pickup & Drop"
+    ],
+    "inclusions": [
+      "1 Night accommodation in a 3-Star Hotel in Vrindavan",
+      "Intercity Car Transfers, Airport/Station Pickup & Drop and Vrindavan temple sightseeing"
+    ],
+    "exclusions": [
+      "Meals, local e-rickshaw/special darshan tickets & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Vrindavan Arrival: ISKCON Vrindavan, Sri Sri Radha Madan Mohan, Nidhivan & Banke Bihari Temple",
+        "description": "Pickup and transfer to Vrindavan, check in, and visit ISKCON Vrindawan, Sri Sri Radha Madan Mohan, Nidhi Van, and Banke Bihari Temple.",
+        "meals": [],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Iskcon Vrindawan",
+          "Sri Sri Radha Madan Mohan",
+          "Visit to Nidhi Van",
+          "Banke Bihari Temple"
+        ],
+        "hotel": "Vrindavan 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Hotel Check-out & Return Transfer",
+        "description": "Check out from your hotel and transfer back for your onward journey home.",
+        "meals": [],
+        "activities": [
+          "Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 1,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Weekend Darshan at Vrindavan! (1N/2D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Express",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-journey-to-varanasi-prayagraj-3n-4d-4d3n-mmt-798",
+    "name": "Journey to Varanasi & Prayagraj (3N/4D)",
+    "slug": "uttar-pradesh-journey-to-varanasi-prayagraj-3n-4d-4d3n-mmt-798",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 14634,
+    "discountPrice": 15505,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "3 Nights spiritual circuit across Varanasi (2N) & Prayagraj (1N) in 3-Star Hotels",
+      "Ganga Darshan by Private Boat + Ganga Aarti, Kashi Vishwanath & Annapurna Temples",
+      "Sankat Mochan Temple, Tulsi Manas Mandir & Sarnath (4 activities)"
+    ],
+    "inclusions": [
+      "3 Nights accommodation (2N Varanasi, 1N Prayagraj) in 3-Star Hotels",
+      "Daily buffet breakfast & dinner + Ganga Darshan by Private Boat",
+      "Intercity Car Transfers, Airport Pickup & Drop and 4 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, Sangam boat/entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Varanasi Arrival: Ganga Arti, Vishvanath Temple & Annapurna Temple",
+        "description": "Pickup from Varanasi Airport/Station, check in, and visit Vishvanath Temple, Annapurna Temple, and evening Ganga Aarti.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Ganga Arti",
+          "Vishvanath Temple",
+          "Annapurna Temple"
+        ],
+        "hotel": "Varanasi 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Ganga Darshan by Private Boat, Sankat Mochan Temple, Manas Mandir & Sarnath",
+        "description": "Enjoy Ganga Darshan by Private Boat and visit Sankat Mochan Temple, Manas Mandir, and Sarnath.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ganga Darshan by Private Boat",
+          "Visit to Sankat Mochan Temple",
+          "Manas Mandir",
+          "Sarnath"
+        ],
+        "hotel": "Varanasi 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Prayagraj & Triveni Sangam",
+        "description": "Drive to Prayagraj, check in at your 3-star hotel, and visit Triveni Sangam.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Prayagraj Transfer"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Prayagraj / Varanasi Airport Departure",
+        "description": "After breakfast, transfer to Prayagraj or Varanasi Airport/Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 3,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Journey to Varanasi & Prayagraj (3N/4D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-brajbhoomi-mathura-agra-3n-4d-4d3n-mmt-782",
+    "name": "Brajbhoomi Mathura & Agra! (3N/4D)",
+    "slug": "uttar-pradesh-brajbhoomi-mathura-agra-3n-4d-4d3n-mmt-782",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 12741,
+    "discountPrice": 13499,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "3 Nights circuit across Agra (2N) & Mathura (1N) in 3-Star Hotels",
+      "Taj Mahal, Sikandra, Agra Fort, Mehtab Bagh & Itmad-ud-Daula",
+      "Krishna Janmasthan Temple, Janma Bhoomi Mandir, Dwarkadhish Temple & ISKCON Temple (3 activities)"
+    ],
+    "inclusions": [
+      "3 Nights accommodation (2N Agra, 1N Mathura) in 3-Star Hotels",
+      "Daily buffet breakfast & dinner at both hotels (MAP plan)",
+      "Intercity Car Transfers, Airport/Station Pickup & Drop and 3 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, monument entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Agra Arrival: Taj Mahal, Sikandra & Agra Fort",
+        "description": "Pickup and transfer to Agra, check in, and visit Taj Mahal, Sikandra, and Agra Fort.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Taj Mahal",
+          "Sikandara",
+          "Agra fort"
+        ],
+        "hotel": "Agra 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Mehtab Bagh & Itmad-ud-Daula",
+        "description": "Explore sunset views at Mehtab Bagh and the marble inlay of Itmad-ud-Daula.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Mehtab Bagh",
+          "Itmad-ud-Daula"
+        ],
+        "hotel": "Agra 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Mathura: Krishna Janmasthan, Janma Bhoomi Mandir, Dwarkadhish & ISKCON Temple",
+        "description": "Drive to Mathura, check in, and visit Krishna Janmasthan Temple, Janma Bhoomi Mandir, Dwarkadhish Temple, and ISKCON Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Krishna Janmasthan Temple",
+          "Visit to Janma Bhoomi Mandir",
+          "Dwarkadish Temple",
+          "ISKCON Temple"
+        ],
+        "hotel": "Mathura 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mathura Departure Transfer",
+        "description": "After breakfast, check out and transfer back for your onward journey home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 3,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Brajbhoomi Mathura & Agra! (3N/4D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Heritage & Spiritual",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-holy-trip-to-varanasi-and-prayagraj-3n-4d-4d3n-mmt-896",
+    "name": "Holy Trip to Varanasi and Prayagraj (3N/4D)",
+    "slug": "uttar-pradesh-holy-trip-to-varanasi-and-prayagraj-3n-4d-4d3n-mmt-896",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 13116,
+    "discountPrice": 13897,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "3 Nights spiritual circuit across Prayagraj (1N) & Varanasi (2N) in 3-Star Hotels",
+      "Ganga Darshan by Private Boat + Triveni Sangam, Anand Bhawan & Hanuman Temple",
+      "Tulsi Manas Temple, Dashashwamedh Ghat & Manikarnika Ghat (4 activities)"
+    ],
+    "inclusions": [
+      "3 Nights accommodation (1N Prayagraj, 2N Varanasi) in 3-Star Hotels",
+      "Daily buffet breakfast & dinner + Ganga Darshan by Private Boat",
+      "Intercity Car Transfers, Airport Pickup & Drop and 4 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, Sangam boat/entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Prayagraj Arrival: Triveni Sangam, Anand Bhawan & Hanuman Temple",
+        "description": "Pickup from Prayagraj Airport/Station, check in, and visit Triveni Sangam, Anand Bhawan, and Hanuman Temple.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Triveni Sangam",
+          "Anand Bhawan",
+          "Hanuman Temple"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Drive to Varanasi: Tulsi Manas Temple, Dashashwamedh Ghat & Manikarnika Ghat",
+        "description": "Drive to Varanasi, check in, and visit Tulsi Manas Temple, Dashashwamedh Ghat, and Manikarnika Ghat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Tulsi Manas Temple",
+          "Dashsahwamedh Ghat",
+          "Manikarnika Ghat"
+        ],
+        "hotel": "Varanasi 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Ganga Darshan by Private Boat & Kashi Vishwanath Darshan",
+        "description": "Enjoy Ganga Darshan by Private Boat and explore Kashi's sacred shrines.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ganga Darshan by Private Boat"
+        ],
+        "hotel": "Varanasi 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Varanasi Airport / Station Departure",
+        "description": "After breakfast, transfer to Varanasi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 3,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Holy Trip to Varanasi and Prayagraj (3N/4D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-serene-ayodhya-and-prayagraj-3n-4d-4d3n-mmt-825",
+    "name": "Serene Ayodhya and Prayagraj! (3N/4D)",
+    "slug": "uttar-pradesh-serene-ayodhya-and-prayagraj-3n-4d-4d3n-mmt-825",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 13007,
+    "discountPrice": 13782,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "3 Nights spiritual circuit across Ayodhya (2N) & Prayagraj (1N) in 3-Star Hotels",
+      "Ram Janmabhoomi Temple, Ram Ki Paidi, Hanuman Garhi & Kanak Bhawan",
+      "Triveni Sangam, Hanuman Temple & Anand Bhawan (3 activities)"
+    ],
+    "inclusions": [
+      "3 Nights accommodation (2N Ayodhya, 1N Prayagraj) in 3-Star Hotels",
+      "Daily buffet breakfast & dinner at both hotels (MAP plan)",
+      "Intercity Car Transfers, Airport Pickup & Drop and 3 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, Sangam boat/entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Ayodhya Arrival: Ram Janmabhoomi Temple, Ram Ki Paidi & Hanuman Garhi",
+        "description": "Pickup from Ayodhya/Lucknow Airport or Station, check in, and visit Ram Janmabhoomi Temple, Ram Ki Paidi, and Hanuman Garhi.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Ram Janmabhoomi Temple",
+          "Ram Ki Paidi",
+          "Hanuman Garhi"
+        ],
+        "hotel": "Ayodhya 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kanak Bhawan & Saryu Ghats",
+        "description": "Visit Kanak Bhawan and explore Ayodhya's serene ghats.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Kanak Bhawan"
+        ],
+        "hotel": "Ayodhya 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Prayagraj: Triveni Sangam, Hanuman Temple & Anand Bhawan",
+        "description": "Drive to Prayagraj, check in, and visit Triveni Sangam, Hanuman Temple, and Anand Bhawan.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Triveni Sangam",
+          "Hanuman Temple",
+          "Visit to Anand Bhawan"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Prayagraj / Ayodhya Airport Departure",
+        "description": "After breakfast, transfer to Prayagraj or Ayodhya Airport/Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 3,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Serene Ayodhya and Prayagraj! (3N/4D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-ayodhya-temple-with-tent-city-stay-2n-3d-3d2n-mmt-847",
+    "name": "Ayodhya Temple with Tent City Stay! (2N/3D)",
+    "slug": "uttar-pradesh-ayodhya-temple-with-tent-city-stay-2n-3d-3d2n-mmt-847",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 11212,
+    "discountPrice": 11900,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "2 Nights stay in Ayodhya at a 4-Star Hotel / Tent City with Airport Pickup & Drop",
+      "Kanak Bhawan Temple, Ram Ki Paidi & Ram Janmabhoomi Temple",
+      "Tulsi Smarak Bhawan & Hanuman Garhi (1 activity day)"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 4-Star Hotel / Tent City stay in Ayodhya",
+      "Daily buffet breakfast & dinner at the property (MAP plan)",
+      "Private AC Cab for Airport Pickup & Drop and Ayodhya temple sightseeing"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Ayodhya Arrival: Kanak Bhawan Temple, Ram Ki Paidi & Ram Janmabhoomi Temple",
+        "description": "Pickup from Ayodhya Airport/Station, check in at your 4-star stay, and visit Kanak Bhawan Temple, Ram Ki Paidi, and Ram Janmabhoomi Temple.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Kanak Bhawan Temple",
+          "Ram Ki Paidi",
+          "Ram Janmabhoomi Temple"
+        ],
+        "hotel": "Ayodhya 4-Star / Tent City Stay (4-Star Hotel)",
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Tulsi Smarak Bhawan & Hanuman Garhi",
+        "description": "Visit Tulsi Smarak Bhawan and Hanuman Garhi Temple in Ayodhya.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Tulsi Smarak Bhawan",
+          "Hanuman Garhi"
+        ],
+        "hotel": "Ayodhya 4-Star / Tent City Stay (4-Star Hotel)",
+        "transfers": "Private AC Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Ayodhya Airport / Station Departure",
+        "description": "After breakfast, transfer to Ayodhya Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Cab"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "4-Star Hotel",
+        "nights": 2,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Ayodhya Temple with Tent City Stay! (2N/3D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Glamping",
+    "hotelCategory": "4-Star Hotel",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-spiritual-prayagraj-and-ayodhya-4n-5d-5d4n-mmt-841",
+    "name": "Spiritual Prayagraj and Ayodhya! (4N/5D)",
+    "slug": "uttar-pradesh-spiritual-prayagraj-and-ayodhya-4n-5d-5d4n-mmt-841",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 17087,
+    "discountPrice": 18104,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "4 Nights pilgrimage circuit across Ayodhya (2N) & Prayagraj (2N) in 3-Star Hotels",
+      "Ram Janmabhoomi Temple, Ram Ki Paidi, Hanuman Garhi & Kanak Bhawan",
+      "Triveni Sangam, Hanuman Temple & Anand Bhawan (3 activities)"
+    ],
+    "inclusions": [
+      "4 Nights accommodation (2N Ayodhya, 2N Prayagraj) in 3-Star Hotels",
+      "Daily buffet breakfast & dinner at both hotels (MAP plan)",
+      "Intercity Car Transfers, Airport Pickup & Drop and 3 sightseeing activities"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, Sangam boat/entry tickets, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Ayodhya Arrival: Ram Janmabhoomi Temple, Ram Ki Paidi & Hanuman Garhi",
+        "description": "Pickup from Ayodhya/Lucknow Airport or Station, check in, and visit Ram Janmabhoomi Temple, Ram Ki Paidi, and Hanuman Garhi.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Ram Janmabhoomi Temple",
+          "Ram Ki Paidi",
+          "Hanuman Garhi"
+        ],
+        "hotel": "Ayodhya 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kanak Bhawan & Saryu Ghats",
+        "description": "Visit Kanak Bhawan and relax along Saryu ghats.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Kanak Bhawan"
+        ],
+        "hotel": "Ayodhya 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Drive to Prayagraj: Triveni Sangam & Hanuman Temple",
+        "description": "Drive to Prayagraj, check in, and visit Triveni Sangam and Lete Hue Hanuman Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Triveni Sangam",
+          "Hanuman Temple"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Anand Bhawan & Prayagraj Spiritual Leisure",
+        "description": "Visit Anand Bhawan and explore Prayagraj at leisure.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Anand Bhawan"
+        ],
+        "hotel": "Prayagraj 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Prayagraj / Ayodhya Airport Departure",
+        "description": "After breakfast, transfer to Prayagraj or Ayodhya Airport/Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 4,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Spiritual Prayagraj and Ayodhya! (4N/5D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-divine-express-ayodhya-by-bus-1n-2d-2d1n-mmt-806",
+    "name": "Divine Express - Ayodhya by Bus (1N/2D)",
+    "slug": "uttar-pradesh-divine-express-ayodhya-by-bus-1n-2d-2d1n-mmt-806",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 6716,
+    "discountPrice": 7400,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "1 Night express pilgrimage stay in Ayodhya at a 3-Star Hotel",
+      "Ram Janmabhoomi Temple & Hanuman Garhi darshan included (1 activity)",
+      "Airport/Station Pickup & Drop + breakfast & dinner included"
+    ],
+    "inclusions": [
+      "1 Night accommodation in a 3-Star Hotel in Ayodhya",
+      "Breakfast & dinner at the hotel (MAP plan)",
+      "Pickup & Drop and Ayodhya temple darshan"
+    ],
+    "exclusions": [
+      "Intercity bus/train tickets unless specified, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Ayodhya Arrival: Ram Janmabhoomi Temple & Hanuman Garhi",
+        "description": "Pickup on arrival in Ayodhya, check in at your 3-star hotel, and visit Ram Janmabhoomi Temple and Hanuman Garhi.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop",
+          "Visit to Ram Janmabhoomi Temple",
+          "Hanuman Garhi"
+        ],
+        "hotel": "Ayodhya 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "As per tour"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Breakfast & Return Departure",
+        "description": "After breakfast, transfer for your onward bus or train journey home.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "As per tour"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 1,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Divine Express - Ayodhya by Bus (1N/2D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Express",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-pilgrimage-to-gorakhpur-from-lucknow-1n-2d-2d1n-mmt-753",
+    "name": "Pilgrimage to Gorakhpur from Lucknow (1N/2D)",
+    "slug": "uttar-pradesh-pilgrimage-to-gorakhpur-from-lucknow-1n-2d-2d1n-mmt-753",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 5866,
+    "discountPrice": 6500,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "1 Night pilgrimage trip to Gorakhpur from Lucknow at a 3-Star Hotel",
+      "Intercity Car Transfers & Airport/Station Pickup & Drop included",
+      "Breakfast & dinner included (MAP plan)"
+    ],
+    "inclusions": [
+      "1 Night accommodation in a 3-Star Hotel in Gorakhpur",
+      "Breakfast & dinner at the hotel (MAP plan)",
+      "Intercity Car Transfers from Lucknow and Airport/Station Pickup & Drop"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, local temple auto/cab charges, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Lucknow Pickup, Drive to Gorakhpur & Gorakhnath Temple Visit",
+        "description": "Pickup from Lucknow, drive to Gorakhpur, check in at your 3-star hotel, and visit Gorakhnath Math at leisure.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop"
+        ],
+        "hotel": "Gorakhpur 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Breakfast & Return Drive to Lucknow",
+        "description": "After breakfast, check out and drive back to Lucknow Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 1,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Pilgrimage to Gorakhpur from Lucknow (1N/2D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Express",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-uttar-pradesh-long-weekend-to-gorakhpur-from-lucknow-2n-3d-3d2n-mmt-751",
+    "name": "Long weekend to Gorakhpur from Lucknow (2N/3D)",
+    "slug": "uttar-pradesh-long-weekend-to-gorakhpur-from-lucknow-2n-3d-3d2n-mmt-751",
+    "destination": "Uttar Pradesh",
+    "destinationSlug": "uttar-pradesh",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 8847,
+    "discountPrice": 9500,
+    "rating": 4.8,
+    "reviewsCount": 150,
+    "heroImage": "/destinations/uttar-pradesh.jpg",
+    "gallery": [
+      "/destinations/uttar-pradesh.jpg"
+    ],
+    "highlights": [
+      "2 Nights long-weekend getaway to Gorakhpur from Lucknow at a 3-Star Hotel",
+      "Intercity Car Transfers & Airport/Station Pickup & Drop included",
+      "Daily breakfast & dinner included (MAP plan)"
+    ],
+    "inclusions": [
+      "2 Nights accommodation in a 3-Star Hotel in Gorakhpur",
+      "Daily breakfast & dinner at the hotel (MAP plan)",
+      "Intercity Car Transfers from Lucknow and Airport/Station Pickup & Drop"
+    ],
+    "exclusions": [
+      "Airfare or train tickets, Kushinagar day-trip charges, lunches & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Lucknow Pickup & Drive to Gorakhpur",
+        "description": "Pickup from Lucknow, drive to Gorakhpur, and check in at your 3-star hotel.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Drop"
+        ],
+        "hotel": "Gorakhpur 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Gorakhnath Temple, Gita Press & Ramgarh Tal Leisure Day",
+        "description": "Enjoy breakfast and visit Gorakhnath Temple, Gita Press, and Ramgarh Tal at your own pace.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gorakhpur Spiritual Leisure"
+        ],
+        "hotel": "Gorakhpur 3-Star Hotel (3-Star Deluxe)",
+        "transfers": "Self-arranged"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Breakfast & Return Drive to Lucknow",
+        "description": "After breakfast, check out and drive back to Lucknow Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "3-Star Deluxe Pilgrimage Stay",
+        "category": "3-Star Deluxe",
+        "nights": 2,
+        "city": "Uttar Pradesh"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Long weekend to Gorakhpur from Lucknow (2N/3D) package be customized?",
+        "answer": "Yes, all hotels, vehicle transfers, special darshan assistance, and dates can be completely customized according to your travel preferences."
+      },
+      {
+        "question": "Is temple darshan assistance included?",
+        "answer": "Yes, designated darshan assistance and priority entry support are provided as specified in the package inclusions."
+      }
+    ],
+    "theme": "Spiritual & Weekend",
+    "hotelCategory": "3-Star Deluxe",
+    "mealPlan": "Breakfast & Dinner Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin",
+    "batch_source": "mmt_sync"
   }
 ]
