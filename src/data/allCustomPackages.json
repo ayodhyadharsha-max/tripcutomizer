@@ -197384,5 +197384,537 @@
     "transfersIncluded": true,
     "departureCity": "Jammu",
     "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-lakshadweep-lakshadweep-thinnakara-island-escape-4d3n-mmt-118",
+    "name": "Lakshadweep Thinnakara Island Escape (3N/4D)",
+    "slug": "lakshadweep-lakshadweep-thinnakara-island-escape-4d3n-mmt-118",
+    "destination": "Lakshadweep",
+    "destinationSlug": "lakshadweep",
+    "state": "Lakshadweep",
+    "stateSlug": "lakshadweep",
+    "country": "India",
+    "region": "Island",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 47868,
+    "discountPrice": 51458,
+    "rating": 4.9,
+    "reviewsCount": 200,
+    "heroImage": "/destinations/lakshadweep.jpg",
+    "gallery": [
+      "/destinations/lakshadweep.jpg"
+    ],
+    "highlights": [
+      "3 Nights exotic coral atoll stay across 3N Thinnakara in 5 Star Hotel",
+      "Agatti Airport to Thinnakara Shared Transfer",
+      "Permit & Heritage Fees",
+      "Agatti Boat Jetty to Thinnakara"
+    ],
+    "inclusions": [
+      "3 Nights accommodation across 3N Thinnakara in 5 Star Hotel",
+      "All meals included (Daily buffet breakfast, lunch & dinner with tea/coffee)",
+      "Official Lakshadweep Entry Permit (ILP), documentation & Heritage fees",
+      "Agatti Airport to Agatti Boat Jetty transfers & High-Speed Speedboat rides to Bangaram / Thinnakara",
+      "All island sightseeing, dolphin cruise & local island permits"
+    ],
+    "exclusions": [
+      "Personal scuba diving, deep-sea fishing, water sports not mentioned & airfare (unless Direct Flight Special)"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival at Agatti Aerodrome & Speedboat Transfer to Thinnakara",
+        "description": "Arrive at Agatti Airport (one of the world's most scenic ocean airstrips). Meet our Lakshadweep coordinator, transfer to Agatti Boat Jetty, and embark on a thrilling speedboat cruise across crystal-clear turquoise lagoons to Thinnakara. Check in at your beach resort/cottage and unwind.",
+        "meals": [
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Agatti Airport Welcome",
+          "Boat Jetty Transfer",
+          "Speedboat to Thinnakara",
+          "Agatti Airport to Thinnakara Shared Transfer"
+        ],
+        "hotel": "Thinnakara Beach Resort (5 Star Hotel)",
+        "transfers": "Speedboat & Airport Jetty Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Thinnakara Virgin Atoll: Turtle Snorkeling & Sandbanks",
+        "description": "Experience the untouched beauty of Thinnakara. Snorkel in the shallow crystal-clear lagoon alongside sea turtles and live coral heads. Visit nearby uninhabited sandbanks and relax under swaying coconut palms.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sea Turtle Snorkeling",
+          "Virgin Sandbank Excursion",
+          "Coral Lagoon Swimming",
+          "Permit & Heritage Fees"
+        ],
+        "hotel": "Thinnakara Beach Resort (5 Star Hotel)",
+        "transfers": "Speedboat & Airport Jetty Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Thinnakara Virgin Atoll: Turtle Snorkeling & Sandbanks",
+        "description": "Experience the untouched beauty of Thinnakara. Snorkel in the shallow crystal-clear lagoon alongside sea turtles and live coral heads. Visit nearby uninhabited sandbanks and relax under swaying coconut palms.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sea Turtle Snorkeling",
+          "Virgin Sandbank Excursion",
+          "Coral Lagoon Swimming",
+          "Agatti Boat Jetty to Thinnakara"
+        ],
+        "hotel": "Thinnakara Beach Resort (5 Star Hotel)",
+        "transfers": "Speedboat & Airport Jetty Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Thinnakara Departure: Speedboat Transfer to Agatti Airport",
+        "description": "Enjoy your final tropical breakfast by the lagoon. Board the speedboat back to Agatti Island boat jetty, and transfer to Agatti Airport for your return flight to Kochi or mainland India.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Lagoon Breakfast",
+          "Speedboat to Agatti",
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Speedboat & Airport Jetty Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Thinnakara Selected Beach Resort / Cottages",
+        "category": "5 Star Hotel",
+        "nights": 3,
+        "city": "Thinnakara"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How does the Lakshadweep Entry Permit process work for this Lakshadweep Thinnakara Island Escape (3N/4D) package?",
+        "answer": "Lakshadweep is a protected Union Territory. Our team collects your government ID proofs and photos in advance and pre-arranges the official Entry Permit and Heritage fee clearance before your arrival in Agatti."
+      },
+      {
+        "question": "Are speedboat transfers between Agatti, Bangaram, and Thinnakara included?",
+        "answer": "Yes, designated high-speed boat transfers between Agatti Boat Jetty and Bangaram/Thinnakara islands are fully included in the package."
+      }
+    ],
+    "theme": "Island & Beach",
+    "hotelCategory": "5 Star Hotel",
+    "mealPlan": "All Meals Included (Breakfast, Lunch & Dinner)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Agatti (Kochi Flight Origin)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-lakshadweep-lakshadweep-direct-flight-special-4d3n-mmt-764",
+    "name": "Lakshadweep (Direct Flight Special) (3N/4D)",
+    "slug": "lakshadweep-lakshadweep-direct-flight-special-4d3n-mmt-764",
+    "destination": "Lakshadweep",
+    "destinationSlug": "lakshadweep",
+    "state": "Lakshadweep",
+    "stateSlug": "lakshadweep",
+    "country": "India",
+    "region": "Island",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 91444,
+    "discountPrice": 98302,
+    "rating": 4.9,
+    "reviewsCount": 216,
+    "heroImage": "/destinations/lakshadweep.jpg",
+    "gallery": [
+      "/destinations/lakshadweep.jpg"
+    ],
+    "highlights": [
+      "3 Nights exotic coral atoll stay across 3N Thinnakara in 5 Star Hotel",
+      "Agatti Airport to Thinnakara Shared Transfer",
+      "Agatti Boat Jetty to Thinnakara",
+      "Permit & Heritage Fees"
+    ],
+    "inclusions": [
+      "3 Nights accommodation across 3N Thinnakara in 5 Star Hotel",
+      "All meals included (Daily buffet breakfast, lunch & dinner with tea/coffee)",
+      "Official Lakshadweep Entry Permit (ILP), documentation & Heritage fees",
+      "Agatti Airport to Agatti Boat Jetty transfers & High-Speed Speedboat rides to Bangaram / Thinnakara",
+      "All island sightseeing, dolphin cruise & local island permits"
+    ],
+    "exclusions": [
+      "Personal scuba diving, deep-sea fishing, water sports not mentioned & airfare (unless Direct Flight Special)"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival at Agatti Aerodrome & Speedboat Transfer to Thinnakara",
+        "description": "Arrive at Agatti Airport (one of the world's most scenic ocean airstrips). Meet our Lakshadweep coordinator, transfer to Agatti Boat Jetty, and embark on a thrilling speedboat cruise across crystal-clear turquoise lagoons to Thinnakara. Check in at your beach resort/cottage and unwind.",
+        "meals": [
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Agatti Airport Welcome",
+          "Boat Jetty Transfer",
+          "Speedboat to Thinnakara",
+          "Agatti Airport to Thinnakara Shared Transfer"
+        ],
+        "hotel": "Thinnakara Beach Resort (5 Star Hotel)",
+        "transfers": "Speedboat & Airport Jetty Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Thinnakara Virgin Atoll: Turtle Snorkeling & Sandbanks",
+        "description": "Experience the untouched beauty of Thinnakara. Snorkel in the shallow crystal-clear lagoon alongside sea turtles and live coral heads. Visit nearby uninhabited sandbanks and relax under swaying coconut palms.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sea Turtle Snorkeling",
+          "Virgin Sandbank Excursion",
+          "Coral Lagoon Swimming",
+          "Agatti Boat Jetty to Thinnakara"
+        ],
+        "hotel": "Thinnakara Beach Resort (5 Star Hotel)",
+        "transfers": "Speedboat & Airport Jetty Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Thinnakara Virgin Atoll: Turtle Snorkeling & Sandbanks",
+        "description": "Experience the untouched beauty of Thinnakara. Snorkel in the shallow crystal-clear lagoon alongside sea turtles and live coral heads. Visit nearby uninhabited sandbanks and relax under swaying coconut palms.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sea Turtle Snorkeling",
+          "Virgin Sandbank Excursion",
+          "Coral Lagoon Swimming",
+          "Permit & Heritage Fees"
+        ],
+        "hotel": "Thinnakara Beach Resort (5 Star Hotel)",
+        "transfers": "Speedboat & Airport Jetty Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Thinnakara Departure: Speedboat Transfer to Agatti Airport",
+        "description": "Enjoy your final tropical breakfast by the lagoon. Board the speedboat back to Agatti Island boat jetty, and transfer to Agatti Airport for your return flight to Kochi or mainland India.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Lagoon Breakfast",
+          "Speedboat to Agatti",
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Speedboat & Airport Jetty Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Thinnakara Selected Beach Resort / Cottages",
+        "category": "5 Star Hotel",
+        "nights": 3,
+        "city": "Thinnakara"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How does the Lakshadweep Entry Permit process work for this Lakshadweep (Direct Flight Special) (3N/4D) package?",
+        "answer": "Lakshadweep is a protected Union Territory. Our team collects your government ID proofs and photos in advance and pre-arranges the official Entry Permit and Heritage fee clearance before your arrival in Agatti."
+      },
+      {
+        "question": "Are speedboat transfers between Agatti, Bangaram, and Thinnakara included?",
+        "answer": "Yes, designated high-speed boat transfers between Agatti Boat Jetty and Bangaram/Thinnakara islands are fully included in the package."
+      }
+    ],
+    "theme": "Direct Flight & Island",
+    "hotelCategory": "5 Star Hotel",
+    "mealPlan": "All Meals Included (Breakfast, Lunch & Dinner)",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Agatti (Kochi Flight Origin)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-lakshadweep-taj-coral-pearl-direct-flight-special-4d3n-mmt-187",
+    "name": "Taj Coral Pearl (Direct Flight Special) (3N/4D)",
+    "slug": "lakshadweep-taj-coral-pearl-direct-flight-special-4d3n-mmt-187",
+    "destination": "Lakshadweep",
+    "destinationSlug": "lakshadweep",
+    "state": "Lakshadweep",
+    "stateSlug": "lakshadweep",
+    "country": "India",
+    "region": "Island",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 115590,
+    "discountPrice": 124259,
+    "rating": 4.9,
+    "reviewsCount": 168,
+    "heroImage": "/destinations/lakshadweep.jpg",
+    "gallery": [
+      "/destinations/lakshadweep.jpg"
+    ],
+    "highlights": [
+      "3 Nights exotic coral atoll stay across 3N Bangaram in 4 Star Hotel",
+      "Permit & Heritage Fees",
+      "Agatti Boat Jetty to Bangaram",
+      "Agatti Airport to Agatti Boat Jetty"
+    ],
+    "inclusions": [
+      "3 Nights accommodation across 3N Bangaram in 4 Star Hotel",
+      "All meals included (Daily buffet breakfast, lunch & dinner with tea/coffee)",
+      "Official Lakshadweep Entry Permit (ILP), documentation & Heritage fees",
+      "Agatti Airport to Agatti Boat Jetty transfers & High-Speed Speedboat rides to Bangaram / Thinnakara",
+      "All island sightseeing, dolphin cruise & local island permits"
+    ],
+    "exclusions": [
+      "Personal scuba diving, deep-sea fishing, water sports not mentioned & airfare (unless Direct Flight Special)"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival at Agatti Aerodrome & Speedboat Transfer to Bangaram",
+        "description": "Arrive at Agatti Airport (one of the world's most scenic ocean airstrips). Meet our Lakshadweep coordinator, transfer to Agatti Boat Jetty, and embark on a thrilling speedboat cruise across crystal-clear turquoise lagoons to Bangaram. Check in at your beach resort/cottage and unwind.",
+        "meals": [
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Agatti Airport Welcome",
+          "Boat Jetty Transfer",
+          "Speedboat to Bangaram",
+          "Permit & Heritage Fees"
+        ],
+        "hotel": "Bangaram Beach Resort (4 Star Hotel)",
+        "transfers": "Speedboat & Airport Jetty Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Bangaram Island Paradise: Watersports & Coral Exploration",
+        "description": "Spend an unforgettable day in Bangaram's famous calm lagoon. Enjoy glass-bottom boat rides, kayaking, snorkeling around the coral reef, and watching the sun set over the vast Arabian Sea.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Glass Bottom Boat Ride",
+          "Coral Reef Snorkeling",
+          "Lagoon Kayaking",
+          "Agatti Boat Jetty to Bangaram"
+        ],
+        "hotel": "Bangaram Beach Resort (4 Star Hotel)",
+        "transfers": "Speedboat & Airport Jetty Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Bangaram Island Paradise: Watersports & Coral Exploration",
+        "description": "Spend an unforgettable day in Bangaram's famous calm lagoon. Enjoy glass-bottom boat rides, kayaking, snorkeling around the coral reef, and watching the sun set over the vast Arabian Sea.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Glass Bottom Boat Ride",
+          "Coral Reef Snorkeling",
+          "Lagoon Kayaking",
+          "Agatti Airport to Agatti Boat Jetty"
+        ],
+        "hotel": "Bangaram Beach Resort (4 Star Hotel)",
+        "transfers": "Speedboat & Airport Jetty Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Bangaram Departure: Speedboat Transfer to Agatti Airport",
+        "description": "Enjoy your final tropical breakfast by the lagoon. Board the speedboat back to Agatti Island boat jetty, and transfer to Agatti Airport for your return flight to Kochi or mainland India.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Lagoon Breakfast",
+          "Speedboat to Agatti",
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Speedboat & Airport Jetty Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Bangaram Selected Beach Resort / Cottages",
+        "category": "4 Star Hotel",
+        "nights": 3,
+        "city": "Bangaram"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How does the Lakshadweep Entry Permit process work for this Taj Coral Pearl (Direct Flight Special) (3N/4D) package?",
+        "answer": "Lakshadweep is a protected Union Territory. Our team collects your government ID proofs and photos in advance and pre-arranges the official Entry Permit and Heritage fee clearance before your arrival in Agatti."
+      },
+      {
+        "question": "Are speedboat transfers between Agatti, Bangaram, and Thinnakara included?",
+        "answer": "Yes, designated high-speed boat transfers between Agatti Boat Jetty and Bangaram/Thinnakara islands are fully included in the package."
+      }
+    ],
+    "theme": "Luxury & Coral Reef",
+    "hotelCategory": "4 Star Hotel",
+    "mealPlan": "All Meals Included (Breakfast, Lunch & Dinner)",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Agatti (Kochi Flight Origin)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-lakshadweep-agatti-escape-direct-flight-special-4d3n-mmt-274",
+    "name": "Agatti Escape (Direct Flight Special) (3N/4D)",
+    "slug": "lakshadweep-agatti-escape-direct-flight-special-4d3n-mmt-274",
+    "destination": "Lakshadweep",
+    "destinationSlug": "lakshadweep",
+    "state": "Lakshadweep",
+    "stateSlug": "lakshadweep",
+    "country": "India",
+    "region": "Island",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 66996,
+    "discountPrice": 72021,
+    "rating": 4.9,
+    "reviewsCount": 202,
+    "heroImage": "/destinations/lakshadweep.jpg",
+    "gallery": [
+      "/destinations/lakshadweep.jpg"
+    ],
+    "highlights": [
+      "3 Nights exotic coral atoll stay across 3N Agatti in 3 Star Hotel",
+      "Agatti Island Tour",
+      "Lucky Dolphin Cruise",
+      "Excursion to Rocky Island"
+    ],
+    "inclusions": [
+      "3 Nights accommodation across 3N Agatti in 3 Star Hotel",
+      "All meals included (Daily buffet breakfast, lunch & dinner with tea/coffee)",
+      "Official Lakshadweep Entry Permit (ILP), documentation & Heritage fees",
+      "Agatti Airport to Agatti Boat Jetty transfers & High-Speed Speedboat rides to Bangaram / Thinnakara",
+      "All island sightseeing, dolphin cruise & local island permits"
+    ],
+    "exclusions": [
+      "Personal scuba diving, deep-sea fishing, water sports not mentioned & airfare (unless Direct Flight Special)"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival at Agatti Aerodrome & Speedboat Transfer to Agatti",
+        "description": "Arrive at Agatti Airport (one of the world's most scenic ocean airstrips). Meet our Lakshadweep coordinator, transfer to Agatti Boat Jetty, and embark on a thrilling speedboat cruise across crystal-clear turquoise lagoons to Agatti. Check in at your beach resort/cottage and unwind.",
+        "meals": [
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Agatti Airport Welcome",
+          "Boat Jetty Transfer",
+          "Speedboat to Agatti",
+          "Agatti Island Tour"
+        ],
+        "hotel": "Agatti Beach Resort (3 Star Hotel)",
+        "transfers": "Speedboat & Airport Jetty Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Agatti Island Tour, Lucky Dolphin Cruise & Rocky Island",
+        "description": "Explore Agatti Island with a guided cultural tour, visiting local coir crafts and fishing hamlets. Embark on a lucky dolphin cruise in the open sea and take an excursion to Rocky Island.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Agatti Cultural Tour",
+          "Lucky Dolphin Cruise",
+          "Rocky Island Excursion",
+          "Lucky Dolphin Cruise"
+        ],
+        "hotel": "Agatti Beach Resort (3 Star Hotel)",
+        "transfers": "Speedboat & Airport Jetty Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Agatti Island Tour, Lucky Dolphin Cruise & Rocky Island",
+        "description": "Explore Agatti Island with a guided cultural tour, visiting local coir crafts and fishing hamlets. Embark on a lucky dolphin cruise in the open sea and take an excursion to Rocky Island.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Agatti Cultural Tour",
+          "Lucky Dolphin Cruise",
+          "Rocky Island Excursion",
+          "Excursion to Rocky Island"
+        ],
+        "hotel": "Agatti Beach Resort (3 Star Hotel)",
+        "transfers": "Speedboat & Airport Jetty Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Agatti Departure: Speedboat Transfer to Agatti Airport",
+        "description": "Enjoy your final tropical breakfast by the lagoon. Board the speedboat back to Agatti Island boat jetty, and transfer to Agatti Airport for your return flight to Kochi or mainland India.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Lagoon Breakfast",
+          "Speedboat to Agatti",
+          "Airport Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Speedboat & Airport Jetty Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Agatti Selected Beach Resort / Cottages",
+        "category": "3 Star Hotel",
+        "nights": 3,
+        "city": "Agatti"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How does the Lakshadweep Entry Permit process work for this Agatti Escape (Direct Flight Special) (3N/4D) package?",
+        "answer": "Lakshadweep is a protected Union Territory. Our team collects your government ID proofs and photos in advance and pre-arranges the official Entry Permit and Heritage fee clearance before your arrival in Agatti."
+      },
+      {
+        "question": "Are speedboat transfers between Agatti, Bangaram, and Thinnakara included?",
+        "answer": "Yes, designated high-speed boat transfers between Agatti Boat Jetty and Bangaram/Thinnakara islands are fully included in the package."
+      }
+    ],
+    "theme": "Direct Flight & Island",
+    "hotelCategory": "3 Star Hotel",
+    "mealPlan": "All Meals Included (Breakfast, Lunch & Dinner)",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Agatti (Kochi Flight Origin)",
+    "batch_source": "mmt_sync"
   }
 ]

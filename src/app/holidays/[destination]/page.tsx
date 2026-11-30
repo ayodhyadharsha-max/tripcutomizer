@@ -39,7 +39,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'odisha', 'orissa', 'bhubaneswar', 'konark', 'chilika', 'mizoram', 'aizawl', 'cherrapunji', 'dawki', 'mawlynnong',
     'punjab', 'amritsar', 'chandigarh', 'ludhiana', 'patiala', 'tripura', 'agartala', 'assam', 'guwahati', 'majuli', 'manas',
     'bihar', 'patna', 'bodh-gaya', 'rajgir', 'nalanda', 'jharkhand', 'ranchi', 'telangana', 'hyderabad',
-    'west-bengal', 'kolkata', 'digha', 'sundarbans', 'siliguri', 'kalimpong', 'bengal', 'gangtok', 'pelling', 'lachung', 'lachen', 'zuluk', 'namchi', 'kurseong', 'delhi', 'new-delhi', 'newdelhi', 'gurgaon', 'gurugram', 'ncr', 'noida'
+    'west-bengal', 'kolkata', 'digha', 'sundarbans', 'siliguri', 'kalimpong', 'bengal', 'gangtok', 'pelling', 'lachung', 'lachen', 'zuluk', 'namchi', 'kurseong', 'delhi', 'new-delhi', 'newdelhi', 'gurgaon', 'gurugram', 'ncr', 'noida', 'lakshadweep', 'agatti', 'bangaram', 'thinnakara', 'kavaratti', 'minicoy', 'kadmat'
   ].some((s) => rawSlug.includes(s));
 
   return allCatalog.filter((p) => {
@@ -437,6 +437,38 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
         })) ||
         (p.hotels && p.hotels.some(h => (h.city && jmKeywords.some(kw => h.city.toLowerCase().includes(kw)))))
       ) return true;
+    }
+
+    const lkKeywords = ['lakshadweep', 'agatti', 'bangaram', 'thinnakara', 'kavaratti', 'minicoy', 'kadmat'];
+    const isLKStateSlug = (rawSlug === 'lakshadweep');
+    const isLKIslandSlug = lkKeywords.some(kw => rawSlug === kw || rawSlug.replace(/-/g, '') === kw.replace(/-/g, ''));
+
+    if (isLKStateSlug || isLKIslandSlug) {
+      const hasLKConnection = (
+        state.includes('lakshadweep') || stateSlug.includes('lakshadweep') || dSlug === 'lakshadweep' || dest.includes('lakshadweep') ||
+        lkKeywords.some(kw => dest.includes(kw) || name.includes(kw) || p.slug.includes(kw)) ||
+        (p.highlights && p.highlights.some(h => lkKeywords.some(kw => h.toLowerCase().includes(kw)))) ||
+        (p.itinerary && p.itinerary.some(day => {
+          const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
+          return lkKeywords.some(kw => dt.includes(kw));
+        })) ||
+        (p.hotels && p.hotels.some(h => (h.city && lkKeywords.some(kw => h.city.toLowerCase().includes(kw)))))
+      );
+
+      if (isLKStateSlug && hasLKConnection) return true;
+
+      if (isLKIslandSlug) {
+        const cleanSlug = rawSlug.replace(/-/g, '');
+        const matchedKw = lkKeywords.find(kw => rawSlug === kw || cleanSlug === kw.replace(/-/g, '')) || rawSlug;
+        const kwSpaced = matchedKw.replace(/-/g, ' ');
+        if (dest.includes(kwSpaced) || dest.includes(matchedKw) || name.includes(kwSpaced) || name.includes(matchedKw) || p.slug.includes(matchedKw)) return true;
+        if (p.highlights && p.highlights.some(h => h.toLowerCase().includes(kwSpaced) || h.toLowerCase().includes(matchedKw))) return true;
+        if (p.itinerary && p.itinerary.some(day => {
+          const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
+          return dt.includes(kwSpaced) || dt.includes(matchedKw);
+        })) return true;
+        if (p.hotels && p.hotels.some(h => (h.city && (h.city.toLowerCase().includes(kwSpaced) || h.city.toLowerCase().includes(matchedKw))))) return true;
+      }
     }
 
     if (
