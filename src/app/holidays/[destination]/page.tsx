@@ -30,7 +30,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'meghalaya', 'shillong', 'kaziranga', 'sikkim', 'darjeeling', 'kutch', 'dwarka',
     'somnath', 'amritsar', 'puri', 'rameshwaram', 'tirupati', 'shirdi', 'vaishno-devi',
     'himachal', 'uttarakhand', 'gujarat', 'up', 'uttar-pradesh', 'north-east', 'himalayas',
-    'mathura', 'vrindavan', 'ayodhya-varanasi', 'mathura-vrindavan', 'prayagraj', 'kashi', 'agra', 'lucknow', 'gorakhpur', 'mukteshwar', 'tamilnadu', 'karnataka',
+    'mathura', 'vrindavan', 'ayodhya-varanasi', 'mathura-vrindavan', 'prayagraj', 'kashi', 'agra', 'lucknow', 'gorakhpur', 'mukteshwar', 'kushinagar', 'deoghar', 'tamilnadu', 'karnataka',
     'coorg', 'chikmagalur', 'sakleshpur', 'bangalore', 'bengaluru', 'murudeshwar', 'gokarna',
     'maharashtra', 'wildlife', 'andaman', 'ooty', 'kodaikanal', 'madurai', 'kanyakumari',
     'mysore', 'kabini', 'hampi', 'spiti', 'dharamshala', 'dalhousie', 'kasol', 'rishikesh',
@@ -296,8 +296,8 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     }
 
     if (
-      (rawSlug === 'up' || rawSlug === 'uttar-pradesh' || rawSlug === 'ayodhya' || rawSlug === 'varanasi' || rawSlug === 'kashi' || rawSlug === 'prayagraj' || rawSlug === 'mathura' || rawSlug === 'vrindavan' || rawSlug === 'agra' || rawSlug === 'lucknow' || rawSlug === 'gorakhpur' || rawSlug === 'chitrakoot' || rawSlug === 'mukteshwar') &&
-      (dest.includes('ayodhya') || dest.includes('varanasi') || dest.includes('lucknow') || dest.includes('mathura') || dest.includes('uttar pradesh') || dest.includes('agra') || dest.includes('prayagraj') || dest.includes('gorakhpur') || dest.includes('chitrakoot') || dest.includes('mukteshwar') || dSlug === 'uttar-pradesh' || p.stateSlug === 'uttar-pradesh' || p.slug.includes('uttar-pradesh'))
+      (rawSlug === 'up' || rawSlug === 'uttar-pradesh' || rawSlug === 'ayodhya' || rawSlug === 'varanasi' || rawSlug === 'kashi' || rawSlug === 'prayagraj' || rawSlug === 'mathura' || rawSlug === 'vrindavan' || rawSlug === 'agra' || rawSlug === 'lucknow' || rawSlug === 'gorakhpur' || rawSlug === 'chitrakoot' || rawSlug === 'mukteshwar' || rawSlug === 'kushinagar' || rawSlug === 'deoghar') &&
+      (dest.includes('ayodhya') || dest.includes('varanasi') || dest.includes('lucknow') || dest.includes('mathura') || dest.includes('uttar pradesh') || dest.includes('agra') || dest.includes('prayagraj') || dest.includes('gorakhpur') || dest.includes('chitrakoot') || dest.includes('mukteshwar') || dest.includes('kushinagar') || dest.includes('deoghar') || dSlug === 'uttar-pradesh' || p.stateSlug === 'uttar-pradesh' || p.slug.includes('uttar-pradesh'))
     ) {
       if (rawSlug === 'up' || rawSlug === 'uttar-pradesh') return true;
       if (dest.includes(rawSlug) || name.includes(rawSlug) || p.slug.includes(rawSlug) || (rawSlug === 'kashi' && (dest.includes('varanasi') || name.includes('kashi') || name.includes('varanasi')))) return true;
