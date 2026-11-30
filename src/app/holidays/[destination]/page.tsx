@@ -476,24 +476,39 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       }
     }
 
-    const dmKeywords = ['daman', 'diu', 'daman-and-diu', 'daman-diu', 'silvassa', 'dadra'];
-    const isDMStateSlug = ['daman', 'diu', 'daman-and-diu', 'daman-diu', 'silvassa'].includes(rawSlug);
+    const isUTUnionSlug = (rawSlug === 'daman-and-diu' || rawSlug === 'daman-diu');
+    const isDamanSlug = (rawSlug === 'daman');
+    const isDiuSlug = (rawSlug === 'diu');
+    const isSilvassaSlug = (rawSlug === 'silvassa' || rawSlug === 'dadra');
 
-    if (isDMStateSlug) {
+    if (isUTUnionSlug || isDamanSlug || isDiuSlug || isSilvassaSlug) {
       if (dSlug.includes('andaman') || dest.includes('andaman') || name.includes('andaman')) {
         return false;
       }
-      if (
-        state.includes('daman') || stateSlug.includes('daman') || dSlug === 'daman' || dest.includes('daman') ||
-        dest.includes('diu') || state.includes('diu') || dSlug === 'diu' ||
-        (name.includes('daman') && !name.includes('andaman')) ||
-        (p.highlights && p.highlights.some(h => dmKeywords.some(kw => h.toLowerCase().includes(kw)))) ||
-        (p.itinerary && p.itinerary.some(day => {
+
+      if (isUTUnionSlug) {
+        if (state.includes('daman') || stateSlug.includes('daman') || dest.includes('daman') || dest.includes('diu') || dSlug === 'daman' || dSlug === 'diu') return true;
+        if (name.includes('daman') || name.includes('diu')) return true;
+      }
+
+      if (isDamanSlug) {
+        if (dSlug === 'daman' || dest.includes('daman') || (name.includes('daman') && !name.includes('andaman'))) return true;
+        if (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes('daman'))) return true;
+      }
+
+      if (isDiuSlug) {
+        if (dSlug === 'diu' || dest.includes('diu') || name.includes('diu')) return true;
+        if (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes('diu'))) return true;
+        if (p.highlights && p.highlights.some(h => h.toLowerCase().includes('diu'))) return true;
+        if (p.itinerary && p.itinerary.some(day => {
           const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
-          return dmKeywords.some(kw => dt.includes(kw));
-        })) ||
-        (p.hotels && p.hotels.some(h => (h.city && dmKeywords.some(kw => h.city.toLowerCase().includes(kw)))))
-      ) return true;
+          return dt.includes('diu');
+        })) return true;
+      }
+
+      if (isSilvassaSlug) {
+        if (dSlug === 'silvassa' || dest.includes('silvassa') || name.includes('silvassa')) return true;
+      }
     }
 
     if (

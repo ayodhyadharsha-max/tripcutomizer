@@ -198161,5 +198161,4657 @@
     "transfersIncluded": true,
     "departureCity": "Mumbai (Flexible Origin)",
     "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-gujarat-temple-wildlife-coastline-journey-group-tour-6n-7d",
+    "name": "Gujarat Temple, Wildlife & Coastline Journey- Group Tour (6N/7D)",
+    "slug": "diu-gujarat-temple-wildlife-coastline-journey-group-tour-6n-7d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 38897,
+    "discountPrice": 41814,
+    "rating": 4.8,
+    "reviewsCount": 191,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Dwarka (2N) + Somnath (1N) + Sasan Gir (1N) + Diu (2N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Souvenir",
+      "Traditional Welcome with Local Refreshment Experience",
+      "Tour Guide"
+    ],
+    "inclusions": [
+      "6 Nights accommodation across Dwarka, Somnath, Sasan Gir, Diu in verified 4 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Dwarka - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Dwarka. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Dwarka",
+          "Check-in & Evening Leisure",
+          "Souvenir"
+        ],
+        "hotel": "Dwarka Selected Hotel (4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Devbhoomi Dwarka: Dwarkadhish Temple, Bet Dwarka & Nageshwar Jyotirlinga",
+        "description": "Immerse yourself in divine spirituality. Attend morning Aarti at the sacred Dwarkadhish Temple. Take a scenic ferry ride across the Gulf of Kutch to Bet Dwarka, visit the revered Nageshwar Jyotirlinga Temple (one of the 12 Jyotirlingas), and pay homage at Rukmini Devi Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Dwarkadhish Temple Darshan",
+          "Ferry to Bet Dwarka",
+          "Nageshwar Jyotirlinga Visit",
+          "Rukmini Devi Temple"
+        ],
+        "hotel": "Dwarka Selected Hotel (4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Sasan Gir National Park: Wilderness & Asiatic Lion Safari",
+        "description": "Embark on an exhilarating open-top jeep safari inside Sasan Gir National Park, the sole abode of Asiatic Lions in the world. Spot spotted deer, sambar, nilgai, marsh crocodiles, and royal lions in their natural dry deciduous forest habitat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gir Jungle Jeep Safari",
+          "Devalia Safari Park Tour",
+          "Crocodile Breeding Centre Visit"
+        ],
+        "hotel": "Sasan Gir Selected Hotel (4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Morning Breakfast & Departure from Diu",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Dwarka Selected Deluxe Hotel / Resort",
+        "category": "4 Star Hotels",
+        "nights": 2,
+        "city": "Dwarka",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "4 Star Hotels",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      },
+      {
+        "name": "Sasan Gir Selected Deluxe Hotel / Resort",
+        "category": "4 Star Hotels",
+        "nights": 1,
+        "city": "Sasan Gir",
+        "rating": "4.7"
+      },
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "4 Star Hotels",
+        "nights": 2,
+        "city": "Diu",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Dwarka",
+      "Somnath",
+      "Sasan Gir",
+      "Diu"
+    ],
+    "citySlugs": [
+      "dwarka",
+      "somnath",
+      "sasan-gir",
+      "diu"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Wildlife & Beach",
+    "hotelCategory": "4 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-devbhoomi-dwarka-with-somanth-diu-5n-6d",
+    "name": "Devbhoomi Dwarka with Somanth & Diu (5N/6D)",
+    "slug": "diu-devbhoomi-dwarka-with-somanth-diu-5n-6d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 46119,
+    "discountPrice": 49578,
+    "rating": 4.8,
+    "reviewsCount": 215,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Dwarka (2N) + Somnath (1N) + Diu (1N) + Ahmedabad (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Darshan Assistance",
+      "Visit to Nageshwar Jyotirling Temple, Bet Dwarka, Rukmani Temple",
+      "Visit to Somnath Temple, Nagerseth Havelis, Gangeshwar Temple"
+    ],
+    "inclusions": [
+      "5 Nights accommodation across Dwarka, Somnath, Diu, Ahmedabad in verified 5 Star & 4 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Dwarka - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Dwarka. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Dwarka",
+          "Check-in & Evening Leisure",
+          "Darshan Assistance"
+        ],
+        "hotel": "Dwarka Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Devbhoomi Dwarka: Dwarkadhish Temple, Bet Dwarka & Nageshwar Jyotirlinga",
+        "description": "Immerse yourself in divine spirituality. Attend morning Aarti at the sacred Dwarkadhish Temple. Take a scenic ferry ride across the Gulf of Kutch to Bet Dwarka, visit the revered Nageshwar Jyotirlinga Temple (one of the 12 Jyotirlingas), and pay homage at Rukmini Devi Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Dwarkadhish Temple Darshan",
+          "Ferry to Bet Dwarka",
+          "Nageshwar Jyotirlinga Visit",
+          "Rukmini Devi Temple"
+        ],
+        "hotel": "Dwarka Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Ahmedabad Heritage Tour: Sabarmati Ashram & Akshardham",
+        "description": "Explore Gujarat's premier heritage city. Visit Mahatma Gandhi's serene Sabarmati Ashram on the banks of the Sabarmati River, admire the exquisite stone filigree at Sidi Saiyyed Mosque, and visit the grand Swaminarayan Akshardham Temple in Gandhinagar.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Sabarmati Ashram Visit",
+          "Sidi Saiyyed Mosque",
+          "Akshardham Temple Exhibition"
+        ],
+        "hotel": "Ahmedabad Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Morning Breakfast & Departure from Ahmedabad",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Dwarka Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 2,
+        "city": "Dwarka",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      },
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Diu",
+        "rating": "4.7"
+      },
+      {
+        "name": "Ahmedabad Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Ahmedabad",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Dwarka",
+      "Somnath",
+      "Diu",
+      "Ahmedabad"
+    ],
+    "citySlugs": [
+      "dwarka",
+      "somnath",
+      "diu",
+      "ahmedabad"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Beach & Heritage",
+    "hotelCategory": "5 Star & 4 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-spiritual-gujarat-holiday-5n-6d",
+    "name": "Spiritual Gujarat Holiday (5N/6D)",
+    "slug": "diu-spiritual-gujarat-holiday-5n-6d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 25708,
+    "discountPrice": 27636,
+    "rating": 4.8,
+    "reviewsCount": 203,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Ahmedabad (1N) + Jamnagar (1N) + Dwarka (1N) + Somnath (1N) + Diu (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Visit to Akshardham Temple, Bala Hanuman Temple, Lakhota Museum",
+      "Visit to Lakhota Lake, Nageshwar Jyotirling Temple, Bet Dwarka",
+      "Visit to Rukmani Temple, Dwarkadhish Temple, Somnath Temple"
+    ],
+    "inclusions": [
+      "5 Nights accommodation across Ahmedabad, Jamnagar, Dwarka, Somnath, Diu in verified 3 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Ahmedabad - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Ahmedabad. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Ahmedabad",
+          "Check-in & Evening Leisure",
+          "Visit to Akshardham Temple, Bala Hanuman Temple, Lakhota Museum"
+        ],
+        "hotel": "Ahmedabad Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Jamnagar Heritage: Lakhota Lake & Bala Hanuman Temple",
+        "description": "Visit Jamnagar, the jewel of Kathiawar. Explore the picturesque Lakhota Palace and Lake situated in the center of the lake, followed by the world-famous Bala Hanuman Temple, renowned for continuous non-stop chanting of Ram Dhun since 1964.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Lakhota Lake & Museum",
+          "Bala Hanuman Temple Ram Dhun",
+          "Visit to Lakhota Lake, Nageshwar Jyotirling Temple, Bet Dwarka"
+        ],
+        "hotel": "Jamnagar Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Devbhoomi Dwarka: Dwarkadhish Temple, Bet Dwarka & Nageshwar Jyotirlinga",
+        "description": "Immerse yourself in divine spirituality. Attend morning Aarti at the sacred Dwarkadhish Temple. Take a scenic ferry ride across the Gulf of Kutch to Bet Dwarka, visit the revered Nageshwar Jyotirlinga Temple (one of the 12 Jyotirlingas), and pay homage at Rukmini Devi Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Dwarkadhish Temple Darshan",
+          "Ferry to Bet Dwarka",
+          "Nageshwar Jyotirlinga Visit",
+          "Rukmini Devi Temple"
+        ],
+        "hotel": "Dwarka Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Morning Breakfast & Departure from Diu",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Ahmedabad Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Ahmedabad",
+        "rating": "4.7"
+      },
+      {
+        "name": "Jamnagar Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Jamnagar",
+        "rating": "4.7"
+      },
+      {
+        "name": "Dwarka Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Dwarka",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      },
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Diu",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Ahmedabad",
+      "Jamnagar",
+      "Dwarka",
+      "Somnath",
+      "Diu"
+    ],
+    "citySlugs": [
+      "ahmedabad",
+      "jamnagar",
+      "dwarka",
+      "somnath",
+      "diu"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Pilgrimage & Coastal",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-holy-trip-to-dwarka-diu-3n-4d",
+    "name": "Holy Trip to Dwarka & Diu (3N/4D)",
+    "slug": "diu-holy-trip-to-dwarka-diu-3n-4d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 26730,
+    "discountPrice": 28735,
+    "rating": 4.8,
+    "reviewsCount": 178,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Dwarka (1N) + Somnath (1N) + Diu (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Darshan Assistance",
+      "Guide Services",
+      "Rudrabhishek Puja"
+    ],
+    "inclusions": [
+      "3 Nights accommodation across Dwarka, Somnath, Diu in verified 5 Star & 4 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Dwarka - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Dwarka. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Dwarka",
+          "Check-in & Evening Leisure",
+          "Darshan Assistance"
+        ],
+        "hotel": "Dwarka Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Morning Breakfast & Departure from Diu",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Dwarka Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Dwarka",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      },
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Diu",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Dwarka",
+      "Somnath",
+      "Diu"
+    ],
+    "citySlugs": [
+      "dwarka",
+      "somnath",
+      "diu"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Pilgrimage & Coastal",
+    "hotelCategory": "5 Star & 4 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-the-royal-gujarat-expedition-5n-6d",
+    "name": "The Royal Gujarat Expedition (5N/6D)",
+    "slug": "diu-the-royal-gujarat-expedition-5n-6d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 40401,
+    "discountPrice": 43431,
+    "rating": 4.8,
+    "reviewsCount": 218,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Dwarka (2N) + Somnath (1N) + Sasan Gir (1N) + Diu (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Darshan Assistance"
+    ],
+    "inclusions": [
+      "5 Nights accommodation across Dwarka, Somnath, Sasan Gir, Diu in verified 5 Star & 4 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Dwarka - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Dwarka. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Dwarka",
+          "Check-in & Evening Leisure",
+          "Darshan Assistance"
+        ],
+        "hotel": "Dwarka Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Devbhoomi Dwarka: Dwarkadhish Temple, Bet Dwarka & Nageshwar Jyotirlinga",
+        "description": "Immerse yourself in divine spirituality. Attend morning Aarti at the sacred Dwarkadhish Temple. Take a scenic ferry ride across the Gulf of Kutch to Bet Dwarka, visit the revered Nageshwar Jyotirlinga Temple (one of the 12 Jyotirlingas), and pay homage at Rukmini Devi Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Dwarkadhish Temple Darshan",
+          "Ferry to Bet Dwarka",
+          "Nageshwar Jyotirlinga Visit",
+          "Rukmini Devi Temple"
+        ],
+        "hotel": "Dwarka Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Sasan Gir National Park: Wilderness & Asiatic Lion Safari",
+        "description": "Embark on an exhilarating open-top jeep safari inside Sasan Gir National Park, the sole abode of Asiatic Lions in the world. Spot spotted deer, sambar, nilgai, marsh crocodiles, and royal lions in their natural dry deciduous forest habitat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gir Jungle Jeep Safari",
+          "Devalia Safari Park Tour",
+          "Crocodile Breeding Centre Visit"
+        ],
+        "hotel": "Sasan Gir Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Morning Breakfast & Departure from Diu",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Dwarka Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 2,
+        "city": "Dwarka",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      },
+      {
+        "name": "Sasan Gir Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Sasan Gir",
+        "rating": "4.7"
+      },
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Diu",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Dwarka",
+      "Somnath",
+      "Sasan Gir",
+      "Diu"
+    ],
+    "citySlugs": [
+      "dwarka",
+      "somnath",
+      "sasan-gir",
+      "diu"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Heritage & Culture",
+    "hotelCategory": "5 Star & 4 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-spiritual-gujarat-holiday-6n-7d",
+    "name": "Spiritual Gujarat Holiday (6N/7D)",
+    "slug": "diu-spiritual-gujarat-holiday-6n-7d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 32080,
+    "discountPrice": 34486,
+    "rating": 4.8,
+    "reviewsCount": 216,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Ahmedabad (1N) + Jamnagar (1N) + Somnath (1N) + Diu (1N) + Sasan Gir (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Visit to Siddi Saiyed Mosque, Sabarmati Ashram, Akshardham Temple",
+      "Visit to Bala Hanuman Temple, Lakhota Museum, Lakhota Lake",
+      "Visit to Temples of Jamnagar, Somnath Temple, Bhalka Tirth"
+    ],
+    "inclusions": [
+      "6 Nights accommodation across Ahmedabad, Jamnagar, Somnath, Diu, Sasan Gir in verified 4 Star & 3 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Ahmedabad - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Ahmedabad. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Ahmedabad",
+          "Check-in & Evening Leisure",
+          "Visit to Siddi Saiyed Mosque, Sabarmati Ashram, Akshardham Temple"
+        ],
+        "hotel": "Ahmedabad Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Jamnagar Heritage: Lakhota Lake & Bala Hanuman Temple",
+        "description": "Visit Jamnagar, the jewel of Kathiawar. Explore the picturesque Lakhota Palace and Lake situated in the center of the lake, followed by the world-famous Bala Hanuman Temple, renowned for continuous non-stop chanting of Ram Dhun since 1964.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Lakhota Lake & Museum",
+          "Bala Hanuman Temple Ram Dhun",
+          "Visit to Bala Hanuman Temple, Lakhota Museum, Lakhota Lake"
+        ],
+        "hotel": "Jamnagar Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Sasan Gir National Park: Wilderness & Asiatic Lion Safari",
+        "description": "Embark on an exhilarating open-top jeep safari inside Sasan Gir National Park, the sole abode of Asiatic Lions in the world. Spot spotted deer, sambar, nilgai, marsh crocodiles, and royal lions in their natural dry deciduous forest habitat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gir Jungle Jeep Safari",
+          "Devalia Safari Park Tour",
+          "Crocodile Breeding Centre Visit"
+        ],
+        "hotel": "Sasan Gir Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Sasan Gir National Park: Wilderness & Asiatic Lion Safari",
+        "description": "Embark on an exhilarating open-top jeep safari inside Sasan Gir National Park, the sole abode of Asiatic Lions in the world. Spot spotted deer, sambar, nilgai, marsh crocodiles, and royal lions in their natural dry deciduous forest habitat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gir Jungle Jeep Safari",
+          "Devalia Safari Park Tour",
+          "Crocodile Breeding Centre Visit"
+        ],
+        "hotel": "Sasan Gir Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Morning Breakfast & Departure from Sasan Gir",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Ahmedabad Selected Deluxe Hotel / Resort",
+        "category": "4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Ahmedabad",
+        "rating": "4.7"
+      },
+      {
+        "name": "Jamnagar Selected Deluxe Hotel / Resort",
+        "category": "4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Jamnagar",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      },
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Diu",
+        "rating": "4.7"
+      },
+      {
+        "name": "Sasan Gir Selected Deluxe Hotel / Resort",
+        "category": "4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Sasan Gir",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Ahmedabad",
+      "Jamnagar",
+      "Somnath",
+      "Diu",
+      "Sasan Gir"
+    ],
+    "citySlugs": [
+      "ahmedabad",
+      "jamnagar",
+      "somnath",
+      "diu",
+      "sasan-gir"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Pilgrimage & Coastal",
+    "hotelCategory": "4 Star & 3 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-pligrimage-with-wildlife-beach-of-dwarka-5n-6d",
+    "name": "Pligrimage with wildlife & Beach of Dwarka (5N/6D)",
+    "slug": "diu-pligrimage-with-wildlife-beach-of-dwarka-5n-6d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 28956,
+    "discountPrice": 31128,
+    "rating": 4.8,
+    "reviewsCount": 133,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Jamnagar (1N) + Dwarka (1N) + Somnath (1N) + Diu (1N) + Sasan Gir (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Visit to Lakhota Museum, Lakhota Lake, Bala Hanuman Temple",
+      "Visit to Dwarkadhish Temple, Rukmani Temple, Bet Dwarka",
+      "Visit to Nageshwar Jyotirling Temple, Kirti Mandir (Mahatma Gandhi'S Birthplace), Bhalka Tirtha"
+    ],
+    "inclusions": [
+      "5 Nights accommodation across Jamnagar, Dwarka, Somnath, Diu, Sasan Gir in verified 4 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Jamnagar - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Jamnagar. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Jamnagar",
+          "Check-in & Evening Leisure",
+          "Visit to Lakhota Museum, Lakhota Lake, Bala Hanuman Temple"
+        ],
+        "hotel": "Jamnagar Selected Hotel (4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Devbhoomi Dwarka: Dwarkadhish Temple, Bet Dwarka & Nageshwar Jyotirlinga",
+        "description": "Immerse yourself in divine spirituality. Attend morning Aarti at the sacred Dwarkadhish Temple. Take a scenic ferry ride across the Gulf of Kutch to Bet Dwarka, visit the revered Nageshwar Jyotirlinga Temple (one of the 12 Jyotirlingas), and pay homage at Rukmini Devi Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Dwarkadhish Temple Darshan",
+          "Ferry to Bet Dwarka",
+          "Nageshwar Jyotirlinga Visit",
+          "Rukmini Devi Temple"
+        ],
+        "hotel": "Dwarka Selected Hotel (4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Sasan Gir National Park: Wilderness & Asiatic Lion Safari",
+        "description": "Embark on an exhilarating open-top jeep safari inside Sasan Gir National Park, the sole abode of Asiatic Lions in the world. Spot spotted deer, sambar, nilgai, marsh crocodiles, and royal lions in their natural dry deciduous forest habitat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gir Jungle Jeep Safari",
+          "Devalia Safari Park Tour",
+          "Crocodile Breeding Centre Visit"
+        ],
+        "hotel": "Sasan Gir Selected Hotel (4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Morning Breakfast & Departure from Sasan Gir",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Jamnagar Selected Deluxe Hotel / Resort",
+        "category": "4 Star Hotels",
+        "nights": 1,
+        "city": "Jamnagar",
+        "rating": "4.7"
+      },
+      {
+        "name": "Dwarka Selected Deluxe Hotel / Resort",
+        "category": "4 Star Hotels",
+        "nights": 1,
+        "city": "Dwarka",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "4 Star Hotels",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      },
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "4 Star Hotels",
+        "nights": 1,
+        "city": "Diu",
+        "rating": "4.7"
+      },
+      {
+        "name": "Sasan Gir Selected Deluxe Hotel / Resort",
+        "category": "4 Star Hotels",
+        "nights": 1,
+        "city": "Sasan Gir",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Jamnagar",
+      "Dwarka",
+      "Somnath",
+      "Diu",
+      "Sasan Gir"
+    ],
+    "citySlugs": [
+      "jamnagar",
+      "dwarka",
+      "somnath",
+      "diu",
+      "sasan-gir"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Wildlife & Beach",
+    "hotelCategory": "4 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-breathtaking-vacation-in-gujarat-8n-9d",
+    "name": "Breathtaking Vacation in Gujarat (8N/9D)",
+    "slug": "diu-breathtaking-vacation-in-gujarat-8n-9d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 9,
+    "durationNights": 8,
+    "startingPrice": 41824,
+    "discountPrice": 44961,
+    "rating": 4.8,
+    "reviewsCount": 197,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Ahmedabad (2N) + Jamnagar (1N) + Dwarka (1N) + Somnath (1N) + Diu (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Visit to Gandhi Ashram, Vaishno Devi Temple, Iskon Temple",
+      "Visit to Akshardham Temple, Bala Hanuman Temple, Lakhota Museum",
+      "Visit to Lakhota Lake, Temples of Jamnagar, Nageshwar Jyotirling Temple"
+    ],
+    "inclusions": [
+      "8 Nights accommodation across Ahmedabad, Jamnagar, Dwarka, Somnath, Diu in verified 3 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Ahmedabad - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Ahmedabad. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Ahmedabad",
+          "Check-in & Evening Leisure",
+          "Visit to Gandhi Ashram, Vaishno Devi Temple, Iskon Temple"
+        ],
+        "hotel": "Ahmedabad Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Ahmedabad Heritage Tour: Sabarmati Ashram & Akshardham",
+        "description": "Explore Gujarat's premier heritage city. Visit Mahatma Gandhi's serene Sabarmati Ashram on the banks of the Sabarmati River, admire the exquisite stone filigree at Sidi Saiyyed Mosque, and visit the grand Swaminarayan Akshardham Temple in Gandhinagar.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Sabarmati Ashram Visit",
+          "Sidi Saiyyed Mosque",
+          "Akshardham Temple Exhibition",
+          "Visit to Akshardham Temple, Bala Hanuman Temple, Lakhota Museum"
+        ],
+        "hotel": "Ahmedabad Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Jamnagar Heritage: Lakhota Lake & Bala Hanuman Temple",
+        "description": "Visit Jamnagar, the jewel of Kathiawar. Explore the picturesque Lakhota Palace and Lake situated in the center of the lake, followed by the world-famous Bala Hanuman Temple, renowned for continuous non-stop chanting of Ram Dhun since 1964.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Lakhota Lake & Museum",
+          "Bala Hanuman Temple Ram Dhun",
+          "Visit to Lakhota Lake, Temples of Jamnagar, Nageshwar Jyotirling Temple"
+        ],
+        "hotel": "Jamnagar Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Devbhoomi Dwarka: Dwarkadhish Temple, Bet Dwarka & Nageshwar Jyotirlinga",
+        "description": "Immerse yourself in divine spirituality. Attend morning Aarti at the sacred Dwarkadhish Temple. Take a scenic ferry ride across the Gulf of Kutch to Bet Dwarka, visit the revered Nageshwar Jyotirlinga Temple (one of the 12 Jyotirlingas), and pay homage at Rukmini Devi Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Dwarkadhish Temple Darshan",
+          "Ferry to Bet Dwarka",
+          "Nageshwar Jyotirlinga Visit",
+          "Rukmini Devi Temple"
+        ],
+        "hotel": "Dwarka Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Morning Breakfast & Departure from Diu",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Ahmedabad Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 2,
+        "city": "Ahmedabad",
+        "rating": "4.7"
+      },
+      {
+        "name": "Jamnagar Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Jamnagar",
+        "rating": "4.7"
+      },
+      {
+        "name": "Dwarka Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Dwarka",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      },
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Diu",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Ahmedabad",
+      "Jamnagar",
+      "Dwarka",
+      "Somnath",
+      "Diu"
+    ],
+    "citySlugs": [
+      "ahmedabad",
+      "jamnagar",
+      "dwarka",
+      "somnath",
+      "diu"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Beach & Heritage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-experiential-rann-utsav-with-divine-gujarat-8n-9d",
+    "name": "Experiential Rann Utsav with Divine Gujarat (8N/9D)",
+    "slug": "diu-experiential-rann-utsav-with-divine-gujarat-8n-9d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 9,
+    "durationNights": 8,
+    "startingPrice": 61392,
+    "discountPrice": 65996,
+    "rating": 4.8,
+    "reviewsCount": 151,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Ahmedabad (1N) + Bhuj (2N) + Jamnagar (1N) + Dwarka (1N) + Somnath (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Culture & Heritage Tour",
+      "Cultural Evening",
+      "Complimentary Hi-Tea served with Veg Snack(s)"
+    ],
+    "inclusions": [
+      "8 Nights accommodation across Ahmedabad, Bhuj, Jamnagar, Dwarka, Somnath, Diu in verified 5 Star & 4 Star Hotels & 5 Star Camp",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Ahmedabad - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Ahmedabad. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Ahmedabad",
+          "Check-in & Evening Leisure",
+          "Culture & Heritage Tour"
+        ],
+        "hotel": "Ahmedabad Selected Hotel (5 Star & 4 Star Hotels & 5 Star Camp)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kutch Heritage & White Rann Sunset Excursion",
+        "description": "Explore Bhuj's historic royal palaces including Aina Mahal and Prag Mahal. Head out to the breathtaking White Rann of Kutch to witness the mesmerizing salt desert sunset over infinite white sands.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Aina Mahal & Prag Mahal",
+          "White Rann of Kutch Sunset",
+          "Kutch Handicrafts & Textile Villages",
+          "Cultural Evening"
+        ],
+        "hotel": "Bhuj Selected Hotel (5 Star & 4 Star Hotels & 5 Star Camp)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Kutch Heritage & White Rann Sunset Excursion",
+        "description": "Explore Bhuj's historic royal palaces including Aina Mahal and Prag Mahal. Head out to the breathtaking White Rann of Kutch to witness the mesmerizing salt desert sunset over infinite white sands.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Aina Mahal & Prag Mahal",
+          "White Rann of Kutch Sunset",
+          "Kutch Handicrafts & Textile Villages",
+          "Complimentary Hi-Tea served with Veg Snack(s)"
+        ],
+        "hotel": "Bhuj Selected Hotel (5 Star & 4 Star Hotels & 5 Star Camp)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Jamnagar Heritage: Lakhota Lake & Bala Hanuman Temple",
+        "description": "Visit Jamnagar, the jewel of Kathiawar. Explore the picturesque Lakhota Palace and Lake situated in the center of the lake, followed by the world-famous Bala Hanuman Temple, renowned for continuous non-stop chanting of Ram Dhun since 1964.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Lakhota Lake & Museum",
+          "Bala Hanuman Temple Ram Dhun"
+        ],
+        "hotel": "Jamnagar Selected Hotel (5 Star & 4 Star Hotels & 5 Star Camp)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Devbhoomi Dwarka: Dwarkadhish Temple, Bet Dwarka & Nageshwar Jyotirlinga",
+        "description": "Immerse yourself in divine spirituality. Attend morning Aarti at the sacred Dwarkadhish Temple. Take a scenic ferry ride across the Gulf of Kutch to Bet Dwarka, visit the revered Nageshwar Jyotirlinga Temple (one of the 12 Jyotirlingas), and pay homage at Rukmini Devi Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Dwarkadhish Temple Darshan",
+          "Ferry to Bet Dwarka",
+          "Nageshwar Jyotirlinga Visit",
+          "Rukmini Devi Temple"
+        ],
+        "hotel": "Dwarka Selected Hotel (5 Star & 4 Star Hotels & 5 Star Camp)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (5 Star & 4 Star Hotels & 5 Star Camp)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (5 Star & 4 Star Hotels & 5 Star Camp)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (5 Star & 4 Star Hotels & 5 Star Camp)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Morning Breakfast & Departure from Somnath",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Ahmedabad Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels & 5 Star Camp",
+        "nights": 1,
+        "city": "Ahmedabad",
+        "rating": "4.7"
+      },
+      {
+        "name": "Bhuj Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels & 5 Star Camp",
+        "nights": 2,
+        "city": "Bhuj",
+        "rating": "4.7"
+      },
+      {
+        "name": "Jamnagar Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels & 5 Star Camp",
+        "nights": 1,
+        "city": "Jamnagar",
+        "rating": "4.7"
+      },
+      {
+        "name": "Dwarka Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels & 5 Star Camp",
+        "nights": 1,
+        "city": "Dwarka",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels & 5 Star Camp",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Ahmedabad",
+      "Bhuj",
+      "Jamnagar",
+      "Dwarka",
+      "Somnath",
+      "Diu"
+    ],
+    "citySlugs": [
+      "ahmedabad",
+      "bhuj",
+      "jamnagar",
+      "dwarka",
+      "somnath",
+      "diu"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Heritage & Culture",
+    "hotelCategory": "5 Star & 4 Star Hotels & 5 Star Camp",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-spiritual-detox-in-incredible-gujarat-from-rajkot-5n-6d",
+    "name": "Spiritual Detox in Incredible Gujarat From Rajkot (5N/6D)",
+    "slug": "diu-spiritual-detox-in-incredible-gujarat-from-rajkot-5n-6d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 24053,
+    "discountPrice": 25857,
+    "rating": 4.8,
+    "reviewsCount": 195,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Rajkot (1N) + Jamnagar (1N) + Dwarka (1N) + Somnath (1N) + Diu (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Visit to Bala Hanuman Temple, Lakhota Museum, Lakhota Lake",
+      "Visit to Bet Dwarka, Rukmani Temple, Dwarkadhish Temple",
+      "Visit to Nageshwar Jyotirling Temple, Somnath Temple, Kirti Mandir (Mahatma Gandhi'S Birthplace)"
+    ],
+    "inclusions": [
+      "5 Nights accommodation across Rajkot, Jamnagar, Dwarka, Somnath, Diu in verified 3 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Rajkot - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Rajkot. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Rajkot",
+          "Check-in & Evening Leisure",
+          "Visit to Bala Hanuman Temple, Lakhota Museum, Lakhota Lake"
+        ],
+        "hotel": "Rajkot Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Jamnagar Heritage: Lakhota Lake & Bala Hanuman Temple",
+        "description": "Visit Jamnagar, the jewel of Kathiawar. Explore the picturesque Lakhota Palace and Lake situated in the center of the lake, followed by the world-famous Bala Hanuman Temple, renowned for continuous non-stop chanting of Ram Dhun since 1964.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Lakhota Lake & Museum",
+          "Bala Hanuman Temple Ram Dhun",
+          "Visit to Bet Dwarka, Rukmani Temple, Dwarkadhish Temple"
+        ],
+        "hotel": "Jamnagar Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Devbhoomi Dwarka: Dwarkadhish Temple, Bet Dwarka & Nageshwar Jyotirlinga",
+        "description": "Immerse yourself in divine spirituality. Attend morning Aarti at the sacred Dwarkadhish Temple. Take a scenic ferry ride across the Gulf of Kutch to Bet Dwarka, visit the revered Nageshwar Jyotirlinga Temple (one of the 12 Jyotirlingas), and pay homage at Rukmini Devi Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Dwarkadhish Temple Darshan",
+          "Ferry to Bet Dwarka",
+          "Nageshwar Jyotirlinga Visit",
+          "Rukmini Devi Temple"
+        ],
+        "hotel": "Dwarka Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Morning Breakfast & Departure from Diu",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rajkot Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Rajkot",
+        "rating": "4.7"
+      },
+      {
+        "name": "Jamnagar Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Jamnagar",
+        "rating": "4.7"
+      },
+      {
+        "name": "Dwarka Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Dwarka",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      },
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Diu",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Rajkot",
+      "Jamnagar",
+      "Dwarka",
+      "Somnath",
+      "Diu"
+    ],
+    "citySlugs": [
+      "rajkot",
+      "jamnagar",
+      "dwarka",
+      "somnath",
+      "diu"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Pilgrimage & Coastal",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-wild-lions-of-gujarat-6n-7d",
+    "name": "Wild Lions of Gujarat (6N/7D)",
+    "slug": "diu-wild-lions-of-gujarat-6n-7d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 30784,
+    "discountPrice": 33093,
+    "rating": 4.8,
+    "reviewsCount": 130,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Sasan Gir (2N) + Diu (3N) + Ahmedabad (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Visit to Gir National Park, Nagoa Beach, Gir Museum"
+    ],
+    "inclusions": [
+      "6 Nights accommodation across Sasan Gir, Diu, Ahmedabad in verified 3 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Sasan Gir - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Sasan Gir. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Sasan Gir",
+          "Check-in & Evening Leisure",
+          "Visit to Gir National Park, Nagoa Beach, Gir Museum"
+        ],
+        "hotel": "Sasan Gir Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Sasan Gir National Park: Wilderness & Asiatic Lion Safari",
+        "description": "Embark on an exhilarating open-top jeep safari inside Sasan Gir National Park, the sole abode of Asiatic Lions in the world. Spot spotted deer, sambar, nilgai, marsh crocodiles, and royal lions in their natural dry deciduous forest habitat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gir Jungle Jeep Safari",
+          "Devalia Safari Park Tour",
+          "Crocodile Breeding Centre Visit"
+        ],
+        "hotel": "Sasan Gir Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Ahmedabad Heritage Tour: Sabarmati Ashram & Akshardham",
+        "description": "Explore Gujarat's premier heritage city. Visit Mahatma Gandhi's serene Sabarmati Ashram on the banks of the Sabarmati River, admire the exquisite stone filigree at Sidi Saiyyed Mosque, and visit the grand Swaminarayan Akshardham Temple in Gandhinagar.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Sabarmati Ashram Visit",
+          "Sidi Saiyyed Mosque",
+          "Akshardham Temple Exhibition"
+        ],
+        "hotel": "Ahmedabad Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Morning Breakfast & Departure from Ahmedabad",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Sasan Gir Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 2,
+        "city": "Sasan Gir",
+        "rating": "4.7"
+      },
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 3,
+        "city": "Diu",
+        "rating": "4.7"
+      },
+      {
+        "name": "Ahmedabad Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Ahmedabad",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Sasan Gir",
+      "Diu",
+      "Ahmedabad"
+    ],
+    "citySlugs": [
+      "sasan-gir",
+      "diu",
+      "ahmedabad"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Wildlife & Beach",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-pristine-diu-and-gir-4n-5d",
+    "name": "Pristine Diu and Gir (4N/5D)",
+    "slug": "diu-pristine-diu-and-gir-4n-5d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 42652,
+    "discountPrice": 45851,
+    "rating": 4.8,
+    "reviewsCount": 213,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Diu (2N) + Sasan Gir (2N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Visit to Nagoa Beach, St Paul Chruch, Diu Fort",
+      "Visit to Diu Fortress"
+    ],
+    "inclusions": [
+      "4 Nights accommodation across Diu, Sasan Gir in verified 5 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Diu - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Diu. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Diu",
+          "Check-in & Evening Leisure",
+          "Visit to Nagoa Beach, St Paul Chruch, Diu Fort"
+        ],
+        "hotel": "Diu Selected Hotel (5 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (5 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Sasan Gir National Park: Wilderness & Asiatic Lion Safari",
+        "description": "Embark on an exhilarating open-top jeep safari inside Sasan Gir National Park, the sole abode of Asiatic Lions in the world. Spot spotted deer, sambar, nilgai, marsh crocodiles, and royal lions in their natural dry deciduous forest habitat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gir Jungle Jeep Safari",
+          "Devalia Safari Park Tour",
+          "Crocodile Breeding Centre Visit"
+        ],
+        "hotel": "Sasan Gir Selected Hotel (5 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Sasan Gir National Park: Wilderness & Asiatic Lion Safari",
+        "description": "Embark on an exhilarating open-top jeep safari inside Sasan Gir National Park, the sole abode of Asiatic Lions in the world. Spot spotted deer, sambar, nilgai, marsh crocodiles, and royal lions in their natural dry deciduous forest habitat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gir Jungle Jeep Safari",
+          "Devalia Safari Park Tour",
+          "Crocodile Breeding Centre Visit"
+        ],
+        "hotel": "Sasan Gir Selected Hotel (5 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Morning Breakfast & Departure from Sasan Gir",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "5 Star Hotels",
+        "nights": 2,
+        "city": "Diu",
+        "rating": "4.7"
+      },
+      {
+        "name": "Sasan Gir Selected Deluxe Hotel / Resort",
+        "category": "5 Star Hotels",
+        "nights": 2,
+        "city": "Sasan Gir",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Diu",
+      "Sasan Gir"
+    ],
+    "citySlugs": [
+      "diu",
+      "sasan-gir"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Wildlife & Beach",
+    "hotelCategory": "5 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-diu-and-gir-holiday-from-rajkot-wildlife-special-4n-5d",
+    "name": "Diu and Gir Holiday from Rajkot - Wildlife Special (4N/5D)",
+    "slug": "diu-diu-and-gir-holiday-from-rajkot-wildlife-special-4n-5d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 23623,
+    "discountPrice": 25395,
+    "rating": 4.8,
+    "reviewsCount": 151,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Diu (2N) + Sasan Gir (2N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Visit to Nagoa Beach, St Paul Chruch, Diu Fort",
+      "Visit to Diu Fortress"
+    ],
+    "inclusions": [
+      "4 Nights accommodation across Diu, Sasan Gir in verified 3 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Diu - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Diu. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Diu",
+          "Check-in & Evening Leisure",
+          "Visit to Nagoa Beach, St Paul Chruch, Diu Fort"
+        ],
+        "hotel": "Diu Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Sasan Gir National Park: Wilderness & Asiatic Lion Safari",
+        "description": "Embark on an exhilarating open-top jeep safari inside Sasan Gir National Park, the sole abode of Asiatic Lions in the world. Spot spotted deer, sambar, nilgai, marsh crocodiles, and royal lions in their natural dry deciduous forest habitat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gir Jungle Jeep Safari",
+          "Devalia Safari Park Tour",
+          "Crocodile Breeding Centre Visit"
+        ],
+        "hotel": "Sasan Gir Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Sasan Gir National Park: Wilderness & Asiatic Lion Safari",
+        "description": "Embark on an exhilarating open-top jeep safari inside Sasan Gir National Park, the sole abode of Asiatic Lions in the world. Spot spotted deer, sambar, nilgai, marsh crocodiles, and royal lions in their natural dry deciduous forest habitat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gir Jungle Jeep Safari",
+          "Devalia Safari Park Tour",
+          "Crocodile Breeding Centre Visit"
+        ],
+        "hotel": "Sasan Gir Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Morning Breakfast & Departure from Sasan Gir",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 2,
+        "city": "Diu",
+        "rating": "4.7"
+      },
+      {
+        "name": "Sasan Gir Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 2,
+        "city": "Sasan Gir",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Diu",
+      "Sasan Gir"
+    ],
+    "citySlugs": [
+      "diu",
+      "sasan-gir"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Wildlife & Beach",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-explore-gujarat-in-8-days-with-statue-of-unity-7n-8d",
+    "name": "Explore Gujarat in 8 Days with Statue of Unity (7N/8D)",
+    "slug": "diu-explore-gujarat-in-8-days-with-statue-of-unity-7n-8d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 74513,
+    "discountPrice": 80101,
+    "rating": 4.8,
+    "reviewsCount": 173,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Ahmedabad (1N) + Dwarka (1N) + Somnath (1N) + Sasan Gir (1N) + Diu (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Excursion to Statue of Unity",
+      "Visit to Sabarmati Ashram, Adalaj Stepwell, Akshardham Temple",
+      "Visit to Dwarkadhish Temple, Nageshwar Jyotirling Temple, Bet Dwarka"
+    ],
+    "inclusions": [
+      "7 Nights accommodation across Ahmedabad, Dwarka, Somnath, Sasan Gir, Diu in verified 5 Star & 4 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Ahmedabad - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Ahmedabad. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Ahmedabad",
+          "Check-in & Evening Leisure",
+          "Excursion to Statue of Unity"
+        ],
+        "hotel": "Ahmedabad Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Devbhoomi Dwarka: Dwarkadhish Temple, Bet Dwarka & Nageshwar Jyotirlinga",
+        "description": "Immerse yourself in divine spirituality. Attend morning Aarti at the sacred Dwarkadhish Temple. Take a scenic ferry ride across the Gulf of Kutch to Bet Dwarka, visit the revered Nageshwar Jyotirlinga Temple (one of the 12 Jyotirlingas), and pay homage at Rukmini Devi Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Dwarkadhish Temple Darshan",
+          "Ferry to Bet Dwarka",
+          "Nageshwar Jyotirlinga Visit",
+          "Rukmini Devi Temple"
+        ],
+        "hotel": "Dwarka Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Sasan Gir National Park: Wilderness & Asiatic Lion Safari",
+        "description": "Embark on an exhilarating open-top jeep safari inside Sasan Gir National Park, the sole abode of Asiatic Lions in the world. Spot spotted deer, sambar, nilgai, marsh crocodiles, and royal lions in their natural dry deciduous forest habitat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gir Jungle Jeep Safari",
+          "Devalia Safari Park Tour",
+          "Crocodile Breeding Centre Visit"
+        ],
+        "hotel": "Sasan Gir Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Morning Breakfast & Departure from Diu",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Ahmedabad Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Ahmedabad",
+        "rating": "4.7"
+      },
+      {
+        "name": "Dwarka Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Dwarka",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      },
+      {
+        "name": "Sasan Gir Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Sasan Gir",
+        "rating": "4.7"
+      },
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Diu",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Ahmedabad",
+      "Dwarka",
+      "Somnath",
+      "Sasan Gir",
+      "Diu"
+    ],
+    "citySlugs": [
+      "ahmedabad",
+      "dwarka",
+      "somnath",
+      "sasan-gir",
+      "diu"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Beach & Heritage",
+    "hotelCategory": "5 Star & 4 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-the-gujarat-legacy-trail-7n-8d",
+    "name": "The Gujarat Legacy Trail (7N/8D)",
+    "slug": "diu-the-gujarat-legacy-trail-7n-8d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 74513,
+    "discountPrice": 80101,
+    "rating": 4.8,
+    "reviewsCount": 160,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Ahmedabad (1N) + Dwarka (1N) + Somnath (1N) + Sasan Gir (1N) + Diu (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Excursion to Statue of Unity",
+      "Visit to Sabarmati Ashram, Adalaj Stepwell, Akshardham Temple",
+      "Visit to Dwarkadhish Temple, Nageshwar Jyotirling Temple, Bet Dwarka"
+    ],
+    "inclusions": [
+      "7 Nights accommodation across Ahmedabad, Dwarka, Somnath, Sasan Gir, Diu in verified 5 Star & 4 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Ahmedabad - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Ahmedabad. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Ahmedabad",
+          "Check-in & Evening Leisure",
+          "Excursion to Statue of Unity"
+        ],
+        "hotel": "Ahmedabad Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Devbhoomi Dwarka: Dwarkadhish Temple, Bet Dwarka & Nageshwar Jyotirlinga",
+        "description": "Immerse yourself in divine spirituality. Attend morning Aarti at the sacred Dwarkadhish Temple. Take a scenic ferry ride across the Gulf of Kutch to Bet Dwarka, visit the revered Nageshwar Jyotirlinga Temple (one of the 12 Jyotirlingas), and pay homage at Rukmini Devi Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Dwarkadhish Temple Darshan",
+          "Ferry to Bet Dwarka",
+          "Nageshwar Jyotirlinga Visit",
+          "Rukmini Devi Temple"
+        ],
+        "hotel": "Dwarka Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Sasan Gir National Park: Wilderness & Asiatic Lion Safari",
+        "description": "Embark on an exhilarating open-top jeep safari inside Sasan Gir National Park, the sole abode of Asiatic Lions in the world. Spot spotted deer, sambar, nilgai, marsh crocodiles, and royal lions in their natural dry deciduous forest habitat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gir Jungle Jeep Safari",
+          "Devalia Safari Park Tour",
+          "Crocodile Breeding Centre Visit"
+        ],
+        "hotel": "Sasan Gir Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (5 Star & 4 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Morning Breakfast & Departure from Diu",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Ahmedabad Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Ahmedabad",
+        "rating": "4.7"
+      },
+      {
+        "name": "Dwarka Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Dwarka",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      },
+      {
+        "name": "Sasan Gir Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Sasan Gir",
+        "rating": "4.7"
+      },
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star Hotels",
+        "nights": 1,
+        "city": "Diu",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Ahmedabad",
+      "Dwarka",
+      "Somnath",
+      "Sasan Gir",
+      "Diu"
+    ],
+    "citySlugs": [
+      "ahmedabad",
+      "dwarka",
+      "somnath",
+      "sasan-gir",
+      "diu"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Heritage & Culture",
+    "hotelCategory": "5 Star & 4 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-spiritual-retreat-in-gujarat-and-diu-7n-8d",
+    "name": "Spiritual Retreat in Gujarat and Diu (7N/8D)",
+    "slug": "diu-spiritual-retreat-in-gujarat-and-diu-7n-8d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 37022,
+    "discountPrice": 39799,
+    "rating": 4.8,
+    "reviewsCount": 209,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Ahmedabad (1N) + Dwarka (1N) + Somnath (1N) + Sasan Gir (1N) + Diu (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Visit to Sabarmati Ashram, Adalaj Stepwell, Akshardham Temple",
+      "Visit to Dwarkadhish Temple, Nageshwar Jyotirling Temple, Bet Dwarka",
+      "Visit to House of MG, Somnath Temple, Bhalka Tirtha"
+    ],
+    "inclusions": [
+      "7 Nights accommodation across Ahmedabad, Dwarka, Somnath, Sasan Gir, Diu in verified 4 Star & 3 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Ahmedabad - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Ahmedabad. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Ahmedabad",
+          "Check-in & Evening Leisure",
+          "Visit to Sabarmati Ashram, Adalaj Stepwell, Akshardham Temple"
+        ],
+        "hotel": "Ahmedabad Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Devbhoomi Dwarka: Dwarkadhish Temple, Bet Dwarka & Nageshwar Jyotirlinga",
+        "description": "Immerse yourself in divine spirituality. Attend morning Aarti at the sacred Dwarkadhish Temple. Take a scenic ferry ride across the Gulf of Kutch to Bet Dwarka, visit the revered Nageshwar Jyotirlinga Temple (one of the 12 Jyotirlingas), and pay homage at Rukmini Devi Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Dwarkadhish Temple Darshan",
+          "Ferry to Bet Dwarka",
+          "Nageshwar Jyotirlinga Visit",
+          "Rukmini Devi Temple"
+        ],
+        "hotel": "Dwarka Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Sasan Gir National Park: Wilderness & Asiatic Lion Safari",
+        "description": "Embark on an exhilarating open-top jeep safari inside Sasan Gir National Park, the sole abode of Asiatic Lions in the world. Spot spotted deer, sambar, nilgai, marsh crocodiles, and royal lions in their natural dry deciduous forest habitat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gir Jungle Jeep Safari",
+          "Devalia Safari Park Tour",
+          "Crocodile Breeding Centre Visit"
+        ],
+        "hotel": "Sasan Gir Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Morning Breakfast & Departure from Diu",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Ahmedabad Selected Deluxe Hotel / Resort",
+        "category": "4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Ahmedabad",
+        "rating": "4.7"
+      },
+      {
+        "name": "Dwarka Selected Deluxe Hotel / Resort",
+        "category": "4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Dwarka",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      },
+      {
+        "name": "Sasan Gir Selected Deluxe Hotel / Resort",
+        "category": "4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Sasan Gir",
+        "rating": "4.7"
+      },
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Diu",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Ahmedabad",
+      "Dwarka",
+      "Somnath",
+      "Sasan Gir",
+      "Diu"
+    ],
+    "citySlugs": [
+      "ahmedabad",
+      "dwarka",
+      "somnath",
+      "sasan-gir",
+      "diu"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Pilgrimage & Coastal",
+    "hotelCategory": "4 Star & 3 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-week-long-gujarat-holiday-8n-9d",
+    "name": "Week-Long Gujarat Holiday (8N/9D)",
+    "slug": "diu-week-long-gujarat-holiday-8n-9d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 9,
+    "durationNights": 8,
+    "startingPrice": 35289,
+    "discountPrice": 37936,
+    "rating": 4.8,
+    "reviewsCount": 178,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Ahmedabad (1N) + Bhuj (2N) + Jamnagar (1N) + Dwarka (1N) + Somnath (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Visit to Siddi Saiyed Mosque, Sabarmati Ashram, Akshardham Temple",
+      "Visit to Aaina Mahal, Prag Mahal, Chatardi",
+      "Visit to White Rann, Lakhota Museum, Lakhota Lake"
+    ],
+    "inclusions": [
+      "8 Nights accommodation across Ahmedabad, Bhuj, Jamnagar, Dwarka, Somnath, Diu in verified 3 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Ahmedabad - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Ahmedabad. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Ahmedabad",
+          "Check-in & Evening Leisure",
+          "Visit to Siddi Saiyed Mosque, Sabarmati Ashram, Akshardham Temple"
+        ],
+        "hotel": "Ahmedabad Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kutch Heritage & White Rann Sunset Excursion",
+        "description": "Explore Bhuj's historic royal palaces including Aina Mahal and Prag Mahal. Head out to the breathtaking White Rann of Kutch to witness the mesmerizing salt desert sunset over infinite white sands.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Aina Mahal & Prag Mahal",
+          "White Rann of Kutch Sunset",
+          "Kutch Handicrafts & Textile Villages",
+          "Visit to Aaina Mahal, Prag Mahal, Chatardi"
+        ],
+        "hotel": "Bhuj Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Kutch Heritage & White Rann Sunset Excursion",
+        "description": "Explore Bhuj's historic royal palaces including Aina Mahal and Prag Mahal. Head out to the breathtaking White Rann of Kutch to witness the mesmerizing salt desert sunset over infinite white sands.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Aina Mahal & Prag Mahal",
+          "White Rann of Kutch Sunset",
+          "Kutch Handicrafts & Textile Villages",
+          "Visit to White Rann, Lakhota Museum, Lakhota Lake"
+        ],
+        "hotel": "Bhuj Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Jamnagar Heritage: Lakhota Lake & Bala Hanuman Temple",
+        "description": "Visit Jamnagar, the jewel of Kathiawar. Explore the picturesque Lakhota Palace and Lake situated in the center of the lake, followed by the world-famous Bala Hanuman Temple, renowned for continuous non-stop chanting of Ram Dhun since 1964.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Lakhota Lake & Museum",
+          "Bala Hanuman Temple Ram Dhun"
+        ],
+        "hotel": "Jamnagar Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Devbhoomi Dwarka: Dwarkadhish Temple, Bet Dwarka & Nageshwar Jyotirlinga",
+        "description": "Immerse yourself in divine spirituality. Attend morning Aarti at the sacred Dwarkadhish Temple. Take a scenic ferry ride across the Gulf of Kutch to Bet Dwarka, visit the revered Nageshwar Jyotirlinga Temple (one of the 12 Jyotirlingas), and pay homage at Rukmini Devi Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Dwarkadhish Temple Darshan",
+          "Ferry to Bet Dwarka",
+          "Nageshwar Jyotirlinga Visit",
+          "Rukmini Devi Temple"
+        ],
+        "hotel": "Dwarka Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Morning Breakfast & Departure from Somnath",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Ahmedabad Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Ahmedabad",
+        "rating": "4.7"
+      },
+      {
+        "name": "Bhuj Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 2,
+        "city": "Bhuj",
+        "rating": "4.7"
+      },
+      {
+        "name": "Jamnagar Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Jamnagar",
+        "rating": "4.7"
+      },
+      {
+        "name": "Dwarka Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Dwarka",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Ahmedabad",
+      "Bhuj",
+      "Jamnagar",
+      "Dwarka",
+      "Somnath",
+      "Diu"
+    ],
+    "citySlugs": [
+      "ahmedabad",
+      "bhuj",
+      "jamnagar",
+      "dwarka",
+      "somnath",
+      "diu"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Beach & Heritage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-spiritual-retreat-in-gujarat-and-diu-land-only-7n-8d",
+    "name": "Spiritual Retreat in Gujarat and Diu (land only) (7N/8D)",
+    "slug": "diu-spiritual-retreat-in-gujarat-and-diu-land-only-7n-8d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 37022,
+    "discountPrice": 39799,
+    "rating": 4.8,
+    "reviewsCount": 199,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Ahmedabad (1N) + Dwarka (1N) + Somnath (1N) + Sasan Gir (1N) + Diu (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Visit to Sabarmati Ashram, Adalaj Stepwell, Akshardham Temple",
+      "Visit to Dwarkadhish Temple, Nageshwar Jyotirling Temple, Bet Dwarka",
+      "Visit to House of MG, Somnath Temple, Bhalka Tirtha"
+    ],
+    "inclusions": [
+      "7 Nights accommodation across Ahmedabad, Dwarka, Somnath, Sasan Gir, Diu in verified 4 Star & 3 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Ahmedabad - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Ahmedabad. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Ahmedabad",
+          "Check-in & Evening Leisure",
+          "Visit to Sabarmati Ashram, Adalaj Stepwell, Akshardham Temple"
+        ],
+        "hotel": "Ahmedabad Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Devbhoomi Dwarka: Dwarkadhish Temple, Bet Dwarka & Nageshwar Jyotirlinga",
+        "description": "Immerse yourself in divine spirituality. Attend morning Aarti at the sacred Dwarkadhish Temple. Take a scenic ferry ride across the Gulf of Kutch to Bet Dwarka, visit the revered Nageshwar Jyotirlinga Temple (one of the 12 Jyotirlingas), and pay homage at Rukmini Devi Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Dwarkadhish Temple Darshan",
+          "Ferry to Bet Dwarka",
+          "Nageshwar Jyotirlinga Visit",
+          "Rukmini Devi Temple"
+        ],
+        "hotel": "Dwarka Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Sasan Gir National Park: Wilderness & Asiatic Lion Safari",
+        "description": "Embark on an exhilarating open-top jeep safari inside Sasan Gir National Park, the sole abode of Asiatic Lions in the world. Spot spotted deer, sambar, nilgai, marsh crocodiles, and royal lions in their natural dry deciduous forest habitat.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Gir Jungle Jeep Safari",
+          "Devalia Safari Park Tour",
+          "Crocodile Breeding Centre Visit"
+        ],
+        "hotel": "Sasan Gir Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Morning Breakfast & Departure from Diu",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Ahmedabad Selected Deluxe Hotel / Resort",
+        "category": "4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Ahmedabad",
+        "rating": "4.7"
+      },
+      {
+        "name": "Dwarka Selected Deluxe Hotel / Resort",
+        "category": "4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Dwarka",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      },
+      {
+        "name": "Sasan Gir Selected Deluxe Hotel / Resort",
+        "category": "4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Sasan Gir",
+        "rating": "4.7"
+      },
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Diu",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Ahmedabad",
+      "Dwarka",
+      "Somnath",
+      "Sasan Gir",
+      "Diu"
+    ],
+    "citySlugs": [
+      "ahmedabad",
+      "dwarka",
+      "somnath",
+      "sasan-gir",
+      "diu"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Pilgrimage & Coastal",
+    "hotelCategory": "4 Star & 3 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-week-long-gujarat-holiday-8n-9d-v19",
+    "name": "Week-Long Gujarat Holiday (8N/9D)",
+    "slug": "diu-week-long-gujarat-holiday-8n-9d-v19",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 9,
+    "durationNights": 8,
+    "startingPrice": 41746,
+    "discountPrice": 44877,
+    "rating": 4.8,
+    "reviewsCount": 208,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Ahmedabad (1N) + Bhuj (2N) + Jamnagar (1N) + Dwarka (1N) + Somnath (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Darshan Assistance",
+      "Rudrabhishek Puja",
+      "Guide Services"
+    ],
+    "inclusions": [
+      "8 Nights accommodation across Ahmedabad, Bhuj, Jamnagar, Dwarka, Somnath, Diu in verified 3 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Ahmedabad - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Ahmedabad. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Ahmedabad",
+          "Check-in & Evening Leisure",
+          "Darshan Assistance"
+        ],
+        "hotel": "Ahmedabad Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Kutch Heritage & White Rann Sunset Excursion",
+        "description": "Explore Bhuj's historic royal palaces including Aina Mahal and Prag Mahal. Head out to the breathtaking White Rann of Kutch to witness the mesmerizing salt desert sunset over infinite white sands.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Aina Mahal & Prag Mahal",
+          "White Rann of Kutch Sunset",
+          "Kutch Handicrafts & Textile Villages",
+          "Rudrabhishek Puja"
+        ],
+        "hotel": "Bhuj Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Kutch Heritage & White Rann Sunset Excursion",
+        "description": "Explore Bhuj's historic royal palaces including Aina Mahal and Prag Mahal. Head out to the breathtaking White Rann of Kutch to witness the mesmerizing salt desert sunset over infinite white sands.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Aina Mahal & Prag Mahal",
+          "White Rann of Kutch Sunset",
+          "Kutch Handicrafts & Textile Villages",
+          "Guide Services"
+        ],
+        "hotel": "Bhuj Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Jamnagar Heritage: Lakhota Lake & Bala Hanuman Temple",
+        "description": "Visit Jamnagar, the jewel of Kathiawar. Explore the picturesque Lakhota Palace and Lake situated in the center of the lake, followed by the world-famous Bala Hanuman Temple, renowned for continuous non-stop chanting of Ram Dhun since 1964.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Lakhota Lake & Museum",
+          "Bala Hanuman Temple Ram Dhun"
+        ],
+        "hotel": "Jamnagar Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Devbhoomi Dwarka: Dwarkadhish Temple, Bet Dwarka & Nageshwar Jyotirlinga",
+        "description": "Immerse yourself in divine spirituality. Attend morning Aarti at the sacred Dwarkadhish Temple. Take a scenic ferry ride across the Gulf of Kutch to Bet Dwarka, visit the revered Nageshwar Jyotirlinga Temple (one of the 12 Jyotirlingas), and pay homage at Rukmini Devi Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Dwarkadhish Temple Darshan",
+          "Ferry to Bet Dwarka",
+          "Nageshwar Jyotirlinga Visit",
+          "Rukmini Devi Temple"
+        ],
+        "hotel": "Dwarka Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Morning Breakfast & Departure from Somnath",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Ahmedabad Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Ahmedabad",
+        "rating": "4.7"
+      },
+      {
+        "name": "Bhuj Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 2,
+        "city": "Bhuj",
+        "rating": "4.7"
+      },
+      {
+        "name": "Jamnagar Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Jamnagar",
+        "rating": "4.7"
+      },
+      {
+        "name": "Dwarka Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Dwarka",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Ahmedabad",
+      "Bhuj",
+      "Jamnagar",
+      "Dwarka",
+      "Somnath",
+      "Diu"
+    ],
+    "citySlugs": [
+      "ahmedabad",
+      "bhuj",
+      "jamnagar",
+      "dwarka",
+      "somnath",
+      "diu"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Beach & Heritage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-breathtaking-vacation-in-gujarat-8n-9d-v20",
+    "name": "Breathtaking Vacation in Gujarat (8N/9D)",
+    "slug": "diu-breathtaking-vacation-in-gujarat-8n-9d-v20",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 9,
+    "durationNights": 8,
+    "startingPrice": 41824,
+    "discountPrice": 44961,
+    "rating": 4.8,
+    "reviewsCount": 146,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Ahmedabad (2N) + Jamnagar (1N) + Dwarka (1N) + Somnath (1N) + Diu (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Visit to Gandhi Ashram, Vaishno Devi Temple, Iskon Temple",
+      "Visit to Akshardham Temple, Bala Hanuman Temple, Lakhota Museum",
+      "Visit to Lakhota Lake, Temples of Jamnagar, Nageshwar Jyotirling Temple"
+    ],
+    "inclusions": [
+      "8 Nights accommodation across Ahmedabad, Jamnagar, Dwarka, Somnath, Diu in verified 3 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Ahmedabad - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Ahmedabad. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Ahmedabad",
+          "Check-in & Evening Leisure",
+          "Visit to Gandhi Ashram, Vaishno Devi Temple, Iskon Temple"
+        ],
+        "hotel": "Ahmedabad Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Ahmedabad Heritage Tour: Sabarmati Ashram & Akshardham",
+        "description": "Explore Gujarat's premier heritage city. Visit Mahatma Gandhi's serene Sabarmati Ashram on the banks of the Sabarmati River, admire the exquisite stone filigree at Sidi Saiyyed Mosque, and visit the grand Swaminarayan Akshardham Temple in Gandhinagar.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Sabarmati Ashram Visit",
+          "Sidi Saiyyed Mosque",
+          "Akshardham Temple Exhibition",
+          "Visit to Akshardham Temple, Bala Hanuman Temple, Lakhota Museum"
+        ],
+        "hotel": "Ahmedabad Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Jamnagar Heritage: Lakhota Lake & Bala Hanuman Temple",
+        "description": "Visit Jamnagar, the jewel of Kathiawar. Explore the picturesque Lakhota Palace and Lake situated in the center of the lake, followed by the world-famous Bala Hanuman Temple, renowned for continuous non-stop chanting of Ram Dhun since 1964.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Lakhota Lake & Museum",
+          "Bala Hanuman Temple Ram Dhun",
+          "Visit to Lakhota Lake, Temples of Jamnagar, Nageshwar Jyotirling Temple"
+        ],
+        "hotel": "Jamnagar Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Devbhoomi Dwarka: Dwarkadhish Temple, Bet Dwarka & Nageshwar Jyotirlinga",
+        "description": "Immerse yourself in divine spirituality. Attend morning Aarti at the sacred Dwarkadhish Temple. Take a scenic ferry ride across the Gulf of Kutch to Bet Dwarka, visit the revered Nageshwar Jyotirlinga Temple (one of the 12 Jyotirlingas), and pay homage at Rukmini Devi Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Dwarkadhish Temple Darshan",
+          "Ferry to Bet Dwarka",
+          "Nageshwar Jyotirlinga Visit",
+          "Rukmini Devi Temple"
+        ],
+        "hotel": "Dwarka Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Morning Breakfast & Departure from Diu",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Ahmedabad Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 2,
+        "city": "Ahmedabad",
+        "rating": "4.7"
+      },
+      {
+        "name": "Jamnagar Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Jamnagar",
+        "rating": "4.7"
+      },
+      {
+        "name": "Dwarka Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Dwarka",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      },
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Diu",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Ahmedabad",
+      "Jamnagar",
+      "Dwarka",
+      "Somnath",
+      "Diu"
+    ],
+    "citySlugs": [
+      "ahmedabad",
+      "jamnagar",
+      "dwarka",
+      "somnath",
+      "diu"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Beach & Heritage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-diu-diu-spectacular-gujarat-vacation-7n-8d",
+    "name": "Spectacular Gujarat Vacation (7N/8D)",
+    "slug": "diu-spectacular-gujarat-vacation-7n-8d",
+    "destination": "Diu",
+    "destinationSlug": "diu",
+    "state": "Daman and Diu",
+    "stateSlug": "daman-and-diu",
+    "country": "India",
+    "region": "West India",
+    "isInternational": false,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 54001,
+    "discountPrice": 58051,
+    "rating": 4.8,
+    "reviewsCount": 176,
+    "heroImage": "/destinations/diu.jpg",
+    "gallery": [
+      "/destinations/diu.jpg",
+      "/destinations/gujarat.jpg"
+    ],
+    "highlights": [
+      "Verified Stay: Ahmedabad (1N) + Jamnagar (1N) + Dwarka (1N) + Somnath (1N) + Diu (1N)",
+      "Dedicated Private AC Cab for all Transfers & Sightseeing",
+      "Selected Meals (Daily Breakfast & Dinner Included)",
+      "Visit to Gandhi Ashram, Vaishno Devi Temple, Iskon Temple",
+      "Visit to Akshardham Temple, Bala Hanuman Temple, Lakhota Museum",
+      "Visit to Lakhota Lake, Temples of Jamnagar, Nageshwar Jyotirling Temple"
+    ],
+    "inclusions": [
+      "7 Nights accommodation across Ahmedabad, Jamnagar, Dwarka, Somnath, Diu in verified 5 Star & 4 Star & 3 Star Hotels",
+      "Daily Selected Meals Included (Buffet Breakfast & Dinner)",
+      "Dedicated Private AC Vehicle for all intercity transfers & complete sightseeing itinerary",
+      "All toll taxes, interstate state permits, driver allowances & fuel charges included",
+      "24x7 Personal Concierge Support during your trip"
+    ],
+    "exclusions": [
+      "Monument entry tickets, Gir Jungle Safari permits & water sports at Nagoa Beach",
+      "Personal expenses, laundry, telephone charges & tips"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Transfer to Ahmedabad - Evening Leisure",
+        "description": "Arrive at the nearest airport/railway station where our private chauffeur welcomes you. Board your comfortable AC vehicle and transfer to Ahmedabad. Check in to your hotel, freshen up, and enjoy a relaxed evening exploring local markets and savoring local delicacies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival in Ahmedabad",
+          "Check-in & Evening Leisure",
+          "Visit to Gandhi Ashram, Vaishno Devi Temple, Iskon Temple"
+        ],
+        "hotel": "Ahmedabad Selected Hotel (5 Star & 4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Jamnagar Heritage: Lakhota Lake & Bala Hanuman Temple",
+        "description": "Visit Jamnagar, the jewel of Kathiawar. Explore the picturesque Lakhota Palace and Lake situated in the center of the lake, followed by the world-famous Bala Hanuman Temple, renowned for continuous non-stop chanting of Ram Dhun since 1964.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Lakhota Lake & Museum",
+          "Bala Hanuman Temple Ram Dhun",
+          "Visit to Akshardham Temple, Bala Hanuman Temple, Lakhota Museum"
+        ],
+        "hotel": "Jamnagar Selected Hotel (5 Star & 4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Devbhoomi Dwarka: Dwarkadhish Temple, Bet Dwarka & Nageshwar Jyotirlinga",
+        "description": "Immerse yourself in divine spirituality. Attend morning Aarti at the sacred Dwarkadhish Temple. Take a scenic ferry ride across the Gulf of Kutch to Bet Dwarka, visit the revered Nageshwar Jyotirlinga Temple (one of the 12 Jyotirlingas), and pay homage at Rukmini Devi Temple.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Dwarkadhish Temple Darshan",
+          "Ferry to Bet Dwarka",
+          "Nageshwar Jyotirlinga Visit",
+          "Rukmini Devi Temple"
+        ],
+        "hotel": "Dwarka Selected Hotel (5 Star & 4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Somnath Mahadev Jyotirlinga & Bhalka Tirth Holy Visit",
+        "description": "Visit the immortal Somnath Temple situated majestically on the shore of the Arabian Sea. Witness the breathtaking coastal Aarti, visit Triveni Sangam where three sacred rivers meet, and visit Bhalka Tirth where Lord Krishna ended his earthly pastimes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Somnath Temple Darshan",
+          "Triveni Sangam Holy Dip",
+          "Bhalka Tirth Excursion",
+          "Evening Coastal Sound & Light Show"
+        ],
+        "hotel": "Somnath Selected Hotel (5 Star & 4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (5 Star & 4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (5 Star & 4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Diu Coastal Paradise: Nagoa Beach, Diu Fort & Naida Caves",
+        "description": "Spend an enchanting day exploring the island of Diu. Visit the historic 16th-century Portuguese Diu Fort overlooking the Arabian Sea, explore the surreal rock-cut chambers of Naida Caves, visit St. Paul's Church, and relax by the horseshoe-shaped shores of Nagoa Beach with watersports.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Visit to Diu Fort & Lighthouse",
+          "Naida Caves Exploration",
+          "Nagoa Beach Relaxation",
+          "St. Paul's Church"
+        ],
+        "hotel": "Diu Selected Hotel (5 Star & 4 Star & 3 Star Hotels)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Morning Breakfast & Departure from Diu",
+        "description": "Enjoy a leisurely breakfast at your hotel. Complete check-out formalities by 11:00 AM. Your private vehicle transfers you smoothly to the airport or railway station for your onward journey home with wonderful memories of Diu and Gujarat.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Ahmedabad Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Ahmedabad",
+        "rating": "4.7"
+      },
+      {
+        "name": "Jamnagar Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Jamnagar",
+        "rating": "4.7"
+      },
+      {
+        "name": "Dwarka Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Dwarka",
+        "rating": "4.7"
+      },
+      {
+        "name": "Somnath Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Somnath",
+        "rating": "4.7"
+      },
+      {
+        "name": "Diu Selected Deluxe Hotel / Resort",
+        "category": "5 Star & 4 Star & 3 Star Hotels",
+        "nights": 1,
+        "city": "Diu",
+        "rating": "4.7"
+      }
+    ],
+    "coveredCities": [
+      "Ahmedabad",
+      "Jamnagar",
+      "Dwarka",
+      "Somnath",
+      "Diu"
+    ],
+    "citySlugs": [
+      "ahmedabad",
+      "jamnagar",
+      "dwarka",
+      "somnath",
+      "diu"
+    ],
+    "faqs": [
+      {
+        "question": "What makes this Diu package unique?",
+        "answer": "This tour seamlessly combines the tranquil Portuguese coastal beaches of Diu (Nagoa Beach, Diu Fort) with the sacred Jyotirlingas of Somnath and Dwarka, and Asiatic Lion wilderness in Gir."
+      },
+      {
+        "question": "Can the itinerary and hotel category be customized?",
+        "answer": "Yes, 100%! All our packages are fully customizable. You can request hotel upgrades to 5-star heritage properties, add extra nights, or customize safari bookings."
+      }
+    ],
+    "theme": "Beach & Heritage",
+    "hotelCategory": "5 Star & 4 Star & 3 Star Hotels",
+    "mealPlan": "Selected Meals (Breakfast & Dinner Included)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Flexible Origin (Ahmedabad / Rajkot / Diu)",
+    "batch_source": "mmt_sync"
   }
 ]
