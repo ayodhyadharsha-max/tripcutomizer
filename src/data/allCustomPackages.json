@@ -252175,5 +252175,852 @@
       "mussoorie"
     ],
     "batch_source": "mmt_mussoorie_batch"
+  },
+  {
+    "id": "pkg-mmt-dehradun-dehradun-escape-1n-2d",
+    "name": "Dehradun escape (1N/2D)",
+    "slug": "dehradun-dehradun-escape-1n-2d",
+    "destination": "Dehradun",
+    "destinationSlug": "dehradun",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 6870,
+    "discountPrice": 5496,
+    "rating": 4.6,
+    "reviewsCount": 38,
+    "heroImage": "/destinations/dehradun.jpg",
+    "gallery": [
+      "/destinations/dehradun.jpg",
+      "/destinations/mussoorie.jpg",
+      "/destinations/nainital.jpg"
+    ],
+    "highlights": [
+      "Bus Tickets"
+    ],
+    "inclusions": [
+      "Accommodation for 1 Nights in verified 5 Star Hotel",
+      "Daily Morning Breakfast at hotel",
+      "Intercity Volvo AC Bus Tickets",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Doorstep / Hub Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to monuments, FRI museum, ropeways, boating fees, or personal activities",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Dehradun & Leisure Valley Evening",
+        "description": "Arrive at Jolly Grant Airport or Dehradun Railway Station. Meet your private chauffeur and transfer to your verified 5 Star Hotel. Check in, freshen up, and enjoy a relaxed evening exploring Clock Tower (Ghanta Ghar) and local bakeries for fresh rusks and cookies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival Transfer to Hotel",
+          "Check-in & Welcome Refreshments",
+          "Evening Stroll at Clock Tower & Paltan Bazaar",
+          "Bus Tickets"
+        ],
+        "hotel": "Dehradun Selected Hotel / Resort (5 Star Hotel)",
+        "transfers": "Volvo AC Bus Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Morning Mountain Breakfast & Departure Drop-off",
+        "description": "Enjoy a leisurely breakfast amidst valley views. Complete check-out formalities. Depending on your departure timing, enjoy last-minute souvenir shopping before your chauffeur drops you at Jolly Grant Airport or Dehradun Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Check-out Formalities",
+          "Airport / Station Drop-off"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Volvo AC Bus Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Dehradun Premium Stay (5 Star Hotel)",
+        "city": "Dehradun",
+        "rating": "5-Star",
+        "roomType": "Superior Valley View Room",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Dehradun?",
+        "answer": "Dehradun is accessible and delightful throughout the year. March to June offers pleasant weather ideal for sightseeing and nature walks (17°C to 30°C). July to September brings refreshing monsoon rain and lush greenery. October to February brings cool, crisp winter days with clear views of the distant Garhwal Himalayas."
+      },
+      {
+        "question": "Is airport pickup from Jolly Grant Airport included?",
+        "answer": "Transfers are included as per the itinerary. Dedicated airport transfers can easily be selected during booking."
+      },
+      {
+        "question": "Can we combine this Dehradun trip with Mussoorie or Rishikesh?",
+        "answer": "Yes! Mussoorie is just 1.5 hours (35 km) uphill from Dehradun, and Rishikesh is about 1.5 hours (45 km). You can easily extend your itinerary to include both destinations."
+      }
+    ],
+    "theme": "Luxury & Premium",
+    "hotelCategory": "5 Star Hotel",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Dehradun / Delhi",
+    "coveredCities": [
+      "Dehradun"
+    ],
+    "citySlugs": [
+      "dehradun"
+    ],
+    "batch_source": "mmt_dehradun_batch"
+  },
+  {
+    "id": "pkg-mmt-dehradun-dehradun-getaway-2n-3d",
+    "name": "Dehradun Getaway (2N/3D)",
+    "slug": "dehradun-dehradun-getaway-2n-3d",
+    "destination": "Dehradun",
+    "destinationSlug": "dehradun",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 22686,
+    "discountPrice": 18149,
+    "rating": 4.7,
+    "reviewsCount": 47,
+    "heroImage": "/destinations/dehradun.jpg",
+    "gallery": [
+      "/destinations/dehradun.jpg",
+      "/destinations/mussoorie.jpg",
+      "/destinations/nainital.jpg"
+    ],
+    "highlights": [
+      "Scenic Foothill Stay in Verified 4 Star Hotel",
+      "Visit to Robber's Cave (Guchhupani) & Forest Research Institute",
+      "Excursion to Sahastradhara Cascades & Tapkeshwar Cave Temple",
+      "Daily Breakfast & Reliable Intercity / Airport Transfers"
+    ],
+    "inclusions": [
+      "Accommodation for 2 Nights in verified 4 Star Hotel",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to monuments, FRI museum, ropeways, boating fees, or personal activities",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Dehradun & Leisure Valley Evening",
+        "description": "Arrive at Jolly Grant Airport or Dehradun Railway Station. Meet your private chauffeur and transfer to your verified 4 Star Hotel. Check in, freshen up, and enjoy a relaxed evening exploring Clock Tower (Ghanta Ghar) and local bakeries for fresh rusks and cookies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival Transfer to Hotel",
+          "Check-in & Welcome Refreshments",
+          "Evening Stroll at Clock Tower & Paltan Bazaar"
+        ],
+        "hotel": "Dehradun Selected Hotel / Resort (4 Star Hotel)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Dehradun: Robber's Cave, Forest Research Institute & Sahastradhara",
+        "description": "Full-day exploration of the Doon Valley. Walk through the natural subterranean stream inside Robber's Cave (Guchhupani). Visit the majestic Greco-Roman architecture of the Forest Research Institute (FRI) museum and relax by the therapeutic sulphur waters of Sahastradhara springs.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Robber's Cave Stream Walk",
+          "Forest Research Institute Heritage Tour",
+          "Sahastradhara Sulphur Waterfalls",
+          "Tapkeshwar Mahadev Cave Darshan"
+        ],
+        "hotel": "Dehradun Selected Hotel / Resort (4 Star Hotel)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Morning Mountain Breakfast & Departure Drop-off",
+        "description": "Enjoy a leisurely breakfast amidst valley views. Complete check-out formalities. Depending on your departure timing, enjoy last-minute souvenir shopping before your chauffeur drops you at Jolly Grant Airport or Dehradun Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Check-out Formalities",
+          "Airport / Station Drop-off"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Dehradun Premium Stay (4 Star Hotel)",
+        "city": "Dehradun",
+        "rating": "4-Star",
+        "roomType": "Superior Valley View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Dehradun?",
+        "answer": "Dehradun is accessible and delightful throughout the year. March to June offers pleasant weather ideal for sightseeing and nature walks (17°C to 30°C). July to September brings refreshing monsoon rain and lush greenery. October to February brings cool, crisp winter days with clear views of the distant Garhwal Himalayas."
+      },
+      {
+        "question": "Is airport pickup from Jolly Grant Airport included?",
+        "answer": "Yes, this package includes hassle-free private pickup and drop from Dehradun's Jolly Grant Airport (DED) or Dehradun Railway Station."
+      },
+      {
+        "question": "Can we combine this Dehradun trip with Mussoorie or Rishikesh?",
+        "answer": "Yes! Mussoorie is just 1.5 hours (35 km) uphill from Dehradun, and Rishikesh is about 1.5 hours (45 km). You can easily extend your itinerary to include both destinations."
+      }
+    ],
+    "theme": "Hill Station & Valley Getaway",
+    "hotelCategory": "4 Star Hotel",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Dehradun / Delhi",
+    "coveredCities": [
+      "Dehradun"
+    ],
+    "citySlugs": [
+      "dehradun"
+    ],
+    "batch_source": "mmt_dehradun_batch"
+  },
+  {
+    "id": "pkg-mmt-dehradun-dehradun-special-getaway-1n-2d",
+    "name": "Dehradun Special Getaway (1N/2D)",
+    "slug": "dehradun-dehradun-special-getaway-1n-2d",
+    "destination": "Dehradun",
+    "destinationSlug": "dehradun",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 7740,
+    "discountPrice": 6192,
+    "rating": 4.8,
+    "reviewsCount": 56,
+    "heroImage": "/destinations/dehradun.jpg",
+    "gallery": [
+      "/destinations/dehradun.jpg",
+      "/destinations/mussoorie.jpg",
+      "/destinations/nainital.jpg"
+    ],
+    "highlights": [
+      "Scenic Foothill Stay in Verified 5 Star Hotel",
+      "Visit to Robber's Cave (Guchhupani) & Forest Research Institute",
+      "Excursion to Sahastradhara Cascades & Tapkeshwar Cave Temple",
+      "Daily Breakfast & Reliable Intercity / Airport Transfers"
+    ],
+    "inclusions": [
+      "Accommodation for 1 Nights in verified 5 Star Hotel",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Doorstep / Hub Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to monuments, FRI museum, ropeways, boating fees, or personal activities",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Dehradun & Leisure Valley Evening",
+        "description": "Arrive at Jolly Grant Airport or Dehradun Railway Station. Meet your private chauffeur and transfer to your verified 5 Star Hotel. Check in, freshen up, and enjoy a relaxed evening exploring Clock Tower (Ghanta Ghar) and local bakeries for fresh rusks and cookies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival Transfer to Hotel",
+          "Check-in & Welcome Refreshments",
+          "Evening Stroll at Clock Tower & Paltan Bazaar"
+        ],
+        "hotel": "Dehradun Selected Hotel / Resort (5 Star Hotel)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Morning Mountain Breakfast & Departure Drop-off",
+        "description": "Enjoy a leisurely breakfast amidst valley views. Complete check-out formalities. Depending on your departure timing, enjoy last-minute souvenir shopping before your chauffeur drops you at Jolly Grant Airport or Dehradun Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Check-out Formalities",
+          "Airport / Station Drop-off"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Dehradun Premium Stay (5 Star Hotel)",
+        "city": "Dehradun",
+        "rating": "5-Star",
+        "roomType": "Superior Valley View Room",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Dehradun?",
+        "answer": "Dehradun is accessible and delightful throughout the year. March to June offers pleasant weather ideal for sightseeing and nature walks (17°C to 30°C). July to September brings refreshing monsoon rain and lush greenery. October to February brings cool, crisp winter days with clear views of the distant Garhwal Himalayas."
+      },
+      {
+        "question": "Is airport pickup from Jolly Grant Airport included?",
+        "answer": "Transfers are included as per the itinerary. Dedicated airport transfers can easily be selected during booking."
+      },
+      {
+        "question": "Can we combine this Dehradun trip with Mussoorie or Rishikesh?",
+        "answer": "Yes! Mussoorie is just 1.5 hours (35 km) uphill from Dehradun, and Rishikesh is about 1.5 hours (45 km). You can easily extend your itinerary to include both destinations."
+      }
+    ],
+    "theme": "Luxury & Premium",
+    "hotelCategory": "5 Star Hotel",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Dehradun / Delhi",
+    "coveredCities": [
+      "Dehradun"
+    ],
+    "citySlugs": [
+      "dehradun"
+    ],
+    "batch_source": "mmt_dehradun_batch"
+  },
+  {
+    "id": "pkg-mmt-dehradun-short-dehradun-getaway-2n-3d",
+    "name": "Short Dehradun Getaway (2N/3D)",
+    "slug": "dehradun-short-dehradun-getaway-2n-3d",
+    "destination": "Dehradun",
+    "destinationSlug": "dehradun",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 5711,
+    "discountPrice": 4569,
+    "rating": 4.9,
+    "reviewsCount": 65,
+    "heroImage": "/destinations/dehradun.jpg",
+    "gallery": [
+      "/destinations/dehradun.jpg",
+      "/destinations/mussoorie.jpg",
+      "/destinations/nainital.jpg"
+    ],
+    "highlights": [
+      "Scenic Foothill Stay in Verified 4 Star Hotel",
+      "Visit to Robber's Cave (Guchhupani) & Forest Research Institute",
+      "Excursion to Sahastradhara Cascades & Tapkeshwar Cave Temple",
+      "Daily Breakfast & Reliable Intercity / Airport Transfers"
+    ],
+    "inclusions": [
+      "Accommodation for 2 Nights in verified 4 Star Hotel",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Doorstep / Hub Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to monuments, FRI museum, ropeways, boating fees, or personal activities",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Dehradun & Leisure Valley Evening",
+        "description": "Arrive at Jolly Grant Airport or Dehradun Railway Station. Meet your private chauffeur and transfer to your verified 4 Star Hotel. Check in, freshen up, and enjoy a relaxed evening exploring Clock Tower (Ghanta Ghar) and local bakeries for fresh rusks and cookies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival Transfer to Hotel",
+          "Check-in & Welcome Refreshments",
+          "Evening Stroll at Clock Tower & Paltan Bazaar"
+        ],
+        "hotel": "Dehradun Selected Hotel / Resort (4 Star Hotel)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Dehradun: Robber's Cave, Forest Research Institute & Sahastradhara",
+        "description": "Full-day exploration of the Doon Valley. Walk through the natural subterranean stream inside Robber's Cave (Guchhupani). Visit the majestic Greco-Roman architecture of the Forest Research Institute (FRI) museum and relax by the therapeutic sulphur waters of Sahastradhara springs.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Robber's Cave Stream Walk",
+          "Forest Research Institute Heritage Tour",
+          "Sahastradhara Sulphur Waterfalls",
+          "Tapkeshwar Mahadev Cave Darshan"
+        ],
+        "hotel": "Dehradun Selected Hotel / Resort (4 Star Hotel)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Morning Mountain Breakfast & Departure Drop-off",
+        "description": "Enjoy a leisurely breakfast amidst valley views. Complete check-out formalities. Depending on your departure timing, enjoy last-minute souvenir shopping before your chauffeur drops you at Jolly Grant Airport or Dehradun Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Check-out Formalities",
+          "Airport / Station Drop-off"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Dehradun Premium Stay (4 Star Hotel)",
+        "city": "Dehradun",
+        "rating": "4-Star",
+        "roomType": "Superior Valley View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Dehradun?",
+        "answer": "Dehradun is accessible and delightful throughout the year. March to June offers pleasant weather ideal for sightseeing and nature walks (17°C to 30°C). July to September brings refreshing monsoon rain and lush greenery. October to February brings cool, crisp winter days with clear views of the distant Garhwal Himalayas."
+      },
+      {
+        "question": "Is airport pickup from Jolly Grant Airport included?",
+        "answer": "Transfers are included as per the itinerary. Dedicated airport transfers can easily be selected during booking."
+      },
+      {
+        "question": "Can we combine this Dehradun trip with Mussoorie or Rishikesh?",
+        "answer": "Yes! Mussoorie is just 1.5 hours (35 km) uphill from Dehradun, and Rishikesh is about 1.5 hours (45 km). You can easily extend your itinerary to include both destinations."
+      }
+    ],
+    "theme": "Hill Station & Valley Getaway",
+    "hotelCategory": "4 Star Hotel",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Dehradun / Delhi",
+    "coveredCities": [
+      "Dehradun"
+    ],
+    "citySlugs": [
+      "dehradun"
+    ],
+    "batch_source": "mmt_dehradun_batch"
+  },
+  {
+    "id": "pkg-mmt-dehradun-dehradun-escape-3n-4d",
+    "name": "Dehradun Escape (3N/4D)",
+    "slug": "dehradun-dehradun-escape-3n-4d",
+    "destination": "Dehradun",
+    "destinationSlug": "dehradun",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 8256,
+    "discountPrice": 6605,
+    "rating": 4.6,
+    "reviewsCount": 74,
+    "heroImage": "/destinations/dehradun.jpg",
+    "gallery": [
+      "/destinations/dehradun.jpg",
+      "/destinations/mussoorie.jpg",
+      "/destinations/nainital.jpg"
+    ],
+    "highlights": [
+      "Scenic Foothill Stay in Verified 4 Star Hotel",
+      "Visit to Robber's Cave (Guchhupani) & Forest Research Institute",
+      "Excursion to Sahastradhara Cascades & Tapkeshwar Cave Temple",
+      "Daily Breakfast & Reliable Intercity / Airport Transfers"
+    ],
+    "inclusions": [
+      "Accommodation for 3 Nights in verified 4 Star Hotel",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Doorstep / Hub Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to monuments, FRI museum, ropeways, boating fees, or personal activities",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Dehradun & Leisure Valley Evening",
+        "description": "Arrive at Jolly Grant Airport or Dehradun Railway Station. Meet your private chauffeur and transfer to your verified 4 Star Hotel. Check in, freshen up, and enjoy a relaxed evening exploring Clock Tower (Ghanta Ghar) and local bakeries for fresh rusks and cookies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival Transfer to Hotel",
+          "Check-in & Welcome Refreshments",
+          "Evening Stroll at Clock Tower & Paltan Bazaar"
+        ],
+        "hotel": "Dehradun Selected Hotel / Resort (4 Star Hotel)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Dehradun: Robber's Cave, Forest Research Institute & Sahastradhara",
+        "description": "Full-day exploration of the Doon Valley. Walk through the natural subterranean stream inside Robber's Cave (Guchhupani). Visit the majestic Greco-Roman architecture of the Forest Research Institute (FRI) museum and relax by the therapeutic sulphur waters of Sahastradhara springs.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Robber's Cave Stream Walk",
+          "Forest Research Institute Heritage Tour",
+          "Sahastradhara Sulphur Waterfalls",
+          "Tapkeshwar Mahadev Cave Darshan"
+        ],
+        "hotel": "Dehradun Selected Hotel / Resort (4 Star Hotel)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Dehradun & Mindrolling Monastery: Spiritual Peace & Clement Town",
+        "description": "Visit the majestic Mindrolling Monastery in Clement Town, featuring the 185-foot Great Stupa and tranquil landscaped gardens. Explore Malsi Deer Park and shop for world-famous Dehradun Basmati rice and artisan handicrafts.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Mindrolling Monastery & Great Stupa",
+          "Malsi Deer Park Nature Walk",
+          "Handicrafts & Basmati Shopping",
+          "Scenic Sunset Valley Views"
+        ],
+        "hotel": "Dehradun Selected Hotel / Resort (4 Star Hotel)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Morning Mountain Breakfast & Departure Drop-off",
+        "description": "Enjoy a leisurely breakfast amidst valley views. Complete check-out formalities. Depending on your departure timing, enjoy last-minute souvenir shopping before your chauffeur drops you at Jolly Grant Airport or Dehradun Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Check-out Formalities",
+          "Airport / Station Drop-off"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Dehradun Premium Stay (4 Star Hotel)",
+        "city": "Dehradun",
+        "rating": "4-Star",
+        "roomType": "Superior Valley View Room",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Dehradun?",
+        "answer": "Dehradun is accessible and delightful throughout the year. March to June offers pleasant weather ideal for sightseeing and nature walks (17°C to 30°C). July to September brings refreshing monsoon rain and lush greenery. October to February brings cool, crisp winter days with clear views of the distant Garhwal Himalayas."
+      },
+      {
+        "question": "Is airport pickup from Jolly Grant Airport included?",
+        "answer": "Transfers are included as per the itinerary. Dedicated airport transfers can easily be selected during booking."
+      },
+      {
+        "question": "Can we combine this Dehradun trip with Mussoorie or Rishikesh?",
+        "answer": "Yes! Mussoorie is just 1.5 hours (35 km) uphill from Dehradun, and Rishikesh is about 1.5 hours (45 km). You can easily extend your itinerary to include both destinations."
+      }
+    ],
+    "theme": "Hill Station & Valley Getaway",
+    "hotelCategory": "4 Star Hotel",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Dehradun / Delhi",
+    "coveredCities": [
+      "Dehradun"
+    ],
+    "citySlugs": [
+      "dehradun"
+    ],
+    "batch_source": "mmt_dehradun_batch"
+  },
+  {
+    "id": "pkg-mmt-dehradun-amazing-nainital-with-mussoorie-and-dehradun-6n-7d",
+    "name": "Amazing Nainital with Mussoorie and Dehradun! (6N/7D)",
+    "slug": "dehradun-amazing-nainital-with-mussoorie-and-dehradun-6n-7d",
+    "destination": "Uttarakhand",
+    "destinationSlug": "uttarakhand",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 33933,
+    "discountPrice": 27146,
+    "rating": 4.7,
+    "reviewsCount": 83,
+    "heroImage": "/destinations/nainital.jpg",
+    "gallery": [
+      "/destinations/nainital.jpg",
+      "/destinations/dehradun.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Robber's Cave, F.R.I Museum, Mall Road",
+      "Visit to Kempty Falls, Naina Devi Temple, Naini Lake",
+      "Visit to Eco Cave Garden, Sattal, Bhimtal"
+    ],
+    "inclusions": [
+      "Accommodation for 6 Nights in verified 4 Star & 3 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to monuments, FRI museum, ropeways, boating fees, or personal activities",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Dehradun & Leisure Valley Evening",
+        "description": "Arrive at Jolly Grant Airport or Dehradun Railway Station. Meet your private chauffeur and transfer to your verified 4 Star & 3 Star Hotels. Check in, freshen up, and enjoy a relaxed evening exploring Clock Tower (Ghanta Ghar) and local bakeries for fresh rusks and cookies.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Arrival Transfer to Hotel",
+          "Check-in & Welcome Refreshments",
+          "Evening Stroll at Clock Tower & Paltan Bazaar",
+          "Visit to Robber's Cave, F.R.I Museum, Mall Road"
+        ],
+        "hotel": "Dehradun Selected Hotel / Resort (4 Star & 3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Mussoorie Excursion: Kempty Falls, Gun Hill Ropeway & Mall Road",
+        "description": "Scenic drive ascending to the Queen of Hills. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill for breathtaking views of snow-clad Himalayan peaks. Spend a lovely evening walking along Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Stroll",
+          "Camel's Back Road Walk"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (4 Star & 3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mussoorie Excursion: Kempty Falls, Gun Hill Ropeway & Mall Road",
+        "description": "Scenic drive ascending to the Queen of Hills. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill for breathtaking views of snow-clad Himalayan peaks. Spend a lovely evening walking along Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Stroll",
+          "Camel's Back Road Walk"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (4 Star & 3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Nainital: Naini Lake Boating, Naina Devi & Lake District Tour",
+        "description": "Scenic drive to the Lake District. Enjoy peaceful boating on Naini Lake, seek blessings at sacred Maa Naina Devi Temple, explore Eco Cave Gardens, and take an excursion to Bhimtal and Sattal lakes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Naini Lake Boating & Naina Devi Temple",
+          "Bhimtal & Sattal Lake Tour",
+          "Eco Cave Garden Exploration",
+          "Mall Road Leisure Walk"
+        ],
+        "hotel": "Nainital Selected Hotel / Resort (4 Star & 3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Nainital: Naini Lake Boating, Naina Devi & Lake District Tour",
+        "description": "Scenic drive to the Lake District. Enjoy peaceful boating on Naini Lake, seek blessings at sacred Maa Naina Devi Temple, explore Eco Cave Gardens, and take an excursion to Bhimtal and Sattal lakes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Naini Lake Boating & Naina Devi Temple",
+          "Bhimtal & Sattal Lake Tour",
+          "Eco Cave Garden Exploration",
+          "Mall Road Leisure Walk"
+        ],
+        "hotel": "Nainital Selected Hotel / Resort (4 Star & 3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Nainital: Naini Lake Boating, Naina Devi & Lake District Tour",
+        "description": "Scenic drive to the Lake District. Enjoy peaceful boating on Naini Lake, seek blessings at sacred Maa Naina Devi Temple, explore Eco Cave Gardens, and take an excursion to Bhimtal and Sattal lakes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Naini Lake Boating & Naina Devi Temple",
+          "Bhimtal & Sattal Lake Tour",
+          "Eco Cave Garden Exploration",
+          "Mall Road Leisure Walk"
+        ],
+        "hotel": "Nainital Selected Hotel / Resort (4 Star & 3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Morning Mountain Breakfast & Departure Drop-off",
+        "description": "Enjoy a leisurely breakfast amidst valley views. Complete check-out formalities. Depending on your departure timing, enjoy last-minute souvenir shopping before your chauffeur drops you at Jolly Grant Airport or Dehradun Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Breakfast",
+          "Check-out Formalities",
+          "Airport / Station Drop-off"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Dehradun Premium Stay (4 Star & 3 Star Hotels)",
+        "city": "Dehradun",
+        "rating": "4-Star",
+        "roomType": "Superior Valley View Room",
+        "nights": 1
+      },
+      {
+        "name": "Mussoorie Premium Stay (4 Star & 3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "4-Star",
+        "roomType": "Superior Valley View Room",
+        "nights": 2
+      },
+      {
+        "name": "Nainital Premium Stay (4 Star & 3 Star Hotels)",
+        "city": "Nainital",
+        "rating": "4-Star",
+        "roomType": "Superior Valley View Room",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Dehradun?",
+        "answer": "Dehradun is accessible and delightful throughout the year. March to June offers pleasant weather ideal for sightseeing and nature walks (17°C to 30°C). July to September brings refreshing monsoon rain and lush greenery. October to February brings cool, crisp winter days with clear views of the distant Garhwal Himalayas."
+      },
+      {
+        "question": "Is airport pickup from Jolly Grant Airport included?",
+        "answer": "Yes, this package includes hassle-free private pickup and drop from Dehradun's Jolly Grant Airport (DED) or Dehradun Railway Station."
+      },
+      {
+        "question": "Can we combine this Dehradun trip with Mussoorie or Rishikesh?",
+        "answer": "Yes! Mussoorie is just 1.5 hours (35 km) uphill from Dehradun, and Rishikesh is about 1.5 hours (45 km). You can easily extend your itinerary to include both destinations."
+      }
+    ],
+    "theme": "Hill Station & Valley Getaway",
+    "hotelCategory": "4 Star & 3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Dehradun / Delhi",
+    "coveredCities": [
+      "Dehradun",
+      "Mussoorie",
+      "Nainital"
+    ],
+    "citySlugs": [
+      "dehradun",
+      "mussoorie",
+      "nainital"
+    ],
+    "batch_source": "mmt_dehradun_batch"
   }
 ]
