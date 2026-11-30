@@ -32,7 +32,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'himachal', 'uttarakhand', 'gujarat', 'up', 'uttar-pradesh', 'north-east', 'himalayas',
     'mathura', 'vrindavan', 'ayodhya-varanasi', 'mathura-vrindavan', 'prayagraj', 'kashi', 'agra', 'lucknow', 'gorakhpur', 'mukteshwar', 'kushinagar', 'deoghar', 'tamilnadu', 'tamil-nadu', 'coonoor', 'puducherry', 'pondicherry', 'yercaud', 'vellore', 'tiruchirappalli', 'mahabalipuram', 'kanchipuram', 'south-india', 'karnataka',
     'coorg', 'chikmagalur', 'sakleshpur', 'bangalore', 'bengaluru', 'murudeshwar', 'gokarna',
-    'maharashtra', 'wildlife', 'andaman', 'ooty', 'kodaikanal', 'madurai', 'kanyakumari',
+    'maharashtra', 'wildlife', 'andaman', 'nicobar', 'port-blair', 'portblair', 'havelock', 'swaraj-dweep', 'neil-island', 'neilisland', 'shaheed-dweep', 'baratang', 'ross-island', 'ooty', 'kodaikanal', 'madurai', 'kanyakumari',
     'mysore', 'kabini', 'hampi', 'spiti', 'dharamshala', 'dalhousie', 'kasol', 'rishikesh',
     'mussoorie', 'haridwar', 'lonavala', 'mahabaleshwar', 'andhra', 'andhra-pradesh', 'hyderabad', 'telangana',
     'madhya-pradesh', 'mp', 'kanha', 'bandhavgarh', 'chitrakoot', 'khajuraho', 'panna', 'jabalpur',
@@ -344,6 +344,40 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       if (isKLCitySlug) {
         const cleanSlug = rawSlug.replace(/-/g, '');
         const matchedKw = klKeywords.find(kw => rawSlug === kw || cleanSlug === kw.replace(/-/g, '')) || rawSlug;
+        const kwSpaced = matchedKw.replace(/-/g, ' ');
+        if (dest.includes(kwSpaced) || dest.includes(matchedKw) || name.includes(kwSpaced) || name.includes(matchedKw) || p.slug.includes(matchedKw)) return true;
+        if (p.highlights && p.highlights.some(h => h.toLowerCase().includes(kwSpaced) || h.toLowerCase().includes(matchedKw))) return true;
+        if (p.itinerary && p.itinerary.some(day => {
+          const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
+          return dt.includes(kwSpaced) || dt.includes(matchedKw);
+        })) return true;
+        if (p.hotels && p.hotels.some(h => (h.city && (h.city.toLowerCase().includes(kwSpaced) || h.city.toLowerCase().includes(matchedKw))))) return true;
+      }
+    }
+
+    const anKeywords = [
+      'andaman', 'nicobar', 'port-blair', 'portblair', 'havelock', 'swaraj-dweep',
+      'neil-island', 'neilisland', 'shaheed-dweep', 'baratang', 'ross-island'
+    ];
+    const isANStateSlug = (rawSlug === 'andaman' || rawSlug === 'nicobar' || rawSlug === 'andaman-nicobar');
+    const isANIslandSlug = anKeywords.some(kw => rawSlug === kw || rawSlug.replace(/-/g, '') === kw.replace(/-/g, ''));
+
+    if (isANStateSlug || isANIslandSlug) {
+      const hasANConnection = (
+        state.includes('andaman') || stateSlug.includes('andaman') || dSlug === 'andaman' || dest.includes('andaman') ||
+        anKeywords.some(kw => dest.includes(kw) || name.includes(kw) || p.slug.includes(kw)) ||
+        (p.highlights && p.highlights.some(h => anKeywords.some(kw => h.toLowerCase().includes(kw)))) ||
+        (p.itinerary && p.itinerary.some(day => {
+          const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
+          return anKeywords.some(kw => dt.includes(kw));
+        }))
+      );
+
+      if (isANStateSlug && hasANConnection) return true;
+
+      if (isANIslandSlug) {
+        const cleanSlug = rawSlug.replace(/-/g, '');
+        const matchedKw = anKeywords.find(kw => rawSlug === kw || cleanSlug === kw.replace(/-/g, '')) || rawSlug;
         const kwSpaced = matchedKw.replace(/-/g, ' ');
         if (dest.includes(kwSpaced) || dest.includes(matchedKw) || name.includes(kwSpaced) || name.includes(matchedKw) || p.slug.includes(matchedKw)) return true;
         if (p.highlights && p.highlights.some(h => h.toLowerCase().includes(kwSpaced) || h.toLowerCase().includes(matchedKw))) return true;
