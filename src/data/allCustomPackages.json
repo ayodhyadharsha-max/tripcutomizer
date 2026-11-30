@@ -256528,5 +256528,3492 @@
       "mussoorie"
     ],
     "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-soulful-uttarakhand-corbett-trip-8n-9d",
+    "name": "Soulful Uttarakhand & Corbett Trip (8N/9D)",
+    "slug": "haridwar-soulful-uttarakhand-corbett-trip-8n-9d",
+    "destination": "Uttarakhand",
+    "destinationSlug": "uttarakhand",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 9,
+    "durationNights": 8,
+    "startingPrice": 37419,
+    "discountPrice": 29935,
+    "rating": 4.7,
+    "reviewsCount": 40,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Bharat Mandir, Ram Jhula, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple, Mall road, Kempty Falls"
+    ],
+    "inclusions": [
+      "Accommodation for 8 Nights in verified 3 Star Hotels",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Haridwar",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh Excursion: Ram Jhula, Triveni Ghat Aarti & Ashrams",
+        "description": "Excursion to the world's yoga capital. Cross the suspension footbridges of Ram Jhula and Lakshman Jhula, visit Parmarth Niketan and Gita Bhawan, and attend the uplifting Triveni Ghat Maha Aarti at sunset.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Tera Manzil Temple & Riverfront Cafes"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Jim Corbett National Park: 4x4 Gypsy Wildlife Safari & Garjiya Devi",
+        "description": "Early morning open 4x4 Gypsy Tiger Safari inside Corbett Tiger Reserve. Spot wild elephants, Bengal tigers, and rare avian life. Visit the ancient Garjiya Devi Temple perched on a massive rock in the middle of Kosi River.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "4x4 Open Jeep Tiger Safari",
+          "Corbett Tiger Reserve Exploration",
+          "Garjiya Devi Temple Darshan",
+          "Kosi River Scenic Walk"
+        ],
+        "hotel": "Corbett Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Jim Corbett National Park: 4x4 Gypsy Wildlife Safari & Garjiya Devi",
+        "description": "Early morning open 4x4 Gypsy Tiger Safari inside Corbett Tiger Reserve. Spot wild elephants, Bengal tigers, and rare avian life. Visit the ancient Garjiya Devi Temple perched on a massive rock in the middle of Kosi River.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "4x4 Open Jeep Tiger Safari",
+          "Corbett Tiger Reserve Exploration",
+          "Garjiya Devi Temple Darshan",
+          "Kosi River Scenic Walk"
+        ],
+        "hotel": "Corbett Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Jim Corbett National Park: 4x4 Gypsy Wildlife Safari & Garjiya Devi",
+        "description": "Early morning open 4x4 Gypsy Tiger Safari inside Corbett Tiger Reserve. Spot wild elephants, Bengal tigers, and rare avian life. Visit the ancient Garjiya Devi Temple perched on a massive rock in the middle of Kosi River.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "4x4 Open Jeep Tiger Safari",
+          "Corbett Tiger Reserve Exploration",
+          "Garjiya Devi Temple Darshan",
+          "Kosi River Scenic Walk"
+        ],
+        "hotel": "Corbett Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Jim Corbett National Park: 4x4 Gypsy Wildlife Safari & Garjiya Devi",
+        "description": "Early morning open 4x4 Gypsy Tiger Safari inside Corbett Tiger Reserve. Spot wild elephants, Bengal tigers, and rare avian life. Visit the ancient Garjiya Devi Temple perched on a massive rock in the middle of Kosi River.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "4x4 Open Jeep Tiger Safari",
+          "Corbett Tiger Reserve Exploration",
+          "Garjiya Devi Temple Darshan",
+          "Kosi River Scenic Walk"
+        ],
+        "hotel": "Corbett Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      },
+      {
+        "name": "Rishikesh Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      },
+      {
+        "name": "Mussoorie Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      },
+      {
+        "name": "Corbett Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Corbett",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh",
+      "Mussoorie",
+      "Corbett"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh",
+      "mussoorie",
+      "corbett"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-classic-uttarakhand-haridwar-rishikesh-and-mussoorie-5n-6d",
+    "name": "Classic Uttarakhand - Haridwar, Rishikesh and Mussoorie (5N/6D)",
+    "slug": "haridwar-classic-uttarakhand-haridwar-rishikesh-and-mussoorie-5n-6d",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 22324,
+    "discountPrice": 17859,
+    "rating": 4.8,
+    "reviewsCount": 47,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple, Mall road, Kempty Falls"
+    ],
+    "inclusions": [
+      "Accommodation for 5 Nights in verified 3 Star Hotels",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Haridwar",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Haridwar: Mansa Devi & Chandi Devi Ropeway & Har Ki Pauri Maha Aarti",
+        "description": "Full day sacred pilgrimage in Haridwar. Take the aerial cable car (Udan Khatola) to hilltop shrines of Mansa Devi and Chandi Devi for panoramic vistas of the Ganges plains. Visit Bharat Mata Mandir and Maya Devi Shaktipeeth. In the evening, witness the breathtaking, soul-stirring Ganga Aarti at Brahmakund, Har Ki Pauri.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Har Ki Pauri Evening Ganga Aarti",
+          "Mansa Devi & Chandi Devi Cable Car",
+          "Bharat Mata Mandir 8-Storey Tour",
+          "Bara Bazaar Heritage Walk & Prasadam"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Rishikesh Excursion: Ram Jhula, Triveni Ghat Aarti & Ashrams",
+        "description": "Excursion to the world's yoga capital. Cross the suspension footbridges of Ram Jhula and Lakshman Jhula, visit Parmarth Niketan and Gita Bhawan, and attend the uplifting Triveni Ghat Maha Aarti at sunset.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Tera Manzil Temple & Riverfront Cafes"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      },
+      {
+        "name": "Rishikesh Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      },
+      {
+        "name": "Mussoorie Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh",
+      "Mussoorie"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh",
+      "mussoorie"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-energetic-haridwar-3n-4d",
+    "name": "Energetic Haridwar! (3N/4D)",
+    "slug": "haridwar-energetic-haridwar-3n-4d",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 15645,
+    "discountPrice": 12516,
+    "rating": 4.9,
+    "reviewsCount": 54,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "World-Renowned Evening Ganga Aarti at Har Ki Pauri (Brahmakund)",
+      "Mansa Devi & Chandi Devi Hilltop Ropeway Cable Car Darshan",
+      "Visit to Bharat Mata Mandir, Daksha Mahadev & Maya Devi Temple",
+      "Private AC Car Transfers with Experienced Mountain Chauffeur"
+    ],
+    "inclusions": [
+      "Accommodation for 3 Nights in verified 3 Star Hotel",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Haridwar. Check in to your verified 3 Star Hotel, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Haridwar",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotel)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Haridwar: Mansa Devi & Chandi Devi Ropeway & Har Ki Pauri Maha Aarti",
+        "description": "Full day sacred pilgrimage in Haridwar. Take the aerial cable car (Udan Khatola) to hilltop shrines of Mansa Devi and Chandi Devi for panoramic vistas of the Ganges plains. Visit Bharat Mata Mandir and Maya Devi Shaktipeeth. In the evening, witness the breathtaking, soul-stirring Ganga Aarti at Brahmakund, Har Ki Pauri.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Har Ki Pauri Evening Ganga Aarti",
+          "Mansa Devi & Chandi Devi Cable Car",
+          "Bharat Mata Mandir 8-Storey Tour",
+          "Bara Bazaar Heritage Walk & Prasadam"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotel)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Haridwar: Ancient Kankhal, Daksha Mahadev & Shantikunj Ashram",
+        "description": "Visit historical Kankhal and the ancient Daksha Mahadev Temple associated with Lord Shiva and Sati. Explore Shantikunj Ashram, the serene spiritual center of Gayatri Pariwar, and stroll through tranquil gardens along the holy Ganges canal.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Daksha Mahadev Temple Darshan",
+          "Shantikunj Ashram Spiritual Tour",
+          "Pawan Dham Glass Temple",
+          "Bara Bazaar Peda & Mithai Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotel)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotel)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotel",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar"
+    ],
+    "citySlugs": [
+      "haridwar"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-spiritual-haridwar-rishikesh-with-mussoorie-trip-4n-5d",
+    "name": "Spiritual Haridwar & Rishikesh with Mussoorie Trip (4N/5D)",
+    "slug": "haridwar-spiritual-haridwar-rishikesh-with-mussoorie-trip-4n-5d",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 20699,
+    "discountPrice": 16559,
+    "rating": 4.7,
+    "reviewsCount": 61,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Bharat Mandir, Ram Jhula, Parmarth Niketan",
+      "Visit to Kempty Falls, Mall road"
+    ],
+    "inclusions": [
+      "Accommodation for 4 Nights in verified 3 Star Hotels",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Haridwar",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh Excursion: Ram Jhula, Triveni Ghat Aarti & Ashrams",
+        "description": "Excursion to the world's yoga capital. Cross the suspension footbridges of Ram Jhula and Lakshman Jhula, visit Parmarth Niketan and Gita Bhawan, and attend the uplifting Triveni Ghat Maha Aarti at sunset.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Tera Manzil Temple & Riverfront Cafes"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      },
+      {
+        "name": "Rishikesh Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      },
+      {
+        "name": "Mussoorie Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh",
+      "Mussoorie"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh",
+      "mussoorie"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-haridwar-rishikesh-with-mussoorie-trip-long-weekend-4n-5d",
+    "name": "Haridwar & Rishikesh with Mussoorie Trip - Long Weekend (4N/5D)",
+    "slug": "haridwar-haridwar-rishikesh-with-mussoorie-trip-long-weekend-4n-5d",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 20903,
+    "discountPrice": 16722,
+    "rating": 4.8,
+    "reviewsCount": 68,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Bharat Mandir, Ram Jhula, Parmarth Niketan",
+      "Visit to Kempty Falls, Mall road"
+    ],
+    "inclusions": [
+      "Accommodation for 4 Nights in verified 3 Star Hotels",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Haridwar",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh Excursion: Ram Jhula, Triveni Ghat Aarti & Ashrams",
+        "description": "Excursion to the world's yoga capital. Cross the suspension footbridges of Ram Jhula and Lakshman Jhula, visit Parmarth Niketan and Gita Bhawan, and attend the uplifting Triveni Ghat Maha Aarti at sunset.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Tera Manzil Temple & Riverfront Cafes"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      },
+      {
+        "name": "Rishikesh Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      },
+      {
+        "name": "Mussoorie Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh",
+      "Mussoorie"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh",
+      "mussoorie"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-mystical-uttarakhand-with-spiritual-haridwar-with-flight-6n-7d",
+    "name": "Mystical Uttarakhand with Spiritual Haridwar with Flight (6N/7D)",
+    "slug": "haridwar-mystical-uttarakhand-with-spiritual-haridwar-with-flight-6n-7d",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 30445,
+    "discountPrice": 24356,
+    "rating": 4.9,
+    "reviewsCount": 75,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Bharat Mandir, Jwalaji Temple",
+      "Visit to Mall road, Kempty Falls"
+    ],
+    "inclusions": [
+      "Accommodation for 6 Nights in verified 3 Star Hotels",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Haridwar",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Visit to Har Ki Pauri, Bharat Mandir, Jwalaji Temple"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh Excursion: Ram Jhula, Triveni Ghat Aarti & Ashrams",
+        "description": "Excursion to the world's yoga capital. Cross the suspension footbridges of Ram Jhula and Lakshman Jhula, visit Parmarth Niketan and Gita Bhawan, and attend the uplifting Triveni Ghat Maha Aarti at sunset.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Tera Manzil Temple & Riverfront Cafes"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Jim Corbett National Park: 4x4 Gypsy Wildlife Safari & Garjiya Devi",
+        "description": "Early morning open 4x4 Gypsy Tiger Safari inside Corbett Tiger Reserve. Spot wild elephants, Bengal tigers, and rare avian life. Visit the ancient Garjiya Devi Temple perched on a massive rock in the middle of Kosi River.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "4x4 Open Jeep Tiger Safari",
+          "Corbett Tiger Reserve Exploration",
+          "Garjiya Devi Temple Darshan",
+          "Kosi River Scenic Walk"
+        ],
+        "hotel": "Corbett Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Jim Corbett National Park: 4x4 Gypsy Wildlife Safari & Garjiya Devi",
+        "description": "Early morning open 4x4 Gypsy Tiger Safari inside Corbett Tiger Reserve. Spot wild elephants, Bengal tigers, and rare avian life. Visit the ancient Garjiya Devi Temple perched on a massive rock in the middle of Kosi River.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "4x4 Open Jeep Tiger Safari",
+          "Corbett Tiger Reserve Exploration",
+          "Garjiya Devi Temple Darshan",
+          "Kosi River Scenic Walk"
+        ],
+        "hotel": "Corbett Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      },
+      {
+        "name": "Rishikesh Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      },
+      {
+        "name": "Mussoorie Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      },
+      {
+        "name": "Corbett Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Corbett",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh",
+      "Mussoorie",
+      "Corbett"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh",
+      "mussoorie",
+      "corbett"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-majestic-uttarakhand-with-nainital-mussoorie-6n-7d",
+    "name": "Majestic Uttarakhand with Nainital & Mussoorie (6N/7D)",
+    "slug": "haridwar-majestic-uttarakhand-with-nainital-mussoorie-6n-7d",
+    "destination": "Uttarakhand",
+    "destinationSlug": "uttarakhand",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 29820,
+    "discountPrice": 23856,
+    "rating": 4.7,
+    "reviewsCount": 82,
+    "heroImage": "/destinations/mussoorie.jpg",
+    "gallery": [
+      "/destinations/mussoorie.jpg",
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg"
+    ],
+    "highlights": [
+      "Visit to Naina devi Temple, Naini Lake, Sattal",
+      "Visit to Bhimtal, Har Ki Pauri, Mansa Devi",
+      "Visit to Chandi Devi, Mall road, Kempty Falls"
+    ],
+    "inclusions": [
+      "Accommodation for 6 Nights in verified 3 Star Hotels",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Nainital",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Nainital. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Nainital",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Visit to Naina devi Temple, Naini Lake, Sattal"
+        ],
+        "hotel": "Nainital Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Nainital: Naini Lake Boating, Naina Devi & Lake District Tour",
+        "description": "Scenic drive to the Lake District. Enjoy peaceful boating on Naini Lake, seek blessings at sacred Maa Naina Devi Temple, and take an excursion to Bhimtal and Sattal lakes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Naini Lake Boating & Naina Devi Temple",
+          "Bhimtal & Sattal Lake Excursion",
+          "Eco Cave Gardens",
+          "Mall Road Leisure Walk"
+        ],
+        "hotel": "Nainital Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Nainital: Naini Lake Boating, Naina Devi & Lake District Tour",
+        "description": "Scenic drive to the Lake District. Enjoy peaceful boating on Naini Lake, seek blessings at sacred Maa Naina Devi Temple, and take an excursion to Bhimtal and Sattal lakes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Naini Lake Boating & Naina Devi Temple",
+          "Bhimtal & Sattal Lake Excursion",
+          "Eco Cave Gardens",
+          "Mall Road Leisure Walk"
+        ],
+        "hotel": "Nainital Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Haridwar: Ancient Kankhal, Daksha Mahadev & Shantikunj Ashram",
+        "description": "Visit historical Kankhal and the ancient Daksha Mahadev Temple associated with Lord Shiva and Sati. Explore Shantikunj Ashram, the serene spiritual center of Gayatri Pariwar, and stroll through tranquil gardens along the holy Ganges canal.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Daksha Mahadev Temple Darshan",
+          "Shantikunj Ashram Spiritual Tour",
+          "Pawan Dham Glass Temple",
+          "Bara Bazaar Peda & Mithai Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Nainital Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Nainital",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 3
+      },
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      },
+      {
+        "name": "Mussoorie Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Nainital",
+      "Haridwar",
+      "Mussoorie"
+    ],
+    "citySlugs": [
+      "nainital",
+      "haridwar",
+      "mussoorie"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-a-week-in-mussoorie-rishikesh-haridwar-6n-7d",
+    "name": "A Week in Mussoorie, Rishikesh & Haridwar (6N/7D)",
+    "slug": "haridwar-a-week-in-mussoorie-rishikesh-haridwar-6n-7d",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 28725,
+    "discountPrice": 22980,
+    "rating": 4.8,
+    "reviewsCount": 89,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Mall road, Jwalaji Temple, Kempty Falls",
+      "Visit to Bharat Mandir, Ram Jhula, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple, Har Ki Pauri, Mansa Devi"
+    ],
+    "inclusions": [
+      "Accommodation for 6 Nights in verified 3 Star Hotels",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Mussoorie",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Mussoorie. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Mussoorie",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Visit to Mall road, Jwalaji Temple, Kempty Falls"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Rishikesh Excursion: Ram Jhula, Triveni Ghat Aarti & Ashrams",
+        "description": "Excursion to the world's yoga capital. Cross the suspension footbridges of Ram Jhula and Lakshman Jhula, visit Parmarth Niketan and Gita Bhawan, and attend the uplifting Triveni Ghat Maha Aarti at sunset.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Tera Manzil Temple & Riverfront Cafes"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Rishikesh Excursion: Ram Jhula, Triveni Ghat Aarti & Ashrams",
+        "description": "Excursion to the world's yoga capital. Cross the suspension footbridges of Ram Jhula and Lakshman Jhula, visit Parmarth Niketan and Gita Bhawan, and attend the uplifting Triveni Ghat Maha Aarti at sunset.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Tera Manzil Temple & Riverfront Cafes"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Haridwar: Ancient Kankhal, Daksha Mahadev & Shantikunj Ashram",
+        "description": "Visit historical Kankhal and the ancient Daksha Mahadev Temple associated with Lord Shiva and Sati. Explore Shantikunj Ashram, the serene spiritual center of Gayatri Pariwar, and stroll through tranquil gardens along the holy Ganges canal.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Daksha Mahadev Temple Darshan",
+          "Shantikunj Ashram Spiritual Tour",
+          "Pawan Dham Glass Temple",
+          "Bara Bazaar Peda & Mithai Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Haridwar: Ancient Kankhal, Daksha Mahadev & Shantikunj Ashram",
+        "description": "Visit historical Kankhal and the ancient Daksha Mahadev Temple associated with Lord Shiva and Sati. Explore Shantikunj Ashram, the serene spiritual center of Gayatri Pariwar, and stroll through tranquil gardens along the holy Ganges canal.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Daksha Mahadev Temple Darshan",
+          "Shantikunj Ashram Spiritual Tour",
+          "Pawan Dham Glass Temple",
+          "Bara Bazaar Peda & Mithai Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Mussoorie Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      },
+      {
+        "name": "Rishikesh Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      },
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Mussoorie",
+      "Rishikesh",
+      "Haridwar"
+    ],
+    "citySlugs": [
+      "mussoorie",
+      "rishikesh",
+      "haridwar"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-mesmerising-mussoorie-with-haridwar-3n-4d",
+    "name": "Mesmerising Mussoorie with Haridwar (3N/4D)",
+    "slug": "haridwar-mesmerising-mussoorie-with-haridwar-3n-4d",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 17219,
+    "discountPrice": 13775,
+    "rating": 4.9,
+    "reviewsCount": 96,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Jwalaji Temple, Mall road, Kempty Falls",
+      "Visit to Company Garden"
+    ],
+    "inclusions": [
+      "Accommodation for 3 Nights in verified 3 Star Hotels",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Haridwar",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      },
+      {
+        "name": "Mussoorie Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Mussoorie"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "mussoorie"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-memorable-haridwar-and-mussoorie-tour-from-delhi-3n-4d",
+    "name": "Memorable Haridwar and Mussoorie Tour- From Delhi (3N/4D)",
+    "slug": "haridwar-memorable-haridwar-and-mussoorie-tour-from-delhi-3n-4d",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 17219,
+    "discountPrice": 13775,
+    "rating": 4.7,
+    "reviewsCount": 103,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Jwalaji Temple, Mall road, Kempty Falls",
+      "Visit to Company Garden"
+    ],
+    "inclusions": [
+      "Accommodation for 3 Nights in verified 3 Star Hotels",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Intercity Volvo AC Bus Tickets",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Haridwar",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Volvo AC Bus Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Volvo AC Bus Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Volvo AC Bus Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Volvo AC Bus Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      },
+      {
+        "name": "Mussoorie Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Mussoorie"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "mussoorie"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-divine-haridwar-bus-2n",
+    "name": "Divine Haridwar - Bus 2N",
+    "slug": "haridwar-divine-haridwar-bus-2n",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 6371,
+    "discountPrice": 5097,
+    "rating": 4.8,
+    "reviewsCount": 110,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Bus Ticket"
+    ],
+    "inclusions": [
+      "Accommodation for 2 Nights in verified 3 Star Hotel",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Intercity Volvo AC Bus Tickets",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Doorstep / Hub Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Haridwar. Check in to your verified 3 Star Hotel, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Haridwar",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Bus Ticket"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotel)",
+        "transfers": "Volvo AC Bus Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Haridwar: Mansa Devi & Chandi Devi Ropeway & Har Ki Pauri Maha Aarti",
+        "description": "Full day sacred pilgrimage in Haridwar. Take the aerial cable car (Udan Khatola) to hilltop shrines of Mansa Devi and Chandi Devi for panoramic vistas of the Ganges plains. Visit Bharat Mata Mandir and Maya Devi Shaktipeeth. In the evening, witness the breathtaking, soul-stirring Ganga Aarti at Brahmakund, Har Ki Pauri.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Har Ki Pauri Evening Ganga Aarti",
+          "Mansa Devi & Chandi Devi Cable Car",
+          "Bharat Mata Mandir 8-Storey Tour",
+          "Bara Bazaar Heritage Walk & Prasadam"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotel)",
+        "transfers": "Volvo AC Bus Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Volvo AC Bus Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotel)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotel",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar"
+    ],
+    "citySlugs": [
+      "haridwar"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-divine-haridwar-2n-3d",
+    "name": "Divine Haridwar (2N/3D)",
+    "slug": "haridwar-divine-haridwar-2n-3d",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 12694,
+    "discountPrice": 10155,
+    "rating": 4.9,
+    "reviewsCount": 117,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Bharat Mata Temple, Har Ki Pauri, Mansa Devi",
+      "Visit to Chandi Devi"
+    ],
+    "inclusions": [
+      "Accommodation for 2 Nights in verified 3 Star Hotel",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Haridwar. Check in to your verified 3 Star Hotel, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Haridwar",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Visit to Bharat Mata Temple, Har Ki Pauri, Mansa Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotel)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Haridwar: Mansa Devi & Chandi Devi Ropeway & Har Ki Pauri Maha Aarti",
+        "description": "Full day sacred pilgrimage in Haridwar. Take the aerial cable car (Udan Khatola) to hilltop shrines of Mansa Devi and Chandi Devi for panoramic vistas of the Ganges plains. Visit Bharat Mata Mandir and Maya Devi Shaktipeeth. In the evening, witness the breathtaking, soul-stirring Ganga Aarti at Brahmakund, Har Ki Pauri.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Har Ki Pauri Evening Ganga Aarti",
+          "Mansa Devi & Chandi Devi Cable Car",
+          "Bharat Mata Mandir 8-Storey Tour",
+          "Bara Bazaar Heritage Walk & Prasadam"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotel)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotel)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotel",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar"
+    ],
+    "citySlugs": [
+      "haridwar"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-divine-journey-to-haridwar-rishikesh-3n-4d",
+    "name": "Divine Journey to Haridwar & Rishikesh (3N/4D)",
+    "slug": "haridwar-divine-journey-to-haridwar-rishikesh-3n-4d",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 16018,
+    "discountPrice": 12814,
+    "rating": 4.7,
+    "reviewsCount": 124,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Bharat Mandir, Ram Jhula, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple"
+    ],
+    "inclusions": [
+      "Accommodation for 3 Nights in verified 3 Star Hotels",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Haridwar",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh Excursion: Ram Jhula, Triveni Ghat Aarti & Ashrams",
+        "description": "Excursion to the world's yoga capital. Cross the suspension footbridges of Ram Jhula and Lakshman Jhula, visit Parmarth Niketan and Gita Bhawan, and attend the uplifting Triveni Ghat Maha Aarti at sunset.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Tera Manzil Temple & Riverfront Cafes"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Rishikesh Excursion: Ram Jhula, Triveni Ghat Aarti & Ashrams",
+        "description": "Excursion to the world's yoga capital. Cross the suspension footbridges of Ram Jhula and Lakshman Jhula, visit Parmarth Niketan and Gita Bhawan, and attend the uplifting Triveni Ghat Maha Aarti at sunset.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Tera Manzil Temple & Riverfront Cafes"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      },
+      {
+        "name": "Rishikesh Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-spiritual-haridwar-and-rishikesh-from-delhi-4n-5d",
+    "name": "Spiritual Haridwar and Rishikesh from Delhi (4N/5D)",
+    "slug": "haridwar-spiritual-haridwar-and-rishikesh-from-delhi-4n-5d",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 21886,
+    "discountPrice": 17509,
+    "rating": 4.8,
+    "reviewsCount": 131,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple, Har Ki Pauri, Mansa Devi",
+      "Visit to Chandi Devi"
+    ],
+    "inclusions": [
+      "Accommodation for 4 Nights in verified 3 Star Hotels",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Rishikesh",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Rishikesh. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Rishikesh",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh Excursion: Ram Jhula, Triveni Ghat Aarti & Ashrams",
+        "description": "Excursion to the world's yoga capital. Cross the suspension footbridges of Ram Jhula and Lakshman Jhula, visit Parmarth Niketan and Gita Bhawan, and attend the uplifting Triveni Ghat Maha Aarti at sunset.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Tera Manzil Temple & Riverfront Cafes"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Haridwar: Ancient Kankhal, Daksha Mahadev & Shantikunj Ashram",
+        "description": "Visit historical Kankhal and the ancient Daksha Mahadev Temple associated with Lord Shiva and Sati. Explore Shantikunj Ashram, the serene spiritual center of Gayatri Pariwar, and stroll through tranquil gardens along the holy Ganges canal.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Daksha Mahadev Temple Darshan",
+          "Shantikunj Ashram Spiritual Tour",
+          "Pawan Dham Glass Temple",
+          "Bara Bazaar Peda & Mithai Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Haridwar: Ancient Kankhal, Daksha Mahadev & Shantikunj Ashram",
+        "description": "Visit historical Kankhal and the ancient Daksha Mahadev Temple associated with Lord Shiva and Sati. Explore Shantikunj Ashram, the serene spiritual center of Gayatri Pariwar, and stroll through tranquil gardens along the holy Ganges canal.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Daksha Mahadev Temple Darshan",
+          "Shantikunj Ashram Spiritual Tour",
+          "Pawan Dham Glass Temple",
+          "Bara Bazaar Peda & Mithai Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rishikesh Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      },
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Rishikesh",
+      "Haridwar"
+    ],
+    "citySlugs": [
+      "rishikesh",
+      "haridwar"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-refreshing-rishikesh-haridwar-trip-from-delhi-4n-5d",
+    "name": "Refreshing Rishikesh & Haridwar Trip- From Delhi (4N/5D)",
+    "slug": "haridwar-refreshing-rishikesh-haridwar-trip-from-delhi-4n-5d",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 21886,
+    "discountPrice": 17509,
+    "rating": 4.9,
+    "reviewsCount": 138,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple, Har Ki Pauri, Mansa Devi",
+      "Visit to Chandi Devi"
+    ],
+    "inclusions": [
+      "Accommodation for 4 Nights in verified 3 Star Hotels",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Rishikesh",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Rishikesh. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Rishikesh",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh Excursion: Ram Jhula, Triveni Ghat Aarti & Ashrams",
+        "description": "Excursion to the world's yoga capital. Cross the suspension footbridges of Ram Jhula and Lakshman Jhula, visit Parmarth Niketan and Gita Bhawan, and attend the uplifting Triveni Ghat Maha Aarti at sunset.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Tera Manzil Temple & Riverfront Cafes"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Haridwar: Ancient Kankhal, Daksha Mahadev & Shantikunj Ashram",
+        "description": "Visit historical Kankhal and the ancient Daksha Mahadev Temple associated with Lord Shiva and Sati. Explore Shantikunj Ashram, the serene spiritual center of Gayatri Pariwar, and stroll through tranquil gardens along the holy Ganges canal.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Daksha Mahadev Temple Darshan",
+          "Shantikunj Ashram Spiritual Tour",
+          "Pawan Dham Glass Temple",
+          "Bara Bazaar Peda & Mithai Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Haridwar: Ancient Kankhal, Daksha Mahadev & Shantikunj Ashram",
+        "description": "Visit historical Kankhal and the ancient Daksha Mahadev Temple associated with Lord Shiva and Sati. Explore Shantikunj Ashram, the serene spiritual center of Gayatri Pariwar, and stroll through tranquil gardens along the holy Ganges canal.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Daksha Mahadev Temple Darshan",
+          "Shantikunj Ashram Spiritual Tour",
+          "Pawan Dham Glass Temple",
+          "Bara Bazaar Peda & Mithai Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rishikesh Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      },
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Rishikesh",
+      "Haridwar"
+    ],
+    "citySlugs": [
+      "rishikesh",
+      "haridwar"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-divine-haridwar-rishikesh-getaway-2n-3d",
+    "name": "Divine Haridwar & Rishikesh Getaway (2N/3D)",
+    "slug": "haridwar-divine-haridwar-rishikesh-getaway-2n-3d",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 12221,
+    "discountPrice": 9777,
+    "rating": 4.7,
+    "reviewsCount": 145,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Triveni Ghat, Ram Jhula, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple"
+    ],
+    "inclusions": [
+      "Accommodation for 2 Nights in verified 3 Star Hotels",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Haridwar",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh Excursion: Ram Jhula, Triveni Ghat Aarti & Ashrams",
+        "description": "Excursion to the world's yoga capital. Cross the suspension footbridges of Ram Jhula and Lakshman Jhula, visit Parmarth Niketan and Gita Bhawan, and attend the uplifting Triveni Ghat Maha Aarti at sunset.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Tera Manzil Temple & Riverfront Cafes"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer",
+          "Visit to Trymbakeshwar Temple"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      },
+      {
+        "name": "Rishikesh Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-rishikesh-haridwar-getaway-3n-4d",
+    "name": "Rishikesh & Haridwar Getaway (3N/4D)",
+    "slug": "haridwar-rishikesh-haridwar-getaway-3n-4d",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 5483,
+    "discountPrice": 4386,
+    "rating": 4.8,
+    "reviewsCount": 152,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "World-Renowned Evening Ganga Aarti at Har Ki Pauri (Brahmakund)",
+      "Mansa Devi & Chandi Devi Hilltop Ropeway Cable Car Darshan",
+      "Visit to Bharat Mata Mandir, Daksha Mahadev & Maya Devi Temple",
+      "Private AC Car Transfers with Experienced Mountain Chauffeur"
+    ],
+    "inclusions": [
+      "Accommodation for 3 Nights in verified 3 Star Hotels",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Doorstep / Hub Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Rishikesh",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Rishikesh. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Rishikesh",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh Excursion: Ram Jhula, Triveni Ghat Aarti & Ashrams",
+        "description": "Excursion to the world's yoga capital. Cross the suspension footbridges of Ram Jhula and Lakshman Jhula, visit Parmarth Niketan and Gita Bhawan, and attend the uplifting Triveni Ghat Maha Aarti at sunset.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Tera Manzil Temple & Riverfront Cafes"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Haridwar: Ancient Kankhal, Daksha Mahadev & Shantikunj Ashram",
+        "description": "Visit historical Kankhal and the ancient Daksha Mahadev Temple associated with Lord Shiva and Sati. Explore Shantikunj Ashram, the serene spiritual center of Gayatri Pariwar, and stroll through tranquil gardens along the holy Ganges canal.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Daksha Mahadev Temple Darshan",
+          "Shantikunj Ashram Spiritual Tour",
+          "Pawan Dham Glass Temple",
+          "Bara Bazaar Peda & Mithai Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rishikesh Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      },
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Rishikesh",
+      "Haridwar"
+    ],
+    "citySlugs": [
+      "rishikesh",
+      "haridwar"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-short-spiritual-uttarakhand-2n-3d",
+    "name": "Short Spiritual Uttarakhand (2N/3D)",
+    "slug": "haridwar-short-spiritual-uttarakhand-2n-3d",
+    "destination": "Uttarakhand",
+    "destinationSlug": "uttarakhand",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 13204,
+    "discountPrice": 10563,
+    "rating": 4.9,
+    "reviewsCount": 159,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Triveni Ghat, Ram Jhula, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple"
+    ],
+    "inclusions": [
+      "Accommodation for 2 Nights in verified 4 Star & 3 Star Hotels",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Haridwar. Check in to your verified 4 Star & 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Haridwar",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (4 Star & 3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh Excursion: Ram Jhula, Triveni Ghat Aarti & Ashrams",
+        "description": "Excursion to the world's yoga capital. Cross the suspension footbridges of Ram Jhula and Lakshman Jhula, visit Parmarth Niketan and Gita Bhawan, and attend the uplifting Triveni Ghat Maha Aarti at sunset.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Tera Manzil Temple & Riverfront Cafes"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (4 Star & 3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer",
+          "Visit to Trymbakeshwar Temple"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Heritage Stay (4 Star & 3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "4-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      },
+      {
+        "name": "Rishikesh Spiritual Heritage Stay (4 Star & 3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "4-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "4 Star & 3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-rishikesh-haridwar-getaway-3n-4d-v19",
+    "name": "Rishikesh & Haridwar Getaway (3N/4D)",
+    "slug": "haridwar-rishikesh-haridwar-getaway-3n-4d-v19",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 15244,
+    "discountPrice": 12195,
+    "rating": 4.7,
+    "reviewsCount": 166,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Bharat Mandir, Ram Jhula, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple, Har Ki Pauri, Mansa Devi",
+      "Visit to Chandi Devi"
+    ],
+    "inclusions": [
+      "Accommodation for 3 Nights in verified 3 Star Hotels",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Rishikesh",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Rishikesh. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Rishikesh",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Visit to Bharat Mandir, Ram Jhula, Parmarth Niketan"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh Excursion: Ram Jhula, Triveni Ghat Aarti & Ashrams",
+        "description": "Excursion to the world's yoga capital. Cross the suspension footbridges of Ram Jhula and Lakshman Jhula, visit Parmarth Niketan and Gita Bhawan, and attend the uplifting Triveni Ghat Maha Aarti at sunset.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Tera Manzil Temple & Riverfront Cafes"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Haridwar: Ancient Kankhal, Daksha Mahadev & Shantikunj Ashram",
+        "description": "Visit historical Kankhal and the ancient Daksha Mahadev Temple associated with Lord Shiva and Sati. Explore Shantikunj Ashram, the serene spiritual center of Gayatri Pariwar, and stroll through tranquil gardens along the holy Ganges canal.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Daksha Mahadev Temple Darshan",
+          "Shantikunj Ashram Spiritual Tour",
+          "Pawan Dham Glass Temple",
+          "Bara Bazaar Peda & Mithai Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rishikesh Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      },
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Rishikesh",
+      "Haridwar"
+    ],
+    "citySlugs": [
+      "rishikesh",
+      "haridwar"
+    ],
+    "batch_source": "mmt_haridwar_batch"
+  },
+  {
+    "id": "pkg-mmt-haridwar-classic-uttarakhand-long-weekend-special-5n-6d",
+    "name": "Classic Uttarakhand - Long Weekend Special (5N/6D)",
+    "slug": "haridwar-classic-uttarakhand-long-weekend-special-5n-6d",
+    "destination": "Uttarakhand",
+    "destinationSlug": "uttarakhand",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 22324,
+    "discountPrice": 17859,
+    "rating": 4.8,
+    "reviewsCount": 173,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple, Mall road, Kempty Falls"
+    ],
+    "inclusions": [
+      "Accommodation for 5 Nights in verified 3 Star Hotels",
+      "Daily Morning Vegetarian Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, VIP temple darshan tickets, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur or board your transfer from Delhi / Dehradun. Drive along the scenic National Highway to sacred Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the holy Ganges ghats.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Highway Transfer to Haridwar",
+          "Hotel Check-in & Refreshments",
+          "Ghat Walk & Evening Riverfront Leisure",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Haridwar: Mansa Devi & Chandi Devi Ropeway & Har Ki Pauri Maha Aarti",
+        "description": "Full day sacred pilgrimage in Haridwar. Take the aerial cable car (Udan Khatola) to hilltop shrines of Mansa Devi and Chandi Devi for panoramic vistas of the Ganges plains. Visit Bharat Mata Mandir and Maya Devi Shaktipeeth. In the evening, witness the breathtaking, soul-stirring Ganga Aarti at Brahmakund, Har Ki Pauri.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Har Ki Pauri Evening Ganga Aarti",
+          "Mansa Devi & Chandi Devi Cable Car",
+          "Bharat Mata Mandir 8-Storey Tour",
+          "Bara Bazaar Heritage Walk & Prasadam"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Rishikesh Excursion: Ram Jhula, Triveni Ghat Aarti & Ashrams",
+        "description": "Excursion to the world's yoga capital. Cross the suspension footbridges of Ram Jhula and Lakshman Jhula, visit Parmarth Niketan and Gita Bhawan, and attend the uplifting Triveni Ghat Maha Aarti at sunset.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Tera Manzil Temple & Riverfront Cafes"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Scenic drive ascending to Mussoorie. Visit cascading Kempty Falls, take the cable car up to Gun Hill for panoramic views of the Bandarpoonch range, and enjoy an evening stroll on Mall Road and Camel's Back Road.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Holy Morning Snan, Breakfast & Departure Return Journey",
+        "description": "Optional early morning holy snan in Mother Ganga. Savor a lavish vegetarian breakfast at your hotel. Complete check-out formalities by 11:00 AM. Board your vehicle for your comfortable return transfer back to Delhi / Dehradun Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Early Morning Holy Snan & Prayers",
+          "Wholesome Buffet Breakfast",
+          "Return Departure Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      },
+      {
+        "name": "Rishikesh Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 1
+      },
+      {
+        "name": "Mussoorie Spiritual Heritage Stay (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Holy River / City View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the significance of the Har Ki Pauri Ganga Aarti?",
+        "answer": "Har Ki Pauri is revered as the spot where Lord Vishnu dropped celestial nectar (Amrit). The evening Maha Aarti at sunset is a mesmerizing ritual where priests perform ceremonies with multi-tiered flaming brass lamps amidst reverberating Vedic hymns and thousands of glowing diyas floating on the river."
+      },
+      {
+        "question": "How do we reach Mansa Devi and Chandi Devi temples?",
+        "answer": "Both shrines are located on hilltops (Bilwa Parvat and Neel Parvat). A convenient ropeway service (Udan Khatola) is available to take pilgrims smoothly up to the shrines."
+      },
+      {
+        "question": "Is pure vegetarian food provided during the Haridwar stay?",
+        "answer": "Yes, Haridwar is a holy vegetarian city. All included breakfasts and hotel restaurant menus feature delicious, hygienic 100% pure vegetarian cuisine."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh",
+      "Mussoorie"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh",
+      "mussoorie"
+    ],
+    "batch_source": "mmt_haridwar_batch"
   }
 ]
