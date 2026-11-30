@@ -253022,5 +253022,3511 @@
       "nainital"
     ],
     "batch_source": "mmt_dehradun_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-soulful-uttarakhand-corbett-trip-8n-9d",
+    "name": "Soulful Uttarakhand & Corbett Trip (8N/9D)",
+    "slug": "rishikesh-soulful-uttarakhand-corbett-trip-8n-9d",
+    "destination": "Uttarakhand",
+    "destinationSlug": "uttarakhand",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 9,
+    "durationNights": 8,
+    "startingPrice": 37419,
+    "discountPrice": 29935,
+    "rating": 4.7,
+    "reviewsCount": 42,
+    "heroImage": "/destinations/rishikesh.jpg",
+    "gallery": [
+      "/destinations/rishikesh.jpg",
+      "/destinations/haridwar.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Bharat Mandir, Ram Jhula, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple, Mall road, Kempty Falls"
+    ],
+    "inclusions": [
+      "Accommodation for 8 Nights in verified 3 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh: Ram Jhula, Triveni Ghat Aarti & Sacred Ashrams",
+        "description": "Immerse in the holy vibes of Rishikesh. Cross the iconic suspension footbridges of Ram Jhula and Lakshman Jhula / Janki Setu. Visit ancient Bharat Mandir and Parmarth Niketan Ashram. In the evening, witness the divine Ganga Aarti at Triveni Ghat as thousands of earthen lamps float on the holy waters.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Bharat Mandir & Gita Bhawan Visit"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Ascend into the mist-clad hills of Mussoorie. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill. Stroll along the colonial Mall Road and Camel's Back Road soaking in crisp Himalayan breezes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Ascend into the mist-clad hills of Mussoorie. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill. Stroll along the colonial Mall Road and Camel's Back Road soaking in crisp Himalayan breezes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Jim Corbett National Park: 4x4 Gypsy Wildlife Safari & Garjiya Devi",
+        "description": "Early morning open 4x4 Gypsy Tiger Safari inside Corbett Tiger Reserve. Spot wild elephants, Bengal tigers, and rare Himalayan birds. Visit the ancient Garjiya Devi Temple perched on a massive rock in the middle of Kosi River.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "4x4 Open Jeep Tiger Safari",
+          "Corbett Tiger Reserve Exploration",
+          "Garjiya Devi Temple Darshan",
+          "Kosi River Scenic Walk"
+        ],
+        "hotel": "Corbett Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Jim Corbett National Park: 4x4 Gypsy Wildlife Safari & Garjiya Devi",
+        "description": "Early morning open 4x4 Gypsy Tiger Safari inside Corbett Tiger Reserve. Spot wild elephants, Bengal tigers, and rare Himalayan birds. Visit the ancient Garjiya Devi Temple perched on a massive rock in the middle of Kosi River.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "4x4 Open Jeep Tiger Safari",
+          "Corbett Tiger Reserve Exploration",
+          "Garjiya Devi Temple Darshan",
+          "Kosi River Scenic Walk"
+        ],
+        "hotel": "Corbett Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Jim Corbett National Park: 4x4 Gypsy Wildlife Safari & Garjiya Devi",
+        "description": "Early morning open 4x4 Gypsy Tiger Safari inside Corbett Tiger Reserve. Spot wild elephants, Bengal tigers, and rare Himalayan birds. Visit the ancient Garjiya Devi Temple perched on a massive rock in the middle of Kosi River.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "4x4 Open Jeep Tiger Safari",
+          "Corbett Tiger Reserve Exploration",
+          "Garjiya Devi Temple Darshan",
+          "Kosi River Scenic Walk"
+        ],
+        "hotel": "Corbett Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Jim Corbett National Park: 4x4 Gypsy Wildlife Safari & Garjiya Devi",
+        "description": "Early morning open 4x4 Gypsy Tiger Safari inside Corbett Tiger Reserve. Spot wild elephants, Bengal tigers, and rare Himalayan birds. Visit the ancient Garjiya Devi Temple perched on a massive rock in the middle of Kosi River.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "4x4 Open Jeep Tiger Safari",
+          "Corbett Tiger Reserve Exploration",
+          "Garjiya Devi Temple Darshan",
+          "Kosi River Scenic Walk"
+        ],
+        "hotel": "Corbett Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      },
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      },
+      {
+        "name": "Mussoorie Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      },
+      {
+        "name": "Corbett Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Corbett",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh",
+      "Mussoorie",
+      "Corbett"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh",
+      "mussoorie",
+      "corbett"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-classic-uttarakhand-haridwar-rishikesh-and-mussoorie-5n-6d",
+    "name": "Classic Uttarakhand - Haridwar, Rishikesh and Mussoorie (5N/6D)",
+    "slug": "rishikesh-classic-uttarakhand-haridwar-rishikesh-and-mussoorie-5n-6d",
+    "destination": "Rishikesh",
+    "destinationSlug": "rishikesh",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 22324,
+    "discountPrice": 17859,
+    "rating": 4.8,
+    "reviewsCount": 50,
+    "heroImage": "/destinations/mussoorie.jpg",
+    "gallery": [
+      "/destinations/mussoorie.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/haridwar.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple, Mall road, Kempty Falls"
+    ],
+    "inclusions": [
+      "Accommodation for 5 Nights in verified 3 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Haridwar: Har Ki Pauri Ganga Aarti, Mansa Devi & Chandi Devi",
+        "description": "Explore the Gateway to the Gods. Take the thrilling ropeway (Udan Khatola) to hilltop shrines of Mansa Devi and Chandi Devi for panoramic views of the Ganges plains. In the evening, witness the world-renowned, soul-stirring Maha Aarti at Brahmakund, Har Ki Pauri amidst resounding conch shells and sacred chants.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Har Ki Pauri Evening Ganga Aarti",
+          "Mansa Devi & Chandi Devi Ropeway",
+          "Brahmakund Holy Dip & Darshan",
+          "Bara Bazaar Heritage Walk & Peda Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Rishikesh: River Rafting Adventure, Beatles Ashram & Trymbakeshwar Temple",
+        "description": "Experience thrill and tranquility. Optional white-water river rafting from Shivpuri through Grade III rapids. Explore the historic Beatles Ashram (Chaurasi Kutia) with its psychedelic meditation caves, and seek blessings at the 13-storey Trymbakeshwar (Tera Manzil) Temple overlooking the Ganges.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Trymbakeshwar (Tera Manzil) Temple Darshan",
+          "Beatles Ashram (Chaurasi Kutia) Tour",
+          "White Water River Rafting / Cafe Hopping",
+          "Neelkanth Mahadev Excursion"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Ascend into the mist-clad hills of Mussoorie. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill. Stroll along the colonial Mall Road and Camel's Back Road soaking in crisp Himalayan breezes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Ascend into the mist-clad hills of Mussoorie. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill. Stroll along the colonial Mall Road and Camel's Back Road soaking in crisp Himalayan breezes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      },
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      },
+      {
+        "name": "Mussoorie Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh",
+      "Mussoorie"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh",
+      "mussoorie"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-exotic-rishikesh-and-mussoorie-4n-5d",
+    "name": "Exotic Rishikesh and Mussoorie (4N/5D)",
+    "slug": "rishikesh-exotic-rishikesh-and-mussoorie-4n-5d",
+    "destination": "Rishikesh",
+    "destinationSlug": "rishikesh",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 25053,
+    "discountPrice": 20042,
+    "rating": 4.9,
+    "reviewsCount": 58,
+    "heroImage": "/destinations/mussoorie.jpg",
+    "gallery": [
+      "/destinations/mussoorie.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/haridwar.jpg"
+    ],
+    "highlights": [
+      "Visit to Triveni Ghat, Ram Jhula, Parmarth Niketan",
+      "Visit to Bharat Mandir, Trymbakeshwar Temple, Mall road",
+      "Visit to Kempty Falls"
+    ],
+    "inclusions": [
+      "Accommodation for 4 Nights in verified 4 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Rishikesh",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Rishikesh. Check in to your verified 4 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Visit to Triveni Ghat, Ram Jhula, Parmarth Niketan"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (4 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh: Ram Jhula, Triveni Ghat Aarti & Sacred Ashrams",
+        "description": "Immerse in the holy vibes of Rishikesh. Cross the iconic suspension footbridges of Ram Jhula and Lakshman Jhula / Janki Setu. Visit ancient Bharat Mandir and Parmarth Niketan Ashram. In the evening, witness the divine Ganga Aarti at Triveni Ghat as thousands of earthen lamps float on the holy waters.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Bharat Mandir & Gita Bhawan Visit"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (4 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Ascend into the mist-clad hills of Mussoorie. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill. Stroll along the colonial Mall Road and Camel's Back Road soaking in crisp Himalayan breezes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (4 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Ascend into the mist-clad hills of Mussoorie. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill. Stroll along the colonial Mall Road and Camel's Back Road soaking in crisp Himalayan breezes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (4 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (4 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "4-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      },
+      {
+        "name": "Mussoorie Spiritual Retreat & Suites (4 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "4-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "4 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Rishikesh",
+      "Mussoorie"
+    ],
+    "citySlugs": [
+      "rishikesh",
+      "mussoorie"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-exquisite-rishikesh-2n-3d",
+    "name": "Exquisite Rishikesh (2N/3D)",
+    "slug": "rishikesh-exquisite-rishikesh-2n-3d",
+    "destination": "Rishikesh",
+    "destinationSlug": "rishikesh",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 34636,
+    "discountPrice": 27709,
+    "rating": 4.7,
+    "reviewsCount": 66,
+    "heroImage": "/destinations/rishikesh.jpg",
+    "gallery": [
+      "/destinations/rishikesh.jpg",
+      "/destinations/haridwar.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple"
+    ],
+    "inclusions": [
+      "Accommodation for 2 Nights in verified 5 Star Hotel",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Rishikesh",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Rishikesh. Check in to your verified 5 Star Hotel, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (5 Star Hotel)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh: Ram Jhula, Triveni Ghat Aarti & Sacred Ashrams",
+        "description": "Immerse in the holy vibes of Rishikesh. Cross the iconic suspension footbridges of Ram Jhula and Lakshman Jhula / Janki Setu. Visit ancient Bharat Mandir and Parmarth Niketan Ashram. In the evening, witness the divine Ganga Aarti at Triveni Ghat as thousands of earthen lamps float on the holy waters.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Bharat Mandir & Gita Bhawan Visit"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (5 Star Hotel)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (5 Star Hotel)",
+        "city": "Rishikesh",
+        "rating": "5-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Luxury & Wellness",
+    "hotelCategory": "5 Star Hotel",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Rishikesh"
+    ],
+    "citySlugs": [
+      "rishikesh"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-spiritual-haridwar-rishikesh-with-mussoorie-trip-4n-5d",
+    "name": "Spiritual Haridwar & Rishikesh with Mussoorie Trip (4N/5D)",
+    "slug": "rishikesh-spiritual-haridwar-rishikesh-with-mussoorie-trip-4n-5d",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 20699,
+    "discountPrice": 16559,
+    "rating": 4.8,
+    "reviewsCount": 74,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Bharat Mandir, Ram Jhula, Parmarth Niketan",
+      "Visit to Kempty Falls, Mall road"
+    ],
+    "inclusions": [
+      "Accommodation for 4 Nights in verified 3 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh: Ram Jhula, Triveni Ghat Aarti & Sacred Ashrams",
+        "description": "Immerse in the holy vibes of Rishikesh. Cross the iconic suspension footbridges of Ram Jhula and Lakshman Jhula / Janki Setu. Visit ancient Bharat Mandir and Parmarth Niketan Ashram. In the evening, witness the divine Ganga Aarti at Triveni Ghat as thousands of earthen lamps float on the holy waters.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Bharat Mandir & Gita Bhawan Visit"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Ascend into the mist-clad hills of Mussoorie. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill. Stroll along the colonial Mall Road and Camel's Back Road soaking in crisp Himalayan breezes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Ascend into the mist-clad hills of Mussoorie. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill. Stroll along the colonial Mall Road and Camel's Back Road soaking in crisp Himalayan breezes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      },
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      },
+      {
+        "name": "Mussoorie Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh",
+      "Mussoorie"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh",
+      "mussoorie"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-haridwar-rishikesh-with-mussoorie-trip-long-weekend-4n-5d",
+    "name": "Haridwar & Rishikesh with Mussoorie Trip - Long Weekend (4N/5D)",
+    "slug": "rishikesh-haridwar-rishikesh-with-mussoorie-trip-long-weekend-4n-5d",
+    "destination": "Rishikesh",
+    "destinationSlug": "rishikesh",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 20903,
+    "discountPrice": 16722,
+    "rating": 4.9,
+    "reviewsCount": 82,
+    "heroImage": "/destinations/mussoorie.jpg",
+    "gallery": [
+      "/destinations/mussoorie.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/haridwar.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Bharat Mandir, Ram Jhula, Parmarth Niketan",
+      "Visit to Kempty Falls, Mall road"
+    ],
+    "inclusions": [
+      "Accommodation for 4 Nights in verified 3 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh: Ram Jhula, Triveni Ghat Aarti & Sacred Ashrams",
+        "description": "Immerse in the holy vibes of Rishikesh. Cross the iconic suspension footbridges of Ram Jhula and Lakshman Jhula / Janki Setu. Visit ancient Bharat Mandir and Parmarth Niketan Ashram. In the evening, witness the divine Ganga Aarti at Triveni Ghat as thousands of earthen lamps float on the holy waters.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Bharat Mandir & Gita Bhawan Visit"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Ascend into the mist-clad hills of Mussoorie. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill. Stroll along the colonial Mall Road and Camel's Back Road soaking in crisp Himalayan breezes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Ascend into the mist-clad hills of Mussoorie. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill. Stroll along the colonial Mall Road and Camel's Back Road soaking in crisp Himalayan breezes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      },
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      },
+      {
+        "name": "Mussoorie Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh",
+      "Mussoorie"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh",
+      "mussoorie"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-mystical-uttarakhand-with-spiritual-haridwar-with-flight-6n-7d",
+    "name": "Mystical Uttarakhand with Spiritual Haridwar with Flight (6N/7D)",
+    "slug": "rishikesh-mystical-uttarakhand-with-spiritual-haridwar-with-flight-6n-7d",
+    "destination": "Uttarakhand",
+    "destinationSlug": "uttarakhand",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 30445,
+    "discountPrice": 24356,
+    "rating": 4.7,
+    "reviewsCount": 90,
+    "heroImage": "/destinations/rishikesh.jpg",
+    "gallery": [
+      "/destinations/rishikesh.jpg",
+      "/destinations/haridwar.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Bharat Mandir, Jwalaji Temple",
+      "Visit to Mall road, Kempty Falls"
+    ],
+    "inclusions": [
+      "Accommodation for 6 Nights in verified 3 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Visit to Har Ki Pauri, Bharat Mandir, Jwalaji Temple"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh: Ram Jhula, Triveni Ghat Aarti & Sacred Ashrams",
+        "description": "Immerse in the holy vibes of Rishikesh. Cross the iconic suspension footbridges of Ram Jhula and Lakshman Jhula / Janki Setu. Visit ancient Bharat Mandir and Parmarth Niketan Ashram. In the evening, witness the divine Ganga Aarti at Triveni Ghat as thousands of earthen lamps float on the holy waters.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Bharat Mandir & Gita Bhawan Visit"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Ascend into the mist-clad hills of Mussoorie. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill. Stroll along the colonial Mall Road and Camel's Back Road soaking in crisp Himalayan breezes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Ascend into the mist-clad hills of Mussoorie. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill. Stroll along the colonial Mall Road and Camel's Back Road soaking in crisp Himalayan breezes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Jim Corbett National Park: 4x4 Gypsy Wildlife Safari & Garjiya Devi",
+        "description": "Early morning open 4x4 Gypsy Tiger Safari inside Corbett Tiger Reserve. Spot wild elephants, Bengal tigers, and rare Himalayan birds. Visit the ancient Garjiya Devi Temple perched on a massive rock in the middle of Kosi River.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "4x4 Open Jeep Tiger Safari",
+          "Corbett Tiger Reserve Exploration",
+          "Garjiya Devi Temple Darshan",
+          "Kosi River Scenic Walk"
+        ],
+        "hotel": "Corbett Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Jim Corbett National Park: 4x4 Gypsy Wildlife Safari & Garjiya Devi",
+        "description": "Early morning open 4x4 Gypsy Tiger Safari inside Corbett Tiger Reserve. Spot wild elephants, Bengal tigers, and rare Himalayan birds. Visit the ancient Garjiya Devi Temple perched on a massive rock in the middle of Kosi River.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "4x4 Open Jeep Tiger Safari",
+          "Corbett Tiger Reserve Exploration",
+          "Garjiya Devi Temple Darshan",
+          "Kosi River Scenic Walk"
+        ],
+        "hotel": "Corbett Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      },
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      },
+      {
+        "name": "Mussoorie Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      },
+      {
+        "name": "Corbett Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Corbett",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh",
+      "Mussoorie",
+      "Corbett"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh",
+      "mussoorie",
+      "corbett"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-a-week-in-mussoorie-rishikesh-haridwar-6n-7d",
+    "name": "A Week in Mussoorie, Rishikesh & Haridwar (6N/7D)",
+    "slug": "rishikesh-a-week-in-mussoorie-rishikesh-haridwar-6n-7d",
+    "destination": "Rishikesh",
+    "destinationSlug": "rishikesh",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 28725,
+    "discountPrice": 22980,
+    "rating": 4.8,
+    "reviewsCount": 98,
+    "heroImage": "/destinations/mussoorie.jpg",
+    "gallery": [
+      "/destinations/mussoorie.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/haridwar.jpg"
+    ],
+    "highlights": [
+      "Visit to Mall road, Jwalaji Temple, Kempty Falls",
+      "Visit to Bharat Mandir, Ram Jhula, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple, Har Ki Pauri, Mansa Devi"
+    ],
+    "inclusions": [
+      "Accommodation for 6 Nights in verified 3 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Mussoorie",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Mussoorie. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Visit to Mall road, Jwalaji Temple, Kempty Falls"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Ascend into the mist-clad hills of Mussoorie. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill. Stroll along the colonial Mall Road and Camel's Back Road soaking in crisp Himalayan breezes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Rishikesh: River Rafting Adventure, Beatles Ashram & Trymbakeshwar Temple",
+        "description": "Experience thrill and tranquility. Optional white-water river rafting from Shivpuri through Grade III rapids. Explore the historic Beatles Ashram (Chaurasi Kutia) with its psychedelic meditation caves, and seek blessings at the 13-storey Trymbakeshwar (Tera Manzil) Temple overlooking the Ganges.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Trymbakeshwar (Tera Manzil) Temple Darshan",
+          "Beatles Ashram (Chaurasi Kutia) Tour",
+          "White Water River Rafting / Cafe Hopping",
+          "Neelkanth Mahadev Excursion"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Rishikesh: River Rafting Adventure, Beatles Ashram & Trymbakeshwar Temple",
+        "description": "Experience thrill and tranquility. Optional white-water river rafting from Shivpuri through Grade III rapids. Explore the historic Beatles Ashram (Chaurasi Kutia) with its psychedelic meditation caves, and seek blessings at the 13-storey Trymbakeshwar (Tera Manzil) Temple overlooking the Ganges.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Trymbakeshwar (Tera Manzil) Temple Darshan",
+          "Beatles Ashram (Chaurasi Kutia) Tour",
+          "White Water River Rafting / Cafe Hopping",
+          "Neelkanth Mahadev Excursion"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Haridwar: Har Ki Pauri Ganga Aarti, Mansa Devi & Chandi Devi",
+        "description": "Explore the Gateway to the Gods. Take the thrilling ropeway (Udan Khatola) to hilltop shrines of Mansa Devi and Chandi Devi for panoramic views of the Ganges plains. In the evening, witness the world-renowned, soul-stirring Maha Aarti at Brahmakund, Har Ki Pauri amidst resounding conch shells and sacred chants.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Har Ki Pauri Evening Ganga Aarti",
+          "Mansa Devi & Chandi Devi Ropeway",
+          "Brahmakund Holy Dip & Darshan",
+          "Bara Bazaar Heritage Walk & Peda Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Haridwar: Har Ki Pauri Ganga Aarti, Mansa Devi & Chandi Devi",
+        "description": "Explore the Gateway to the Gods. Take the thrilling ropeway (Udan Khatola) to hilltop shrines of Mansa Devi and Chandi Devi for panoramic views of the Ganges plains. In the evening, witness the world-renowned, soul-stirring Maha Aarti at Brahmakund, Har Ki Pauri amidst resounding conch shells and sacred chants.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Har Ki Pauri Evening Ganga Aarti",
+          "Mansa Devi & Chandi Devi Ropeway",
+          "Brahmakund Holy Dip & Darshan",
+          "Bara Bazaar Heritage Walk & Peda Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Mussoorie Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      },
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      },
+      {
+        "name": "Haridwar Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Mussoorie",
+      "Rishikesh",
+      "Haridwar"
+    ],
+    "citySlugs": [
+      "mussoorie",
+      "rishikesh",
+      "haridwar"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-divine-journey-to-haridwar-rishikesh-3n-4d",
+    "name": "Divine Journey to Haridwar & Rishikesh (3N/4D)",
+    "slug": "rishikesh-divine-journey-to-haridwar-rishikesh-3n-4d",
+    "destination": "Rishikesh",
+    "destinationSlug": "rishikesh",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 16018,
+    "discountPrice": 12814,
+    "rating": 4.9,
+    "reviewsCount": 106,
+    "heroImage": "/destinations/rishikesh.jpg",
+    "gallery": [
+      "/destinations/rishikesh.jpg",
+      "/destinations/haridwar.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Bharat Mandir, Ram Jhula, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple"
+    ],
+    "inclusions": [
+      "Accommodation for 3 Nights in verified 3 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh: Ram Jhula, Triveni Ghat Aarti & Sacred Ashrams",
+        "description": "Immerse in the holy vibes of Rishikesh. Cross the iconic suspension footbridges of Ram Jhula and Lakshman Jhula / Janki Setu. Visit ancient Bharat Mandir and Parmarth Niketan Ashram. In the evening, witness the divine Ganga Aarti at Triveni Ghat as thousands of earthen lamps float on the holy waters.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Bharat Mandir & Gita Bhawan Visit"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Rishikesh: River Rafting Adventure, Beatles Ashram & Trymbakeshwar Temple",
+        "description": "Experience thrill and tranquility. Optional white-water river rafting from Shivpuri through Grade III rapids. Explore the historic Beatles Ashram (Chaurasi Kutia) with its psychedelic meditation caves, and seek blessings at the 13-storey Trymbakeshwar (Tera Manzil) Temple overlooking the Ganges.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Trymbakeshwar (Tera Manzil) Temple Darshan",
+          "Beatles Ashram (Chaurasi Kutia) Tour",
+          "White Water River Rafting / Cafe Hopping",
+          "Neelkanth Mahadev Excursion"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      },
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-spiritual-haridwar-and-rishikesh-from-delhi-4n-5d",
+    "name": "Spiritual Haridwar and Rishikesh from Delhi (4N/5D)",
+    "slug": "rishikesh-spiritual-haridwar-and-rishikesh-from-delhi-4n-5d",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 21886,
+    "discountPrice": 17509,
+    "rating": 4.7,
+    "reviewsCount": 114,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple, Har Ki Pauri, Mansa Devi",
+      "Visit to Chandi Devi"
+    ],
+    "inclusions": [
+      "Accommodation for 4 Nights in verified 3 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Rishikesh",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Rishikesh. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh: Ram Jhula, Triveni Ghat Aarti & Sacred Ashrams",
+        "description": "Immerse in the holy vibes of Rishikesh. Cross the iconic suspension footbridges of Ram Jhula and Lakshman Jhula / Janki Setu. Visit ancient Bharat Mandir and Parmarth Niketan Ashram. In the evening, witness the divine Ganga Aarti at Triveni Ghat as thousands of earthen lamps float on the holy waters.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Bharat Mandir & Gita Bhawan Visit"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Haridwar: Har Ki Pauri Ganga Aarti, Mansa Devi & Chandi Devi",
+        "description": "Explore the Gateway to the Gods. Take the thrilling ropeway (Udan Khatola) to hilltop shrines of Mansa Devi and Chandi Devi for panoramic views of the Ganges plains. In the evening, witness the world-renowned, soul-stirring Maha Aarti at Brahmakund, Har Ki Pauri amidst resounding conch shells and sacred chants.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Har Ki Pauri Evening Ganga Aarti",
+          "Mansa Devi & Chandi Devi Ropeway",
+          "Brahmakund Holy Dip & Darshan",
+          "Bara Bazaar Heritage Walk & Peda Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Haridwar: Har Ki Pauri Ganga Aarti, Mansa Devi & Chandi Devi",
+        "description": "Explore the Gateway to the Gods. Take the thrilling ropeway (Udan Khatola) to hilltop shrines of Mansa Devi and Chandi Devi for panoramic views of the Ganges plains. In the evening, witness the world-renowned, soul-stirring Maha Aarti at Brahmakund, Har Ki Pauri amidst resounding conch shells and sacred chants.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Har Ki Pauri Evening Ganga Aarti",
+          "Mansa Devi & Chandi Devi Ropeway",
+          "Brahmakund Holy Dip & Darshan",
+          "Bara Bazaar Heritage Walk & Peda Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      },
+      {
+        "name": "Haridwar Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Rishikesh",
+      "Haridwar"
+    ],
+    "citySlugs": [
+      "rishikesh",
+      "haridwar"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-romance-in-mussoorie-rishikesh-nainital-7n-8d",
+    "name": "Romance in Mussoorie, Rishikesh & Nainital (7N/8D)",
+    "slug": "rishikesh-romance-in-mussoorie-rishikesh-nainital-7n-8d",
+    "destination": "Rishikesh",
+    "destinationSlug": "rishikesh",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 40958,
+    "discountPrice": 32766,
+    "rating": 4.8,
+    "reviewsCount": 122,
+    "heroImage": "/destinations/mussoorie.jpg",
+    "gallery": [
+      "/destinations/mussoorie.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/haridwar.jpg"
+    ],
+    "highlights": [
+      "Visit to Kempty Falls, Jwalaji Temple, Mall Road",
+      "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple, Naina Devi Temple, Eco Cave Garden"
+    ],
+    "inclusions": [
+      "Accommodation for 7 Nights in verified 3 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Mussoorie",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Mussoorie. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Visit to Kempty Falls, Jwalaji Temple, Mall Road"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Ascend into the mist-clad hills of Mussoorie. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill. Stroll along the colonial Mall Road and Camel's Back Road soaking in crisp Himalayan breezes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Rishikesh: River Rafting Adventure, Beatles Ashram & Trymbakeshwar Temple",
+        "description": "Experience thrill and tranquility. Optional white-water river rafting from Shivpuri through Grade III rapids. Explore the historic Beatles Ashram (Chaurasi Kutia) with its psychedelic meditation caves, and seek blessings at the 13-storey Trymbakeshwar (Tera Manzil) Temple overlooking the Ganges.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Trymbakeshwar (Tera Manzil) Temple Darshan",
+          "Beatles Ashram (Chaurasi Kutia) Tour",
+          "White Water River Rafting / Cafe Hopping",
+          "Neelkanth Mahadev Excursion"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Rishikesh: River Rafting Adventure, Beatles Ashram & Trymbakeshwar Temple",
+        "description": "Experience thrill and tranquility. Optional white-water river rafting from Shivpuri through Grade III rapids. Explore the historic Beatles Ashram (Chaurasi Kutia) with its psychedelic meditation caves, and seek blessings at the 13-storey Trymbakeshwar (Tera Manzil) Temple overlooking the Ganges.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Trymbakeshwar (Tera Manzil) Temple Darshan",
+          "Beatles Ashram (Chaurasi Kutia) Tour",
+          "White Water River Rafting / Cafe Hopping",
+          "Neelkanth Mahadev Excursion"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Nainital: Naini Lake Boating, Naina Devi & Lake Tour",
+        "description": "Visit the picturesque Lake District. Enjoy peaceful boating on Naini Lake, seek blessings at sacred Maa Naina Devi Temple, and take an excursion to Bhimtal and Sattal lakes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Naini Lake Boating & Naina Devi Temple",
+          "Bhimtal & Sattal Lake Excursion",
+          "Eco Cave Gardens",
+          "Mall Road Leisure Walk"
+        ],
+        "hotel": "Nainital Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Nainital: Naini Lake Boating, Naina Devi & Lake Tour",
+        "description": "Visit the picturesque Lake District. Enjoy peaceful boating on Naini Lake, seek blessings at sacred Maa Naina Devi Temple, and take an excursion to Bhimtal and Sattal lakes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Naini Lake Boating & Naina Devi Temple",
+          "Bhimtal & Sattal Lake Excursion",
+          "Eco Cave Gardens",
+          "Mall Road Leisure Walk"
+        ],
+        "hotel": "Nainital Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Nainital: Naini Lake Boating, Naina Devi & Lake Tour",
+        "description": "Visit the picturesque Lake District. Enjoy peaceful boating on Naini Lake, seek blessings at sacred Maa Naina Devi Temple, and take an excursion to Bhimtal and Sattal lakes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Naini Lake Boating & Naina Devi Temple",
+          "Bhimtal & Sattal Lake Excursion",
+          "Eco Cave Gardens",
+          "Mall Road Leisure Walk"
+        ],
+        "hotel": "Nainital Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Mussoorie Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      },
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      },
+      {
+        "name": "Nainital Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Nainital",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Mussoorie",
+      "Rishikesh",
+      "Nainital"
+    ],
+    "citySlugs": [
+      "mussoorie",
+      "rishikesh",
+      "nainital"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-refreshing-rishikesh-haridwar-trip-from-delhi-4n-5d",
+    "name": "Refreshing Rishikesh & Haridwar Trip- From Delhi (4N/5D)",
+    "slug": "rishikesh-refreshing-rishikesh-haridwar-trip-from-delhi-4n-5d",
+    "destination": "Rishikesh",
+    "destinationSlug": "rishikesh",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 21886,
+    "discountPrice": 17509,
+    "rating": 4.9,
+    "reviewsCount": 130,
+    "heroImage": "/destinations/rishikesh.jpg",
+    "gallery": [
+      "/destinations/rishikesh.jpg",
+      "/destinations/haridwar.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple, Har Ki Pauri, Mansa Devi",
+      "Visit to Chandi Devi"
+    ],
+    "inclusions": [
+      "Accommodation for 4 Nights in verified 3 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Rishikesh",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Rishikesh. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh: Ram Jhula, Triveni Ghat Aarti & Sacred Ashrams",
+        "description": "Immerse in the holy vibes of Rishikesh. Cross the iconic suspension footbridges of Ram Jhula and Lakshman Jhula / Janki Setu. Visit ancient Bharat Mandir and Parmarth Niketan Ashram. In the evening, witness the divine Ganga Aarti at Triveni Ghat as thousands of earthen lamps float on the holy waters.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Bharat Mandir & Gita Bhawan Visit"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Haridwar: Har Ki Pauri Ganga Aarti, Mansa Devi & Chandi Devi",
+        "description": "Explore the Gateway to the Gods. Take the thrilling ropeway (Udan Khatola) to hilltop shrines of Mansa Devi and Chandi Devi for panoramic views of the Ganges plains. In the evening, witness the world-renowned, soul-stirring Maha Aarti at Brahmakund, Har Ki Pauri amidst resounding conch shells and sacred chants.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Har Ki Pauri Evening Ganga Aarti",
+          "Mansa Devi & Chandi Devi Ropeway",
+          "Brahmakund Holy Dip & Darshan",
+          "Bara Bazaar Heritage Walk & Peda Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Haridwar: Har Ki Pauri Ganga Aarti, Mansa Devi & Chandi Devi",
+        "description": "Explore the Gateway to the Gods. Take the thrilling ropeway (Udan Khatola) to hilltop shrines of Mansa Devi and Chandi Devi for panoramic views of the Ganges plains. In the evening, witness the world-renowned, soul-stirring Maha Aarti at Brahmakund, Har Ki Pauri amidst resounding conch shells and sacred chants.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Har Ki Pauri Evening Ganga Aarti",
+          "Mansa Devi & Chandi Devi Ropeway",
+          "Brahmakund Holy Dip & Darshan",
+          "Bara Bazaar Heritage Walk & Peda Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      },
+      {
+        "name": "Haridwar Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Rishikesh",
+      "Haridwar"
+    ],
+    "citySlugs": [
+      "rishikesh",
+      "haridwar"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-divine-haridwar-rishikesh-getaway-2n-3d",
+    "name": "Divine Haridwar & Rishikesh Getaway (2N/3D)",
+    "slug": "rishikesh-divine-haridwar-rishikesh-getaway-2n-3d",
+    "destination": "Haridwar",
+    "destinationSlug": "haridwar",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 12221,
+    "discountPrice": 9777,
+    "rating": 4.7,
+    "reviewsCount": 138,
+    "heroImage": "/destinations/haridwar.jpg",
+    "gallery": [
+      "/destinations/haridwar.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Triveni Ghat, Ram Jhula, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple"
+    ],
+    "inclusions": [
+      "Accommodation for 2 Nights in verified 3 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Intercity Volvo AC Bus Tickets",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Volvo AC Bus Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh: Ram Jhula, Triveni Ghat Aarti & Sacred Ashrams",
+        "description": "Immerse in the holy vibes of Rishikesh. Cross the iconic suspension footbridges of Ram Jhula and Lakshman Jhula / Janki Setu. Visit ancient Bharat Mandir and Parmarth Niketan Ashram. In the evening, witness the divine Ganga Aarti at Triveni Ghat as thousands of earthen lamps float on the holy waters.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Bharat Mandir & Gita Bhawan Visit"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Volvo AC Bus Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer",
+          "Visit to Trymbakeshwar Temple"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Volvo AC Bus Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      },
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-rishikesh-retreat-bus-2n",
+    "name": "Rishikesh Retreat - Bus 2N",
+    "slug": "rishikesh-rishikesh-retreat-bus-2n",
+    "destination": "Rishikesh",
+    "destinationSlug": "rishikesh",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 18770,
+    "discountPrice": 15016,
+    "rating": 4.8,
+    "reviewsCount": 146,
+    "heroImage": "/destinations/rishikesh.jpg",
+    "gallery": [
+      "/destinations/rishikesh.jpg",
+      "/destinations/haridwar.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Bus Ticket",
+      "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple"
+    ],
+    "inclusions": [
+      "Accommodation for 2 Nights in verified 4 Star Hotel",
+      "Daily Morning Breakfast at hotel",
+      "Intercity Volvo AC Bus Tickets",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Rishikesh",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Rishikesh. Check in to your verified 4 Star Hotel, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Bus Ticket"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (4 Star Hotel)",
+        "transfers": "Volvo AC Bus Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh: Ram Jhula, Triveni Ghat Aarti & Sacred Ashrams",
+        "description": "Immerse in the holy vibes of Rishikesh. Cross the iconic suspension footbridges of Ram Jhula and Lakshman Jhula / Janki Setu. Visit ancient Bharat Mandir and Parmarth Niketan Ashram. In the evening, witness the divine Ganga Aarti at Triveni Ghat as thousands of earthen lamps float on the holy waters.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Bharat Mandir & Gita Bhawan Visit"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (4 Star Hotel)",
+        "transfers": "Volvo AC Bus Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer",
+          "Visit to Trymbakeshwar Temple"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Volvo AC Bus Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (4 Star Hotel)",
+        "city": "Rishikesh",
+        "rating": "4-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "4 Star Hotel",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Rishikesh"
+    ],
+    "citySlugs": [
+      "rishikesh"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-magical-mussoorie-rishikesh-3n-4d",
+    "name": "Magical Mussoorie & Rishikesh (3N/4D)",
+    "slug": "rishikesh-magical-mussoorie-rishikesh-3n-4d",
+    "destination": "Rishikesh",
+    "destinationSlug": "rishikesh",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 5923,
+    "discountPrice": 4738,
+    "rating": 4.9,
+    "reviewsCount": 154,
+    "heroImage": "/destinations/mussoorie.jpg",
+    "gallery": [
+      "/destinations/mussoorie.jpg",
+      "/destinations/rishikesh.jpg",
+      "/destinations/haridwar.jpg"
+    ],
+    "highlights": [
+      "Soul-stirring Evening Ganga Aarti at Har Ki Pauri & Triveni Ghat",
+      "Visit to Ram Jhula, Parmarth Niketan & 13-Storey Trymbakeshwar Temple",
+      "Mansa Devi & Chandi Devi Ropeway Cable Car Darshan",
+      "Private AC Car Transfers with Experienced Mountain Chauffeur"
+    ],
+    "inclusions": [
+      "Accommodation for 3 Nights in verified 3 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Doorstep / Hub Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Rishikesh",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Rishikesh. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh: Ram Jhula, Triveni Ghat Aarti & Sacred Ashrams",
+        "description": "Immerse in the holy vibes of Rishikesh. Cross the iconic suspension footbridges of Ram Jhula and Lakshman Jhula / Janki Setu. Visit ancient Bharat Mandir and Parmarth Niketan Ashram. In the evening, witness the divine Ganga Aarti at Triveni Ghat as thousands of earthen lamps float on the holy waters.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Bharat Mandir & Gita Bhawan Visit"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Ascend into the mist-clad hills of Mussoorie. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill. Stroll along the colonial Mall Road and Camel's Back Road soaking in crisp Himalayan breezes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      },
+      {
+        "name": "Mussoorie Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Rishikesh",
+      "Mussoorie"
+    ],
+    "citySlugs": [
+      "rishikesh",
+      "mussoorie"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-rishikesh-haridwar-getaway-3n-4d",
+    "name": "Rishikesh & Haridwar Getaway (3N/4D)",
+    "slug": "rishikesh-rishikesh-haridwar-getaway-3n-4d",
+    "destination": "Rishikesh",
+    "destinationSlug": "rishikesh",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 5483,
+    "discountPrice": 4386,
+    "rating": 4.7,
+    "reviewsCount": 162,
+    "heroImage": "/destinations/rishikesh.jpg",
+    "gallery": [
+      "/destinations/rishikesh.jpg",
+      "/destinations/haridwar.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Soul-stirring Evening Ganga Aarti at Har Ki Pauri & Triveni Ghat",
+      "Visit to Ram Jhula, Parmarth Niketan & 13-Storey Trymbakeshwar Temple",
+      "Mansa Devi & Chandi Devi Ropeway Cable Car Darshan",
+      "Private AC Car Transfers with Experienced Mountain Chauffeur"
+    ],
+    "inclusions": [
+      "Accommodation for 3 Nights in verified 3 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Doorstep / Hub Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Rishikesh",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Rishikesh. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh: Ram Jhula, Triveni Ghat Aarti & Sacred Ashrams",
+        "description": "Immerse in the holy vibes of Rishikesh. Cross the iconic suspension footbridges of Ram Jhula and Lakshman Jhula / Janki Setu. Visit ancient Bharat Mandir and Parmarth Niketan Ashram. In the evening, witness the divine Ganga Aarti at Triveni Ghat as thousands of earthen lamps float on the holy waters.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Bharat Mandir & Gita Bhawan Visit"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Haridwar: Har Ki Pauri Ganga Aarti, Mansa Devi & Chandi Devi",
+        "description": "Explore the Gateway to the Gods. Take the thrilling ropeway (Udan Khatola) to hilltop shrines of Mansa Devi and Chandi Devi for panoramic views of the Ganges plains. In the evening, witness the world-renowned, soul-stirring Maha Aarti at Brahmakund, Har Ki Pauri amidst resounding conch shells and sacred chants.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Har Ki Pauri Evening Ganga Aarti",
+          "Mansa Devi & Chandi Devi Ropeway",
+          "Brahmakund Holy Dip & Darshan",
+          "Bara Bazaar Heritage Walk & Peda Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      },
+      {
+        "name": "Haridwar Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Rishikesh",
+      "Haridwar"
+    ],
+    "citySlugs": [
+      "rishikesh",
+      "haridwar"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-short-spiritual-uttarakhand-2n-3d",
+    "name": "Short Spiritual Uttarakhand (2N/3D)",
+    "slug": "rishikesh-short-spiritual-uttarakhand-2n-3d",
+    "destination": "Uttarakhand",
+    "destinationSlug": "uttarakhand",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 13204,
+    "discountPrice": 10563,
+    "rating": 4.8,
+    "reviewsCount": 170,
+    "heroImage": "/destinations/rishikesh.jpg",
+    "gallery": [
+      "/destinations/rishikesh.jpg",
+      "/destinations/haridwar.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Triveni Ghat, Ram Jhula, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple"
+    ],
+    "inclusions": [
+      "Accommodation for 2 Nights in verified 4 Star & 3 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Haridwar. Check in to your verified 4 Star & 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (4 Star & 3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh: Ram Jhula, Triveni Ghat Aarti & Sacred Ashrams",
+        "description": "Immerse in the holy vibes of Rishikesh. Cross the iconic suspension footbridges of Ram Jhula and Lakshman Jhula / Janki Setu. Visit ancient Bharat Mandir and Parmarth Niketan Ashram. In the evening, witness the divine Ganga Aarti at Triveni Ghat as thousands of earthen lamps float on the holy waters.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Bharat Mandir & Gita Bhawan Visit"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (4 Star & 3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer",
+          "Visit to Trymbakeshwar Temple"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Retreat & Suites (4 Star & 3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "4-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      },
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (4 Star & 3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "4-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "4 Star & 3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-rishikesh-retreat-2n-3d",
+    "name": "Rishikesh Retreat (2N/3D)",
+    "slug": "rishikesh-rishikesh-retreat-2n-3d",
+    "destination": "Rishikesh",
+    "destinationSlug": "rishikesh",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 13411,
+    "discountPrice": 10729,
+    "rating": 4.9,
+    "reviewsCount": 178,
+    "heroImage": "/destinations/rishikesh.jpg",
+    "gallery": [
+      "/destinations/rishikesh.jpg",
+      "/destinations/haridwar.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple"
+    ],
+    "inclusions": [
+      "Accommodation for 2 Nights in verified 3 Star Hotel",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Rishikesh",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Rishikesh. Check in to your verified 3 Star Hotel, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotel)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh: Ram Jhula, Triveni Ghat Aarti & Sacred Ashrams",
+        "description": "Immerse in the holy vibes of Rishikesh. Cross the iconic suspension footbridges of Ram Jhula and Lakshman Jhula / Janki Setu. Visit ancient Bharat Mandir and Parmarth Niketan Ashram. In the evening, witness the divine Ganga Aarti at Triveni Ghat as thousands of earthen lamps float on the holy waters.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Bharat Mandir & Gita Bhawan Visit"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotel)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (3 Star Hotel)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotel",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Rishikesh"
+    ],
+    "citySlugs": [
+      "rishikesh"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-rishikesh-haridwar-getaway-3n-4d-v19",
+    "name": "Rishikesh & Haridwar Getaway (3N/4D)",
+    "slug": "rishikesh-rishikesh-haridwar-getaway-3n-4d-v19",
+    "destination": "Rishikesh",
+    "destinationSlug": "rishikesh",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 15244,
+    "discountPrice": 12195,
+    "rating": 4.7,
+    "reviewsCount": 186,
+    "heroImage": "/destinations/rishikesh.jpg",
+    "gallery": [
+      "/destinations/rishikesh.jpg",
+      "/destinations/haridwar.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Bharat Mandir, Ram Jhula, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple, Har Ki Pauri, Mansa Devi",
+      "Visit to Chandi Devi"
+    ],
+    "inclusions": [
+      "Accommodation for 3 Nights in verified 3 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Rishikesh",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Rishikesh. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Visit to Bharat Mandir, Ram Jhula, Parmarth Niketan"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Rishikesh: Ram Jhula, Triveni Ghat Aarti & Sacred Ashrams",
+        "description": "Immerse in the holy vibes of Rishikesh. Cross the iconic suspension footbridges of Ram Jhula and Lakshman Jhula / Janki Setu. Visit ancient Bharat Mandir and Parmarth Niketan Ashram. In the evening, witness the divine Ganga Aarti at Triveni Ghat as thousands of earthen lamps float on the holy waters.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Ram Jhula & Suspension Bridges Walk",
+          "Parmarth Niketan Ashram Darshan",
+          "Triveni Ghat Evening Maha Aarti",
+          "Bharat Mandir & Gita Bhawan Visit"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Haridwar: Har Ki Pauri Ganga Aarti, Mansa Devi & Chandi Devi",
+        "description": "Explore the Gateway to the Gods. Take the thrilling ropeway (Udan Khatola) to hilltop shrines of Mansa Devi and Chandi Devi for panoramic views of the Ganges plains. In the evening, witness the world-renowned, soul-stirring Maha Aarti at Brahmakund, Har Ki Pauri amidst resounding conch shells and sacred chants.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Har Ki Pauri Evening Ganga Aarti",
+          "Mansa Devi & Chandi Devi Ropeway",
+          "Brahmakund Holy Dip & Darshan",
+          "Bara Bazaar Heritage Walk & Peda Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      },
+      {
+        "name": "Haridwar Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Rishikesh",
+      "Haridwar"
+    ],
+    "citySlugs": [
+      "rishikesh",
+      "haridwar"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
+  },
+  {
+    "id": "pkg-mmt-rishikesh-classic-uttarakhand-long-weekend-special-5n-6d",
+    "name": "Classic Uttarakhand - Long Weekend Special (5N/6D)",
+    "slug": "rishikesh-classic-uttarakhand-long-weekend-special-5n-6d",
+    "destination": "Uttarakhand",
+    "destinationSlug": "uttarakhand",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "country": "India",
+    "region": "Himalayas",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 22324,
+    "discountPrice": 17859,
+    "rating": 4.8,
+    "reviewsCount": 194,
+    "heroImage": "/destinations/rishikesh.jpg",
+    "gallery": [
+      "/destinations/rishikesh.jpg",
+      "/destinations/haridwar.jpg",
+      "/destinations/mussoorie.jpg"
+    ],
+    "highlights": [
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Ram Jhula, Bharat Mandir, Parmarth Niketan",
+      "Visit to Trymbakeshwar Temple, Mall road, Kempty Falls"
+    ],
+    "inclusions": [
+      "Accommodation for 5 Nights in verified 3 Star Hotels",
+      "Daily Morning Breakfast at hotel",
+      "Private AC Vehicle for all scheduled transfers & temple sightseeing",
+      "All driver allowances, toll taxes, parking fees, and fuel charges",
+      "Airport / Railway Station Pickup and Drop",
+      "24/7 dedicated on-trip helpline and local concierge support"
+    ],
+    "exclusions": [
+      "Any train / air fare not specified",
+      "Meals other than specified in inclusions (Lunches / Dinners unless booked)",
+      "Entry tickets to ropeways, river rafting fees, temple VIP darshan passes, or personal expenses",
+      "Any laundry, phone calls, beverages, tips, or personal expenses",
+      "GST (5%) on total package invoice"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Delhi / Dehradun Arrival & Scenic Drive to Haridwar",
+        "description": "Meet your private chauffeur at Delhi / Dehradun Airport or Railway Station. Embark on a scenic highway drive along the holy Ganges corridor towards Haridwar. Check in to your verified 3 Star Hotels, freshen up, and enjoy a spiritually rejuvenating evening at the sacred riverbank.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Scenic Ganges Corridor Drive",
+          "Hotel Check-in & Relaxation",
+          "Evening Ghat Visit & Sacred River Views",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Haridwar: Har Ki Pauri Ganga Aarti, Mansa Devi & Chandi Devi",
+        "description": "Explore the Gateway to the Gods. Take the thrilling ropeway (Udan Khatola) to hilltop shrines of Mansa Devi and Chandi Devi for panoramic views of the Ganges plains. In the evening, witness the world-renowned, soul-stirring Maha Aarti at Brahmakund, Har Ki Pauri amidst resounding conch shells and sacred chants.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Har Ki Pauri Evening Ganga Aarti",
+          "Mansa Devi & Chandi Devi Ropeway",
+          "Brahmakund Holy Dip & Darshan",
+          "Bara Bazaar Heritage Walk & Peda Tasting"
+        ],
+        "hotel": "Haridwar Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Rishikesh: River Rafting Adventure, Beatles Ashram & Trymbakeshwar Temple",
+        "description": "Experience thrill and tranquility. Optional white-water river rafting from Shivpuri through Grade III rapids. Explore the historic Beatles Ashram (Chaurasi Kutia) with its psychedelic meditation caves, and seek blessings at the 13-storey Trymbakeshwar (Tera Manzil) Temple overlooking the Ganges.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Trymbakeshwar (Tera Manzil) Temple Darshan",
+          "Beatles Ashram (Chaurasi Kutia) Tour",
+          "White Water River Rafting / Cafe Hopping",
+          "Neelkanth Mahadev Excursion"
+        ],
+        "hotel": "Rishikesh Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Ascend into the mist-clad hills of Mussoorie. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill. Stroll along the colonial Mall Road and Camel's Back Road soaking in crisp Himalayan breezes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Mussoorie Queen of Hills: Kempty Falls & Mall Road",
+        "description": "Ascend into the mist-clad hills of Mussoorie. Visit cascading Kempty Falls and enjoy a cable car ride to Gun Hill. Stroll along the colonial Mall Road and Camel's Back Road soaking in crisp Himalayan breezes.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Kempty Falls Cascades",
+          "Gun Hill Ropeway Panoramic Views",
+          "Mall Road Evening Walk",
+          "Camel's Back Road Stroll"
+        ],
+        "hotel": "Mussoorie Selected Hotel / Resort (3 Star Hotels)",
+        "transfers": "Private AC Car Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Sacred Morning Ganges Darshan & Return Departure",
+        "description": "Begin your day with an uplifting morning walk along the ghats. Enjoy a wholesome breakfast with mountain and river views. Complete checkout formalities and board your comfortable transfer for your return journey to Dehradun / Delhi Airport or Railway Station.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Riverfront Walk & Prayers",
+          "Buffet Breakfast",
+          "Departure Return Transfer"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Private AC Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Haridwar Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Haridwar",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      },
+      {
+        "name": "Rishikesh Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Rishikesh",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 1
+      },
+      {
+        "name": "Mussoorie Spiritual Retreat & Suites (3 Star Hotels)",
+        "city": "Mussoorie",
+        "rating": "3-Star",
+        "roomType": "Deluxe Ganges / Mountain View Room",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best time to visit Rishikesh and Haridwar?",
+        "answer": "Rishikesh and Haridwar are year-round spiritual destinations. September to November and February to May offer prime pleasant weather (15°C to 28°C) perfect for temple visits, river rafting, and yoga retreats. July and August witness the vibrant Kanwar Yatra and monsoon greenery."
+      },
+      {
+        "question": "Is white-water river rafting included or available?",
+        "answer": "River rafting in Rishikesh (from Shivpuri, Marine Drive, or Brahmpuri) is available from mid-September to June and can be seamlessly added to your itinerary during booking."
+      },
+      {
+        "question": "How do we attend the Har Ki Pauri and Triveni Ghat Ganga Aarti?",
+        "answer": "Your private chauffeur drops you conveniently near the ghat access points well before sunset so you can secure comfortable seating to witness the iconic Maha Aarti."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Haridwar",
+    "coveredCities": [
+      "Haridwar",
+      "Rishikesh",
+      "Mussoorie"
+    ],
+    "citySlugs": [
+      "haridwar",
+      "rishikesh",
+      "mussoorie"
+    ],
+    "batch_source": "mmt_rishikesh_batch"
   }
 ]
