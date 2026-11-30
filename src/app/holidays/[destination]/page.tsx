@@ -30,7 +30,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'meghalaya', 'shillong', 'kaziranga', 'sikkim', 'darjeeling', 'kutch', 'dwarka',
     'somnath', 'amritsar', 'puri', 'rameshwaram', 'tirupati', 'shirdi', 'vaishno-devi',
     'himachal', 'uttarakhand', 'gujarat', 'up', 'uttar-pradesh', 'north-east', 'himalayas',
-    'mathura', 'vrindavan', 'ayodhya-varanasi', 'mathura-vrindavan', 'tamilnadu', 'karnataka',
+    'mathura', 'vrindavan', 'ayodhya-varanasi', 'mathura-vrindavan', 'prayagraj', 'kashi', 'agra', 'tamilnadu', 'karnataka',
     'coorg', 'chikmagalur', 'sakleshpur', 'bangalore', 'bengaluru', 'murudeshwar', 'gokarna',
     'maharashtra', 'wildlife', 'andaman', 'ooty', 'kodaikanal', 'madurai', 'kanyakumari',
     'mysore', 'kabini', 'hampi', 'spiti', 'dharamshala', 'dalhousie', 'kasol', 'rishikesh',
@@ -296,10 +296,11 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     }
 
     if (
-      (rawSlug === 'up' || rawSlug === 'uttar-pradesh' || rawSlug === 'ayodhya') &&
-      (dest.includes('ayodhya') || dest.includes('varanasi') || dest.includes('lucknow') || dest.includes('mathura') || dest.includes('uttar pradesh') || dSlug === 'uttar-pradesh' || p.stateSlug === 'uttar-pradesh' || p.slug.includes('uttar-pradesh'))
+      (rawSlug === 'up' || rawSlug === 'uttar-pradesh' || rawSlug === 'ayodhya' || rawSlug === 'varanasi' || rawSlug === 'kashi' || rawSlug === 'prayagraj' || rawSlug === 'mathura' || rawSlug === 'vrindavan' || rawSlug === 'agra') &&
+      (dest.includes('ayodhya') || dest.includes('varanasi') || dest.includes('lucknow') || dest.includes('mathura') || dest.includes('uttar pradesh') || dest.includes('agra') || dest.includes('prayagraj') || dSlug === 'uttar-pradesh' || p.stateSlug === 'uttar-pradesh' || p.slug.includes('uttar-pradesh'))
     ) {
-      return true;
+      if (rawSlug === 'up' || rawSlug === 'uttar-pradesh') return true;
+      if (dest.includes(rawSlug) || name.includes(rawSlug) || p.slug.includes(rawSlug) || (rawSlug === 'kashi' && (dest.includes('varanasi') || name.includes('kashi') || name.includes('varanasi')))) return true;
     }
 
     // Direct match for MMT Sync bulk-uploaded packages
