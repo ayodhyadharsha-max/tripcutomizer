@@ -179394,5 +179394,2707 @@
     "transfersIncluded": true,
     "departureCity": "Flexible Origin",
     "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-stay-in-the-heart-of-delhi-2d1n-mmt-450",
+    "name": "Stay in the Heart of Delhi (1N/2D)",
+    "slug": "delhi-stay-in-the-heart-of-delhi-2d1n-mmt-450",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 31780,
+    "discountPrice": 34164,
+    "rating": 4.8,
+    "reviewsCount": 171,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "1 Nights stay across 1N New Delhi in 3 Star Homestay",
+      "Caretakers Services",
+      "Airport / Railway Station Transfers & designated sightseeing included",
+      "Daily breakfast & dining inclusions at hotel (Selected Meals)"
+    ],
+    "inclusions": [
+      "1 Nights accommodation across 1N New Delhi in 3 Star Homestay",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in",
+          "Caretakers Services"
+        ],
+        "hotel": "New Delhi Stay (3 Star Homestay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "3 Star Homestay",
+        "nights": 1,
+        "city": "New Delhi"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Stay in the Heart of Delhi (1N/2D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "City Break & Heritage",
+    "hotelCategory": "3 Star Homestay",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-delhi-group-getaways-2d1n-mmt-262",
+    "name": "Delhi Group Getaways (1N/2D)",
+    "slug": "delhi-delhi-group-getaways-2d1n-mmt-262",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 33132,
+    "discountPrice": 35617,
+    "rating": 4.8,
+    "reviewsCount": 166,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "1 Nights stay across 1N New Delhi in 4 Star Homestay",
+      "Caretakers Services",
+      "Airport / Railway Station Transfers & designated sightseeing included",
+      "Daily breakfast & dining inclusions at hotel (Selected Meals)"
+    ],
+    "inclusions": [
+      "1 Nights accommodation across 1N New Delhi in 4 Star Homestay",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in",
+          "Caretakers Services"
+        ],
+        "hotel": "New Delhi Stay (4 Star Homestay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "4 Star Homestay",
+        "nights": 1,
+        "city": "New Delhi"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Delhi Group Getaways (1N/2D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "City Break & Heritage",
+    "hotelCategory": "4 Star Homestay",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-gurgaon-romantic-retreats-2d1n-mmt-697",
+    "name": "Gurgaon Romantic Retreats (1N/2D)",
+    "slug": "delhi-gurgaon-romantic-retreats-2d1n-mmt-697",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 32757,
+    "discountPrice": 35214,
+    "rating": 4.8,
+    "reviewsCount": 212,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "1 Nights stay across 1N Gurgaon in 3 Star Apartment",
+      "Caretaker Services",
+      "Airport / Railway Station Transfers & designated sightseeing included",
+      "Daily breakfast & dining inclusions at hotel (Selected Meals)"
+    ],
+    "inclusions": [
+      "1 Nights accommodation across 1N Gurgaon in 3 Star Apartment",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in Gurgaon",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in Gurgaon, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "Gurgaon Arrival & Check-in",
+          "Caretaker Services"
+        ],
+        "hotel": "Gurgaon Stay (3 Star Apartment)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Gurgaon Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Gurgaon Selected Hotel",
+        "category": "3 Star Apartment",
+        "nights": 1,
+        "city": "Gurgaon"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Gurgaon Romantic Retreats (1N/2D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "Romantic & Getaways",
+    "hotelCategory": "3 Star Apartment",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-farmstays-vacation-gurgaon-2d1n-mmt-677",
+    "name": "Farmstays Vacation Gurgaon (1N/2D)",
+    "slug": "delhi-farmstays-vacation-gurgaon-2d1n-mmt-677",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 36073,
+    "discountPrice": 38778,
+    "rating": 4.8,
+    "reviewsCount": 137,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "1 Nights stay across 1N Gurgaon in 5 Star Farm Stay",
+      "Caretaker Services",
+      "Airport / Railway Station Transfers & designated sightseeing included",
+      "Daily breakfast & dining inclusions at hotel (Selected Meals)"
+    ],
+    "inclusions": [
+      "1 Nights accommodation across 1N Gurgaon in 5 Star Farm Stay",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in Gurgaon",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in Gurgaon, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "Gurgaon Arrival & Check-in",
+          "Caretaker Services"
+        ],
+        "hotel": "Gurgaon Stay (5 Star Farm Stay)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Gurgaon Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Gurgaon Selected Hotel",
+        "category": "5 Star Farm Stay",
+        "nights": 1,
+        "city": "Gurgaon"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Farmstays Vacation Gurgaon (1N/2D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "City Break & Heritage",
+    "hotelCategory": "5 Star Farm Stay",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-2-nights-short-break-to-new-delhi-3d2n-mmt-252",
+    "name": "2 Nights Short Break to New Delhi (2N/3D)",
+    "slug": "delhi-2-nights-short-break-to-new-delhi-3d2n-mmt-252",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 42237,
+    "discountPrice": 45405,
+    "rating": 4.8,
+    "reviewsCount": 130,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "2 Nights stay across 2N New Delhi in 5 Star Hotel",
+      "Visit to Red Fort, Qutub Minar, Rashtrapati Bhawan",
+      "Visit to India Gate"
+    ],
+    "inclusions": [
+      "2 Nights accommodation across 2N New Delhi in 5 Star Hotel",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in",
+          "Visit to Red Fort, Qutub Minar, Rashtrapati Bhawan"
+        ],
+        "hotel": "New Delhi Stay (5 Star Hotel)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Sightseeing & Heritage Exploration",
+        "description": "Enjoy breakfast and embark on an extensive guided tour of New Delhi, exploring celebrated historical monuments, grand architecture, and vibrant bazaars.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "New Delhi Tour",
+          "Monument & Cultural Sights",
+          "Visit to India Gate"
+        ],
+        "hotel": "New Delhi Stay (5 Star Hotel)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 3,
+        "title": "New Delhi Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "5 Star Hotel",
+        "nights": 2,
+        "city": "New Delhi"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this 2 Nights Short Break to New Delhi (2N/3D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "City Break & Heritage",
+    "hotelCategory": "5 Star Hotel",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-staycation-at-new-delhi-2d1n-mmt-666",
+    "name": "Staycation at New Delhi (1N/2D)",
+    "slug": "delhi-staycation-at-new-delhi-2d1n-mmt-666",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 38129,
+    "discountPrice": 40989,
+    "rating": 4.8,
+    "reviewsCount": 172,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "1 Nights stay across 1N New Delhi in 5 Star Hotel",
+      "Airport / Railway Station Transfers & designated sightseeing included",
+      "Daily breakfast & dining inclusions at hotel (Selected Meals)"
+    ],
+    "inclusions": [
+      "1 Nights accommodation across 1N New Delhi in 5 Star Hotel",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in"
+        ],
+        "hotel": "New Delhi Stay (5 Star Hotel)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "5 Star Hotel",
+        "nights": 1,
+        "city": "New Delhi"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Staycation at New Delhi (1N/2D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "Luxury & Staycation",
+    "hotelCategory": "5 Star Hotel",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-3-nights-short-break-to-new-delhi-4d3n-mmt-426",
+    "name": "3 Nights Short Break to New Delhi (3N/4D)",
+    "slug": "delhi-3-nights-short-break-to-new-delhi-4d3n-mmt-426",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 51729,
+    "discountPrice": 55609,
+    "rating": 4.8,
+    "reviewsCount": 172,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "3 Nights stay across 3N New Delhi in 5 Star Hotel",
+      "Hassle-Free Airport Help",
+      "Visit to Raj Ghat, Jama Masjid, Red Fort",
+      "Visit to Akshardham, Humayun's Tomb, Qutub Minar"
+    ],
+    "inclusions": [
+      "3 Nights accommodation across 3N New Delhi in 5 Star Hotel",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in",
+          "Hassle-Free Airport Help"
+        ],
+        "hotel": "New Delhi Stay (5 Star Hotel)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Sightseeing & Heritage Exploration",
+        "description": "Enjoy breakfast and embark on an extensive guided tour of New Delhi, exploring celebrated historical monuments, grand architecture, and vibrant bazaars.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "New Delhi Tour",
+          "Monument & Cultural Sights",
+          "Visit to Raj Ghat, Jama Masjid, Red Fort"
+        ],
+        "hotel": "New Delhi Stay (5 Star Hotel)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 3,
+        "title": "New Delhi Sightseeing & Heritage Exploration",
+        "description": "Enjoy breakfast and embark on an extensive guided tour of New Delhi, exploring celebrated historical monuments, grand architecture, and vibrant bazaars.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "New Delhi Tour",
+          "Monument & Cultural Sights",
+          "Visit to Akshardham, Humayun's Tomb, Qutub Minar"
+        ],
+        "hotel": "New Delhi Stay (5 Star Hotel)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 4,
+        "title": "New Delhi Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "5 Star Hotel",
+        "nights": 3,
+        "city": "New Delhi"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this 3 Nights Short Break to New Delhi (3N/4D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "City Break & Heritage",
+    "hotelCategory": "5 Star Hotel",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-spectacular-golden-triangle-holiday-7d6n-mmt-830",
+    "name": "Spectacular Golden Triangle Holiday (6N/7D)",
+    "slug": "delhi-spectacular-golden-triangle-holiday-7d6n-mmt-830",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 28672,
+    "discountPrice": 30822,
+    "rating": 4.8,
+    "reviewsCount": 171,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "6 Nights stay across 2N New Delhi, 1N Agra, 2N Jaipur, 1N New Delhi in 3 Star Hotels",
+      "Dinner at Chokhi Dhani",
+      "MMT Tour Manager Assistance",
+      "Visit to Qutub Minar, India Gate, Akshardham"
+    ],
+    "inclusions": [
+      "6 Nights accommodation across 2N New Delhi, 1N Agra, 2N Jaipur, 1N New Delhi in 3 Star Hotels",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in",
+          "Dinner at Chokhi Dhani"
+        ],
+        "hotel": "New Delhi Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Sightseeing & Heritage Exploration",
+        "description": "Enjoy breakfast and embark on an extensive guided tour of New Delhi, exploring celebrated historical monuments, grand architecture, and vibrant bazaars.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "New Delhi Tour",
+          "Monument & Cultural Sights",
+          "MMT Tour Manager Assistance"
+        ],
+        "hotel": "New Delhi Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Scenic Transfer from New Delhi to Agra",
+        "description": "After breakfast, drive along smooth expressways to Agra. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to Agra",
+          "Agra Sightseeing",
+          "Visit to Qutub Minar, India Gate, Akshardham"
+        ],
+        "hotel": "Agra Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Scenic Transfer from Agra to Jaipur",
+        "description": "After breakfast, drive along smooth expressways to Jaipur. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to Jaipur",
+          "Jaipur Sightseeing"
+        ],
+        "hotel": "Jaipur Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Jaipur Sightseeing & Heritage Exploration",
+        "description": "Enjoy breakfast and embark on an extensive guided tour of Jaipur, exploring celebrated historical monuments, grand architecture, and vibrant bazaars.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Jaipur Tour",
+          "Monument & Cultural Sights"
+        ],
+        "hotel": "Jaipur Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Scenic Transfer from Jaipur to New Delhi",
+        "description": "After breakfast, drive along smooth expressways to New Delhi. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to New Delhi",
+          "New Delhi Sightseeing"
+        ],
+        "hotel": "New Delhi Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 7,
+        "title": "New Delhi Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 2,
+        "city": "New Delhi"
+      },
+      {
+        "name": "Agra Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Agra"
+      },
+      {
+        "name": "Jaipur Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 2,
+        "city": "Jaipur"
+      },
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "New Delhi"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Spectacular Golden Triangle Holiday (6N/7D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "Golden Triangle & Heritage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-staycation-at-new-delhi-flight-inclusive-deal-2d1n-mmt-834",
+    "name": "Staycation at New Delhi - Flight Inclusive Deal (1N/2D)",
+    "slug": "delhi-staycation-at-new-delhi-flight-inclusive-deal-2d1n-mmt-834",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 35813,
+    "discountPrice": 38499,
+    "rating": 4.8,
+    "reviewsCount": 174,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "1 Nights stay across 1N New Delhi in 3 Star Hotel",
+      "Airport / Railway Station Transfers & designated sightseeing included",
+      "Daily breakfast & dining inclusions at hotel (Selected Meals)"
+    ],
+    "inclusions": [
+      "1 Nights accommodation across 1N New Delhi in 3 Star Hotel",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in"
+        ],
+        "hotel": "New Delhi Stay (3 Star Hotel)",
+        "transfers": "Intercity Car Transfers"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Intercity Car Transfers"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "3 Star Hotel",
+        "nights": 1,
+        "city": "New Delhi"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Staycation at New Delhi - Flight Inclusive Deal (1N/2D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "Luxury & Staycation",
+    "hotelCategory": "3 Star Hotel",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-2-nights-new-delhi-flight-inclusive-deal-3d2n-mmt-152",
+    "name": "2 Nights New Delhi - Flight Inclusive Deal (2N/3D)",
+    "slug": "delhi-2-nights-new-delhi-flight-inclusive-deal-3d2n-mmt-152",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPrice": 33295,
+    "discountPrice": 35792,
+    "rating": 4.8,
+    "reviewsCount": 210,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "2 Nights stay across 2N New Delhi in 3 Star Hotel",
+      "Visit to Red Fort, Qutub Minar, Rashtrapati Bhawan",
+      "Visit to India Gate"
+    ],
+    "inclusions": [
+      "2 Nights accommodation across 2N New Delhi in 3 Star Hotel",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in",
+          "Visit to Red Fort, Qutub Minar, Rashtrapati Bhawan"
+        ],
+        "hotel": "New Delhi Stay (3 Star Hotel)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Sightseeing & Heritage Exploration",
+        "description": "Enjoy breakfast and embark on an extensive guided tour of New Delhi, exploring celebrated historical monuments, grand architecture, and vibrant bazaars.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "New Delhi Tour",
+          "Monument & Cultural Sights",
+          "Visit to India Gate"
+        ],
+        "hotel": "New Delhi Stay (3 Star Hotel)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 3,
+        "title": "New Delhi Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "3 Star Hotel",
+        "nights": 2,
+        "city": "New Delhi"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this 2 Nights New Delhi - Flight Inclusive Deal (2N/3D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "City Break & Heritage",
+    "hotelCategory": "3 Star Hotel",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-divine-trip-to-mathura-vrindavan-7d6n-mmt-754",
+    "name": "Divine Trip to Mathura & Vrindavan! (6N/7D)",
+    "slug": "delhi-divine-trip-to-mathura-vrindavan-7d6n-mmt-754",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 26420,
+    "discountPrice": 28402,
+    "rating": 4.8,
+    "reviewsCount": 135,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "6 Nights stay across 1N New Delhi, 2N Mathura, 2N Vrindavan, 1N Agra in 3 Star Hotels",
+      "Visit to Raj Ghat, Qutub Minar, India Gate",
+      "Visit to Jama Masjid, Krishna Janmasthan Temple, Janma Bhoomi Mandir",
+      "Visit to Vishram Ghat, Birla Mandir Mathura, Radha Kund"
+    ],
+    "inclusions": [
+      "6 Nights accommodation across 1N New Delhi, 2N Mathura, 2N Vrindavan, 1N Agra in 3 Star Hotels",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in",
+          "Visit to Raj Ghat, Qutub Minar, India Gate"
+        ],
+        "hotel": "New Delhi Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Scenic Transfer from New Delhi to Mathura",
+        "description": "After breakfast, drive along smooth expressways to Mathura. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to Mathura",
+          "Mathura Sightseeing",
+          "Visit to Jama Masjid, Krishna Janmasthan Temple, Janma Bhoomi Mandir"
+        ],
+        "hotel": "Mathura Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Mathura Sightseeing & Heritage Exploration",
+        "description": "Enjoy breakfast and embark on an extensive guided tour of Mathura, exploring celebrated historical monuments, grand architecture, and vibrant bazaars.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Mathura Tour",
+          "Monument & Cultural Sights",
+          "Visit to Vishram Ghat, Birla Mandir Mathura, Radha Kund"
+        ],
+        "hotel": "Mathura Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Scenic Transfer from Mathura to Vrindavan",
+        "description": "After breakfast, drive along smooth expressways to Vrindavan. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to Vrindavan",
+          "Vrindavan Sightseeing"
+        ],
+        "hotel": "Vrindavan Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Vrindavan Sightseeing & Heritage Exploration",
+        "description": "Enjoy breakfast and embark on an extensive guided tour of Vrindavan, exploring celebrated historical monuments, grand architecture, and vibrant bazaars.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Vrindavan Tour",
+          "Monument & Cultural Sights"
+        ],
+        "hotel": "Vrindavan Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Scenic Transfer from Vrindavan to Agra",
+        "description": "After breakfast, drive along smooth expressways to Agra. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to Agra",
+          "Agra Sightseeing"
+        ],
+        "hotel": "Agra Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Agra Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "New Delhi"
+      },
+      {
+        "name": "Mathura Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 2,
+        "city": "Mathura"
+      },
+      {
+        "name": "Vrindavan Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 2,
+        "city": "Vrindavan"
+      },
+      {
+        "name": "Agra Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Agra"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Divine Trip to Mathura & Vrindavan! (6N/7D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-relaxed-stay-in-nainital-wild-corbett-and-delhi-5d4n-mmt-102",
+    "name": "Relaxed Stay in Nainital, Wild Corbett and Delhi (4N/5D)",
+    "slug": "delhi-relaxed-stay-in-nainital-wild-corbett-and-delhi-5d4n-mmt-102",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 21460,
+    "discountPrice": 23070,
+    "rating": 4.8,
+    "reviewsCount": 174,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "4 Nights stay across 2N Nainital, 1N Corbett, 1N New Delhi in 3 Star Hotels",
+      "Jeep Safari",
+      "Visit to Naina devi Temple, Mall road, Naini Lake"
+    ],
+    "inclusions": [
+      "4 Nights accommodation across 2N Nainital, 1N Corbett, 1N New Delhi in 3 Star Hotels",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in Nainital",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in Nainital, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "Nainital Arrival & Check-in",
+          "Jeep Safari"
+        ],
+        "hotel": "Nainital Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Nainital Sightseeing & Heritage Exploration",
+        "description": "Enjoy breakfast and embark on an extensive guided tour of Nainital, exploring celebrated historical monuments, grand architecture, and vibrant bazaars.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Nainital Tour",
+          "Monument & Cultural Sights",
+          "Visit to Naina devi Temple, Mall road, Naini Lake"
+        ],
+        "hotel": "Nainital Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Scenic Transfer from Nainital to Corbett",
+        "description": "After breakfast, drive along smooth expressways to Corbett. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to Corbett",
+          "Corbett Sightseeing"
+        ],
+        "hotel": "Corbett Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Scenic Transfer from Corbett to New Delhi",
+        "description": "After breakfast, drive along smooth expressways to New Delhi. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to New Delhi",
+          "New Delhi Sightseeing"
+        ],
+        "hotel": "New Delhi Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 5,
+        "title": "New Delhi Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Nainital Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 2,
+        "city": "Nainital"
+      },
+      {
+        "name": "Corbett Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Corbett"
+      },
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "New Delhi"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Relaxed Stay in Nainital, Wild Corbett and Delhi (4N/5D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "Hills & Getaways",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-haridwar-rishikesh-mussoorie-with-delhi-6d5n-mmt-452",
+    "name": "Haridwar, Rishikesh & Mussoorie with Delhi (5N/6D)",
+    "slug": "delhi-haridwar-rishikesh-mussoorie-with-delhi-6d5n-mmt-452",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 20796,
+    "discountPrice": 22356,
+    "rating": 4.8,
+    "reviewsCount": 176,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "5 Nights stay across 1N New Delhi, 1N Haridwar, 1N Rishikesh, 2N Mussoorie in 3 Star Hotels",
+      "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi",
+      "Visit to Parmarth Niketan, Trymbakeshwar Temple, Bharat Mandir",
+      "Visit to Ram Jhula, Jwalaji Temple, Kempty Falls"
+    ],
+    "inclusions": [
+      "5 Nights accommodation across 1N New Delhi, 1N Haridwar, 1N Rishikesh, 2N Mussoorie in 3 Star Hotels",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in",
+          "Visit to Har Ki Pauri, Mansa Devi, Chandi Devi"
+        ],
+        "hotel": "New Delhi Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Scenic Transfer from New Delhi to Haridwar",
+        "description": "After breakfast, drive along smooth expressways to Haridwar. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to Haridwar",
+          "Haridwar Sightseeing",
+          "Visit to Parmarth Niketan, Trymbakeshwar Temple, Bharat Mandir"
+        ],
+        "hotel": "Haridwar Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Scenic Transfer from Haridwar to Rishikesh",
+        "description": "After breakfast, drive along smooth expressways to Rishikesh. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to Rishikesh",
+          "Rishikesh Sightseeing",
+          "Visit to Ram Jhula, Jwalaji Temple, Kempty Falls"
+        ],
+        "hotel": "Rishikesh Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Scenic Transfer from Rishikesh to Mussoorie",
+        "description": "After breakfast, drive along smooth expressways to Mussoorie. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to Mussoorie",
+          "Mussoorie Sightseeing"
+        ],
+        "hotel": "Mussoorie Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Mussoorie Sightseeing & Heritage Exploration",
+        "description": "Enjoy breakfast and embark on an extensive guided tour of Mussoorie, exploring celebrated historical monuments, grand architecture, and vibrant bazaars.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Mussoorie Tour",
+          "Monument & Cultural Sights"
+        ],
+        "hotel": "Mussoorie Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Mussoorie Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "New Delhi"
+      },
+      {
+        "name": "Haridwar Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Haridwar"
+      },
+      {
+        "name": "Rishikesh Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Rishikesh"
+      },
+      {
+        "name": "Mussoorie Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 2,
+        "city": "Mussoorie"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Haridwar, Rishikesh & Mussoorie with Delhi (5N/6D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "Spiritual & Pilgrimage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-trip-to-delhi-agra-flight-inclusive-deal-4d3n-mmt-860",
+    "name": "Trip to Delhi & Agra - Flight Inclusive Deal (3N/4D)",
+    "slug": "delhi-trip-to-delhi-agra-flight-inclusive-deal-4d3n-mmt-860",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 38560,
+    "discountPrice": 41452,
+    "rating": 4.8,
+    "reviewsCount": 199,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "3 Nights stay across 2N New Delhi, 1N Agra in 3 Star Hotels",
+      "Visit to India Gate, Qutub Minar, Lotus Temple",
+      "Visit to Sikandara, Taj Mahal, Agra fort"
+    ],
+    "inclusions": [
+      "3 Nights accommodation across 2N New Delhi, 1N Agra in 3 Star Hotels",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in",
+          "Visit to India Gate, Qutub Minar, Lotus Temple"
+        ],
+        "hotel": "New Delhi Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Sightseeing & Heritage Exploration",
+        "description": "Enjoy breakfast and embark on an extensive guided tour of New Delhi, exploring celebrated historical monuments, grand architecture, and vibrant bazaars.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "New Delhi Tour",
+          "Monument & Cultural Sights",
+          "Visit to Sikandara, Taj Mahal, Agra fort"
+        ],
+        "hotel": "New Delhi Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Scenic Transfer from New Delhi to Agra",
+        "description": "After breakfast, drive along smooth expressways to Agra. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to Agra",
+          "Agra Sightseeing"
+        ],
+        "hotel": "Agra Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Agra Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 2,
+        "city": "New Delhi"
+      },
+      {
+        "name": "Agra Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Agra"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Trip to Delhi & Agra - Flight Inclusive Deal (3N/4D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "Golden Triangle & Heritage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-delhi-agra-jaipur-udaipur-holiday-7d6n-mmt-207",
+    "name": "Delhi-Agra-Jaipur-Udaipur Holiday (6N/7D)",
+    "slug": "delhi-delhi-agra-jaipur-udaipur-holiday-7d6n-mmt-207",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 45416,
+    "discountPrice": 48822,
+    "rating": 4.8,
+    "reviewsCount": 198,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "6 Nights stay across 1N New Delhi, 1N Agra, 2N Jaipur, 2N Udaipur in 3 Star Hotels & Homestay",
+      "Boat Ride",
+      "Photoshoot",
+      "MMT Tour Manager Assistance"
+    ],
+    "inclusions": [
+      "6 Nights accommodation across 1N New Delhi, 1N Agra, 2N Jaipur, 2N Udaipur in 3 Star Hotels & Homestay",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in",
+          "Boat Ride"
+        ],
+        "hotel": "New Delhi Stay (3 Star Hotels & Homestay)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Scenic Transfer from New Delhi to Agra",
+        "description": "After breakfast, drive along smooth expressways to Agra. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to Agra",
+          "Agra Sightseeing",
+          "Photoshoot"
+        ],
+        "hotel": "Agra Stay (3 Star Hotels & Homestay)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Scenic Transfer from Agra to Jaipur",
+        "description": "After breakfast, drive along smooth expressways to Jaipur. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to Jaipur",
+          "Jaipur Sightseeing",
+          "MMT Tour Manager Assistance"
+        ],
+        "hotel": "Jaipur Stay (3 Star Hotels & Homestay)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Jaipur Sightseeing & Heritage Exploration",
+        "description": "Enjoy breakfast and embark on an extensive guided tour of Jaipur, exploring celebrated historical monuments, grand architecture, and vibrant bazaars.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Jaipur Tour",
+          "Monument & Cultural Sights"
+        ],
+        "hotel": "Jaipur Stay (3 Star Hotels & Homestay)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Scenic Transfer from Jaipur to Udaipur",
+        "description": "After breakfast, drive along smooth expressways to Udaipur. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to Udaipur",
+          "Udaipur Sightseeing"
+        ],
+        "hotel": "Udaipur Stay (3 Star Hotels & Homestay)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Udaipur Sightseeing & Heritage Exploration",
+        "description": "Enjoy breakfast and embark on an extensive guided tour of Udaipur, exploring celebrated historical monuments, grand architecture, and vibrant bazaars.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Udaipur Tour",
+          "Monument & Cultural Sights"
+        ],
+        "hotel": "Udaipur Stay (3 Star Hotels & Homestay)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Udaipur Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "3 Star Hotels & Homestay",
+        "nights": 1,
+        "city": "New Delhi"
+      },
+      {
+        "name": "Agra Selected Hotel",
+        "category": "3 Star Hotels & Homestay",
+        "nights": 1,
+        "city": "Agra"
+      },
+      {
+        "name": "Jaipur Selected Hotel",
+        "category": "3 Star Hotels & Homestay",
+        "nights": 2,
+        "city": "Jaipur"
+      },
+      {
+        "name": "Udaipur Selected Hotel",
+        "category": "3 Star Hotels & Homestay",
+        "nights": 2,
+        "city": "Udaipur"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Delhi-Agra-Jaipur-Udaipur Holiday (6N/7D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "Golden Triangle & Heritage",
+    "hotelCategory": "3 Star Hotels & Homestay",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-staycation-at-welcomhotel-dwarka-new-delhi-2d1n-mmt-394",
+    "name": "Staycation at WelcomHotel Dwarka, New Delhi (1N/2D)",
+    "slug": "delhi-staycation-at-welcomhotel-dwarka-new-delhi-2d1n-mmt-394",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 11582,
+    "discountPrice": 12451,
+    "rating": 4.8,
+    "reviewsCount": 213,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "1 Nights stay across 1N New Delhi in 5 Star Hotel",
+      "Airport / Railway Station Transfers & designated sightseeing included",
+      "Daily breakfast & dining inclusions at hotel (Selected Meals)"
+    ],
+    "inclusions": [
+      "1 Nights accommodation across 1N New Delhi in 5 Star Hotel",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in"
+        ],
+        "hotel": "New Delhi Stay (5 Star Hotel)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "5 Star Hotel",
+        "nights": 1,
+        "city": "New Delhi"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Staycation at WelcomHotel Dwarka, New Delhi (1N/2D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "Luxury & Staycation",
+    "hotelCategory": "5 Star Hotel",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-the-charms-of-delhi-with-agra-jaipur-makemyday-special-6d5n-mmt-255",
+    "name": "The Charms of Delhi with Agra & Jaipur - MakeMyDay Special (5N/6D)",
+    "slug": "delhi-the-charms-of-delhi-with-agra-jaipur-makemyday-special-6d5n-mmt-255",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 24385,
+    "discountPrice": 26214,
+    "rating": 4.8,
+    "reviewsCount": 212,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "5 Nights stay across 2N New Delhi, 1N Agra, 2N Jaipur in 3 Star Hotels",
+      "Dinner at Chokhi Dhani",
+      "Elephant Ride",
+      "MMT Tour Manager Assistance"
+    ],
+    "inclusions": [
+      "5 Nights accommodation across 2N New Delhi, 1N Agra, 2N Jaipur in 3 Star Hotels",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in",
+          "Dinner at Chokhi Dhani"
+        ],
+        "hotel": "New Delhi Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Sightseeing & Heritage Exploration",
+        "description": "Enjoy breakfast and embark on an extensive guided tour of New Delhi, exploring celebrated historical monuments, grand architecture, and vibrant bazaars.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "New Delhi Tour",
+          "Monument & Cultural Sights",
+          "Elephant Ride"
+        ],
+        "hotel": "New Delhi Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Scenic Transfer from New Delhi to Agra",
+        "description": "After breakfast, drive along smooth expressways to Agra. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to Agra",
+          "Agra Sightseeing",
+          "MMT Tour Manager Assistance"
+        ],
+        "hotel": "Agra Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Scenic Transfer from Agra to Jaipur",
+        "description": "After breakfast, drive along smooth expressways to Jaipur. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to Jaipur",
+          "Jaipur Sightseeing"
+        ],
+        "hotel": "Jaipur Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Jaipur Sightseeing & Heritage Exploration",
+        "description": "Enjoy breakfast and embark on an extensive guided tour of Jaipur, exploring celebrated historical monuments, grand architecture, and vibrant bazaars.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Jaipur Tour",
+          "Monument & Cultural Sights"
+        ],
+        "hotel": "Jaipur Stay (3 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Jaipur Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 2,
+        "city": "New Delhi"
+      },
+      {
+        "name": "Agra Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 1,
+        "city": "Agra"
+      },
+      {
+        "name": "Jaipur Selected Hotel",
+        "category": "3 Star Hotels",
+        "nights": 2,
+        "city": "Jaipur"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this The Charms of Delhi with Agra & Jaipur - MakeMyDay Special (5N/6D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "Golden Triangle & Heritage",
+    "hotelCategory": "3 Star Hotels",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-golden-triangle-premium-holiday-with-drop-in-jaipur-6d5n-mmt-794",
+    "name": "Golden Triangle Premium Holiday with Drop in Jaipur (5N/6D)",
+    "slug": "delhi-golden-triangle-premium-holiday-with-drop-in-jaipur-6d5n-mmt-794",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 44014,
+    "discountPrice": 47315,
+    "rating": 4.8,
+    "reviewsCount": 209,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "5 Nights stay across 2N New Delhi, 1N Agra, 2N Jaipur in 5 Star Hotels",
+      "Dinner at Chokhi Dhani",
+      "Elephant Ride",
+      "MMT Tour Manager Assistance"
+    ],
+    "inclusions": [
+      "5 Nights accommodation across 2N New Delhi, 1N Agra, 2N Jaipur in 5 Star Hotels",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in",
+          "Dinner at Chokhi Dhani"
+        ],
+        "hotel": "New Delhi Stay (5 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Sightseeing & Heritage Exploration",
+        "description": "Enjoy breakfast and embark on an extensive guided tour of New Delhi, exploring celebrated historical monuments, grand architecture, and vibrant bazaars.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "New Delhi Tour",
+          "Monument & Cultural Sights",
+          "Elephant Ride"
+        ],
+        "hotel": "New Delhi Stay (5 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Scenic Transfer from New Delhi to Agra",
+        "description": "After breakfast, drive along smooth expressways to Agra. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to Agra",
+          "Agra Sightseeing",
+          "MMT Tour Manager Assistance"
+        ],
+        "hotel": "Agra Stay (5 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Scenic Transfer from Agra to Jaipur",
+        "description": "After breakfast, drive along smooth expressways to Jaipur. Check in and explore prominent monuments, markets, and cultural landmarks.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Drive to Jaipur",
+          "Jaipur Sightseeing"
+        ],
+        "hotel": "Jaipur Stay (5 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Jaipur Sightseeing & Heritage Exploration",
+        "description": "Enjoy breakfast and embark on an extensive guided tour of Jaipur, exploring celebrated historical monuments, grand architecture, and vibrant bazaars.",
+        "meals": [
+          "Breakfast",
+          "Dinner"
+        ],
+        "activities": [
+          "Jaipur Tour",
+          "Monument & Cultural Sights"
+        ],
+        "hotel": "Jaipur Stay (5 Star Hotels)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Jaipur Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "5 Star Hotels",
+        "nights": 2,
+        "city": "New Delhi"
+      },
+      {
+        "name": "Agra Selected Hotel",
+        "category": "5 Star Hotels",
+        "nights": 1,
+        "city": "Agra"
+      },
+      {
+        "name": "Jaipur Selected Hotel",
+        "category": "5 Star Hotels",
+        "nights": 2,
+        "city": "Jaipur"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Golden Triangle Premium Holiday with Drop in Jaipur (5N/6D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "Golden Triangle & Heritage",
+    "hotelCategory": "5 Star Hotels",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-staycation-at-le-meridien-new-delhi-2d1n-mmt-529",
+    "name": "Staycation at Le Meridien, New Delhi (1N/2D)",
+    "slug": "delhi-staycation-at-le-meridien-new-delhi-2d1n-mmt-529",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 17693,
+    "discountPrice": 19020,
+    "rating": 4.8,
+    "reviewsCount": 138,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "1 Nights stay across 1N New Delhi in 5 Star Hotel",
+      "Airport / Railway Station Transfers & designated sightseeing included",
+      "Daily breakfast & dining inclusions at hotel (Selected Meals)"
+    ],
+    "inclusions": [
+      "1 Nights accommodation across 1N New Delhi in 5 Star Hotel",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in"
+        ],
+        "hotel": "New Delhi Stay (5 Star Hotel)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "5 Star Hotel",
+        "nights": 1,
+        "city": "New Delhi"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Staycation at Le Meridien, New Delhi (1N/2D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "Luxury & Staycation",
+    "hotelCategory": "5 Star Hotel",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-staycation-at-radisson-blu-plaza-delhi-airport-2d1n-mmt-560",
+    "name": "Staycation at Radisson Blu Plaza Delhi Airport (1N/2D)",
+    "slug": "delhi-staycation-at-radisson-blu-plaza-delhi-airport-2d1n-mmt-560",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 10431,
+    "discountPrice": 11213,
+    "rating": 4.8,
+    "reviewsCount": 168,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "1 Nights stay across 1N New Delhi in 5 Star Hotel",
+      "Airport / Railway Station Transfers & designated sightseeing included",
+      "Daily breakfast & dining inclusions at hotel (Selected Meals)"
+    ],
+    "inclusions": [
+      "1 Nights accommodation across 1N New Delhi in 5 Star Hotel",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in"
+        ],
+        "hotel": "New Delhi Stay (5 Star Hotel)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "5 Star Hotel",
+        "nights": 1,
+        "city": "New Delhi"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Staycation at Radisson Blu Plaza Delhi Airport (1N/2D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "Luxury & Staycation",
+    "hotelCategory": "5 Star Hotel",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-staycation-at-pride-plaza-delhi-2d1n-mmt-959",
+    "name": "Staycation at Pride Plaza, Delhi (1N/2D)",
+    "slug": "delhi-staycation-at-pride-plaza-delhi-2d1n-mmt-959",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 10361,
+    "discountPrice": 11138,
+    "rating": 4.8,
+    "reviewsCount": 193,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "1 Nights stay across 1N New Delhi in 5 Star Hotel",
+      "Airport / Railway Station Transfers & designated sightseeing included",
+      "Daily breakfast & dining inclusions at hotel (Selected Meals)"
+    ],
+    "inclusions": [
+      "1 Nights accommodation across 1N New Delhi in 5 Star Hotel",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in"
+        ],
+        "hotel": "New Delhi Stay (5 Star Hotel)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "5 Star Hotel",
+        "nights": 1,
+        "city": "New Delhi"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Staycation at Pride Plaza, Delhi (1N/2D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "Luxury & Staycation",
+    "hotelCategory": "5 Star Hotel",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
+  },
+  {
+    "id": "pkg-mmt-delhi-staycation-at-taj-palace-new-delhi-2d1n-mmt-726",
+    "name": "Staycation at Taj Palace, New Delhi (1N/2D)",
+    "slug": "delhi-staycation-at-taj-palace-new-delhi-2d1n-mmt-726",
+    "destination": "Delhi",
+    "destinationSlug": "delhi",
+    "state": "Delhi",
+    "stateSlug": "delhi",
+    "country": "India",
+    "region": "North India",
+    "isInternational": false,
+    "durationDays": 2,
+    "durationNights": 1,
+    "startingPrice": 49545,
+    "discountPrice": 53261,
+    "rating": 4.8,
+    "reviewsCount": 194,
+    "heroImage": "/destinations/delhi.jpg",
+    "gallery": [
+      "/destinations/delhi.jpg"
+    ],
+    "highlights": [
+      "1 Nights stay across 1N New Delhi in 5 Star Hotel",
+      "Airport Transfers",
+      "Hassle-Free Airport Help"
+    ],
+    "inclusions": [
+      "1 Nights accommodation across 1N New Delhi in 5 Star Hotel",
+      "Daily breakfast & selected meals as per hotel plan",
+      "Private AC Car Transfers, Airport / Station Pickup & Drop and designated sightseeing",
+      "All tolls, parking, driver allowance, state taxes & GST"
+    ],
+    "exclusions": [
+      "Monument entry tickets, VIP passes, personal expenses & meals not mentioned"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival & Check-in in New Delhi",
+        "description": "Arrive at New Delhi Airport / Station, transfer to your hotel or luxury retreat in New Delhi, check in, and enjoy evening leisure or city dining.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Airport / Station Pickup",
+          "New Delhi Arrival & Check-in",
+          "Airport Transfers"
+        ],
+        "hotel": "New Delhi Stay (5 Star Hotel)",
+        "transfers": "Airport Pickup & Drop"
+      },
+      {
+        "dayNumber": 2,
+        "title": "New Delhi Departure Transfer",
+        "description": "After breakfast, check out from your hotel with memorable moments and transfer to New Delhi Airport or Railway Station for onward journey.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport / Station Drop",
+          "Hassle-Free Airport Help"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Airport Pickup & Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "New Delhi Selected Hotel",
+        "category": "5 Star Hotel",
+        "nights": 1,
+        "city": "New Delhi"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can this Staycation at Taj Palace, New Delhi (1N/2D) package be customized?",
+        "answer": "Yes, all hotels, flight options, private car transfers, and sightseeing schedules can be completely customized according to your convenience."
+      },
+      {
+        "question": "Are Delhi Airport or Railway Station transfers included?",
+        "answer": "Yes, designated pickup and drop transfers with professional chauffeur assistance are included."
+      }
+    ],
+    "theme": "Luxury & Staycation",
+    "hotelCategory": "5 Star Hotel",
+    "mealPlan": "Selected Meals Included",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "New Delhi",
+    "batch_source": "mmt_sync"
   }
 ]
