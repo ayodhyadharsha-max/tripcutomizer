@@ -26,7 +26,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
   const isDomesticSlug = [
     'india', 'auli', 'chopta', 'tungnath', 'nainital', 'manali', 'shimla', 'kashmir',
     'leh', 'ladakh', 'ayodhya', 'varanasi', 'kedarnath', 'badrinath', 'char-dham',
-    'rajasthan', 'jaipur', 'udaipur', 'jodhpur', 'jaisalmer', 'mount-abu', 'mountabu', 'pushkar', 'ajmer', 'ranthambore', 'ranthambhore', 'kumbhalgarh', 'kumbalgarh', 'khatu', 'khatu-shyam', 'khatushyam', 'jawai', 'bikaner', 'chittorgarh', 'nathdwara', 'neemrana', 'sariska', 'alwar', 'bharatpur', 'goa', 'kerala', 'coorg', 'munnar',
+    'rajasthan', 'jaipur', 'udaipur', 'jodhpur', 'jaisalmer', 'mount-abu', 'mountabu', 'pushkar', 'ajmer', 'ranthambore', 'ranthambhore', 'kumbhalgarh', 'kumbalgarh', 'khatu', 'khatu-shyam', 'khatushyam', 'jawai', 'bikaner', 'chittorgarh', 'nathdwara', 'neemrana', 'sariska', 'alwar', 'bharatpur', 'goa', 'kerala', 'munnar', 'alleppey', 'alappuzha', 'thekkady', 'wayanad', 'kovalam', 'poovar', 'varkala', 'kumarakom', 'cochin', 'kochi', 'athirappilly', 'guruvayur', 'guruvayoor', 'trivandrum', 'thiruvananthapuram', 'marari', 'vagamon', 'bekal', 'coorg',
     'meghalaya', 'shillong', 'kaziranga', 'sikkim', 'darjeeling', 'kutch', 'dwarka',
     'somnath', 'amritsar', 'puri', 'rameshwaram', 'tirupati', 'shirdi', 'vaishno-devi',
     'himachal', 'uttarakhand', 'gujarat', 'up', 'uttar-pradesh', 'north-east', 'himalayas',
@@ -288,13 +288,39 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       }
     }
 
-    if (
-      rawSlug === 'kerala' &&
-      (dSlug === 'kerala' ||
-        dest.includes('kerala') ||
-        name.includes('kerala'))
-    ) {
-      return true;
+    const klKeywords = [
+      'munnar', 'alleppey', 'alappuzha', 'thekkady', 'wayanad', 'kovalam', 'poovar',
+      'varkala', 'kumarakom', 'cochin', 'kochi', 'athirappilly', 'guruvayur', 'guruvayoor',
+      'trivandrum', 'thiruvananthapuram', 'marari', 'vagamon', 'bekal'
+    ];
+    const isKLStateSlug = (rawSlug === 'kerala');
+    const isKLCitySlug = klKeywords.some(kw => rawSlug === kw || rawSlug.replace(/-/g, '') === kw.replace(/-/g, ''));
+
+    if (isKLStateSlug || isKLCitySlug) {
+      const hasKLConnection = (
+        state.includes('kerala') || stateSlug.includes('kerala') || dSlug === 'kerala' || dest.includes('kerala') ||
+        klKeywords.some(kw => dest.includes(kw) || name.includes(kw) || p.slug.includes(kw)) ||
+        (p.highlights && p.highlights.some(h => klKeywords.some(kw => h.toLowerCase().includes(kw)))) ||
+        (p.itinerary && p.itinerary.some(day => {
+          const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
+          return klKeywords.some(kw => dt.includes(kw));
+        }))
+      );
+
+      if (isKLStateSlug && hasKLConnection) return true;
+
+      if (isKLCitySlug) {
+        const cleanSlug = rawSlug.replace(/-/g, '');
+        const matchedKw = klKeywords.find(kw => rawSlug === kw || cleanSlug === kw.replace(/-/g, '')) || rawSlug;
+        const kwSpaced = matchedKw.replace(/-/g, ' ');
+        if (dest.includes(kwSpaced) || dest.includes(matchedKw) || name.includes(kwSpaced) || name.includes(matchedKw) || p.slug.includes(matchedKw)) return true;
+        if (p.highlights && p.highlights.some(h => h.toLowerCase().includes(kwSpaced) || h.toLowerCase().includes(matchedKw))) return true;
+        if (p.itinerary && p.itinerary.some(day => {
+          const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
+          return dt.includes(kwSpaced) || dt.includes(matchedKw);
+        })) return true;
+        if (p.hotels && p.hotels.some(h => (h.city && (h.city.toLowerCase().includes(kwSpaced) || h.city.toLowerCase().includes(matchedKw))))) return true;
+      }
     }
 
     if (
