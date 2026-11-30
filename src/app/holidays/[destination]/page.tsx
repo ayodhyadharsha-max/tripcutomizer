@@ -52,6 +52,8 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     const name = p.name.toLowerCase();
     const region = p.region.toLowerCase();
     const country = p.country.toLowerCase();
+    const state = (p.state || '').toLowerCase();
+    const stateSlug = (p.stateSlug || '').toLowerCase();
 
     // Direct Category match
     if (rawSlug === 'international' && p.isInternational) return true;
@@ -303,12 +305,29 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       if (dest.includes(rawSlug) || name.includes(rawSlug) || p.slug.includes(rawSlug) || (rawSlug === 'kashi' && (dest.includes('varanasi') || name.includes('kashi') || name.includes('varanasi')))) return true;
     }
 
-    if (
-      (rawSlug === 'tamilnadu' || rawSlug === 'tamil-nadu' || rawSlug === 'ooty' || rawSlug === 'kodaikanal' || rawSlug === 'madurai' || rawSlug === 'rameshwaram' || rawSlug === 'kanyakumari' || rawSlug === 'puducherry' || rawSlug === 'pondicherry' || rawSlug === 'yercaud' || rawSlug === 'coonoor' || rawSlug === 'vellore' || rawSlug === 'tiruchirappalli' || rawSlug === 'mahabalipuram' || rawSlug === 'kanchipuram' || rawSlug === 'south-india') &&
-      (dest.includes('tamil') || dest.includes('ooty') || dest.includes('kodaikanal') || dest.includes('madurai') || dest.includes('rameshwaram') || dest.includes('kanyakumari') || dest.includes('puducherry') || dest.includes('pondicherry') || dest.includes('yercaud') || dest.includes('coonoor') || dest.includes('vellore') || dest.includes('tiruchirappalli') || dest.includes('mahabalipuram') || dest.includes('kanchipuram') || dest.includes('south india') || dSlug === 'tamilnadu' || dSlug === 'south-india' || p.stateSlug === 'tamilnadu' || p.slug.includes('tamilnadu') || p.slug.includes(rawSlug))
-    ) {
-      if (rawSlug === 'tamilnadu' || rawSlug === 'tamil-nadu' || rawSlug === 'south-india') return true;
-      if (dest.includes(rawSlug) || name.includes(rawSlug) || p.slug.includes(rawSlug)) return true;
+    const tnKeywords = ['ooty', 'kodaikanal', 'rameshwaram', 'madurai', 'kanyakumari', 'chennai', 'mahabalipuram', 'yercaud', 'coonoor', 'vellore', 'tiruchirappalli', 'kanchipuram', 'puducherry', 'pondicherry', 'dhanushkodi'];
+    const isTNStateSlug = (rawSlug === 'tamilnadu' || rawSlug === 'tamil-nadu' || rawSlug === 'south-india');
+    const isTNCitySlug = tnKeywords.includes(rawSlug);
+
+    if (isTNStateSlug || isTNCitySlug) {
+      const hasTNConnection = (
+        state.includes('tamil') || stateSlug.includes('tamil') || dSlug === 'tamilnadu' || dSlug === 'south-india' ||
+        tnKeywords.some(kw => dest.includes(kw) || name.includes(kw) || p.slug.includes(kw)) ||
+        (p.highlights && p.highlights.some(h => tnKeywords.some(kw => h.toLowerCase().includes(kw)))) ||
+        (p.itinerary && p.itinerary.some(day => {
+          const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
+          return tnKeywords.some(kw => dt.includes(kw));
+        }))
+      );
+
+      if (isTNStateSlug && hasTNConnection) return true;
+
+      if (isTNCitySlug) {
+        const cityKey = rawSlug === 'pondicherry' ? 'puducherry' : rawSlug;
+        if (dest.includes(cityKey) || name.includes(cityKey) || p.slug.includes(cityKey)) return true;
+        if (p.highlights && p.highlights.some(h => h.toLowerCase().includes(cityKey))) return true;
+        if (p.itinerary && p.itinerary.some(day => ((day.title || '') + ' ' + (day.description || '')).toLowerCase().includes(cityKey))) return true;
+      }
     }
 
     // Direct match for MMT Sync bulk-uploaded packages
