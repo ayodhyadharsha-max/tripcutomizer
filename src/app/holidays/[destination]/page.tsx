@@ -39,7 +39,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'odisha', 'orissa', 'bhubaneswar', 'konark', 'chilika', 'mizoram', 'aizawl', 'cherrapunji', 'dawki', 'mawlynnong',
     'punjab', 'amritsar', 'chandigarh', 'ludhiana', 'patiala', 'tripura', 'agartala', 'assam', 'guwahati', 'majuli', 'manas',
     'bihar', 'patna', 'bodh-gaya', 'rajgir', 'nalanda', 'jharkhand', 'ranchi', 'telangana', 'hyderabad',
-    'west-bengal', 'kolkata', 'digha', 'sundarbans', 'siliguri', 'kalimpong', 'bengal', 'gangtok', 'pelling', 'lachung', 'lachen', 'zuluk', 'namchi', 'kurseong', 'delhi', 'new-delhi', 'newdelhi', 'gurgaon', 'gurugram', 'ncr', 'noida', 'lakshadweep', 'agatti', 'bangaram', 'thinnakara', 'kavaratti', 'minicoy', 'kadmat', 'daman', 'diu', 'daman-and-diu', 'daman-diu', 'silvassa', 'corbett', 'jim-corbett', 'ranikhet', 'kausani', 'almora', 'kainchi-dham', 'kainchidham', 'dehradun'
+    'west-bengal', 'kolkata', 'digha', 'sundarbans', 'siliguri', 'kalimpong', 'bengal', 'gangtok', 'pelling', 'lachung', 'lachen', 'zuluk', 'namchi', 'kurseong', 'delhi', 'new-delhi', 'newdelhi', 'gurgaon', 'gurugram', 'ncr', 'noida', 'lakshadweep', 'agatti', 'bangaram', 'thinnakara', 'kavaratti', 'minicoy', 'kadmat', 'daman', 'diu', 'daman-and-diu', 'daman-diu', 'silvassa', 'corbett', 'jim-corbett', 'ranikhet', 'kausani', 'almora', 'kainchi-dham', 'kainchidham', 'dehradun', 'dhanaulti', 'landour'
   ].some((s) => rawSlug.includes(s));
 
   return allCatalog.filter((p) => {
@@ -115,7 +115,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     }
 
     // 12. Uttarakhand Hill Stations & Excursions
-    const ukCities = ['nainital', 'mussoorie', 'rishikesh', 'haridwar', 'auli', 'chopta', 'corbett', 'jim-corbett', 'ranikhet', 'kausani', 'almora', 'mukteshwar', 'kainchi-dham', 'kainchidham', 'dehradun'];
+    const ukCities = ['nainital', 'mussoorie', 'rishikesh', 'haridwar', 'auli', 'chopta', 'corbett', 'jim-corbett', 'ranikhet', 'kausani', 'almora', 'mukteshwar', 'kainchi-dham', 'kainchidham', 'dehradun', 'dhanaulti', 'landour'];
     if (ukCities.includes(rawSlug)) {
       const cleanSlug = rawSlug.replace(/-/g, '');
       const slugSpaced = rawSlug.replace(/-/g, ' ');
@@ -287,7 +287,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
         name.includes('nainital') ||
         name.includes('mussoorie') ||
         name.includes('corbett') ||
-        (p.coveredCities && p.coveredCities.some(c => ['nainital', 'mussoorie', 'corbett', 'rishikesh', 'ranikhet', 'kausani'].includes(c.toLowerCase()))))
+        (p.coveredCities && p.coveredCities.some(c => ['nainital', 'mussoorie', 'corbett', 'rishikesh', 'ranikhet', 'kausani', 'haridwar', 'dehradun', 'dhanaulti', 'landour'].includes(c.toLowerCase()))))
     ) {
       return true;
     }
