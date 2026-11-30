@@ -330,6 +330,19 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       }
     }
 
+    const kaKeywords = ['coorg', 'chikmagalur', 'sakleshpur', 'bangalore', 'bengaluru', 'murudeshwar', 'gokarna', 'mysore', 'kabini', 'hampi'];
+    if (rawSlug === 'karnataka') {
+      if (
+        state.includes('karnataka') || stateSlug.includes('karnataka') || dSlug === 'karnataka' ||
+        kaKeywords.some(kw => dest.includes(kw) || name.includes(kw) || p.slug.includes(kw)) ||
+        (p.highlights && p.highlights.some(h => kaKeywords.some(kw => h.toLowerCase().includes(kw)))) ||
+        (p.itinerary && p.itinerary.some(day => {
+          const dt = ((day.title || '') + ' ' + (day.description || '') + ' ' + (day.hotel || '')).toLowerCase();
+          return kaKeywords.some(kw => dt.includes(kw));
+        }))
+      ) return true;
+    }
+
     // Direct match for MMT Sync bulk-uploaded packages
     if (p.batch_source === 'mmt_sync') {
       if (
