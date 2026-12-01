@@ -18,7 +18,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'germany', 'austria', 'belgium', 'netherlands', 'italy', 'vatican', 'dubai',
     'abu-dhabi', 'sharjah', 'ras-al-khaimah', 'fujairah', 'al-ain', 'yas-island',
     'oman', 'muscat', 'qatar', 'doha', 'alula', 'saudi-arabia',
-    'cairo', 'egypt', 'bali', 'indonesia', 'thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang', 'singapore', 'maldives',
+    'cairo', 'egypt', 'bali', 'indonesia', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu', 'hong-kong', 'thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang', 'singapore', 'maldives',
     'georgia', 'tbilisi', 'batumi', 'japan', 'tokyo', 'osaka', 'kyoto', 'malaysia',
     'kuala-lumpur', 'nepal', 'kathmandu', 'pokhara', 'muktinath', 'armenia', 'yerevan',
     'azerbaijan', 'baku', 'gabala', 'almaty', 'kazakhstan', 'south-africa', 'southafrica',
@@ -205,6 +205,35 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
           dest.includes('thailand') ||
           (p.coveredStates && p.coveredStates.some((s) => s.toLowerCase().includes('thailand'))) ||
           (p.citySlugs && ['phuket', 'krabi', 'bangkok', 'pattaya', 'koh-samui', 'chiang-mai'].some((c) => p.citySlugs!.includes(c)))
+        ) {
+          return true;
+        }
+      } else {
+        const cleanKeyword = rawSlug.replace(/-/g, ' ');
+        if (
+          dSlug === rawSlug ||
+          dest.includes(cleanKeyword) ||
+          name.includes(cleanKeyword) ||
+          country.includes(cleanKeyword) ||
+          (p.citySlugs && p.citySlugs.includes(rawSlug))
+        ) {
+          return true;
+        }
+      }
+    }
+
+    // 10c. Bali & Indonesia Islands
+    if (
+      ['indonesia', 'bali', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu', 'hong-kong'].includes(rawSlug)
+    ) {
+      if (rawSlug === 'indonesia' || rawSlug === 'bali') {
+        if (
+          dSlug === 'bali' ||
+          country.includes('indonesia') ||
+          dest.includes('bali') ||
+          name.includes('bali') ||
+          (p.coveredStates && p.coveredStates.some((s) => s.toLowerCase().includes('indonesia'))) ||
+          (p.citySlugs && ['bali', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'canggu'].some((c) => p.citySlugs!.includes(c)))
         ) {
           return true;
         }

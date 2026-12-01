@@ -47,7 +47,13 @@ export const metadata: Metadata = {
 
 export default function BaliPage() {
   const matchedPackages = getAllCatalogPackages().filter(
-    (p) => p.isInternational && (p.destinationSlug.toLowerCase().includes('bali') || p.name.toLowerCase().includes('bali'))
+    (p) =>
+      p.isInternational &&
+      (p.destinationSlug.toLowerCase().includes('bali') ||
+        p.name.toLowerCase().includes('bali') ||
+        p.country.toLowerCase().includes('indonesia') ||
+        (p.coveredStates && p.coveredStates.some((s) => s.toLowerCase().includes('indonesia'))) ||
+        (p.citySlugs && ['bali', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'canggu'].some((c) => p.citySlugs!.includes(c))))
   );
 
   const faqSchema = {
