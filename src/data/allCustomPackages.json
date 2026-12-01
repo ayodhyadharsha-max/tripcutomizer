@@ -346622,5 +346622,2281 @@
       "tsomgo"
     ],
     "batch_source": "pan_india_phase2_curated"
+  },
+  {
+    "id": "pkg-tc-lakshadweep-namma-lakshadweep-direct-flight-from-bangalore-3n-4d",
+    "name": "Namma Lakshadweep Direct Flight From Bangalore (3N/4D)",
+    "slug": "lakshadweep-namma-lakshadweep-direct-flight-from-bangalore-3n-4d",
+    "destination": "Lakshadweep",
+    "destinationSlug": "lakshadweep",
+    "state": "Lakshadweep",
+    "stateSlug": "lakshadweep",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 97000,
+    "discountPrice": 92000,
+    "rating": 4.5,
+    "reviewsCount": 600,
+    "heroImage": "/destinations/lakshadweep.jpg",
+    "gallery": [
+      "/destinations/lakshadweep.jpg",
+      "/destinations/andaman.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "3N Thinnakara Island All-Meals Island Stay",
+      "Lakshadweep Entry Permit, Heritage Fees & Lagoon Speedboat Transfers",
+      "Flights Included from Bengaluru",
+      "Snorkeling, Kayaking & Glass-Bottom Coral Reef Sightseeing"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in 4 Star Island Tents & Beach Resorts",
+      "Round-trip economy flights included (Bengaluru - Agatti)",
+      "Selected all-inclusive meals (Breakfast, Lunch & Dinner at Island Resorts / Cruise)",
+      "Lakshadweep Entry Permits, Heritage Conservation Fees & Port Clearances",
+      "24x7 concierge & island travel desk support"
+    ],
+    "exclusions": [
+      "Seat preference charges & excess baggage",
+      "Optional PADI Scuba Diving, Jet Ski, or specialized spa therapies",
+      "Alcoholic beverages (prohibited on non-Bangaram islands)",
+      "5% GST on total package billing"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival at Agatti Airport, Speedboat Transfer to Thinnakara Island & Lagoon Check-in",
+        "description": "Touch down at Agatti Island airstrip surrounded by dazzling turquoise waters. Complete entry permit verification, board your scenic speedboat across the coral lagoon to Thinnakara Island, and unwind by the white sand beach.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Flight Arrival & Check-in",
+          "Lagoon Speedboat Transfer",
+          "Sunset Beach Stroll"
+        ],
+        "hotel": "Thinnakara Island Resort (4 Star Island Tents & Beach Resorts)",
+        "transfers": "Airport & Speedboat Lagoon Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Coral Reef Snorkeling & Swimming",
+          "Glass-Bottom Boat Coral Safari",
+          "Kayaking in Crystal Turquoise Lagoon"
+        ],
+        "hotel": "Thinnakara Island Stay (4 Star Island Tents & Beach Resorts)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Thinnakara Island Stay (4 Star Island Tents & Beach Resorts)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Morning Coral Sea Breeze, Speedboat to Agatti & Departure Flight",
+        "description": "Enjoy an early morning walk along the crystal-clear shoreline and savor breakfast at your resort. Board the return speedboat to Agatti Jetty followed by a short cab transfer to Agatti Airport for your return flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Island Breakfast",
+          "Speedboat Transfer to Agatti Jetty",
+          "Agatti Airport Drop-off"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Speedboat & Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Agatti Island Lagoon Resort (4 Star Island Tents & Beach Resorts)",
+        "city": "Agatti",
+        "rating": "4-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 1
+      },
+      {
+        "name": "Thinnakara Island Lagoon Resort (4 Star Island Tents & Beach Resorts)",
+        "city": "Thinnakara",
+        "rating": "4-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a Lakshadweep Entry Permit included in this package?",
+        "answer": "Yes! All mandatory Lakshadweep entry permits, police clearance coordination, and heritage fees are handled by our travel desk once your ID documents are submitted."
+      },
+      {
+        "question": "Are flights from Bangalore or Goa included?",
+        "answer": "Yes, flights from Bengaluru to Agatti / Lakshadweep are included in the package fare."
+      },
+      {
+        "question": "Which islands are covered?",
+        "answer": "This itinerary covers Agatti, Thinnakara with verified lagoon transfers."
+      }
+    ],
+    "theme": "Flight-Inclusive Group Tour",
+    "hotelCategory": "4 Star Island Tents & Beach Resorts",
+    "mealPlan": "All Meals Included (AP)",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Bengaluru",
+    "coveredCities": [
+      "Agatti",
+      "Thinnakara"
+    ],
+    "citySlugs": [
+      "agatti",
+      "thinnakara"
+    ],
+    "batch_source": "tc_lakshadweep_batch"
+  },
+  {
+    "id": "pkg-tc-lakshadweep-namma-lakshadweep-air-inclusive-3n-4d",
+    "name": "Namma Lakshadweep Air Inclusive (3N/4D)",
+    "slug": "lakshadweep-namma-lakshadweep-air-inclusive-3n-4d",
+    "destination": "Lakshadweep",
+    "destinationSlug": "lakshadweep",
+    "state": "Lakshadweep",
+    "stateSlug": "lakshadweep",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 134500,
+    "discountPrice": 114500,
+    "rating": 4.5,
+    "reviewsCount": 600,
+    "heroImage": "/destinations/lakshadweep.jpg",
+    "gallery": [
+      "/destinations/lakshadweep.jpg",
+      "/destinations/andaman.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "3N Thinnakara Island All-Meals Island Stay",
+      "Lakshadweep Entry Permit, Heritage Fees & Lagoon Speedboat Transfers",
+      "Flights Included from Bengaluru / Kochi",
+      "Snorkeling, Kayaking & Glass-Bottom Coral Reef Sightseeing"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in 5 Star Island Luxury Glamping",
+      "Round-trip economy flights included (Bengaluru / Kochi - Agatti)",
+      "Selected all-inclusive meals (Breakfast, Lunch & Dinner at Island Resorts / Cruise)",
+      "Lakshadweep Entry Permits, Heritage Conservation Fees & Port Clearances",
+      "24x7 concierge & island travel desk support"
+    ],
+    "exclusions": [
+      "Seat preference charges & excess baggage",
+      "Optional PADI Scuba Diving, Jet Ski, or specialized spa therapies",
+      "Alcoholic beverages (prohibited on non-Bangaram islands)",
+      "5% GST on total package billing"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival at Agatti Airport, Speedboat Transfer to Thinnakara Island & Lagoon Check-in",
+        "description": "Touch down at Agatti Island airstrip surrounded by dazzling turquoise waters. Complete entry permit verification, board your scenic speedboat across the coral lagoon to Thinnakara Island, and unwind by the white sand beach.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Flight Arrival & Check-in",
+          "Lagoon Speedboat Transfer",
+          "Sunset Beach Stroll"
+        ],
+        "hotel": "Thinnakara Island Resort (5 Star Island Luxury Glamping)",
+        "transfers": "Airport & Speedboat Lagoon Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Coral Reef Snorkeling & Swimming",
+          "Glass-Bottom Boat Coral Safari",
+          "Kayaking in Crystal Turquoise Lagoon"
+        ],
+        "hotel": "Thinnakara Island Stay (5 Star Island Luxury Glamping)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Thinnakara Island Stay (5 Star Island Luxury Glamping)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Morning Coral Sea Breeze, Speedboat to Agatti & Departure Flight",
+        "description": "Enjoy an early morning walk along the crystal-clear shoreline and savor breakfast at your resort. Board the return speedboat to Agatti Jetty followed by a short cab transfer to Agatti Airport for your return flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Island Breakfast",
+          "Speedboat Transfer to Agatti Jetty",
+          "Agatti Airport Drop-off"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Speedboat & Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Agatti Island Lagoon Resort (5 Star Island Luxury Glamping)",
+        "city": "Agatti",
+        "rating": "5-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 1
+      },
+      {
+        "name": "Thinnakara Island Lagoon Resort (5 Star Island Luxury Glamping)",
+        "city": "Thinnakara",
+        "rating": "5-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a Lakshadweep Entry Permit included in this package?",
+        "answer": "Yes! All mandatory Lakshadweep entry permits, police clearance coordination, and heritage fees are handled by our travel desk once your ID documents are submitted."
+      },
+      {
+        "question": "Are flights from Bangalore or Goa included?",
+        "answer": "Yes, flights from Bengaluru / Kochi to Agatti / Lakshadweep are included in the package fare."
+      },
+      {
+        "question": "Which islands are covered?",
+        "answer": "This itinerary covers Agatti, Thinnakara with verified lagoon transfers."
+      }
+    ],
+    "theme": "Flight-Inclusive Value Tour",
+    "hotelCategory": "5 Star Island Luxury Glamping",
+    "mealPlan": "All Meals Included (AP)",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Bengaluru / Kochi",
+    "coveredCities": [
+      "Agatti",
+      "Thinnakara"
+    ],
+    "citySlugs": [
+      "agatti",
+      "thinnakara"
+    ],
+    "batch_source": "tc_lakshadweep_batch"
+  },
+  {
+    "id": "pkg-tc-lakshadweep-lakshadweep-thinnakara-island-exotic-getaway-3n-3n-4d",
+    "name": "Lakshadweep Thinnakara Island Exotic Getaway 3N (3N/4D)",
+    "slug": "lakshadweep-lakshadweep-thinnakara-island-exotic-getaway-3n-3n-4d",
+    "destination": "Lakshadweep",
+    "destinationSlug": "lakshadweep",
+    "state": "Lakshadweep",
+    "stateSlug": "lakshadweep",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 57333,
+    "discountPrice": 51600,
+    "rating": 4.6,
+    "reviewsCount": 142,
+    "heroImage": "/destinations/lakshadweep.jpg",
+    "gallery": [
+      "/destinations/lakshadweep.jpg",
+      "/destinations/andaman.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "3N Thinnakara Island All-Meals Island Stay",
+      "Lakshadweep Entry Permit, Heritage Fees & Lagoon Speedboat Transfers",
+      "Agatti Airport / Boat Jetty Seamless Transfers",
+      "Snorkeling, Kayaking & Glass-Bottom Coral Reef Sightseeing"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in 4 Star Beachfront Cottages",
+      "Scheduled transfers & inter-island boat/jetty coordination",
+      "Selected all-inclusive meals (Breakfast, Lunch & Dinner at Island Resorts / Cruise)",
+      "Lakshadweep Entry Permits, Heritage Conservation Fees & Port Clearances",
+      "24x7 concierge & island travel desk support"
+    ],
+    "exclusions": [
+      "Domestic flights to Agatti / Goa / Mumbai unless selected",
+      "Optional PADI Scuba Diving, Jet Ski, or specialized spa therapies",
+      "Alcoholic beverages (prohibited on non-Bangaram islands)",
+      "5% GST on total package billing"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival at Agatti Airport, Speedboat Transfer to Thinnakara Island & Lagoon Check-in",
+        "description": "Touch down at Agatti Island airstrip surrounded by dazzling turquoise waters. Complete entry permit verification, board your scenic speedboat across the coral lagoon to Thinnakara Island, and unwind by the white sand beach.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Agatti Airport Welcome & Permit Check",
+          "Speedboat Transfer to Island",
+          "Beachfront Sunset Leisure"
+        ],
+        "hotel": "Thinnakara Island Resort (4 Star Beachfront Cottages)",
+        "transfers": "Airport & Speedboat Lagoon Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Coral Reef Snorkeling & Swimming",
+          "Glass-Bottom Boat Coral Safari",
+          "Kayaking in Crystal Turquoise Lagoon"
+        ],
+        "hotel": "Thinnakara Island Stay (4 Star Beachfront Cottages)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Thinnakara Island Stay (4 Star Beachfront Cottages)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Morning Coral Sea Breeze, Speedboat to Agatti & Departure Flight",
+        "description": "Enjoy an early morning walk along the crystal-clear shoreline and savor breakfast at your resort. Board the return speedboat to Agatti Jetty followed by a short cab transfer to Agatti Airport for your return flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Island Breakfast",
+          "Speedboat Transfer to Agatti Jetty",
+          "Agatti Airport Drop-off"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Speedboat & Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Agatti Island Lagoon Resort (4 Star Beachfront Cottages)",
+        "city": "Agatti",
+        "rating": "4-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 1
+      },
+      {
+        "name": "Thinnakara Island Lagoon Resort (4 Star Beachfront Cottages)",
+        "city": "Thinnakara",
+        "rating": "4-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a Lakshadweep Entry Permit included in this package?",
+        "answer": "Yes! All mandatory Lakshadweep entry permits, police clearance coordination, and heritage fees are handled by our travel desk once your ID documents are submitted."
+      },
+      {
+        "question": "Are flights from Bangalore or Goa included?",
+        "answer": "For this customized/cruise tier, flights are optional and can be added seamlessly from your home city at live fares."
+      },
+      {
+        "question": "Which islands are covered?",
+        "answer": "This itinerary covers Agatti, Thinnakara with verified lagoon transfers."
+      }
+    ],
+    "theme": "Customized Island Escape",
+    "hotelCategory": "4 Star Beachfront Cottages",
+    "mealPlan": "All Meals Included (AP)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Agatti",
+    "coveredCities": [
+      "Agatti",
+      "Thinnakara"
+    ],
+    "citySlugs": [
+      "agatti",
+      "thinnakara"
+    ],
+    "batch_source": "tc_lakshadweep_batch"
+  },
+  {
+    "id": "pkg-tc-lakshadweep-lakshadweep-thinnakara-island-exotic-getaway-4n-4n-5d",
+    "name": "Lakshadweep Thinnakara Island Exotic Getaway 4N (4N/5D)",
+    "slug": "lakshadweep-lakshadweep-thinnakara-island-exotic-getaway-4n-4n-5d",
+    "destination": "Lakshadweep",
+    "destinationSlug": "lakshadweep",
+    "state": "Lakshadweep",
+    "stateSlug": "lakshadweep",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 73111,
+    "discountPrice": 65800,
+    "rating": 4.7,
+    "reviewsCount": 128,
+    "heroImage": "/destinations/lakshadweep.jpg",
+    "gallery": [
+      "/destinations/lakshadweep.jpg",
+      "/destinations/andaman.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "4N Thinnakara Island All-Meals Island Stay",
+      "Lakshadweep Entry Permit, Heritage Fees & Lagoon Speedboat Transfers",
+      "Agatti Airport / Boat Jetty Seamless Transfers",
+      "Snorkeling, Kayaking & Glass-Bottom Coral Reef Sightseeing"
+    ],
+    "inclusions": [
+      "4 Nights accommodation in 4 Star Beachfront Cottages",
+      "Scheduled transfers & inter-island boat/jetty coordination",
+      "Selected all-inclusive meals (Breakfast, Lunch & Dinner at Island Resorts / Cruise)",
+      "Lakshadweep Entry Permits, Heritage Conservation Fees & Port Clearances",
+      "24x7 concierge & island travel desk support"
+    ],
+    "exclusions": [
+      "Domestic flights to Agatti / Goa / Mumbai unless selected",
+      "Optional PADI Scuba Diving, Jet Ski, or specialized spa therapies",
+      "Alcoholic beverages (prohibited on non-Bangaram islands)",
+      "5% GST on total package billing"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival at Agatti Airport, Speedboat Transfer to Thinnakara Island & Lagoon Check-in",
+        "description": "Touch down at Agatti Island airstrip surrounded by dazzling turquoise waters. Complete entry permit verification, board your scenic speedboat across the coral lagoon to Thinnakara Island, and unwind by the white sand beach.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Agatti Airport Welcome & Permit Check",
+          "Speedboat Transfer to Island",
+          "Beachfront Sunset Leisure"
+        ],
+        "hotel": "Thinnakara Island Resort (4 Star Beachfront Cottages)",
+        "transfers": "Airport & Speedboat Lagoon Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Coral Reef Snorkeling & Swimming",
+          "Glass-Bottom Boat Coral Safari",
+          "Kayaking in Crystal Turquoise Lagoon"
+        ],
+        "hotel": "Thinnakara Island Stay (4 Star Beachfront Cottages)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Thinnakara Island Stay (4 Star Beachfront Cottages)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Thinnakara Island Stay (4 Star Beachfront Cottages)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Morning Coral Sea Breeze, Speedboat to Agatti & Departure Flight",
+        "description": "Enjoy an early morning walk along the crystal-clear shoreline and savor breakfast at your resort. Board the return speedboat to Agatti Jetty followed by a short cab transfer to Agatti Airport for your return flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Island Breakfast",
+          "Speedboat Transfer to Agatti Jetty",
+          "Agatti Airport Drop-off"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Speedboat & Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Agatti Island Lagoon Resort (4 Star Beachfront Cottages)",
+        "city": "Agatti",
+        "rating": "4-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 2
+      },
+      {
+        "name": "Thinnakara Island Lagoon Resort (4 Star Beachfront Cottages)",
+        "city": "Thinnakara",
+        "rating": "4-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a Lakshadweep Entry Permit included in this package?",
+        "answer": "Yes! All mandatory Lakshadweep entry permits, police clearance coordination, and heritage fees are handled by our travel desk once your ID documents are submitted."
+      },
+      {
+        "question": "Are flights from Bangalore or Goa included?",
+        "answer": "For this customized/cruise tier, flights are optional and can be added seamlessly from your home city at live fares."
+      },
+      {
+        "question": "Which islands are covered?",
+        "answer": "This itinerary covers Agatti, Thinnakara with verified lagoon transfers."
+      }
+    ],
+    "theme": "Customized Island Escape",
+    "hotelCategory": "4 Star Beachfront Cottages",
+    "mealPlan": "All Meals Included (AP)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Agatti",
+    "coveredCities": [
+      "Agatti",
+      "Thinnakara"
+    ],
+    "citySlugs": [
+      "agatti",
+      "thinnakara"
+    ],
+    "batch_source": "tc_lakshadweep_batch"
+  },
+  {
+    "id": "pkg-tc-lakshadweep-two-islands-delight-agatti-with-thinnakara-tour-of-lakshadweep-4n-5d",
+    "name": "Two Islands Delight - Agatti with Thinnakara Tour of Lakshadweep (4N/5D)",
+    "slug": "lakshadweep-two-islands-delight-agatti-with-thinnakara-tour-of-lakshadweep-4n-5d",
+    "destination": "Lakshadweep",
+    "destinationSlug": "lakshadweep",
+    "state": "Lakshadweep",
+    "stateSlug": "lakshadweep",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 81222,
+    "discountPrice": 73100,
+    "rating": 4.7,
+    "reviewsCount": 185,
+    "heroImage": "/destinations/lakshadweep.jpg",
+    "gallery": [
+      "/destinations/lakshadweep.jpg",
+      "/destinations/andaman.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "2N Agatti Island + 2N Thinnakara Island All-Meals Island Stay",
+      "Lakshadweep Entry Permit, Heritage Fees & Lagoon Speedboat Transfers",
+      "Agatti Airport / Boat Jetty Seamless Transfers",
+      "Snorkeling, Kayaking & Glass-Bottom Coral Reef Sightseeing"
+    ],
+    "inclusions": [
+      "4 Nights accommodation in 4 Star Island Resorts",
+      "Scheduled transfers & inter-island boat/jetty coordination",
+      "Selected all-inclusive meals (Breakfast, Lunch & Dinner at Island Resorts / Cruise)",
+      "Lakshadweep Entry Permits, Heritage Conservation Fees & Port Clearances",
+      "24x7 concierge & island travel desk support"
+    ],
+    "exclusions": [
+      "Domestic flights to Agatti / Goa / Mumbai unless selected",
+      "Optional PADI Scuba Diving, Jet Ski, or specialized spa therapies",
+      "Alcoholic beverages (prohibited on non-Bangaram islands)",
+      "5% GST on total package billing"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival at Agatti Airport, Speedboat Transfer to Agatti Island & Lagoon Check-in",
+        "description": "Touch down at Agatti Island airstrip surrounded by dazzling turquoise waters. Complete entry permit verification, board your scenic speedboat across the coral lagoon to Agatti Island, and unwind by the white sand beach.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Agatti Airport Welcome & Permit Check",
+          "Speedboat Transfer to Island",
+          "Beachfront Sunset Leisure"
+        ],
+        "hotel": "Agatti Island Resort (4 Star Island Resorts)",
+        "transfers": "Airport & Speedboat Lagoon Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Agatti Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Agatti Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Coral Reef Snorkeling & Swimming",
+          "Glass-Bottom Boat Coral Safari",
+          "Kayaking in Crystal Turquoise Lagoon"
+        ],
+        "hotel": "Agatti Island Stay (4 Star Island Resorts)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Thinnakara Island Stay (4 Star Island Resorts)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Thinnakara Island Stay (4 Star Island Resorts)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Morning Coral Sea Breeze, Speedboat to Agatti & Departure Flight",
+        "description": "Enjoy an early morning walk along the crystal-clear shoreline and savor breakfast at your resort. Board the return speedboat to Agatti Jetty followed by a short cab transfer to Agatti Airport for your return flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Island Breakfast",
+          "Speedboat Transfer to Agatti Jetty",
+          "Agatti Airport Drop-off"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Speedboat & Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Agatti Island Lagoon Resort (4 Star Island Resorts)",
+        "city": "Agatti",
+        "rating": "4-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 2
+      },
+      {
+        "name": "Thinnakara Island Lagoon Resort (4 Star Island Resorts)",
+        "city": "Thinnakara",
+        "rating": "4-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a Lakshadweep Entry Permit included in this package?",
+        "answer": "Yes! All mandatory Lakshadweep entry permits, police clearance coordination, and heritage fees are handled by our travel desk once your ID documents are submitted."
+      },
+      {
+        "question": "Are flights from Bangalore or Goa included?",
+        "answer": "For this customized/cruise tier, flights are optional and can be added seamlessly from your home city at live fares."
+      },
+      {
+        "question": "Which islands are covered?",
+        "answer": "This itinerary covers Agatti, Thinnakara with verified lagoon transfers."
+      }
+    ],
+    "theme": "Twin-Island Lagoon Explorer",
+    "hotelCategory": "4 Star Island Resorts",
+    "mealPlan": "All Meals Included (AP)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Agatti",
+    "coveredCities": [
+      "Agatti",
+      "Thinnakara"
+    ],
+    "citySlugs": [
+      "agatti",
+      "thinnakara"
+    ],
+    "batch_source": "tc_lakshadweep_batch"
+  },
+  {
+    "id": "pkg-tc-lakshadweep-lakshadweep-thinnakara-island-exotic-getaway-5n-5n-6d",
+    "name": "Lakshadweep Thinnakara Island Exotic Getaway 5N (5N/6D)",
+    "slug": "lakshadweep-lakshadweep-thinnakara-island-exotic-getaway-5n-5n-6d",
+    "destination": "Lakshadweep",
+    "destinationSlug": "lakshadweep",
+    "state": "Lakshadweep",
+    "stateSlug": "lakshadweep",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 91389,
+    "discountPrice": 82200,
+    "rating": 4.8,
+    "reviewsCount": 96,
+    "heroImage": "/destinations/lakshadweep.jpg",
+    "gallery": [
+      "/destinations/lakshadweep.jpg",
+      "/destinations/andaman.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "5N Thinnakara Island All-Meals Island Stay",
+      "Lakshadweep Entry Permit, Heritage Fees & Lagoon Speedboat Transfers",
+      "Agatti Airport / Boat Jetty Seamless Transfers",
+      "Snorkeling, Kayaking & Glass-Bottom Coral Reef Sightseeing"
+    ],
+    "inclusions": [
+      "5 Nights accommodation in 4 Star Beachfront Cottages",
+      "Scheduled transfers & inter-island boat/jetty coordination",
+      "Selected all-inclusive meals (Breakfast, Lunch & Dinner at Island Resorts / Cruise)",
+      "Lakshadweep Entry Permits, Heritage Conservation Fees & Port Clearances",
+      "24x7 concierge & island travel desk support"
+    ],
+    "exclusions": [
+      "Domestic flights to Agatti / Goa / Mumbai unless selected",
+      "Optional PADI Scuba Diving, Jet Ski, or specialized spa therapies",
+      "Alcoholic beverages (prohibited on non-Bangaram islands)",
+      "5% GST on total package billing"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival at Agatti Airport, Speedboat Transfer to Thinnakara Island & Lagoon Check-in",
+        "description": "Touch down at Agatti Island airstrip surrounded by dazzling turquoise waters. Complete entry permit verification, board your scenic speedboat across the coral lagoon to Thinnakara Island, and unwind by the white sand beach.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Agatti Airport Welcome & Permit Check",
+          "Speedboat Transfer to Island",
+          "Beachfront Sunset Leisure"
+        ],
+        "hotel": "Thinnakara Island Resort (4 Star Beachfront Cottages)",
+        "transfers": "Airport & Speedboat Lagoon Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Coral Reef Snorkeling & Swimming",
+          "Glass-Bottom Boat Coral Safari",
+          "Kayaking in Crystal Turquoise Lagoon"
+        ],
+        "hotel": "Thinnakara Island Stay (4 Star Beachfront Cottages)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Thinnakara Island Stay (4 Star Beachfront Cottages)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Thinnakara Island Stay (4 Star Beachfront Cottages)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Thinnakara Island Stay (4 Star Beachfront Cottages)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Morning Coral Sea Breeze, Speedboat to Agatti & Departure Flight",
+        "description": "Enjoy an early morning walk along the crystal-clear shoreline and savor breakfast at your resort. Board the return speedboat to Agatti Jetty followed by a short cab transfer to Agatti Airport for your return flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Island Breakfast",
+          "Speedboat Transfer to Agatti Jetty",
+          "Agatti Airport Drop-off"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Speedboat & Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Agatti Island Lagoon Resort (4 Star Beachfront Cottages)",
+        "city": "Agatti",
+        "rating": "4-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 2
+      },
+      {
+        "name": "Thinnakara Island Lagoon Resort (4 Star Beachfront Cottages)",
+        "city": "Thinnakara",
+        "rating": "4-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a Lakshadweep Entry Permit included in this package?",
+        "answer": "Yes! All mandatory Lakshadweep entry permits, police clearance coordination, and heritage fees are handled by our travel desk once your ID documents are submitted."
+      },
+      {
+        "question": "Are flights from Bangalore or Goa included?",
+        "answer": "For this customized/cruise tier, flights are optional and can be added seamlessly from your home city at live fares."
+      },
+      {
+        "question": "Which islands are covered?",
+        "answer": "This itinerary covers Agatti, Thinnakara with verified lagoon transfers."
+      }
+    ],
+    "theme": "Extended Island Relaxation",
+    "hotelCategory": "4 Star Beachfront Cottages",
+    "mealPlan": "All Meals Included (AP)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Agatti",
+    "coveredCities": [
+      "Agatti",
+      "Thinnakara"
+    ],
+    "citySlugs": [
+      "agatti",
+      "thinnakara"
+    ],
+    "batch_source": "tc_lakshadweep_batch"
+  },
+  {
+    "id": "pkg-tc-lakshadweep-cordelia-cruises-goa-lakshadweep-high-seas-mumbai-3n-4d",
+    "name": "Cordelia Cruises - Goa - Lakshadweep - High seas - Mumbai (3N/4D)",
+    "slug": "lakshadweep-cordelia-cruises-goa-lakshadweep-high-seas-mumbai-3n-4d",
+    "destination": "Lakshadweep",
+    "destinationSlug": "lakshadweep",
+    "state": "Lakshadweep",
+    "stateSlug": "lakshadweep",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 49500,
+    "discountPrice": 49500,
+    "rating": 4.6,
+    "reviewsCount": 310,
+    "heroImage": "/destinations/lakshadweep.jpg",
+    "gallery": [
+      "/destinations/lakshadweep.jpg",
+      "/destinations/andaman.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "3 Nights aboard Cordelia Empress Luxury Cruise",
+      "Lakshadweep Coral Shore Excursion & Turquoise Lagoon Views",
+      "All-Inclusive Dining, Live Shows & Pool Deck Parties",
+      "Sailing Route: Goa - High Seas - Lakshadweep - High Seas - Mumbai"
+    ],
+    "inclusions": [
+      "3 Nights cruise accommodation in Cordelia Cruise Oceanview / Interior Cabin",
+      "Scheduled transfers & inter-island boat/jetty coordination",
+      "Selected all-inclusive meals (Breakfast, Lunch & Dinner at Island Resorts / Cruise)",
+      "Lakshadweep Entry Permits, Heritage Conservation Fees & Port Clearances",
+      "24x7 concierge & island travel desk support"
+    ],
+    "exclusions": [
+      "Domestic flights to Agatti / Goa / Mumbai unless selected",
+      "Optional PADI Scuba Diving, Jet Ski, or specialized spa therapies",
+      "Alcoholic beverages (prohibited on non-Bangaram islands)",
+      "5% GST on total package billing"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Embarkation at Goa Cruise Terminal & Sail into Arabian Sea",
+        "description": "Arrive at Goa port terminal for seamless check-in aboard Cordelia Empress. Settle into your ocean stateroom, enjoy the sail-away deck party, live entertainment shows, and international buffet dinner at sea.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Goa Port Embarkation",
+          "Sail-Away Deck Party",
+          "Broadway-Style Cruise Show & Gourmet Dinner"
+        ],
+        "hotel": "Cordelia Empress Cruise (Cordelia Cruise Oceanview / Interior Cabin)",
+        "transfers": "High-Seas Ocean Liner"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Lakshadweep Shore Excursion: Turquoise Lagoon, Snorkeling & Coral Reefs",
+        "description": "Anchor off the pristine emerald waters of Lakshadweep (Kadmat / Agatti). Transfer ashore via tender boats for an unforgettable shore excursion featuring glass-bottom boat rides, snorkeling over vibrant coral gardens, kayaking, and beach leisure.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Lakshadweep Shore Excursion",
+          "Glass-Bottom Coral Viewing",
+          "Snorkeling & Lagoon Kayaking",
+          "Pool Deck Stargazing"
+        ],
+        "hotel": "Cordelia Empress Cruise (Cordelia Cruise Oceanview / Interior Cabin)",
+        "transfers": "Tender Boat & Shore Shuttle"
+      },
+      {
+        "dayNumber": 3,
+        "title": "High Seas Leisure /  Onboard Entertainment",
+        "description": "Spend a rejuvenating day enjoying Cordelia's onboard luxuries — swimming pool, rock climbing wall, spa lounges, live DJ nights, culinary workshops, and panoramic ocean views from the Promenade Deck.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Swimming Pool & Sun Deck",
+          "Rock Climbing & Fitness Lounge",
+          "Live Theatre & Casino Lounge"
+        ],
+        "hotel": "Cordelia Empress Cruise (Cordelia Cruise Oceanview / Interior Cabin)",
+        "transfers": "High-Seas Sailing"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Morning Sea Breeze Breakfast & Disembarkation at Mumbai",
+        "description": "Wake up to panoramic Arabian Sea horizons. Relish your final onboard breakfast buffet before docking at Mumbai Ballard Pier terminal for smooth disembarkation.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Onboard Buffet Breakfast",
+          "Mumbai Port Disembarkation"
+        ],
+        "hotel": "Check-out (Cruise Disembarkation)",
+        "transfers": "Port Transfer"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Cordelia Cruises - Goa Sector",
+        "city": "Goa",
+        "rating": "4-Star",
+        "roomType": "Oceanview Stateroom",
+        "nights": 1
+      },
+      {
+        "name": "Cordelia Cruises - Lakshadweep Sector",
+        "city": "Lakshadweep",
+        "rating": "4-Star",
+        "roomType": "Oceanview Stateroom",
+        "nights": 1
+      },
+      {
+        "name": "Cordelia Cruises - Mumbai Sector",
+        "city": "Mumbai",
+        "rating": "4-Star",
+        "roomType": "Oceanview Stateroom",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a Lakshadweep Entry Permit included in this package?",
+        "answer": "Yes! All mandatory Lakshadweep entry permits, police clearance coordination, and heritage fees are handled by our travel desk once your ID documents are submitted."
+      },
+      {
+        "question": "Are flights from Bangalore or Goa included?",
+        "answer": "For this customized/cruise tier, flights are optional and can be added seamlessly from your home city at live fares."
+      },
+      {
+        "question": "Which islands are covered?",
+        "answer": "This itinerary covers Goa, Lakshadweep, Mumbai with verified lagoon transfers."
+      }
+    ],
+    "theme": "Luxury Ocean Cruise",
+    "hotelCategory": "Cordelia Cruise Oceanview / Interior Cabin",
+    "mealPlan": "All Meals Included (AP)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Goa",
+    "coveredCities": [
+      "Goa",
+      "Lakshadweep",
+      "Mumbai"
+    ],
+    "citySlugs": [
+      "goa",
+      "lakshadweep",
+      "mumbai"
+    ],
+    "batch_source": "tc_lakshadweep_batch"
+  },
+  {
+    "id": "pkg-tc-lakshadweep-lakshadweep-flyaway-via-goa-4n-5d",
+    "name": "Lakshadweep Flyaway via Goa (4N/5D)",
+    "slug": "lakshadweep-lakshadweep-flyaway-via-goa-4n-5d",
+    "destination": "Lakshadweep",
+    "destinationSlug": "lakshadweep",
+    "state": "Lakshadweep",
+    "stateSlug": "lakshadweep",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 60000,
+    "discountPrice": 60000,
+    "rating": 4.3,
+    "reviewsCount": 600,
+    "heroImage": "/destinations/lakshadweep.jpg",
+    "gallery": [
+      "/destinations/lakshadweep.jpg",
+      "/destinations/andaman.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "1N Mopa Goa + 3N Lakshadweep All-Meals Island Stay",
+      "Lakshadweep Entry Permit, Heritage Fees & Lagoon Speedboat Transfers",
+      "Flights Included from Goa / Mopa",
+      "Snorkeling, Kayaking & Glass-Bottom Coral Reef Sightseeing"
+    ],
+    "inclusions": [
+      "4 Nights accommodation in 4 Star Resorts (Mopa Goa + Agatti)",
+      "Round-trip economy flights included (Goa / Mopa - Agatti)",
+      "Selected all-inclusive meals (Breakfast, Lunch & Dinner at Island Resorts / Cruise)",
+      "Lakshadweep Entry Permits, Heritage Conservation Fees & Port Clearances",
+      "24x7 concierge & island travel desk support"
+    ],
+    "exclusions": [
+      "Seat preference charges & excess baggage",
+      "Optional PADI Scuba Diving, Jet Ski, or specialized spa therapies",
+      "Alcoholic beverages (prohibited on non-Bangaram islands)",
+      "5% GST on total package billing"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival at Mopa Goa, Check-in & Evening Coastal Leisure",
+        "description": "Arrive at Manohar International Airport (Mopa Goa). Meet our tour escort, check in to your transit resort, and relax ahead of your morning flight to Lakshadweep.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Flight Arrival & Check-in",
+          "Lagoon Speedboat Transfer",
+          "Sunset Beach Stroll"
+        ],
+        "hotel": "Mopa Goa Resort (4 Star Resorts (Mopa Goa + Agatti))",
+        "transfers": "Airport & Speedboat Lagoon Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Lakshadweep: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Lakshadweep's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Coral Reef Snorkeling & Swimming",
+          "Glass-Bottom Boat Coral Safari",
+          "Kayaking in Crystal Turquoise Lagoon"
+        ],
+        "hotel": "Lakshadweep Stay (4 Star Resorts (Mopa Goa + Agatti))",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Lakshadweep: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Lakshadweep's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Lakshadweep Stay (4 Star Resorts (Mopa Goa + Agatti))",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Lakshadweep: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Lakshadweep's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Lakshadweep Stay (4 Star Resorts (Mopa Goa + Agatti))",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Morning Coral Sea Breeze, Speedboat to Agatti & Departure Flight",
+        "description": "Enjoy an early morning walk along the crystal-clear shoreline and savor breakfast at your resort. Board the return speedboat to Agatti Jetty followed by a short cab transfer to Agatti Airport for your return flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Island Breakfast",
+          "Speedboat Transfer to Agatti Jetty",
+          "Agatti Airport Drop-off"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Speedboat & Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Goa Island Lagoon Resort (4 Star Resorts (Mopa Goa + Agatti))",
+        "city": "Goa",
+        "rating": "4-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 1
+      },
+      {
+        "name": "Agatti Island Lagoon Resort (4 Star Resorts (Mopa Goa + Agatti))",
+        "city": "Agatti",
+        "rating": "4-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 1
+      },
+      {
+        "name": "Lakshadweep Island Lagoon Resort (4 Star Resorts (Mopa Goa + Agatti))",
+        "city": "Lakshadweep",
+        "rating": "4-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a Lakshadweep Entry Permit included in this package?",
+        "answer": "Yes! All mandatory Lakshadweep entry permits, police clearance coordination, and heritage fees are handled by our travel desk once your ID documents are submitted."
+      },
+      {
+        "question": "Are flights from Bangalore or Goa included?",
+        "answer": "Yes, flights from Goa / Mopa to Agatti / Lakshadweep are included in the package fare."
+      },
+      {
+        "question": "Which islands are covered?",
+        "answer": "This itinerary covers Goa, Agatti, Lakshadweep with verified lagoon transfers."
+      }
+    ],
+    "theme": "Flight & Island Group Tour",
+    "hotelCategory": "4 Star Resorts (Mopa Goa + Agatti)",
+    "mealPlan": "All Meals Included (AP)",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Goa / Mopa",
+    "coveredCities": [
+      "Goa",
+      "Agatti",
+      "Lakshadweep"
+    ],
+    "citySlugs": [
+      "goa",
+      "agatti",
+      "lakshadweep"
+    ],
+    "batch_source": "tc_lakshadweep_batch"
+  },
+  {
+    "id": "pkg-tc-lakshadweep-cordelia-cruises-mumbai-highseas-lakshadweep-highseas-mumbai-4n-5d",
+    "name": "Cordelia Cruises - Mumbai - Highseas - Lakshadweep - Highseas - Mumbai (4N/5D)",
+    "slug": "lakshadweep-cordelia-cruises-mumbai-highseas-lakshadweep-highseas-mumbai-4n-5d",
+    "destination": "Lakshadweep",
+    "destinationSlug": "lakshadweep",
+    "state": "Lakshadweep",
+    "stateSlug": "lakshadweep",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 63900,
+    "discountPrice": 63900,
+    "rating": 4.7,
+    "reviewsCount": 420,
+    "heroImage": "/destinations/lakshadweep.jpg",
+    "gallery": [
+      "/destinations/lakshadweep.jpg",
+      "/destinations/andaman.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "4 Nights aboard Cordelia Empress Luxury Cruise",
+      "Lakshadweep Coral Shore Excursion & Turquoise Lagoon Views",
+      "All-Inclusive Dining, Live Shows & Pool Deck Parties",
+      "Sailing Route: Mumbai - High Seas - Lakshadweep"
+    ],
+    "inclusions": [
+      "4 Nights cruise accommodation in Cordelia Empress Stateroom Cabin",
+      "Scheduled transfers & inter-island boat/jetty coordination",
+      "Selected all-inclusive meals (Breakfast, Lunch & Dinner at Island Resorts / Cruise)",
+      "Lakshadweep Entry Permits, Heritage Conservation Fees & Port Clearances",
+      "24x7 concierge & island travel desk support"
+    ],
+    "exclusions": [
+      "Domestic flights to Agatti / Goa / Mumbai unless selected",
+      "Optional PADI Scuba Diving, Jet Ski, or specialized spa therapies",
+      "Alcoholic beverages (prohibited on non-Bangaram islands)",
+      "5% GST on total package billing"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Embarkation at Mumbai Cruise Terminal & Sail into Arabian Sea",
+        "description": "Arrive at Mumbai port terminal for seamless check-in aboard Cordelia Empress. Settle into your ocean stateroom, enjoy the sail-away deck party, live entertainment shows, and international buffet dinner at sea.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Mumbai Port Embarkation",
+          "Sail-Away Deck Party",
+          "Broadway-Style Cruise Show & Gourmet Dinner"
+        ],
+        "hotel": "Cordelia Empress Cruise (Cordelia Empress Stateroom Cabin)",
+        "transfers": "High-Seas Ocean Liner"
+      },
+      {
+        "dayNumber": 2,
+        "title": "High Seas Leisure /  Onboard Entertainment",
+        "description": "Spend a rejuvenating day enjoying Cordelia's onboard luxuries — swimming pool, rock climbing wall, spa lounges, live DJ nights, culinary workshops, and panoramic ocean views from the Promenade Deck.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Swimming Pool & Sun Deck",
+          "Rock Climbing & Fitness Lounge",
+          "Live Theatre & Casino Lounge"
+        ],
+        "hotel": "Cordelia Empress Cruise (Cordelia Empress Stateroom Cabin)",
+        "transfers": "High-Seas Sailing"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Lakshadweep Shore Excursion: Turquoise Lagoon, Snorkeling & Coral Reefs",
+        "description": "Anchor off the pristine emerald waters of Lakshadweep (Kadmat / Agatti). Transfer ashore via tender boats for an unforgettable shore excursion featuring glass-bottom boat rides, snorkeling over vibrant coral gardens, kayaking, and beach leisure.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Lakshadweep Shore Excursion",
+          "Glass-Bottom Coral Viewing",
+          "Snorkeling & Lagoon Kayaking",
+          "Pool Deck Stargazing"
+        ],
+        "hotel": "Cordelia Empress Cruise (Cordelia Empress Stateroom Cabin)",
+        "transfers": "Tender Boat & Shore Shuttle"
+      },
+      {
+        "dayNumber": 4,
+        "title": "High Seas Leisure /  Onboard Entertainment",
+        "description": "Spend a rejuvenating day enjoying Cordelia's onboard luxuries — swimming pool, rock climbing wall, spa lounges, live DJ nights, culinary workshops, and panoramic ocean views from the Promenade Deck.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Swimming Pool & Sun Deck",
+          "Rock Climbing & Fitness Lounge",
+          "Live Theatre & Casino Lounge"
+        ],
+        "hotel": "Cordelia Empress Cruise (Cordelia Empress Stateroom Cabin)",
+        "transfers": "High-Seas Sailing"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Morning Sea Breeze Breakfast & Disembarkation at Mumbai",
+        "description": "Wake up to panoramic Arabian Sea horizons. Relish your final onboard breakfast buffet before docking at Mumbai Ballard Pier terminal for smooth disembarkation.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Onboard Buffet Breakfast",
+          "Mumbai Port Disembarkation"
+        ],
+        "hotel": "Check-out (Cruise Disembarkation)",
+        "transfers": "Port Transfer"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Cordelia Cruises - Mumbai Sector",
+        "city": "Mumbai",
+        "rating": "4-Star",
+        "roomType": "Oceanview Stateroom",
+        "nights": 2
+      },
+      {
+        "name": "Cordelia Cruises - Lakshadweep Sector",
+        "city": "Lakshadweep",
+        "rating": "4-Star",
+        "roomType": "Oceanview Stateroom",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a Lakshadweep Entry Permit included in this package?",
+        "answer": "Yes! All mandatory Lakshadweep entry permits, police clearance coordination, and heritage fees are handled by our travel desk once your ID documents are submitted."
+      },
+      {
+        "question": "Are flights from Bangalore or Goa included?",
+        "answer": "For this customized/cruise tier, flights are optional and can be added seamlessly from your home city at live fares."
+      },
+      {
+        "question": "Which islands are covered?",
+        "answer": "This itinerary covers Mumbai, Lakshadweep with verified lagoon transfers."
+      }
+    ],
+    "theme": "Luxury Ocean Cruise",
+    "hotelCategory": "Cordelia Empress Stateroom Cabin",
+    "mealPlan": "All Meals Included (AP)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Mumbai",
+    "coveredCities": [
+      "Mumbai",
+      "Lakshadweep"
+    ],
+    "citySlugs": [
+      "mumbai",
+      "lakshadweep"
+    ],
+    "batch_source": "tc_lakshadweep_batch"
+  },
+  {
+    "id": "pkg-tc-lakshadweep-cordelia-cruises-mumbai-highseas-goa-lakshadweep-highseas-mumbai-5n-6d",
+    "name": "Cordelia Cruises - Mumbai - Highseas - Goa - Lakshadweep - Highseas - Mumbai (5N/6D)",
+    "slug": "lakshadweep-cordelia-cruises-mumbai-highseas-goa-lakshadweep-highseas-mumbai-5n-6d",
+    "destination": "Lakshadweep",
+    "destinationSlug": "lakshadweep",
+    "state": "Lakshadweep",
+    "stateSlug": "lakshadweep",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 78600,
+    "discountPrice": 78600,
+    "rating": 4.8,
+    "reviewsCount": 380,
+    "heroImage": "/destinations/lakshadweep.jpg",
+    "gallery": [
+      "/destinations/lakshadweep.jpg",
+      "/destinations/andaman.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "5 Nights aboard Cordelia Empress Luxury Cruise",
+      "Lakshadweep Coral Shore Excursion & Turquoise Lagoon Views",
+      "All-Inclusive Dining, Live Shows & Pool Deck Parties",
+      "Sailing Route: Mumbai - High Seas - Goa - High Seas - Lakshadweep"
+    ],
+    "inclusions": [
+      "5 Nights cruise accommodation in Cordelia Empress Oceanview Stateroom",
+      "Scheduled transfers & inter-island boat/jetty coordination",
+      "Selected all-inclusive meals (Breakfast, Lunch & Dinner at Island Resorts / Cruise)",
+      "Lakshadweep Entry Permits, Heritage Conservation Fees & Port Clearances",
+      "24x7 concierge & island travel desk support"
+    ],
+    "exclusions": [
+      "Domestic flights to Agatti / Goa / Mumbai unless selected",
+      "Optional PADI Scuba Diving, Jet Ski, or specialized spa therapies",
+      "Alcoholic beverages (prohibited on non-Bangaram islands)",
+      "5% GST on total package billing"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Embarkation at Mumbai Cruise Terminal & Sail into Arabian Sea",
+        "description": "Arrive at Mumbai port terminal for seamless check-in aboard Cordelia Empress. Settle into your ocean stateroom, enjoy the sail-away deck party, live entertainment shows, and international buffet dinner at sea.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Mumbai Port Embarkation",
+          "Sail-Away Deck Party",
+          "Broadway-Style Cruise Show & Gourmet Dinner"
+        ],
+        "hotel": "Cordelia Empress Cruise (Cordelia Empress Oceanview Stateroom)",
+        "transfers": "High-Seas Ocean Liner"
+      },
+      {
+        "dayNumber": 2,
+        "title": "High Seas Leisure / Goa Coastal Halt & Onboard Entertainment",
+        "description": "Spend a rejuvenating day enjoying Cordelia's onboard luxuries — swimming pool, rock climbing wall, spa lounges, live DJ nights, culinary workshops, and panoramic ocean views from the Promenade Deck.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Swimming Pool & Sun Deck",
+          "Rock Climbing & Fitness Lounge",
+          "Live Theatre & Casino Lounge"
+        ],
+        "hotel": "Cordelia Empress Cruise (Cordelia Empress Oceanview Stateroom)",
+        "transfers": "High-Seas Sailing"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Lakshadweep Shore Excursion: Turquoise Lagoon, Snorkeling & Coral Reefs",
+        "description": "Anchor off the pristine emerald waters of Lakshadweep (Kadmat / Agatti). Transfer ashore via tender boats for an unforgettable shore excursion featuring glass-bottom boat rides, snorkeling over vibrant coral gardens, kayaking, and beach leisure.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Lakshadweep Shore Excursion",
+          "Glass-Bottom Coral Viewing",
+          "Snorkeling & Lagoon Kayaking",
+          "Pool Deck Stargazing"
+        ],
+        "hotel": "Cordelia Empress Cruise (Cordelia Empress Oceanview Stateroom)",
+        "transfers": "Tender Boat & Shore Shuttle"
+      },
+      {
+        "dayNumber": 4,
+        "title": "High Seas Leisure /  Onboard Entertainment",
+        "description": "Spend a rejuvenating day enjoying Cordelia's onboard luxuries — swimming pool, rock climbing wall, spa lounges, live DJ nights, culinary workshops, and panoramic ocean views from the Promenade Deck.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Swimming Pool & Sun Deck",
+          "Rock Climbing & Fitness Lounge",
+          "Live Theatre & Casino Lounge"
+        ],
+        "hotel": "Cordelia Empress Cruise (Cordelia Empress Oceanview Stateroom)",
+        "transfers": "High-Seas Sailing"
+      },
+      {
+        "dayNumber": 5,
+        "title": "High Seas Leisure /  Onboard Entertainment",
+        "description": "Spend a rejuvenating day enjoying Cordelia's onboard luxuries — swimming pool, rock climbing wall, spa lounges, live DJ nights, culinary workshops, and panoramic ocean views from the Promenade Deck.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Swimming Pool & Sun Deck",
+          "Rock Climbing & Fitness Lounge",
+          "Live Theatre & Casino Lounge"
+        ],
+        "hotel": "Cordelia Empress Cruise (Cordelia Empress Oceanview Stateroom)",
+        "transfers": "High-Seas Sailing"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Morning Sea Breeze Breakfast & Disembarkation at Mumbai",
+        "description": "Wake up to panoramic Arabian Sea horizons. Relish your final onboard breakfast buffet before docking at Mumbai Ballard Pier terminal for smooth disembarkation.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Onboard Buffet Breakfast",
+          "Mumbai Port Disembarkation"
+        ],
+        "hotel": "Check-out (Cruise Disembarkation)",
+        "transfers": "Port Transfer"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Cordelia Cruises - Mumbai Sector",
+        "city": "Mumbai",
+        "rating": "4-Star",
+        "roomType": "Oceanview Stateroom",
+        "nights": 1
+      },
+      {
+        "name": "Cordelia Cruises - Goa Sector",
+        "city": "Goa",
+        "rating": "4-Star",
+        "roomType": "Oceanview Stateroom",
+        "nights": 1
+      },
+      {
+        "name": "Cordelia Cruises - Lakshadweep Sector",
+        "city": "Lakshadweep",
+        "rating": "4-Star",
+        "roomType": "Oceanview Stateroom",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a Lakshadweep Entry Permit included in this package?",
+        "answer": "Yes! All mandatory Lakshadweep entry permits, police clearance coordination, and heritage fees are handled by our travel desk once your ID documents are submitted."
+      },
+      {
+        "question": "Are flights from Bangalore or Goa included?",
+        "answer": "For this customized/cruise tier, flights are optional and can be added seamlessly from your home city at live fares."
+      },
+      {
+        "question": "Which islands are covered?",
+        "answer": "This itinerary covers Mumbai, Goa, Lakshadweep with verified lagoon transfers."
+      }
+    ],
+    "theme": "Grand Ocean Cruise",
+    "hotelCategory": "Cordelia Empress Oceanview Stateroom",
+    "mealPlan": "All Meals Included (AP)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Mumbai",
+    "coveredCities": [
+      "Mumbai",
+      "Goa",
+      "Lakshadweep"
+    ],
+    "citySlugs": [
+      "mumbai",
+      "goa",
+      "lakshadweep"
+    ],
+    "batch_source": "tc_lakshadweep_batch"
+  },
+  {
+    "id": "pkg-tc-lakshadweep-bangaram-wonder-of-lakshadweep-3n-4d",
+    "name": "Bangaram - Wonder of Lakshadweep (3N/4D)",
+    "slug": "lakshadweep-bangaram-wonder-of-lakshadweep-3n-4d",
+    "destination": "Lakshadweep",
+    "destinationSlug": "lakshadweep",
+    "state": "Lakshadweep",
+    "stateSlug": "lakshadweep",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 94990,
+    "discountPrice": 90000,
+    "rating": 4.1,
+    "reviewsCount": 450,
+    "heroImage": "/destinations/lakshadweep.jpg",
+    "gallery": [
+      "/destinations/lakshadweep.jpg",
+      "/destinations/andaman.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "3N Bangaram Island All-Meals Island Stay",
+      "Lakshadweep Entry Permit, Heritage Fees & Lagoon Speedboat Transfers",
+      "Agatti Airport / Boat Jetty Seamless Transfers",
+      "Snorkeling, Kayaking & Glass-Bottom Coral Reef Sightseeing"
+    ],
+    "inclusions": [
+      "3 Nights accommodation in 4 Star & 5 Star Bangaram Island Resort",
+      "Scheduled transfers & inter-island boat/jetty coordination",
+      "Selected all-inclusive meals (Breakfast, Lunch & Dinner at Island Resorts / Cruise)",
+      "Lakshadweep Entry Permits, Heritage Conservation Fees & Port Clearances",
+      "24x7 concierge & island travel desk support"
+    ],
+    "exclusions": [
+      "Domestic flights to Agatti / Goa / Mumbai unless selected",
+      "Optional PADI Scuba Diving, Jet Ski, or specialized spa therapies",
+      "Alcoholic beverages (prohibited on non-Bangaram islands)",
+      "5% GST on total package billing"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival at Agatti Airport, Speedboat Transfer to Bangaram Island & Lagoon Check-in",
+        "description": "Touch down at Agatti Island airstrip surrounded by dazzling turquoise waters. Complete entry permit verification, board your scenic speedboat across the coral lagoon to Bangaram Island, and unwind by the white sand beach.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Agatti Airport Welcome & Permit Check",
+          "Speedboat Transfer to Island",
+          "Beachfront Sunset Leisure"
+        ],
+        "hotel": "Bangaram Island Resort (4 Star & 5 Star Bangaram Island Resort)",
+        "transfers": "Airport & Speedboat Lagoon Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Bangaram Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Bangaram Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Coral Reef Snorkeling & Swimming",
+          "Glass-Bottom Boat Coral Safari",
+          "Kayaking in Crystal Turquoise Lagoon"
+        ],
+        "hotel": "Bangaram Island Stay (4 Star & 5 Star Bangaram Island Resort)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Bangaram Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Bangaram Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Bangaram Island Stay (4 Star & 5 Star Bangaram Island Resort)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Morning Coral Sea Breeze, Speedboat to Agatti & Departure Flight",
+        "description": "Enjoy an early morning walk along the crystal-clear shoreline and savor breakfast at your resort. Board the return speedboat to Agatti Jetty followed by a short cab transfer to Agatti Airport for your return flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Island Breakfast",
+          "Speedboat Transfer to Agatti Jetty",
+          "Agatti Airport Drop-off"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Speedboat & Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Agatti Island Lagoon Resort (4 Star & 5 Star Bangaram Island Resort)",
+        "city": "Agatti",
+        "rating": "5-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 1
+      },
+      {
+        "name": "Bangaram Island Lagoon Resort (4 Star & 5 Star Bangaram Island Resort)",
+        "city": "Bangaram",
+        "rating": "5-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a Lakshadweep Entry Permit included in this package?",
+        "answer": "Yes! All mandatory Lakshadweep entry permits, police clearance coordination, and heritage fees are handled by our travel desk once your ID documents are submitted."
+      },
+      {
+        "question": "Are flights from Bangalore or Goa included?",
+        "answer": "For this customized/cruise tier, flights are optional and can be added seamlessly from your home city at live fares."
+      },
+      {
+        "question": "Which islands are covered?",
+        "answer": "This itinerary covers Agatti, Bangaram with verified lagoon transfers."
+      }
+    ],
+    "theme": "Premium Atoll Group Tour",
+    "hotelCategory": "4 Star & 5 Star Bangaram Island Resort",
+    "mealPlan": "All Meals Included (AP)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Agatti",
+    "coveredCities": [
+      "Agatti",
+      "Bangaram"
+    ],
+    "citySlugs": [
+      "agatti",
+      "bangaram"
+    ],
+    "batch_source": "tc_lakshadweep_batch"
+  },
+  {
+    "id": "pkg-tc-lakshadweep-lakshadweep-double-wonder-5n-5n-6d",
+    "name": "Lakshadweep Double Wonder 5N (5N/6D)",
+    "slug": "lakshadweep-lakshadweep-double-wonder-5n-5n-6d",
+    "destination": "Lakshadweep",
+    "destinationSlug": "lakshadweep",
+    "state": "Lakshadweep",
+    "stateSlug": "lakshadweep",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 134900,
+    "discountPrice": 129900,
+    "rating": 4.1,
+    "reviewsCount": 450,
+    "heroImage": "/destinations/lakshadweep.jpg",
+    "gallery": [
+      "/destinations/lakshadweep.jpg",
+      "/destinations/andaman.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "3N Bangaram + 2N Thinnakara Island All-Meals Island Stay",
+      "Lakshadweep Entry Permit, Heritage Fees & Lagoon Speedboat Transfers",
+      "Agatti Airport / Boat Jetty Seamless Transfers",
+      "Snorkeling, Kayaking & Glass-Bottom Coral Reef Sightseeing"
+    ],
+    "inclusions": [
+      "5 Nights accommodation in 5 Star Island Resorts & Tents",
+      "Scheduled transfers & inter-island boat/jetty coordination",
+      "Selected all-inclusive meals (Breakfast, Lunch & Dinner at Island Resorts / Cruise)",
+      "Lakshadweep Entry Permits, Heritage Conservation Fees & Port Clearances",
+      "24x7 concierge & island travel desk support"
+    ],
+    "exclusions": [
+      "Domestic flights to Agatti / Goa / Mumbai unless selected",
+      "Optional PADI Scuba Diving, Jet Ski, or specialized spa therapies",
+      "Alcoholic beverages (prohibited on non-Bangaram islands)",
+      "5% GST on total package billing"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival at Agatti Airport, Speedboat Transfer to Bangaram & Lagoon Check-in",
+        "description": "Touch down at Agatti Island airstrip surrounded by dazzling turquoise waters. Complete entry permit verification, board your scenic speedboat across the coral lagoon to Bangaram, and unwind by the white sand beach.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Agatti Airport Welcome & Permit Check",
+          "Speedboat Transfer to Island",
+          "Beachfront Sunset Leisure"
+        ],
+        "hotel": "Bangaram Resort (5 Star Island Resorts & Tents)",
+        "transfers": "Airport & Speedboat Lagoon Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Bangaram: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Bangaram's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Coral Reef Snorkeling & Swimming",
+          "Glass-Bottom Boat Coral Safari",
+          "Kayaking in Crystal Turquoise Lagoon"
+        ],
+        "hotel": "Bangaram Stay (5 Star Island Resorts & Tents)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Bangaram: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Bangaram's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Bangaram Stay (5 Star Island Resorts & Tents)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Thinnakara Island Stay (5 Star Island Resorts & Tents)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Thinnakara Island Stay (5 Star Island Resorts & Tents)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Morning Coral Sea Breeze, Speedboat to Agatti & Departure Flight",
+        "description": "Enjoy an early morning walk along the crystal-clear shoreline and savor breakfast at your resort. Board the return speedboat to Agatti Jetty followed by a short cab transfer to Agatti Airport for your return flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Island Breakfast",
+          "Speedboat Transfer to Agatti Jetty",
+          "Agatti Airport Drop-off"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Speedboat & Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Bangaram Island Lagoon Resort (5 Star Island Resorts & Tents)",
+        "city": "Bangaram",
+        "rating": "5-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 2
+      },
+      {
+        "name": "Thinnakara Island Lagoon Resort (5 Star Island Resorts & Tents)",
+        "city": "Thinnakara",
+        "rating": "5-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a Lakshadweep Entry Permit included in this package?",
+        "answer": "Yes! All mandatory Lakshadweep entry permits, police clearance coordination, and heritage fees are handled by our travel desk once your ID documents are submitted."
+      },
+      {
+        "question": "Are flights from Bangalore or Goa included?",
+        "answer": "For this customized/cruise tier, flights are optional and can be added seamlessly from your home city at live fares."
+      },
+      {
+        "question": "Which islands are covered?",
+        "answer": "This itinerary covers Bangaram, Thinnakara with verified lagoon transfers."
+      }
+    ],
+    "theme": "Premium Twin-Atoll Tour",
+    "hotelCategory": "5 Star Island Resorts & Tents",
+    "mealPlan": "All Meals Included (AP)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Agatti",
+    "coveredCities": [
+      "Bangaram",
+      "Thinnakara"
+    ],
+    "citySlugs": [
+      "bangaram",
+      "thinnakara"
+    ],
+    "batch_source": "tc_lakshadweep_batch"
+  },
+  {
+    "id": "pkg-tc-lakshadweep-lakshadweep-island-hopping-7n-7n-8d",
+    "name": "Lakshadweep Island Hopping 7N (7N/8D)",
+    "slug": "lakshadweep-lakshadweep-island-hopping-7n-7n-8d",
+    "destination": "Lakshadweep",
+    "destinationSlug": "lakshadweep",
+    "state": "Lakshadweep",
+    "stateSlug": "lakshadweep",
+    "country": "India",
+    "region": "South India",
+    "isInternational": false,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 159900,
+    "discountPrice": 154900,
+    "rating": 4.1,
+    "reviewsCount": 450,
+    "heroImage": "/destinations/lakshadweep.jpg",
+    "gallery": [
+      "/destinations/lakshadweep.jpg",
+      "/destinations/andaman.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "2N Agatti Island + 3N Bangaram + 2N Thinnakara Island All-Meals Island Stay",
+      "Lakshadweep Entry Permit, Heritage Fees & Lagoon Speedboat Transfers",
+      "Agatti Airport / Boat Jetty Seamless Transfers",
+      "Snorkeling, Kayaking & Glass-Bottom Coral Reef Sightseeing"
+    ],
+    "inclusions": [
+      "7 Nights accommodation in 5 Star Island Hopping Resorts",
+      "Scheduled transfers & inter-island boat/jetty coordination",
+      "Selected all-inclusive meals (Breakfast, Lunch & Dinner at Island Resorts / Cruise)",
+      "Lakshadweep Entry Permits, Heritage Conservation Fees & Port Clearances",
+      "24x7 concierge & island travel desk support"
+    ],
+    "exclusions": [
+      "Domestic flights to Agatti / Goa / Mumbai unless selected",
+      "Optional PADI Scuba Diving, Jet Ski, or specialized spa therapies",
+      "Alcoholic beverages (prohibited on non-Bangaram islands)",
+      "5% GST on total package billing"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival at Agatti Airport, Speedboat Transfer to Agatti Island & Lagoon Check-in",
+        "description": "Touch down at Agatti Island airstrip surrounded by dazzling turquoise waters. Complete entry permit verification, board your scenic speedboat across the coral lagoon to Agatti Island, and unwind by the white sand beach.",
+        "meals": [
+          "Dinner"
+        ],
+        "activities": [
+          "Agatti Airport Welcome & Permit Check",
+          "Speedboat Transfer to Island",
+          "Beachfront Sunset Leisure"
+        ],
+        "hotel": "Agatti Island Resort (5 Star Island Hopping Resorts)",
+        "transfers": "Airport & Speedboat Lagoon Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Agatti Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Agatti Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Coral Reef Snorkeling & Swimming",
+          "Glass-Bottom Boat Coral Safari",
+          "Kayaking in Crystal Turquoise Lagoon"
+        ],
+        "hotel": "Agatti Island Stay (5 Star Island Hopping Resorts)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Bangaram: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Bangaram's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Bangaram Stay (5 Star Island Hopping Resorts)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Bangaram: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Bangaram's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Bangaram Stay (5 Star Island Hopping Resorts)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Bangaram: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Bangaram's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Bangaram Stay (5 Star Island Hopping Resorts)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Thinnakara Island Stay (5 Star Island Hopping Resorts)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Thinnakara Island: Lagoon Water Sports, Coral Viewing & Sandbank Picnic",
+        "description": "Full day immersed in Thinnakara Island's untouched marine paradise. Explore vibrant coral gardens by glass-bottom boat, try kayaking or snorkeling alongside sea turtles, and soak in panoramic sunset views across the atoll.",
+        "meals": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ],
+        "activities": [
+          "Sandbank & Parali Uninhabited Island Excursion",
+          "Scuba Diving & Lagoon Water Sports",
+          "Bioluminescent Beach Stargazing & Seafood Dinner"
+        ],
+        "hotel": "Thinnakara Island Stay (5 Star Island Hopping Resorts)",
+        "transfers": "Speedboat & Inter-Island Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Morning Coral Sea Breeze, Speedboat to Agatti & Departure Flight",
+        "description": "Enjoy an early morning walk along the crystal-clear shoreline and savor breakfast at your resort. Board the return speedboat to Agatti Jetty followed by a short cab transfer to Agatti Airport for your return flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Morning Island Breakfast",
+          "Speedboat Transfer to Agatti Jetty",
+          "Agatti Airport Drop-off"
+        ],
+        "hotel": "Check-out (Departure Day)",
+        "transfers": "Speedboat & Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Agatti Island Lagoon Resort (5 Star Island Hopping Resorts)",
+        "city": "Agatti",
+        "rating": "5-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 2
+      },
+      {
+        "name": "Bangaram Island Lagoon Resort (5 Star Island Hopping Resorts)",
+        "city": "Bangaram",
+        "rating": "5-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 2
+      },
+      {
+        "name": "Thinnakara Island Lagoon Resort (5 Star Island Hopping Resorts)",
+        "city": "Thinnakara",
+        "rating": "5-Star",
+        "roomType": "Beachfront Lagoon Cottage",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a Lakshadweep Entry Permit included in this package?",
+        "answer": "Yes! All mandatory Lakshadweep entry permits, police clearance coordination, and heritage fees are handled by our travel desk once your ID documents are submitted."
+      },
+      {
+        "question": "Are flights from Bangalore or Goa included?",
+        "answer": "For this customized/cruise tier, flights are optional and can be added seamlessly from your home city at live fares."
+      },
+      {
+        "question": "Which islands are covered?",
+        "answer": "This itinerary covers Agatti, Bangaram, Thinnakara with verified lagoon transfers."
+      }
+    ],
+    "theme": "Ultimate Atoll Expedition",
+    "hotelCategory": "5 Star Island Hopping Resorts",
+    "mealPlan": "All Meals Included (AP)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Agatti",
+    "coveredCities": [
+      "Agatti",
+      "Bangaram",
+      "Thinnakara"
+    ],
+    "citySlugs": [
+      "agatti",
+      "bangaram",
+      "thinnakara"
+    ],
+    "batch_source": "tc_lakshadweep_batch"
   }
 ]
