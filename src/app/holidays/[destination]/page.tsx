@@ -12,20 +12,21 @@ export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 
 function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typeof getAllCatalogPackages>) {
+  const slugTokens = rawSlug.split('-');
   const isIntlSlug = [
-    'international', 'europe', 'switzerland', 'swiss', 'france', 'uk', 'london', 'united-kingdom',
-    'germany', 'austria', 'belgium', 'netherlands', 'italy', 'vatican', 'dubai', 'uae',
+    'international', 'europe', 'switzerland', 'swiss', 'france', 'london', 'united-kingdom',
+    'germany', 'austria', 'belgium', 'netherlands', 'italy', 'vatican', 'dubai',
     'cairo', 'egypt', 'bali', 'indonesia', 'thailand', 'phuket', 'singapore', 'maldives',
     'georgia', 'tbilisi', 'batumi', 'japan', 'tokyo', 'osaka', 'kyoto', 'malaysia',
     'kuala-lumpur', 'nepal', 'kathmandu', 'pokhara', 'muktinath', 'armenia', 'yerevan',
     'azerbaijan', 'baku', 'gabala', 'almaty', 'kazakhstan', 'south-africa', 'southafrica',
-    'kruger', 'australia', 'new-zealand', 'nz', 'turkey', 'greece', 'mauritius', 'seychelles',
-    'sri-lanka', 'usa', 'canada', 'bhutan'
-  ].some((s) => rawSlug.includes(s));
+    'kruger', 'australia', 'new-zealand', 'turkey', 'greece', 'mauritius', 'seychelles',
+    'sri-lanka', 'canada', 'bhutan'
+  ].some((s) => rawSlug.includes(s)) || ['uk', 'uae', 'nz', 'usa'].some((code) => slugTokens.includes(code));
 
   const isDomesticSlug = [
-    'india', 'auli', 'chopta', 'tungnath', 'nainital', 'manali', 'shimla', 'kashmir', 'srinagar', 'gulmarg', 'pahalgam', 'sonmarg', 'patnitop',
-    'leh', 'ladakh', 'nubra', 'nubra-valley', 'pangong', 'pangong-tso', 'zanskar', 'kargil', 'khardungla', 'ayodhya', 'varanasi', 'kedarnath', 'badrinath', 'char-dham',
+    'india', 'auli', 'chopta', 'tungnath', 'deoria-tal', 'nainital', 'manali', 'shimla', 'kashmir', 'srinagar', 'gulmarg', 'pahalgam', 'sonmarg', 'patnitop',
+    'leh', 'ladakh', 'nubra', 'nubra-valley', 'pangong', 'pangong-tso', 'tso-moriri', 'hanle', 'zanskar', 'kargil', 'khardungla', 'ayodhya', 'varanasi', 'kedarnath', 'badrinath', 'gangotri', 'yamunotri', 'char-dham', 'valley-of-flowers', 'hemkund',
     'rajasthan', 'jaipur', 'udaipur', 'jodhpur', 'jaisalmer', 'mount-abu', 'mountabu', 'pushkar', 'ajmer', 'ranthambore', 'ranthambhore', 'kumbhalgarh', 'kumbalgarh', 'khatu', 'khatu-shyam', 'khatushyam', 'jawai', 'bikaner', 'chittorgarh', 'nathdwara', 'neemrana', 'sariska', 'alwar', 'bharatpur', 'goa', 'kerala', 'munnar', 'alleppey', 'alappuzha', 'thekkady', 'wayanad', 'kovalam', 'poovar', 'varkala', 'kumarakom', 'cochin', 'kochi', 'athirappilly', 'guruvayur', 'guruvayoor', 'trivandrum', 'thiruvananthapuram', 'marari', 'vagamon', 'bekal', 'coorg',
     'meghalaya', 'shillong', 'kaziranga', 'sikkim', 'darjeeling', 'kutch', 'dwarka',
     'somnath', 'amritsar', 'puri', 'rameshwaram', 'tirupati', 'shirdi', 'vaishno-devi', 'jammu', 'katra',
@@ -33,13 +34,14 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'mathura', 'vrindavan', 'ayodhya-varanasi', 'mathura-vrindavan', 'prayagraj', 'kashi', 'agra', 'lucknow', 'gorakhpur', 'mukteshwar', 'kushinagar', 'deoghar', 'tamilnadu', 'tamil-nadu', 'coonoor', 'puducherry', 'pondicherry', 'yercaud', 'vellore', 'tiruchirappalli', 'mahabalipuram', 'kanchipuram', 'south-india', 'karnataka',
     'coorg', 'chikmagalur', 'sakleshpur', 'bangalore', 'bengaluru', 'murudeshwar', 'gokarna',
     'maharashtra', 'wildlife', 'andaman', 'nicobar', 'port-blair', 'portblair', 'havelock', 'swaraj-dweep', 'neil-island', 'neilisland', 'shaheed-dweep', 'baratang', 'ross-island', 'ooty', 'kodaikanal', 'madurai', 'kanyakumari',
-    'mysore', 'kabini', 'hampi', 'spiti', 'dharamshala', 'dalhousie', 'kasol', 'rishikesh',
-    'mussoorie', 'haridwar', 'lonavala', 'mahabaleshwar', 'andhra', 'andhra-pradesh', 'hyderabad', 'telangana',
+    'mysore', 'kabini', 'hampi', 'spiti', 'kaza', 'kinnaur', 'kalpa', 'chitkul', 'chandratal', 'tirthan', 'jibhi', 'shoja', 'barot', 'dharamshala', 'dalhousie', 'kasol', 'rishikesh',
+    'mussoorie', 'haridwar', 'lansdowne', 'chakrata', 'binsar', 'lonavala', 'mahabaleshwar', 'andhra', 'andhra-pradesh', 'visakhapatnam', 'vizag', 'araku', 'lambasingi', 'gandikota', 'vijayawada', 'hyderabad', 'telangana', 'warangal', 'srisailam',
     'madhya-pradesh', 'mp', 'kanha', 'bandhavgarh', 'chitrakoot', 'khajuraho', 'panna', 'jabalpur',
-    'odisha', 'orissa', 'bhubaneswar', 'konark', 'chilika', 'mizoram', 'aizawl', 'cherrapunji', 'dawki', 'mawlynnong',
-    'punjab', 'amritsar', 'chandigarh', 'ludhiana', 'patiala', 'tripura', 'agartala', 'assam', 'guwahati', 'majuli', 'manas',
-    'bihar', 'patna', 'bodh-gaya', 'rajgir', 'nalanda', 'jharkhand', 'ranchi', 'telangana', 'hyderabad',
-    'west-bengal', 'kolkata', 'digha', 'sundarbans', 'siliguri', 'kalimpong', 'bengal', 'gangtok', 'pelling', 'lachung', 'lachen', 'zuluk', 'namchi', 'kurseong', 'delhi', 'new-delhi', 'newdelhi', 'gurgaon', 'gurugram', 'ncr', 'noida', 'lakshadweep', 'agatti', 'bangaram', 'thinnakara', 'kavaratti', 'minicoy', 'kadmat', 'daman', 'diu', 'daman-and-diu', 'daman-diu', 'silvassa', 'corbett', 'jim-corbett', 'ranikhet', 'kausani', 'almora', 'kainchi-dham', 'kainchidham', 'dehradun', 'dhanaulti', 'landour'
+    'odisha', 'orissa', 'bhubaneswar', 'konark', 'chilika', 'mizoram', 'aizawl', 'reiek', 'champhai', 'cherrapunji', 'dawki', 'mawlynnong',
+    'punjab', 'amritsar', 'chandigarh', 'ludhiana', 'patiala', 'tripura', 'agartala', 'unakoti', 'neermahal', 'assam', 'guwahati', 'majuli', 'manas',
+    'bihar', 'patna', 'bodh-gaya', 'rajgir', 'nalanda', 'jharkhand', 'ranchi', 'netarhat', 'betla', 'patratu', 'jamshedpur',
+    'chhattisgarh', 'raipur', 'jagdalpur', 'chitrakote', 'bastar', 'mainpat', 'manipur', 'imphal', 'loktak', 'nagaland', 'kohima', 'dimapur', 'dzukou', 'khonoma', 'haryana', 'kurukshetra', 'morni', 'morni-hills', 'damdama', 'pinjore',
+    'west-bengal', 'kolkata', 'digha', 'sundarbans', 'siliguri', 'kalimpong', 'bengal', 'gangtok', 'pelling', 'lachung', 'lachen', 'zuluk', 'namchi', 'kurseong', 'delhi', 'new-delhi', 'newdelhi', 'gurgaon', 'gurugram', 'ncr', 'noida', 'lakshadweep', 'agatti', 'bangaram', 'thinnakara', 'kavaratti', 'minicoy', 'kadmat', 'daman', 'diu', 'daman-and-diu', 'daman-diu', 'silvassa', 'dadra', 'corbett', 'jim-corbett', 'ranikhet', 'kausani', 'almora', 'kainchi-dham', 'kainchidham', 'dehradun', 'dhanaulti', 'landour'
   ].some((s) => rawSlug.includes(s));
 
   return allCatalog.filter((p) => {
@@ -114,8 +116,8 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       if (dSlug === 'baku' || dest.includes('baku') || dest.includes('central asia') || country.includes('azerbaijan')) return true;
     }
 
-    // 12. Uttarakhand Hill Stations & Excursions
-    const ukCities = ['nainital', 'mussoorie', 'rishikesh', 'haridwar', 'auli', 'chopta', 'corbett', 'jim-corbett', 'ranikhet', 'kausani', 'almora', 'mukteshwar', 'kainchi-dham', 'kainchidham', 'dehradun', 'dhanaulti', 'landour'];
+    // 12. Uttarakhand Hill Stations, Char Dham & Excursions
+    const ukCities = ['nainital', 'mussoorie', 'rishikesh', 'haridwar', 'auli', 'chopta', 'tungnath', 'deoria-tal', 'kedarnath', 'badrinath', 'gangotri', 'yamunotri', 'char-dham', 'valley-of-flowers', 'hemkund', 'corbett', 'jim-corbett', 'ranikhet', 'kausani', 'almora', 'mukteshwar', 'kainchi-dham', 'kainchidham', 'dehradun', 'dhanaulti', 'landour', 'lansdowne', 'chakrata', 'binsar'];
     if (ukCities.includes(rawSlug)) {
       const cleanSlug = rawSlug.replace(/-/g, '');
       const slugSpaced = rawSlug.replace(/-/g, ' ');
@@ -145,13 +147,23 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     }
 
     // 13. Himachal Valleys & Hill Stations
-    if (['manali', 'shimla', 'dharamshala', 'dalhousie', 'spiti', 'kasol'].includes(rawSlug)) {
+    if (['manali', 'shimla', 'dharamshala', 'dalhousie', 'kasol'].includes(rawSlug)) {
       if (dSlug === 'himachal' || dest.includes('himachal') || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(rawSlug)))) return true;
+    }
+    const hpOffbeat = ['spiti', 'kaza', 'kinnaur', 'kalpa', 'chitkul', 'chandratal', 'tirthan', 'jibhi', 'shoja', 'barot'];
+    if (hpOffbeat.includes(rawSlug)) {
+      const sp = rawSlug.replace(/-/g, ' ');
+      if (
+        dSlug === rawSlug || dest.includes(sp) || name.includes(sp) || p.slug.includes(rawSlug) ||
+        (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(sp))) ||
+        (p.highlights && p.highlights.some(h => h.toLowerCase().includes(sp))) ||
+        (p.itinerary && p.itinerary.some(day => ((day.title || '') + ' ' + (day.description || '')).toLowerCase().includes(sp)))
+      ) return true;
     }
 
     // 14. Sacred Pilgrimages (Tirupati, Puri, Shirdi, Dwarka, Rameshwaram)
-    if (rawSlug === 'tirupati' || rawSlug === 'puri' || rawSlug === 'kedarnath' || rawSlug === 'badrinath') {
-      if (dSlug === 'char-dham' || dSlug.includes(rawSlug) || dest.includes(rawSlug) || name.includes(rawSlug) || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(rawSlug)))) return true;
+    if (rawSlug === 'tirupati' || rawSlug === 'puri') {
+      if (dSlug.includes(rawSlug) || dest.includes(rawSlug) || name.includes(rawSlug) || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(rawSlug))) || (p.highlights && p.highlights.some(h => h.toLowerCase().includes(rawSlug)))) return true;
     }
     if (rawSlug === 'rameshwaram') {
       if (dSlug === 'tamilnadu' || dest.includes('rameshwaram') || name.includes('rameshwaram') || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes('rameshwaram')))) return true;
@@ -163,18 +175,52 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       if (dSlug === 'maharashtra' || dSlug === 'char-dham' || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes('shirdi')))) return true;
     }
 
-    // 15. Andhra Pradesh & Hyderabad
-    if (rawSlug === 'andhra-pradesh' || rawSlug === 'hyderabad' || rawSlug === 'telangana' || rawSlug === 'andhra') {
+    // 15. Andhra Pradesh & Telangana / Hyderabad
+    const telanganaKeywords = ['telangana', 'hyderabad', 'warangal', 'srisailam', 'ramoji', 'nagarjunasagar'];
+    if (telanganaKeywords.includes(rawSlug)) {
       if (
-        dSlug === 'andhra-pradesh' ||
-        dSlug === 'hyderabad' ||
-        dSlug === 'tirupati' ||
-        dest.includes('andhra') ||
-        dest.includes('hyderabad') ||
-        dest.includes('tirupati') ||
-        name.includes('hyderabad') ||
-        name.includes('tirupati') ||
-        (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes('hyderabad')))
+        state.includes('telangana') || stateSlug.includes('telangana') || dSlug === 'telangana' || dSlug === 'hyderabad' ||
+        dest.includes(rawSlug) || name.includes(rawSlug) ||
+        (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(rawSlug))) ||
+        (p.highlights && p.highlights.some(h => h.toLowerCase().includes(rawSlug))) ||
+        (p.itinerary && p.itinerary.some(day => ((day.title || '') + ' ' + (day.description || '')).toLowerCase().includes(rawSlug)))
+      ) return true;
+    }
+    const apKeywords = ['andhra-pradesh', 'andhra', 'visakhapatnam', 'vizag', 'araku', 'lambasingi', 'gandikota', 'vijayawada', 'tirupati'];
+    if (apKeywords.includes(rawSlug)) {
+      const sp = rawSlug === 'andhra' ? 'andhra' : rawSlug.replace(/-/g, ' ');
+      if (
+        (rawSlug === 'andhra' || rawSlug === 'andhra-pradesh') &&
+        (state.includes('andhra') || stateSlug.includes('andhra') || dSlug === 'andhra-pradesh' || dSlug === 'visakhapatnam' || dSlug === 'tirupati')
+      ) return true;
+      if (
+        dest.includes(sp) || name.includes(sp) || p.slug.includes(rawSlug) ||
+        (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(sp))) ||
+        (p.highlights && p.highlights.some(h => h.toLowerCase().includes(sp))) ||
+        (p.itinerary && p.itinerary.some(day => ((day.title || '') + ' ' + (day.description || '')).toLowerCase().includes(sp)))
+      ) return true;
+    }
+
+    // 15B. Phase 1 New Indian States & City Routes (Chhattisgarh, Manipur, Nagaland, Haryana, Chandigarh, Jharkhand, Tripura, Mizoram, Bihar)
+    const phase1GeoSlugs = [
+      'chhattisgarh', 'raipur', 'jagdalpur', 'chitrakote', 'bastar', 'mainpat',
+      'manipur', 'imphal', 'loktak',
+      'nagaland', 'kohima', 'dimapur', 'dzukou', 'khonoma',
+      'haryana', 'kurukshetra', 'morni', 'morni-hills', 'damdama', 'pinjore',
+      'chandigarh',
+      'jharkhand', 'ranchi', 'netarhat', 'betla', 'patratu', 'jamshedpur',
+      'tripura', 'agartala', 'unakoti', 'neermahal',
+      'mizoram', 'aizawl', 'reiek', 'champhai',
+      'bihar', 'patna', 'bodh-gaya', 'rajgir', 'nalanda'
+    ];
+    if (phase1GeoSlugs.includes(rawSlug)) {
+      const sp = rawSlug.replace(/-/g, ' ');
+      if (
+        dSlug === rawSlug || stateSlug === rawSlug || state.includes(sp) || dest.includes(sp) ||
+        name.includes(sp) || p.slug.includes(rawSlug) ||
+        (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(sp))) ||
+        (p.highlights && p.highlights.some(h => h.toLowerCase().includes(sp))) ||
+        (p.itinerary && p.itinerary.some(day => ((day.title || '') + ' ' + (day.description || '')).toLowerCase().includes(sp)))
       ) return true;
     }
 
@@ -280,6 +326,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
         dest.includes('rishikesh') ||
         dest.includes('corbett') ||
         dest.includes('auli') ||
+        dest.includes('chopta') ||
         dest.includes('char dham') ||
         dest.includes('ranikhet') ||
         dest.includes('kausani') ||
@@ -287,7 +334,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
         name.includes('nainital') ||
         name.includes('mussoorie') ||
         name.includes('corbett') ||
-        (p.coveredCities && p.coveredCities.some(c => ['nainital', 'mussoorie', 'corbett', 'rishikesh', 'ranikhet', 'kausani', 'haridwar', 'dehradun', 'dhanaulti', 'landour'].includes(c.toLowerCase()))))
+        (p.coveredCities && p.coveredCities.some(c => ['nainital', 'mussoorie', 'corbett', 'rishikesh', 'ranikhet', 'kausani', 'haridwar', 'dehradun', 'dhanaulti', 'landour', 'auli', 'chopta', 'tungnath', 'kedarnath', 'badrinath', 'lansdowne', 'chakrata', 'binsar'].includes(c.toLowerCase()))))
     ) {
       return true;
     }
@@ -570,7 +617,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       }
 
       if (isSilvassaSlug) {
-        if (dSlug === 'silvassa' || dest.includes('silvassa') || name.includes('silvassa')) return true;
+        if (dSlug === 'silvassa' || stateSlug.includes('dadra') || dest.includes('silvassa') || name.includes('silvassa') || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes('silvassa')))) return true;
       }
     }
 
