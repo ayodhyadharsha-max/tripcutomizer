@@ -580285,5 +580285,2125 @@
     "transfersIncluded": true,
     "departureCity": "Helsinki Arrival / Ex Delhi & Mumbai",
     "batch_source": "intl_nordics_curated"
+  },
+  {
+    "id": "pkg-eg-egyptian-delight-indian-group-tour-6n7d",
+    "name": "Egyptian Delight - Indian Group Tour (6N/7D)",
+    "slug": "egypt-egyptian-delight-indian-group-tour-6n7d",
+    "destination": "Cairo & Nile River",
+    "destinationSlug": "egypt",
+    "state": "Egypt",
+    "stateSlug": "egypt",
+    "coveredStates": [
+      "Egypt"
+    ],
+    "coveredStateSlugs": [
+      "egypt"
+    ],
+    "coveredCities": [
+      "Cairo",
+      "Nile River"
+    ],
+    "citySlugs": [
+      "cairo",
+      "nile-river"
+    ],
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "isInternational": true,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 219751,
+    "discountPrice": 246121,
+    "rating": 4.9,
+    "reviewsCount": 126,
+    "heroImage": "/destinations/verified/egypt-pyramids.jpg",
+    "gallery": [
+      "/destinations/verified/egypt-pyramids.jpg",
+      "/destinations/verified/egypt-luxor-nile.jpg",
+      "/destinations/verified/egypt-alexandria.jpg",
+      "/destinations/egypt.jpg"
+    ],
+    "highlights": [
+      "3N Cairo + 3N Nile River Stay in 5-Star & 4-Star Luxury + Cruise Combo",
+      "Great Pyramids of Giza",
+      "Philae Temple Tour",
+      "Abu Simbel and Kom Ombo Temple"
+    ],
+    "inclusions": [
+      "Verified 5-Star & 4-Star Luxury + Cruise Combo accommodation (3N Cairo + 3N Nile River)",
+      "Round-Trip International Flights + Domestic Cairo–Aswan/Luxor Flight Included",
+      "Daily Breakfast & Selected Meals (Full Board Meals on Nile River Cruise + Indian Dinner Options)",
+      "Airport Transfers, Air-Conditioned Touring Coach & Licensed Egyptologist Guide",
+      "7 Activities Pyramids, Temples & Alexandria/Red Sea Excursions + Egypt Tourist Visa Assistance"
+    ],
+    "exclusions": [
+      "Optional entrance inside Great Pyramid chamber, Valley of the Kings Tutankhamun tomb, or Hot Air Balloon in Luxor unless listed",
+      "Nile cruise tipping kitty, personal expenses & beverages",
+      "TCS (5%/20% as applicable) & GST as per Government of India regulations"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cairo & Ancient Egypt Welcome",
+        "description": "Touch down at Cairo International Airport (CAI) via included return-sector flights, meet our representative for visa-on-arrival support, and transfer to your 5-Star & 4-Star Luxury + Cruise Combo stay. Relax by the Nile or enjoy optional Sound & Light pyramids views.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Cairo Airport VIP Greeting & Check-in",
+          "Great Pyramids of Giza"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Private / Group AC Airport Transfer in Cairo"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Full-Day Pyramids of Giza, Sphinx & Grand Egyptian Museum",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Philae Temple Tour, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Philae Temple Tour",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Cairo to Nile River via Domestic EgyptAir Flight / Upper Egypt Nile Cruise",
+        "description": "Board your short domestic flight / Nile cruise connection between Cairo and Nile River. Experience timeless Pharaonic marvels featuring Abu Simbel and Kom Ombo Temple.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Abu Simbel and Kom Ombo Temple",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Sanctuary Sun Boat / Movenpick MS Royal Lotus 5-Star Nile Cruise",
+        "transfers": "Domestic EgyptAir Flight / Upper Egypt Nile Cruise: Cairo to Nile River"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Nile Sailing: Great Pyramids of Giza",
+        "description": "Immerse in Egypt's monumental heritage in Nile River featuring Great Pyramids of Giza, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Great Pyramids of Giza",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Sanctuary Sun Boat / Movenpick MS Royal Lotus 5-Star Nile Cruise",
+        "transfers": "Nile Cruise Full-Board Sailing"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Nile Sailing: Philae Temple Tour",
+        "description": "Immerse in Egypt's monumental heritage in Nile River featuring Philae Temple Tour, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Philae Temple Tour",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Sanctuary Sun Boat / Movenpick MS Royal Lotus 5-Star Nile Cruise",
+        "transfers": "Nile Cruise Full-Board Sailing"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Nile River to Cairo via Domestic EgyptAir Flight / Upper Egypt Nile Cruise",
+        "description": "Board your short domestic flight / Nile cruise connection between Nile River and Cairo. Experience timeless Pharaonic marvels featuring Abu Simbel and Kom Ombo Temple.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Abu Simbel and Kom Ombo Temple",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Domestic EgyptAir Flight / Upper Egypt Nile Cruise: Nile River to Cairo"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Breakfast & International Departure from Cairo",
+        "description": "Enjoy breakfast at your 5-Star & 4-Star Luxury + Cruise Combo hotel in Cairo. Complete check-out, pick up papyrus or Khan El Khalili souvenirs if time permits, and transfer smoothly to Cairo International Airport (CAI).",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Departure Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Cairo Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "city": "Cairo",
+        "rating": "5-Star & 4-Star Luxury + Cruise Combo",
+        "nights": 3
+      },
+      {
+        "name": "MS Sanctuary Sun Boat / Movenpick MS Royal Lotus 5-Star Nile Cruise",
+        "city": "Nile River",
+        "rating": "5-Star & 4-Star Luxury + Cruise Combo",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get an Egypt visa for Egyptian Delight - Indian Group Tour?",
+        "answer": "Indian passport holders apply for an Egypt e-Visa / Sticker Visa prior to departure (group tours generally include Visa processing & OK-to-Board coordination). Keep at least 6 months passport validity from return date."
+      },
+      {
+        "question": "When is the ideal time to visit Cairo, Nile Cruise & Hurghada?",
+        "answer": "October to April offers comfortable 20°C–28°C daytime temperatures across Giza, Luxor, Aswan, Abu Simbel, and sunny Red Sea waters in Hurghada."
+      }
+    ],
+    "theme": "Egyptian Group & Nile Cruise Tour",
+    "hotelCategory": "5-Star & 4-Star Luxury + Cruise Combo",
+    "mealPlan": "Daily Breakfast & Selected Meals (Full Board on Nile Cruise)",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Cairo (CAI) — Ex Delhi & Mumbai",
+    "batch_source": "intl_egypt_curated"
+  },
+  {
+    "id": "pkg-eg-amazing-egypt-with-nile-river-cruise-7n8d",
+    "name": "Amazing Egypt with Nile River Cruise (7N/8D)",
+    "slug": "egypt-amazing-egypt-with-nile-river-cruise-7n8d",
+    "destination": "Cairo & Nile River",
+    "destinationSlug": "egypt",
+    "state": "Egypt",
+    "stateSlug": "egypt",
+    "coveredStates": [
+      "Egypt"
+    ],
+    "coveredStateSlugs": [
+      "egypt"
+    ],
+    "coveredCities": [
+      "Cairo",
+      "Nile River"
+    ],
+    "citySlugs": [
+      "cairo",
+      "nile-river"
+    ],
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "isInternational": true,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 244847,
+    "discountPrice": 274229,
+    "rating": 4.8,
+    "reviewsCount": 137,
+    "heroImage": "/destinations/verified/egypt-luxor-nile.jpg",
+    "gallery": [
+      "/destinations/verified/egypt-luxor-nile.jpg",
+      "/destinations/verified/egypt-pyramids.jpg",
+      "/destinations/verified/egypt-alexandria.jpg",
+      "/destinations/egypt.jpg"
+    ],
+    "highlights": [
+      "4N Cairo + 3N Nile River Stay in 4-Star Deluxe",
+      "Abu Simbel and Kom Ombo Temple",
+      "Alexandria Day Trip"
+    ],
+    "inclusions": [
+      "Verified 4-Star Deluxe accommodation (4N Cairo + 3N Nile River)",
+      "Round-Trip International Flights + Domestic Cairo–Aswan/Luxor Flight Included",
+      "Daily Breakfast & Selected Meals (Full Board Meals on Nile River Cruise + Indian Dinner Options)",
+      "Airport Transfers, Air-Conditioned Touring Coach & Licensed Egyptologist Guide",
+      "4 Activities Pyramids, Temples & Alexandria/Red Sea Excursions + Egypt Tourist Visa Assistance"
+    ],
+    "exclusions": [
+      "Optional entrance inside Great Pyramid chamber, Valley of the Kings Tutankhamun tomb, or Hot Air Balloon in Luxor unless listed",
+      "Nile cruise tipping kitty, personal expenses & beverages",
+      "TCS (5%/20% as applicable) & GST as per Government of India regulations"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cairo & Ancient Egypt Welcome",
+        "description": "Touch down at Cairo International Airport (CAI) via included return-sector flights, meet our representative for visa-on-arrival support, and transfer to your 4-Star Deluxe stay. Relax by the Nile or enjoy optional Sound & Light pyramids views.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Cairo Airport VIP Greeting & Check-in",
+          "Abu Simbel and Kom Ombo Temple"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Private / Group AC Airport Transfer in Cairo"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Full-Day Pyramids of Giza, Sphinx & Grand Egyptian Museum",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Alexandria Day Trip, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Cairo to Nile River via Domestic EgyptAir Flight / Upper Egypt Nile Cruise",
+        "description": "Board your short domestic flight / Nile cruise connection between Cairo and Nile River. Experience timeless Pharaonic marvels featuring Abu Simbel and Kom Ombo Temple.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Abu Simbel and Kom Ombo Temple",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Emilio / MS Semiramis II / Steigenberger Minerva Nile Cruise",
+        "transfers": "Domestic EgyptAir Flight / Upper Egypt Nile Cruise: Cairo to Nile River"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Nile Sailing: Alexandria Day Trip",
+        "description": "Immerse in Egypt's monumental heritage in Nile River featuring Alexandria Day Trip, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Emilio / MS Semiramis II / Steigenberger Minerva Nile Cruise",
+        "transfers": "Nile Cruise Full-Board Sailing"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Nile Sailing: Abu Simbel and Kom Ombo Temple",
+        "description": "Immerse in Egypt's monumental heritage in Nile River featuring Abu Simbel and Kom Ombo Temple, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Abu Simbel and Kom Ombo Temple",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Emilio / MS Semiramis II / Steigenberger Minerva Nile Cruise",
+        "transfers": "Nile Cruise Full-Board Sailing"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Nile River to Cairo via Domestic EgyptAir Flight / Upper Egypt Nile Cruise",
+        "description": "Board your short domestic flight / Nile cruise connection between Nile River and Cairo. Experience timeless Pharaonic marvels featuring Alexandria Day Trip.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Domestic EgyptAir Flight / Upper Egypt Nile Cruise: Nile River to Cairo"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Cairo Excursions: Abu Simbel and Kom Ombo Temple",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Abu Simbel and Kom Ombo Temple, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Abu Simbel and Kom Ombo Temple",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Breakfast & International Departure from Cairo",
+        "description": "Enjoy breakfast at your 4-Star Deluxe hotel in Cairo. Complete check-out, pick up papyrus or Khan El Khalili souvenirs if time permits, and transfer smoothly to Cairo International Airport (CAI).",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Departure Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Cairo Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "city": "Cairo",
+        "rating": "4-Star Deluxe",
+        "nights": 4
+      },
+      {
+        "name": "MS Emilio / MS Semiramis II / Steigenberger Minerva Nile Cruise",
+        "city": "Nile River",
+        "rating": "4-Star Deluxe",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get an Egypt visa for Amazing Egypt with Nile River Cruise?",
+        "answer": "Indian passport holders apply for an Egypt e-Visa / Sticker Visa prior to departure (group tours generally include Visa processing & OK-to-Board coordination). Keep at least 6 months passport validity from return date."
+      },
+      {
+        "question": "When is the ideal time to visit Cairo, Nile Cruise & Hurghada?",
+        "answer": "October to April offers comfortable 20°C–28°C daytime temperatures across Giza, Luxor, Aswan, Abu Simbel, and sunny Red Sea waters in Hurghada."
+      }
+    ],
+    "theme": "Heritage & Nile Cruise",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals (Full Board on Nile Cruise)",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Cairo (CAI) — Ex Delhi & Mumbai",
+    "batch_source": "intl_egypt_curated"
+  },
+  {
+    "id": "pkg-eg-jewels-of-egypt-cairo-and-hurghada-premium-9n10d",
+    "name": "Jewels Of Egypt - Cairo and Hurghada - Premium (9N/10D)",
+    "slug": "egypt-jewels-of-egypt-cairo-and-hurghada-premium-9n10d",
+    "destination": "Cairo & Nile River & Hurghada",
+    "destinationSlug": "egypt",
+    "state": "Egypt",
+    "stateSlug": "egypt",
+    "coveredStates": [
+      "Egypt"
+    ],
+    "coveredStateSlugs": [
+      "egypt"
+    ],
+    "coveredCities": [
+      "Cairo",
+      "Nile River",
+      "Hurghada"
+    ],
+    "citySlugs": [
+      "cairo",
+      "nile-river",
+      "hurghada"
+    ],
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "isInternational": true,
+    "durationDays": 10,
+    "durationNights": 9,
+    "startingPrice": 294182,
+    "discountPrice": 329484,
+    "rating": 4.9,
+    "reviewsCount": 148,
+    "heroImage": "/destinations/verified/egypt-alexandria.jpg",
+    "gallery": [
+      "/destinations/verified/egypt-alexandria.jpg",
+      "/destinations/verified/egypt-pyramids.jpg",
+      "/destinations/verified/egypt-luxor-nile.jpg",
+      "/destinations/egypt.jpg"
+    ],
+    "highlights": [
+      "4N Cairo + 3N Nile River + 2N Hurghada Stay in 5-Star & 4-Star Luxury + Cruise Combo",
+      "Abu Simbel and Kom Ombo Temple",
+      "Alexandria Day Trip",
+      "Indian Dinner"
+    ],
+    "inclusions": [
+      "Verified 5-Star & 4-Star Luxury + Cruise Combo accommodation (4N Cairo + 3N Nile River + 2N Hurghada)",
+      "Round-Trip International Flights + Domestic Cairo–Aswan/Luxor Flight Included",
+      "Daily Breakfast & Selected Meals (Full Board Meals on Nile River Cruise + Indian Dinner Options)",
+      "Airport Transfers, Air-Conditioned Touring Coach & Licensed Egyptologist Guide",
+      "4 Activities Pyramids, Temples & Alexandria/Red Sea Excursions + Egypt Tourist Visa Assistance"
+    ],
+    "exclusions": [
+      "Optional entrance inside Great Pyramid chamber, Valley of the Kings Tutankhamun tomb, or Hot Air Balloon in Luxor unless listed",
+      "Nile cruise tipping kitty, personal expenses & beverages",
+      "TCS (5%/20% as applicable) & GST as per Government of India regulations"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cairo & Ancient Egypt Welcome",
+        "description": "Touch down at Cairo International Airport (CAI) via included return-sector flights, meet our representative for visa-on-arrival support, and transfer to your 5-Star & 4-Star Luxury + Cruise Combo stay. Relax by the Nile or enjoy optional Sound & Light pyramids views.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Cairo Airport VIP Greeting & Check-in",
+          "Abu Simbel and Kom Ombo Temple"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Private / Group AC Airport Transfer in Cairo"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Full-Day Pyramids of Giza, Sphinx & Grand Egyptian Museum",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Alexandria Day Trip, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Cairo Excursions: Indian Dinner",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Indian Dinner, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Indian Dinner",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Cairo to Nile River via Domestic EgyptAir Flight / Upper Egypt Nile Cruise",
+        "description": "Board your short domestic flight / Nile cruise connection between Cairo and Nile River. Experience timeless Pharaonic marvels featuring Abu Simbel and Kom Ombo Temple.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Abu Simbel and Kom Ombo Temple",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Sanctuary Sun Boat / Movenpick MS Royal Lotus 5-Star Nile Cruise",
+        "transfers": "Domestic EgyptAir Flight / Upper Egypt Nile Cruise: Cairo to Nile River"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Nile Sailing: Alexandria Day Trip",
+        "description": "Immerse in Egypt's monumental heritage in Nile River featuring Alexandria Day Trip, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Sanctuary Sun Boat / Movenpick MS Royal Lotus 5-Star Nile Cruise",
+        "transfers": "Nile Cruise Full-Board Sailing"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Nile Sailing: Indian Dinner",
+        "description": "Immerse in Egypt's monumental heritage in Nile River featuring Indian Dinner, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Indian Dinner",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Sanctuary Sun Boat / Movenpick MS Royal Lotus 5-Star Nile Cruise",
+        "transfers": "Nile Cruise Full-Board Sailing"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Nile River to Hurghada via Red Sea Highway Coach / Domestic Flight",
+        "description": "Travel toward Hurghada along the azure Red Sea coast. Enjoy Abu Simbel and Kom Ombo Temple and unwind with turquoise beachfront leisure at your 5-Star & 4-Star Luxury + Cruise Combo resort.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Abu Simbel and Kom Ombo Temple",
+          "Hurghada Guided Egyptologist Tour"
+        ],
+        "hotel": "Steigenberger ALDAU Beach Hotel / Baron Palace Sahl Hasheesh",
+        "transfers": "Red Sea Highway Coach / Domestic Flight: Nile River to Hurghada"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Hurghada Excursions: Alexandria Day Trip",
+        "description": "Immerse in Egypt's monumental heritage in Hurghada featuring Alexandria Day Trip, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Hurghada Guided Egyptologist Tour"
+        ],
+        "hotel": "Steigenberger ALDAU Beach Hotel / Baron Palace Sahl Hasheesh",
+        "transfers": "Guided AC Vehicle in Hurghada"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Hurghada to Cairo via Red Sea Highway Coach / Domestic Flight",
+        "description": "Travel toward Cairo along the azure Red Sea coast. Enjoy Indian Dinner and unwind with turquoise beachfront leisure at your 5-Star & 4-Star Luxury + Cruise Combo resort.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Indian Dinner",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Red Sea Highway Coach / Domestic Flight: Hurghada to Cairo"
+      },
+      {
+        "dayNumber": 10,
+        "title": "Breakfast & International Departure from Cairo",
+        "description": "Enjoy breakfast at your 5-Star & 4-Star Luxury + Cruise Combo hotel in Cairo. Complete check-out, pick up papyrus or Khan El Khalili souvenirs if time permits, and transfer smoothly to Cairo International Airport (CAI).",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Departure Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Cairo Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "city": "Cairo",
+        "rating": "5-Star & 4-Star Luxury + Cruise Combo",
+        "nights": 4
+      },
+      {
+        "name": "MS Sanctuary Sun Boat / Movenpick MS Royal Lotus 5-Star Nile Cruise",
+        "city": "Nile River",
+        "rating": "5-Star & 4-Star Luxury + Cruise Combo",
+        "nights": 3
+      },
+      {
+        "name": "Steigenberger ALDAU Beach Hotel / Baron Palace Sahl Hasheesh",
+        "city": "Hurghada",
+        "rating": "5-Star & 4-Star Luxury + Cruise Combo",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get an Egypt visa for Jewels Of Egypt - Cairo and Hurghada - Premium?",
+        "answer": "Indian passport holders apply for an Egypt e-Visa / Sticker Visa prior to departure (group tours generally include Visa processing & OK-to-Board coordination). Keep at least 6 months passport validity from return date."
+      },
+      {
+        "question": "When is the ideal time to visit Cairo, Nile Cruise & Hurghada?",
+        "answer": "October to April offers comfortable 20°C–28°C daytime temperatures across Giza, Luxor, Aswan, Abu Simbel, and sunny Red Sea waters in Hurghada."
+      }
+    ],
+    "theme": "Red Sea & Pharaonic Discovery",
+    "hotelCategory": "5-Star & 4-Star Luxury + Cruise Combo",
+    "mealPlan": "Daily Breakfast & Selected Meals (Full Board on Nile Cruise)",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Cairo (CAI) — Ex Delhi & Mumbai",
+    "batch_source": "intl_egypt_curated"
+  },
+  {
+    "id": "pkg-eg-jewels-of-egypt-cairo-and-hurghada-9n10d",
+    "name": "Jewels Of Egypt - Cairo and Hurghada (9N/10D)",
+    "slug": "egypt-jewels-of-egypt-cairo-and-hurghada-9n10d",
+    "destination": "Cairo & Nile River & Hurghada",
+    "destinationSlug": "egypt",
+    "state": "Egypt",
+    "stateSlug": "egypt",
+    "coveredStates": [
+      "Egypt"
+    ],
+    "coveredStateSlugs": [
+      "egypt"
+    ],
+    "coveredCities": [
+      "Cairo",
+      "Nile River",
+      "Hurghada"
+    ],
+    "citySlugs": [
+      "cairo",
+      "nile-river",
+      "hurghada"
+    ],
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "isInternational": true,
+    "durationDays": 10,
+    "durationNights": 9,
+    "startingPrice": 289544,
+    "discountPrice": 324289,
+    "rating": 4.8,
+    "reviewsCount": 159,
+    "heroImage": "/destinations/egypt.jpg",
+    "gallery": [
+      "/destinations/egypt.jpg",
+      "/destinations/verified/egypt-pyramids.jpg",
+      "/destinations/verified/egypt-luxor-nile.jpg",
+      "/destinations/verified/egypt-alexandria.jpg"
+    ],
+    "highlights": [
+      "4N Cairo + 3N Nile River + 2N Hurghada Stay in 4-Star Deluxe",
+      "Abu Simbel and Kom Ombo Temple",
+      "Alexandria Day Trip",
+      "Free Dinner Cruise on the Nile River"
+    ],
+    "inclusions": [
+      "Verified 4-Star Deluxe accommodation (4N Cairo + 3N Nile River + 2N Hurghada)",
+      "Round-Trip International Flights + Domestic Cairo–Aswan/Luxor Flight Included",
+      "Daily Breakfast & Selected Meals (Full Board Meals on Nile River Cruise + Indian Dinner Options)",
+      "Airport Transfers, Air-Conditioned Touring Coach & Licensed Egyptologist Guide",
+      "4 Activities Pyramids, Temples & Alexandria/Red Sea Excursions + Egypt Tourist Visa Assistance"
+    ],
+    "exclusions": [
+      "Optional entrance inside Great Pyramid chamber, Valley of the Kings Tutankhamun tomb, or Hot Air Balloon in Luxor unless listed",
+      "Nile cruise tipping kitty, personal expenses & beverages",
+      "TCS (5%/20% as applicable) & GST as per Government of India regulations"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cairo & Ancient Egypt Welcome",
+        "description": "Touch down at Cairo International Airport (CAI) via included return-sector flights, meet our representative for visa-on-arrival support, and transfer to your 4-Star Deluxe stay. Relax by the Nile or enjoy optional Sound & Light pyramids views.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Cairo Airport VIP Greeting & Check-in",
+          "Abu Simbel and Kom Ombo Temple"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Private / Group AC Airport Transfer in Cairo"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Full-Day Pyramids of Giza, Sphinx & Grand Egyptian Museum",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Alexandria Day Trip, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Cairo Excursions: Free Dinner Cruise on the Nile River",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Free Dinner Cruise on the Nile River, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Free Dinner Cruise on the Nile River",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Cairo to Nile River via Domestic EgyptAir Flight / Upper Egypt Nile Cruise",
+        "description": "Board your short domestic flight / Nile cruise connection between Cairo and Nile River. Experience timeless Pharaonic marvels featuring Abu Simbel and Kom Ombo Temple.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Abu Simbel and Kom Ombo Temple",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Emilio / MS Semiramis II / Steigenberger Minerva Nile Cruise",
+        "transfers": "Domestic EgyptAir Flight / Upper Egypt Nile Cruise: Cairo to Nile River"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Nile Sailing: Alexandria Day Trip",
+        "description": "Immerse in Egypt's monumental heritage in Nile River featuring Alexandria Day Trip, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Emilio / MS Semiramis II / Steigenberger Minerva Nile Cruise",
+        "transfers": "Nile Cruise Full-Board Sailing"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Nile Sailing: Free Dinner Cruise on the Nile River",
+        "description": "Immerse in Egypt's monumental heritage in Nile River featuring Free Dinner Cruise on the Nile River, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Free Dinner Cruise on the Nile River",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Emilio / MS Semiramis II / Steigenberger Minerva Nile Cruise",
+        "transfers": "Nile Cruise Full-Board Sailing"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Nile River to Hurghada via Red Sea Highway Coach / Domestic Flight",
+        "description": "Travel toward Hurghada along the azure Red Sea coast. Enjoy Abu Simbel and Kom Ombo Temple and unwind with turquoise beachfront leisure at your 4-Star Deluxe resort.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Abu Simbel and Kom Ombo Temple",
+          "Hurghada Guided Egyptologist Tour"
+        ],
+        "hotel": "Marriott Red Sea Resort Hurghada / Continental Hotel Hurghada",
+        "transfers": "Red Sea Highway Coach / Domestic Flight: Nile River to Hurghada"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Hurghada Excursions: Alexandria Day Trip",
+        "description": "Immerse in Egypt's monumental heritage in Hurghada featuring Alexandria Day Trip, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Hurghada Guided Egyptologist Tour"
+        ],
+        "hotel": "Marriott Red Sea Resort Hurghada / Continental Hotel Hurghada",
+        "transfers": "Guided AC Vehicle in Hurghada"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Hurghada to Cairo via Red Sea Highway Coach / Domestic Flight",
+        "description": "Travel toward Cairo along the azure Red Sea coast. Enjoy Free Dinner Cruise on the Nile River and unwind with turquoise beachfront leisure at your 4-Star Deluxe resort.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Free Dinner Cruise on the Nile River",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Red Sea Highway Coach / Domestic Flight: Hurghada to Cairo"
+      },
+      {
+        "dayNumber": 10,
+        "title": "Breakfast & International Departure from Cairo",
+        "description": "Enjoy breakfast at your 4-Star Deluxe hotel in Cairo. Complete check-out, pick up papyrus or Khan El Khalili souvenirs if time permits, and transfer smoothly to Cairo International Airport (CAI).",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Departure Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Cairo Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "city": "Cairo",
+        "rating": "4-Star Deluxe",
+        "nights": 4
+      },
+      {
+        "name": "MS Emilio / MS Semiramis II / Steigenberger Minerva Nile Cruise",
+        "city": "Nile River",
+        "rating": "4-Star Deluxe",
+        "nights": 3
+      },
+      {
+        "name": "Marriott Red Sea Resort Hurghada / Continental Hotel Hurghada",
+        "city": "Hurghada",
+        "rating": "4-Star Deluxe",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get an Egypt visa for Jewels Of Egypt - Cairo and Hurghada?",
+        "answer": "Indian passport holders apply for an Egypt e-Visa / Sticker Visa prior to departure (group tours generally include Visa processing & OK-to-Board coordination). Keep at least 6 months passport validity from return date."
+      },
+      {
+        "question": "When is the ideal time to visit Cairo, Nile Cruise & Hurghada?",
+        "answer": "October to April offers comfortable 20°C–28°C daytime temperatures across Giza, Luxor, Aswan, Abu Simbel, and sunny Red Sea waters in Hurghada."
+      }
+    ],
+    "theme": "Red Sea & Pharaonic Discovery",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals (Full Board on Nile Cruise)",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Cairo (CAI) — Ex Delhi & Mumbai",
+    "batch_source": "intl_egypt_curated"
+  },
+  {
+    "id": "pkg-eg-egyptian-highlights-group-tour-2027-4n5d",
+    "name": "Egyptian Highlights Group Tour 2027 (4N/5D)",
+    "slug": "egypt-egyptian-highlights-group-tour-2027-4n5d",
+    "destination": "Cairo",
+    "destinationSlug": "egypt",
+    "state": "Egypt",
+    "stateSlug": "egypt",
+    "coveredStates": [
+      "Egypt"
+    ],
+    "coveredStateSlugs": [
+      "egypt"
+    ],
+    "coveredCities": [
+      "Cairo"
+    ],
+    "citySlugs": [
+      "cairo"
+    ],
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "isInternational": true,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 159075,
+    "discountPrice": 178164,
+    "rating": 4.9,
+    "reviewsCount": 170,
+    "heroImage": "/destinations/verified/egypt-pyramids.jpg",
+    "gallery": [
+      "/destinations/verified/egypt-pyramids.jpg",
+      "/destinations/verified/egypt-luxor-nile.jpg",
+      "/destinations/verified/egypt-alexandria.jpg",
+      "/destinations/egypt.jpg"
+    ],
+    "highlights": [
+      "4N Cairo Stay in 5-Star Luxury",
+      "Great Pyramids of Giza",
+      "Visit to Grand Egyptian Museum"
+    ],
+    "inclusions": [
+      "Verified 5-Star Luxury accommodation (4N Cairo)",
+      "Round-Trip International Flights Included",
+      "Daily Breakfast & Selected Meals",
+      "Airport Transfers, Air-Conditioned Touring Coach & Licensed Egyptologist Guide",
+      "2 Activities Pyramids, Temples & Alexandria/Red Sea Excursions + Egypt Tourist Visa Assistance"
+    ],
+    "exclusions": [
+      "Optional entrance inside Great Pyramid chamber, Valley of the Kings Tutankhamun tomb, or Hot Air Balloon in Luxor unless listed",
+      "Nile cruise tipping kitty, personal expenses & beverages",
+      "TCS (5%/20% as applicable) & GST as per Government of India regulations"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cairo & Ancient Egypt Welcome",
+        "description": "Touch down at Cairo International Airport (CAI) via included return-sector flights, meet our representative for visa-on-arrival support, and transfer to your 5-Star Luxury stay. Relax by the Nile or enjoy optional Sound & Light pyramids views.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Cairo Airport VIP Greeting & Check-in",
+          "Great Pyramids of Giza"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Private / Group AC Airport Transfer in Cairo"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Full-Day Pyramids of Giza, Sphinx & Grand Egyptian Museum",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Visit to Grand Egyptian Museum, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Visit to Grand Egyptian Museum",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Cairo Excursions: Great Pyramids of Giza",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Great Pyramids of Giza, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Great Pyramids of Giza",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Cairo Excursions: Visit to Grand Egyptian Museum",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Visit to Grand Egyptian Museum, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Visit to Grand Egyptian Museum",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Breakfast & International Departure from Cairo",
+        "description": "Enjoy breakfast at your 5-Star Luxury hotel in Cairo. Complete check-out, pick up papyrus or Khan El Khalili souvenirs if time permits, and transfer smoothly to Cairo International Airport (CAI).",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Departure Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Cairo Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "city": "Cairo",
+        "rating": "5-Star Luxury",
+        "nights": 4
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get an Egypt visa for Egyptian Highlights Group Tour 2027?",
+        "answer": "Indian passport holders apply for an Egypt e-Visa / Sticker Visa prior to departure (group tours generally include Visa processing & OK-to-Board coordination). Keep at least 6 months passport validity from return date."
+      },
+      {
+        "question": "When is the ideal time to visit Cairo, Nile Cruise & Hurghada?",
+        "answer": "October to April offers comfortable 20°C–28°C daytime temperatures across Giza, Luxor, Aswan, Abu Simbel, and sunny Red Sea waters in Hurghada."
+      }
+    ],
+    "theme": "Egyptian Group & Nile Cruise Tour",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Cairo (CAI) — Ex Delhi & Mumbai",
+    "batch_source": "intl_egypt_curated"
+  },
+  {
+    "id": "pkg-eg-egypt-with-nile-cruise-2026-guided-tour-7n8d",
+    "name": "Egypt with Nile Cruise - 2026 (Guided Tour) (7N/8D)",
+    "slug": "egypt-egypt-with-nile-cruise-2026-guided-tour-7n8d",
+    "destination": "Cairo & Luxor & Esna + More",
+    "destinationSlug": "egypt",
+    "state": "Egypt",
+    "stateSlug": "egypt",
+    "coveredStates": [
+      "Egypt"
+    ],
+    "coveredStateSlugs": [
+      "egypt"
+    ],
+    "coveredCities": [
+      "Cairo",
+      "Luxor",
+      "Esna",
+      "Aswan"
+    ],
+    "citySlugs": [
+      "cairo",
+      "luxor",
+      "esna",
+      "aswan"
+    ],
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "isInternational": true,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 302348,
+    "discountPrice": 338630,
+    "rating": 4.8,
+    "reviewsCount": 181,
+    "heroImage": "/destinations/verified/egypt-luxor-nile.jpg",
+    "gallery": [
+      "/destinations/verified/egypt-luxor-nile.jpg",
+      "/destinations/verified/egypt-pyramids.jpg",
+      "/destinations/verified/egypt-alexandria.jpg",
+      "/destinations/egypt.jpg"
+    ],
+    "highlights": [
+      "3N Cairo + 1N Luxor + 1N Esna + 2N Aswan Stay in 5-Star & 4-Star Luxury + Cruise Combo"
+    ],
+    "inclusions": [
+      "Verified 5-Star & 4-Star Luxury + Cruise Combo accommodation (3N Cairo + 1N Luxor + 1N Esna + 2N Aswan)",
+      "Round-Trip International Flights + Domestic Cairo–Aswan/Luxor Flight Included",
+      "Daily Breakfast & Selected Meals (Full Board Meals on Nile River Cruise + Indian Dinner Options)",
+      "Airport Transfers, Air-Conditioned Touring Coach & Licensed Egyptologist Guide",
+      "Curated Pyramids, Temples & Alexandria/Red Sea Excursions + Egypt Tourist Visa Assistance"
+    ],
+    "exclusions": [
+      "Optional entrance inside Great Pyramid chamber, Valley of the Kings Tutankhamun tomb, or Hot Air Balloon in Luxor unless listed",
+      "Nile cruise tipping kitty, personal expenses & beverages",
+      "TCS (5%/20% as applicable) & GST as per Government of India regulations"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cairo & Ancient Egypt Welcome",
+        "description": "Touch down at Cairo International Airport (CAI) via included return-sector flights, meet our representative for visa-on-arrival support, and transfer to your 5-Star & 4-Star Luxury + Cruise Combo stay. Relax by the Nile or enjoy optional Sound & Light pyramids views.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Cairo Airport VIP Greeting & Check-in",
+          "Great Pyramids of Giza & Egyptian Museum"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Private / Group AC Airport Transfer in Cairo"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Full-Day Pyramids of Giza, Sphinx & Grand Egyptian Museum",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Karnak, Luxor & Valley of the Kings, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Karnak, Luxor & Valley of the Kings",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Cairo to Luxor via Domestic EgyptAir Flight / Upper Egypt Nile Cruise",
+        "description": "Board your short domestic flight / Nile cruise connection between Cairo and Luxor. Experience timeless Pharaonic marvels featuring Aswan High Dam & Philae Temple.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Aswan High Dam & Philae Temple",
+          "Luxor Guided Egyptologist Tour"
+        ],
+        "hotel": "Sofitel Winter Palace Luxor / Hilton Luxor Resort & Spa",
+        "transfers": "Domestic EgyptAir Flight / Upper Egypt Nile Cruise: Cairo to Luxor"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Luxor to Esna via Domestic EgyptAir Flight / Upper Egypt Nile Cruise",
+        "description": "Board your short domestic flight / Nile cruise connection between Luxor and Esna. Experience timeless Pharaonic marvels featuring Great Pyramids of Giza & Egyptian Museum.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Great Pyramids of Giza & Egyptian Museum",
+          "Esna Guided Egyptologist Tour"
+        ],
+        "hotel": "Deluxe Dahabiya / 5-Star Nile River Cruise via Esna Lock",
+        "transfers": "Domestic EgyptAir Flight / Upper Egypt Nile Cruise: Luxor to Esna"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Esna to Aswan via Domestic EgyptAir Flight / Upper Egypt Nile Cruise",
+        "description": "Board your short domestic flight / Nile cruise connection between Esna and Aswan. Experience timeless Pharaonic marvels featuring Karnak, Luxor & Valley of the Kings.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Karnak, Luxor & Valley of the Kings",
+          "Aswan Guided Egyptologist Tour"
+        ],
+        "hotel": "Sofitel Legend Old Cataract Aswan / Movenpick Resort Aswan",
+        "transfers": "Domestic EgyptAir Flight / Upper Egypt Nile Cruise: Esna to Aswan"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Aswan Excursions: Aswan High Dam & Philae Temple",
+        "description": "Immerse in Egypt's monumental heritage in Aswan featuring Aswan High Dam & Philae Temple, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Aswan High Dam & Philae Temple",
+          "Aswan Guided Egyptologist Tour"
+        ],
+        "hotel": "Sofitel Legend Old Cataract Aswan / Movenpick Resort Aswan",
+        "transfers": "Guided AC Vehicle in Aswan"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Aswan to Cairo via Domestic EgyptAir Flight / Upper Egypt Nile Cruise",
+        "description": "Board your short domestic flight / Nile cruise connection between Aswan and Cairo. Experience timeless Pharaonic marvels featuring Great Pyramids of Giza & Egyptian Museum.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Great Pyramids of Giza & Egyptian Museum",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Domestic EgyptAir Flight / Upper Egypt Nile Cruise: Aswan to Cairo"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Breakfast & International Departure from Cairo",
+        "description": "Enjoy breakfast at your 5-Star & 4-Star Luxury + Cruise Combo hotel in Cairo. Complete check-out, pick up papyrus or Khan El Khalili souvenirs if time permits, and transfer smoothly to Cairo International Airport (CAI).",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Departure Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Cairo Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "city": "Cairo",
+        "rating": "5-Star & 4-Star Luxury + Cruise Combo",
+        "nights": 3
+      },
+      {
+        "name": "Sofitel Winter Palace Luxor / Hilton Luxor Resort & Spa",
+        "city": "Luxor",
+        "rating": "5-Star & 4-Star Luxury + Cruise Combo",
+        "nights": 1
+      },
+      {
+        "name": "Deluxe Dahabiya / 5-Star Nile River Cruise via Esna Lock",
+        "city": "Esna",
+        "rating": "5-Star & 4-Star Luxury + Cruise Combo",
+        "nights": 1
+      },
+      {
+        "name": "Sofitel Legend Old Cataract Aswan / Movenpick Resort Aswan",
+        "city": "Aswan",
+        "rating": "5-Star & 4-Star Luxury + Cruise Combo",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get an Egypt visa for Egypt with Nile Cruise - 2026 (Guided Tour)?",
+        "answer": "Indian passport holders apply for an Egypt e-Visa / Sticker Visa prior to departure (group tours generally include Visa processing & OK-to-Board coordination). Keep at least 6 months passport validity from return date."
+      },
+      {
+        "question": "When is the ideal time to visit Cairo, Nile Cruise & Hurghada?",
+        "answer": "October to April offers comfortable 20°C–28°C daytime temperatures across Giza, Luxor, Aswan, Abu Simbel, and sunny Red Sea waters in Hurghada."
+      }
+    ],
+    "theme": "Egyptian Group & Nile Cruise Tour",
+    "hotelCategory": "5-Star & 4-Star Luxury + Cruise Combo",
+    "mealPlan": "Daily Breakfast & Selected Meals (Full Board on Nile Cruise)",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Cairo (CAI) — Ex Delhi & Mumbai",
+    "batch_source": "intl_egypt_curated"
+  },
+  {
+    "id": "pkg-eg-incredible-egypt-with-alexandria-abu-simbel-7n8d",
+    "name": "Incredible Egypt with Alexandria & Abu Simbel (7N/8D)",
+    "slug": "egypt-incredible-egypt-with-alexandria-abu-simbel-7n8d",
+    "destination": "Cairo & Nile River & Luxor",
+    "destinationSlug": "egypt",
+    "state": "Egypt",
+    "stateSlug": "egypt",
+    "coveredStates": [
+      "Egypt"
+    ],
+    "coveredStateSlugs": [
+      "egypt"
+    ],
+    "coveredCities": [
+      "Cairo",
+      "Nile River",
+      "Luxor"
+    ],
+    "citySlugs": [
+      "cairo",
+      "nile-river",
+      "luxor"
+    ],
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "isInternational": true,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 280791,
+    "discountPrice": 314486,
+    "rating": 4.9,
+    "reviewsCount": 192,
+    "heroImage": "/destinations/verified/egypt-alexandria.jpg",
+    "gallery": [
+      "/destinations/verified/egypt-alexandria.jpg",
+      "/destinations/verified/egypt-pyramids.jpg",
+      "/destinations/verified/egypt-luxor-nile.jpg",
+      "/destinations/egypt.jpg"
+    ],
+    "highlights": [
+      "3N Cairo + 3N Nile River + 1N Luxor Stay in 4-Star Deluxe",
+      "Abu Simbel and Kom Ombo Temple",
+      "Alexandria Day Trip",
+      "Domestic flight"
+    ],
+    "inclusions": [
+      "Verified 4-Star Deluxe accommodation (3N Cairo + 3N Nile River + 1N Luxor)",
+      "Round-Trip International Flights + Domestic Cairo–Aswan/Luxor Flight Included",
+      "Daily Breakfast & Selected Meals (Full Board Meals on Nile River Cruise + Indian Dinner Options)",
+      "Airport Transfers, Air-Conditioned Touring Coach & Licensed Egyptologist Guide",
+      "3 Activities Pyramids, Temples & Alexandria/Red Sea Excursions + Egypt Tourist Visa Assistance"
+    ],
+    "exclusions": [
+      "Optional entrance inside Great Pyramid chamber, Valley of the Kings Tutankhamun tomb, or Hot Air Balloon in Luxor unless listed",
+      "Nile cruise tipping kitty, personal expenses & beverages",
+      "TCS (5%/20% as applicable) & GST as per Government of India regulations"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cairo & Ancient Egypt Welcome",
+        "description": "Touch down at Cairo International Airport (CAI) via included return-sector flights, meet our representative for visa-on-arrival support, and transfer to your 4-Star Deluxe stay. Relax by the Nile or enjoy optional Sound & Light pyramids views.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Cairo Airport VIP Greeting & Check-in",
+          "Abu Simbel and Kom Ombo Temple"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Private / Group AC Airport Transfer in Cairo"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Full-Day Pyramids of Giza, Sphinx & Grand Egyptian Museum",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Alexandria Day Trip, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Cairo Excursions: Domestic flight",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Domestic flight, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Domestic flight",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Cairo to Nile River via Domestic EgyptAir Flight / Upper Egypt Nile Cruise",
+        "description": "Board your short domestic flight / Nile cruise connection between Cairo and Nile River. Experience timeless Pharaonic marvels featuring Abu Simbel and Kom Ombo Temple.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Abu Simbel and Kom Ombo Temple",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Emilio / MS Semiramis II / Steigenberger Minerva Nile Cruise",
+        "transfers": "Domestic EgyptAir Flight / Upper Egypt Nile Cruise: Cairo to Nile River"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Nile Sailing: Alexandria Day Trip",
+        "description": "Immerse in Egypt's monumental heritage in Nile River featuring Alexandria Day Trip, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Emilio / MS Semiramis II / Steigenberger Minerva Nile Cruise",
+        "transfers": "Nile Cruise Full-Board Sailing"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Nile Sailing: Domestic flight",
+        "description": "Immerse in Egypt's monumental heritage in Nile River featuring Domestic flight, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Domestic flight",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Emilio / MS Semiramis II / Steigenberger Minerva Nile Cruise",
+        "transfers": "Nile Cruise Full-Board Sailing"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Nile River to Luxor via Domestic EgyptAir Flight / Upper Egypt Nile Cruise",
+        "description": "Board your short domestic flight / Nile cruise connection between Nile River and Luxor. Experience timeless Pharaonic marvels featuring Abu Simbel and Kom Ombo Temple.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Abu Simbel and Kom Ombo Temple",
+          "Luxor Guided Egyptologist Tour"
+        ],
+        "hotel": "Steigenberger Nile Palace Luxor / Jolie Ville Hotel & Spa Kings Island",
+        "transfers": "Domestic EgyptAir Flight / Upper Egypt Nile Cruise: Nile River to Luxor"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Breakfast & International Departure from Luxor",
+        "description": "Enjoy breakfast at your 4-Star Deluxe hotel in Luxor. Complete check-out, pick up papyrus or Khan El Khalili souvenirs if time permits, and transfer smoothly to Cairo International Airport (CAI).",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Departure Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Luxor Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "city": "Cairo",
+        "rating": "4-Star Deluxe",
+        "nights": 3
+      },
+      {
+        "name": "MS Emilio / MS Semiramis II / Steigenberger Minerva Nile Cruise",
+        "city": "Nile River",
+        "rating": "4-Star Deluxe",
+        "nights": 3
+      },
+      {
+        "name": "Steigenberger Nile Palace Luxor / Jolie Ville Hotel & Spa Kings Island",
+        "city": "Luxor",
+        "rating": "4-Star Deluxe",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get an Egypt visa for Incredible Egypt with Alexandria & Abu Simbel?",
+        "answer": "Indian passport holders apply for an Egypt e-Visa / Sticker Visa prior to departure (group tours generally include Visa processing & OK-to-Board coordination). Keep at least 6 months passport validity from return date."
+      },
+      {
+        "question": "When is the ideal time to visit Cairo, Nile Cruise & Hurghada?",
+        "answer": "October to April offers comfortable 20°C–28°C daytime temperatures across Giza, Luxor, Aswan, Abu Simbel, and sunny Red Sea waters in Hurghada."
+      }
+    ],
+    "theme": "Heritage & Nile Cruise",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals (Full Board on Nile Cruise)",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Cairo (CAI) — Ex Delhi & Mumbai",
+    "batch_source": "intl_egypt_curated"
+  },
+  {
+    "id": "pkg-eg-magical-egypt-3n4d",
+    "name": "Magical Egypt (3N/4D)",
+    "slug": "egypt-magical-egypt-3n4d",
+    "destination": "Cairo",
+    "destinationSlug": "egypt",
+    "state": "Egypt",
+    "stateSlug": "egypt",
+    "coveredStates": [
+      "Egypt"
+    ],
+    "coveredStateSlugs": [
+      "egypt"
+    ],
+    "coveredCities": [
+      "Cairo"
+    ],
+    "citySlugs": [
+      "cairo"
+    ],
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "isInternational": true,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 135690,
+    "discountPrice": 151973,
+    "rating": 4.8,
+    "reviewsCount": 203,
+    "heroImage": "/destinations/egypt.jpg",
+    "gallery": [
+      "/destinations/egypt.jpg",
+      "/destinations/verified/egypt-pyramids.jpg",
+      "/destinations/verified/egypt-luxor-nile.jpg",
+      "/destinations/verified/egypt-alexandria.jpg"
+    ],
+    "highlights": [
+      "3N Cairo Stay in 4-Star Deluxe",
+      "Alexandria Day Trip"
+    ],
+    "inclusions": [
+      "Verified 4-Star Deluxe accommodation (3N Cairo)",
+      "Round-Trip International Flights Included",
+      "Daily Breakfast & Selected Meals",
+      "Airport Transfers, Air-Conditioned Touring Coach & Licensed Egyptologist Guide",
+      "2 Activities Pyramids, Temples & Alexandria/Red Sea Excursions + Egypt Tourist Visa Assistance"
+    ],
+    "exclusions": [
+      "Optional entrance inside Great Pyramid chamber, Valley of the Kings Tutankhamun tomb, or Hot Air Balloon in Luxor unless listed",
+      "Nile cruise tipping kitty, personal expenses & beverages",
+      "TCS (5%/20% as applicable) & GST as per Government of India regulations"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cairo & Ancient Egypt Welcome",
+        "description": "Touch down at Cairo International Airport (CAI) via included return-sector flights, meet our representative for visa-on-arrival support, and transfer to your 4-Star Deluxe stay. Relax by the Nile or enjoy optional Sound & Light pyramids views.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Cairo Airport VIP Greeting & Check-in",
+          "Alexandria Day Trip"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Private / Group AC Airport Transfer in Cairo"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Full-Day Pyramids of Giza, Sphinx & Grand Egyptian Museum",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Alexandria Day Trip, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Cairo Excursions: Alexandria Day Trip",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Alexandria Day Trip, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Breakfast & International Departure from Cairo",
+        "description": "Enjoy breakfast at your 4-Star Deluxe hotel in Cairo. Complete check-out, pick up papyrus or Khan El Khalili souvenirs if time permits, and transfer smoothly to Cairo International Airport (CAI).",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Departure Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Cairo Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "city": "Cairo",
+        "rating": "4-Star Deluxe",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get an Egypt visa for Magical Egypt?",
+        "answer": "Indian passport holders apply for an Egypt e-Visa / Sticker Visa prior to departure (group tours generally include Visa processing & OK-to-Board coordination). Keep at least 6 months passport validity from return date."
+      },
+      {
+        "question": "When is the ideal time to visit Cairo, Nile Cruise & Hurghada?",
+        "answer": "October to April offers comfortable 20°C–28°C daytime temperatures across Giza, Luxor, Aswan, Abu Simbel, and sunny Red Sea waters in Hurghada."
+      }
+    ],
+    "theme": "Heritage & Nile Cruise",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Cairo (CAI) — Ex Delhi & Mumbai",
+    "batch_source": "intl_egypt_curated"
+  },
+  {
+    "id": "pkg-eg-egyptian-splendors-premium-7n8d",
+    "name": "Egyptian Splendors - Premium (7N/8D)",
+    "slug": "egypt-egyptian-splendors-premium-7n8d",
+    "destination": "Cairo & Nile River",
+    "destinationSlug": "egypt",
+    "state": "Egypt",
+    "stateSlug": "egypt",
+    "coveredStates": [
+      "Egypt"
+    ],
+    "coveredStateSlugs": [
+      "egypt"
+    ],
+    "coveredCities": [
+      "Cairo",
+      "Nile River"
+    ],
+    "citySlugs": [
+      "cairo",
+      "nile-river"
+    ],
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "isInternational": true,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 276492,
+    "discountPrice": 309671,
+    "rating": 4.9,
+    "reviewsCount": 214,
+    "heroImage": "/destinations/verified/egypt-pyramids.jpg",
+    "gallery": [
+      "/destinations/verified/egypt-pyramids.jpg",
+      "/destinations/verified/egypt-luxor-nile.jpg",
+      "/destinations/verified/egypt-alexandria.jpg",
+      "/destinations/egypt.jpg"
+    ],
+    "highlights": [
+      "4N Cairo + 3N Nile River Stay in 5-Star & 4-Star Luxury + Cruise Combo",
+      "Alexandria Day Trip",
+      "Sound & Light show at Giza",
+      "Domestic flight"
+    ],
+    "inclusions": [
+      "Verified 5-Star & 4-Star Luxury + Cruise Combo accommodation (4N Cairo + 3N Nile River)",
+      "Round-Trip International Flights + Domestic Cairo–Aswan/Luxor Flight Included",
+      "Daily Breakfast & Selected Meals (Full Board Meals on Nile River Cruise + Indian Dinner Options)",
+      "Airport Transfers, Air-Conditioned Touring Coach & Licensed Egyptologist Guide",
+      "4 Activities Pyramids, Temples & Alexandria/Red Sea Excursions + Egypt Tourist Visa Assistance"
+    ],
+    "exclusions": [
+      "Optional entrance inside Great Pyramid chamber, Valley of the Kings Tutankhamun tomb, or Hot Air Balloon in Luxor unless listed",
+      "Nile cruise tipping kitty, personal expenses & beverages",
+      "TCS (5%/20% as applicable) & GST as per Government of India regulations"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cairo & Ancient Egypt Welcome",
+        "description": "Touch down at Cairo International Airport (CAI) via included return-sector flights, meet our representative for visa-on-arrival support, and transfer to your 5-Star & 4-Star Luxury + Cruise Combo stay. Relax by the Nile or enjoy optional Sound & Light pyramids views.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Cairo Airport VIP Greeting & Check-in",
+          "Alexandria Day Trip"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Private / Group AC Airport Transfer in Cairo"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Full-Day Pyramids of Giza, Sphinx & Grand Egyptian Museum",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Sound & Light show at Giza, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Sound & Light show at Giza",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Cairo to Nile River via Domestic EgyptAir Flight / Upper Egypt Nile Cruise",
+        "description": "Board your short domestic flight / Nile cruise connection between Cairo and Nile River. Experience timeless Pharaonic marvels featuring Domestic flight.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Domestic flight",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Sanctuary Sun Boat / Movenpick MS Royal Lotus 5-Star Nile Cruise",
+        "transfers": "Domestic EgyptAir Flight / Upper Egypt Nile Cruise: Cairo to Nile River"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Nile Sailing: Alexandria Day Trip",
+        "description": "Immerse in Egypt's monumental heritage in Nile River featuring Alexandria Day Trip, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Sanctuary Sun Boat / Movenpick MS Royal Lotus 5-Star Nile Cruise",
+        "transfers": "Nile Cruise Full-Board Sailing"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Nile Sailing: Sound & Light show at Giza",
+        "description": "Immerse in Egypt's monumental heritage in Nile River featuring Sound & Light show at Giza, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Sound & Light show at Giza",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Sanctuary Sun Boat / Movenpick MS Royal Lotus 5-Star Nile Cruise",
+        "transfers": "Nile Cruise Full-Board Sailing"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Nile River to Cairo via Domestic EgyptAir Flight / Upper Egypt Nile Cruise",
+        "description": "Board your short domestic flight / Nile cruise connection between Nile River and Cairo. Experience timeless Pharaonic marvels featuring Domestic flight.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Domestic flight",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Domestic EgyptAir Flight / Upper Egypt Nile Cruise: Nile River to Cairo"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Cairo Excursions: Alexandria Day Trip",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Alexandria Day Trip, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Breakfast & International Departure from Cairo",
+        "description": "Enjoy breakfast at your 5-Star & 4-Star Luxury + Cruise Combo hotel in Cairo. Complete check-out, pick up papyrus or Khan El Khalili souvenirs if time permits, and transfer smoothly to Cairo International Airport (CAI).",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Departure Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Cairo Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Cairo Marriott Hotel & Omar Khayyam Casino / Fairmont Nile City / Steigenberger Pyramids Cairo",
+        "city": "Cairo",
+        "rating": "5-Star & 4-Star Luxury + Cruise Combo",
+        "nights": 4
+      },
+      {
+        "name": "MS Sanctuary Sun Boat / Movenpick MS Royal Lotus 5-Star Nile Cruise",
+        "city": "Nile River",
+        "rating": "5-Star & 4-Star Luxury + Cruise Combo",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get an Egypt visa for Egyptian Splendors - Premium?",
+        "answer": "Indian passport holders apply for an Egypt e-Visa / Sticker Visa prior to departure (group tours generally include Visa processing & OK-to-Board coordination). Keep at least 6 months passport validity from return date."
+      },
+      {
+        "question": "When is the ideal time to visit Cairo, Nile Cruise & Hurghada?",
+        "answer": "October to April offers comfortable 20°C–28°C daytime temperatures across Giza, Luxor, Aswan, Abu Simbel, and sunny Red Sea waters in Hurghada."
+      }
+    ],
+    "theme": "Heritage & Nile Cruise",
+    "hotelCategory": "5-Star & 4-Star Luxury + Cruise Combo",
+    "mealPlan": "Daily Breakfast & Selected Meals (Full Board on Nile Cruise)",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Cairo (CAI) — Ex Delhi & Mumbai",
+    "batch_source": "intl_egypt_curated"
+  },
+  {
+    "id": "pkg-eg-egyptian-splendors-deluxe-7n8d",
+    "name": "Egyptian Splendors - Deluxe (7N/8D)",
+    "slug": "egypt-egyptian-splendors-deluxe-7n8d",
+    "destination": "Cairo & Nile River",
+    "destinationSlug": "egypt",
+    "state": "Egypt",
+    "stateSlug": "egypt",
+    "coveredStates": [
+      "Egypt"
+    ],
+    "coveredStateSlugs": [
+      "egypt"
+    ],
+    "coveredCities": [
+      "Cairo",
+      "Nile River"
+    ],
+    "citySlugs": [
+      "cairo",
+      "nile-river"
+    ],
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "isInternational": true,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 271236,
+    "discountPrice": 303784,
+    "rating": 4.8,
+    "reviewsCount": 225,
+    "heroImage": "/destinations/verified/egypt-luxor-nile.jpg",
+    "gallery": [
+      "/destinations/verified/egypt-luxor-nile.jpg",
+      "/destinations/verified/egypt-pyramids.jpg",
+      "/destinations/verified/egypt-alexandria.jpg",
+      "/destinations/egypt.jpg"
+    ],
+    "highlights": [
+      "4N Cairo + 3N Nile River Stay in 4-Star Deluxe",
+      "Alexandria Day Trip",
+      "Domestic flight"
+    ],
+    "inclusions": [
+      "Verified 4-Star Deluxe accommodation (4N Cairo + 3N Nile River)",
+      "Round-Trip International Flights + Domestic Cairo–Aswan/Luxor Flight Included",
+      "Daily Breakfast & Selected Meals (Full Board Meals on Nile River Cruise + Indian Dinner Options)",
+      "Airport Transfers, Air-Conditioned Touring Coach & Licensed Egyptologist Guide",
+      "4 Activities Pyramids, Temples & Alexandria/Red Sea Excursions + Egypt Tourist Visa Assistance"
+    ],
+    "exclusions": [
+      "Optional entrance inside Great Pyramid chamber, Valley of the Kings Tutankhamun tomb, or Hot Air Balloon in Luxor unless listed",
+      "Nile cruise tipping kitty, personal expenses & beverages",
+      "TCS (5%/20% as applicable) & GST as per Government of India regulations"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cairo & Ancient Egypt Welcome",
+        "description": "Touch down at Cairo International Airport (CAI) via included return-sector flights, meet our representative for visa-on-arrival support, and transfer to your 4-Star Deluxe stay. Relax by the Nile or enjoy optional Sound & Light pyramids views.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Cairo Airport VIP Greeting & Check-in",
+          "Alexandria Day Trip"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Private / Group AC Airport Transfer in Cairo"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Full-Day Pyramids of Giza, Sphinx & Grand Egyptian Museum",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Domestic flight, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Domestic flight",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Cairo to Nile River via Domestic EgyptAir Flight / Upper Egypt Nile Cruise",
+        "description": "Board your short domestic flight / Nile cruise connection between Cairo and Nile River. Experience timeless Pharaonic marvels featuring Domestic Flight.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Domestic Flight",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Emilio / MS Semiramis II / Steigenberger Minerva Nile Cruise",
+        "transfers": "Domestic EgyptAir Flight / Upper Egypt Nile Cruise: Cairo to Nile River"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Nile Sailing: Alexandria Day Trip",
+        "description": "Immerse in Egypt's monumental heritage in Nile River featuring Alexandria Day Trip, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Emilio / MS Semiramis II / Steigenberger Minerva Nile Cruise",
+        "transfers": "Nile Cruise Full-Board Sailing"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Nile Sailing: Domestic flight",
+        "description": "Immerse in Egypt's monumental heritage in Nile River featuring Domestic flight, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Breakfast, Lunch & Dinner (Full Board on Cruise)"
+        ],
+        "activities": [
+          "Domestic flight",
+          "Nile River Guided Egyptologist Tour"
+        ],
+        "hotel": "MS Emilio / MS Semiramis II / Steigenberger Minerva Nile Cruise",
+        "transfers": "Nile Cruise Full-Board Sailing"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Nile River to Cairo via Domestic EgyptAir Flight / Upper Egypt Nile Cruise",
+        "description": "Board your short domestic flight / Nile cruise connection between Nile River and Cairo. Experience timeless Pharaonic marvels featuring Domestic Flight.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Domestic Flight",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Domestic EgyptAir Flight / Upper Egypt Nile Cruise: Nile River to Cairo"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Cairo Excursions: Alexandria Day Trip",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Alexandria Day Trip, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Breakfast & International Departure from Cairo",
+        "description": "Enjoy breakfast at your 4-Star Deluxe hotel in Cairo. Complete check-out, pick up papyrus or Khan El Khalili souvenirs if time permits, and transfer smoothly to Cairo International Airport (CAI).",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Departure Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Cairo Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "city": "Cairo",
+        "rating": "4-Star Deluxe",
+        "nights": 4
+      },
+      {
+        "name": "MS Emilio / MS Semiramis II / Steigenberger Minerva Nile Cruise",
+        "city": "Nile River",
+        "rating": "4-Star Deluxe",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get an Egypt visa for Egyptian Splendors - Deluxe?",
+        "answer": "Indian passport holders apply for an Egypt e-Visa / Sticker Visa prior to departure (group tours generally include Visa processing & OK-to-Board coordination). Keep at least 6 months passport validity from return date."
+      },
+      {
+        "question": "When is the ideal time to visit Cairo, Nile Cruise & Hurghada?",
+        "answer": "October to April offers comfortable 20°C–28°C daytime temperatures across Giza, Luxor, Aswan, Abu Simbel, and sunny Red Sea waters in Hurghada."
+      }
+    ],
+    "theme": "Heritage & Nile Cruise",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals (Full Board on Nile Cruise)",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Cairo (CAI) — Ex Delhi & Mumbai",
+    "batch_source": "intl_egypt_curated"
+  },
+  {
+    "id": "pkg-eg-iconic-egypt-holiday-4n5d",
+    "name": "Iconic Egypt Holiday (4N/5D)",
+    "slug": "egypt-iconic-egypt-holiday-4n5d",
+    "destination": "Cairo",
+    "destinationSlug": "egypt",
+    "state": "Egypt",
+    "stateSlug": "egypt",
+    "coveredStates": [
+      "Egypt"
+    ],
+    "coveredStateSlugs": [
+      "egypt"
+    ],
+    "coveredCities": [
+      "Cairo"
+    ],
+    "citySlugs": [
+      "cairo"
+    ],
+    "country": "Egypt",
+    "region": "Middle East & Africa",
+    "isInternational": true,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 147500,
+    "discountPrice": 165200,
+    "rating": 4.9,
+    "reviewsCount": 236,
+    "heroImage": "/destinations/verified/egypt-alexandria.jpg",
+    "gallery": [
+      "/destinations/verified/egypt-alexandria.jpg",
+      "/destinations/verified/egypt-pyramids.jpg",
+      "/destinations/verified/egypt-luxor-nile.jpg",
+      "/destinations/egypt.jpg"
+    ],
+    "highlights": [
+      "4N Cairo Stay in 4-Star Deluxe",
+      "Alexandria Day Trip",
+      "Free Dinner Cruise on the Nile River"
+    ],
+    "inclusions": [
+      "Verified 4-Star Deluxe accommodation (4N Cairo)",
+      "Round-Trip International Flights Included",
+      "Daily Breakfast & Selected Meals",
+      "Airport Transfers, Air-Conditioned Touring Coach & Licensed Egyptologist Guide",
+      "2 Activities Pyramids, Temples & Alexandria/Red Sea Excursions + Egypt Tourist Visa Assistance"
+    ],
+    "exclusions": [
+      "Optional entrance inside Great Pyramid chamber, Valley of the Kings Tutankhamun tomb, or Hot Air Balloon in Luxor unless listed",
+      "Nile cruise tipping kitty, personal expenses & beverages",
+      "TCS (5%/20% as applicable) & GST as per Government of India regulations"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cairo & Ancient Egypt Welcome",
+        "description": "Touch down at Cairo International Airport (CAI) via included return-sector flights, meet our representative for visa-on-arrival support, and transfer to your 4-Star Deluxe stay. Relax by the Nile or enjoy optional Sound & Light pyramids views.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Cairo Airport VIP Greeting & Check-in",
+          "Alexandria Day Trip"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Private / Group AC Airport Transfer in Cairo"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Full-Day Pyramids of Giza, Sphinx & Grand Egyptian Museum",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Free Dinner Cruise on the Nile River, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Free Dinner Cruise on the Nile River",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Cairo Excursions: Alexandria Day Trip",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Alexandria Day Trip, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Alexandria Day Trip",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Cairo Excursions: Free Dinner Cruise on the Nile River",
+        "description": "Immerse in Egypt's monumental heritage in Cairo featuring Free Dinner Cruise on the Nile River, Egyptologist-guided temple explorations, and curated evening experiences.",
+        "meals": [
+          "Daily Breakfast & Selected Meals"
+        ],
+        "activities": [
+          "Free Dinner Cruise on the Nile River",
+          "Cairo Guided Egyptologist Tour"
+        ],
+        "hotel": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "transfers": "Guided AC Vehicle in Cairo"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Breakfast & International Departure from Cairo",
+        "description": "Enjoy breakfast at your 4-Star Deluxe hotel in Cairo. Complete check-out, pick up papyrus or Khan El Khalili souvenirs if time permits, and transfer smoothly to Cairo International Airport (CAI).",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Departure Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Cairo Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Mercure Cairo Le Sphinx / Barcelo Cairo Pyramids / Hyatt Regency Cairo West",
+        "city": "Cairo",
+        "rating": "4-Star Deluxe",
+        "nights": 4
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get an Egypt visa for Iconic Egypt Holiday?",
+        "answer": "Indian passport holders apply for an Egypt e-Visa / Sticker Visa prior to departure (group tours generally include Visa processing & OK-to-Board coordination). Keep at least 6 months passport validity from return date."
+      },
+      {
+        "question": "When is the ideal time to visit Cairo, Nile Cruise & Hurghada?",
+        "answer": "October to April offers comfortable 20°C–28°C daytime temperatures across Giza, Luxor, Aswan, Abu Simbel, and sunny Red Sea waters in Hurghada."
+      }
+    ],
+    "theme": "Heritage & Nile Cruise",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Cairo (CAI) — Ex Delhi & Mumbai",
+    "batch_source": "intl_egypt_curated"
   }
 ]
