@@ -57,7 +57,7 @@ export const Header: React.FC = () => {
               <ChevronDown className="w-3.5 h-3.5 text-slate-400" />
             </Link>
             {activeMenu === 'holidays' && (
-              <div style={{ width: '780px' }} className="absolute top-full -left-48 lg:-left-64 pt-1 z-50">
+              <div style={{ width: '960px', maxWidth: '94vw' }} className="absolute top-full -left-48 lg:-left-64 pt-1 z-50">
                 <MegaMenuHolidays />
               </div>
             )}

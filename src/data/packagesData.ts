@@ -16,6 +16,8 @@ export interface HolidayPackage {
   destinationSlug: string;
   state?: string;
   stateSlug?: string;
+  coveredStates?: string[];
+  coveredStateSlugs?: string[];
   coveredCities?: string[];
   citySlugs?: string[];
   entryCity?: string;

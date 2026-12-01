@@ -2,8 +2,9 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { X, ChevronRight, Phone, Mail, MessageCircle, MapPin, Compass, Plane, Hotel, Gift, Briefcase, User, Sparkles, Award, Building2, BookOpen, Heart } from 'lucide-react';
+import { X, ChevronRight, ChevronDown, Phone, Mail, MessageCircle, MapPin, Compass, Plane, Hotel, Gift, Briefcase, User, Sparkles, Award, Building2, BookOpen, Heart } from 'lucide-react';
 import { Button } from '../ui/Button';
+import { INDIA_STATES_MENU, INDIA_UNION_TERRITORIES_MENU } from './MegaMenuHolidays';
 
 interface MobileNavProps {
   isOpen: boolean;
@@ -117,6 +118,49 @@ export const MobileNav: React.FC<MobileNavProps> = ({ isOpen, onClose }) => {
                 </span>
               </Link>
             </div>
+          </div>
+
+          <div className="border-t border-slate-100 pt-3">
+            <details className="group">
+              <summary className="text-[10px] uppercase font-bold text-brand-700 tracking-wider flex items-center justify-between cursor-pointer py-1.5 list-none">
+                <span>India: All 28 States &amp; 8 Territories</span>
+                <ChevronDown className="w-3.5 h-3.5 text-slate-400 group-open:rotate-180 transition-transform" />
+              </summary>
+              <div className="mt-2 space-y-3">
+                <div>
+                  <span className="text-[9px] font-bold uppercase text-slate-400 block mb-1">28 States</span>
+                  <div className="grid grid-cols-2 gap-1.5">
+                    {INDIA_STATES_MENU.map((st) => (
+                      <Link
+                        key={st.slug}
+                        href={`/holidays/${st.slug}`}
+                        prefetch={true}
+                        onClick={onClose}
+                        className="px-2 py-1.5 rounded bg-slate-50 hover:bg-brand-50 text-[11px] font-medium text-slate-700 truncate"
+                      >
+                        {st.name}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+                <div>
+                  <span className="text-[9px] font-bold uppercase text-slate-400 block mb-1">8 Union Territories</span>
+                  <div className="grid grid-cols-2 gap-1.5">
+                    {INDIA_UNION_TERRITORIES_MENU.map((ut) => (
+                      <Link
+                        key={ut.slug}
+                        href={`/holidays/${ut.slug}`}
+                        prefetch={true}
+                        onClick={onClose}
+                        className="px-2 py-1.5 rounded bg-brand-50/70 hover:bg-brand-100 text-[11px] font-semibold text-brand-700 truncate"
+                      >
+                        {ut.name}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </details>
           </div>
 
           <div className="border-t border-slate-100 pt-3">

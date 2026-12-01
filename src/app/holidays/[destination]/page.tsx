@@ -47,8 +47,49 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'ajanta', 'ellora', 'ajanta-ellora', 'aurangabad', 'nashik', 'lonar', 'trimbakeshwar', 'bhandardara', 'tarkarli', 'ganpatipule', 'kolhapur', 'badami', 'pattadakal', 'udupi', 'dandeli', 'jog-falls', 'agumbe',
     'statue-of-unity', 'kevadia', 'saputara', 'vadodara', 'dholavira', 'mandvi', 'gopalpur', 'daringbadi', 'simlipal',
     'doodhpathri', 'gurez', 'bhaderwah', 'lolab', 'bangus', 'yousmarg', 'kasauli', 'bir-billing', 'bir', 'khajjiar',
-    'ziro', 'tawang', 'bum-la', 'chettinad', 'karaikudi', 'sarnath', 'dudhwa', 'chaukori', 'munsiyari'
+    'ziro', 'tawang', 'bum-la', 'chettinad', 'karaikudi', 'sarnath', 'dudhwa', 'chaukori', 'munsiyari',
+    'himachal-pradesh', 'jammu-and-kashmir', 'dadra-and-nagar-haveli', 'dadra-and-nagar-haveli-and-daman-and-diu', 'andaman-and-nicobar', 'andaman-nicobar'
   ].some((s) => rawSlug.includes(s));
+
+  const STATE_UT_CANONICAL_MAP: Record<string, string> = {
+    'andhra-pradesh': 'andhra-pradesh', 'andhra': 'andhra-pradesh',
+    'arunachal-pradesh': 'arunachal-pradesh', 'arunachal': 'arunachal-pradesh',
+    'assam': 'assam',
+    'bihar': 'bihar',
+    'chhattisgarh': 'chhattisgarh',
+    'goa': 'goa',
+    'gujarat': 'gujarat',
+    'haryana': 'haryana',
+    'himachal-pradesh': 'himachal-pradesh', 'himachal': 'himachal-pradesh',
+    'jharkhand': 'jharkhand',
+    'karnataka': 'karnataka',
+    'kerala': 'kerala',
+    'madhya-pradesh': 'madhya-pradesh', 'mp': 'madhya-pradesh',
+    'maharashtra': 'maharashtra',
+    'manipur': 'manipur',
+    'meghalaya': 'meghalaya',
+    'mizoram': 'mizoram',
+    'nagaland': 'nagaland',
+    'odisha': 'odisha', 'orissa': 'odisha',
+    'punjab': 'punjab',
+    'rajasthan': 'rajasthan',
+    'sikkim': 'sikkim',
+    'tamil-nadu': 'tamil-nadu', 'tamilnadu': 'tamil-nadu',
+    'telangana': 'telangana',
+    'tripura': 'tripura',
+    'uttar-pradesh': 'uttar-pradesh', 'up': 'uttar-pradesh',
+    'uttarakhand': 'uttarakhand', 'uk': 'uttarakhand',
+    'west-bengal': 'west-bengal', 'bengal': 'west-bengal',
+    'andaman': 'andaman', 'andaman-and-nicobar': 'andaman', 'andaman-nicobar': 'andaman', 'nicobar': 'andaman',
+    'chandigarh': 'chandigarh',
+    'daman-and-diu': 'daman-and-diu', 'daman-diu': 'daman-and-diu', 'dadra-and-nagar-haveli': 'daman-and-diu', 'dadra-and-nagar-haveli-and-daman-and-diu': 'daman-and-diu',
+    'delhi': 'delhi', 'new-delhi': 'delhi', 'newdelhi': 'delhi', 'ncr': 'delhi',
+    'jammu-and-kashmir': 'jammu-and-kashmir', 'kashmir': 'jammu-and-kashmir', 'jammu': 'jammu-and-kashmir',
+    'ladakh': 'ladakh',
+    'lakshadweep': 'lakshadweep',
+    'puducherry': 'puducherry', 'pondicherry': 'puducherry', 'pondy': 'puducherry',
+  };
+  const canonicalStateSlug = STATE_UT_CANONICAL_MAP[rawSlug];
 
   return allCatalog.filter((p) => {
     // Strictly isolate international vs domestic routes
@@ -66,6 +107,16 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     // Direct Category match
     if (rawSlug === 'international' && p.isInternational) return true;
     if (rawSlug === 'india' && !p.isInternational) return true;
+
+    // Cross-state & City-to-State / UT Rollup Match (e.g., Ujjain -> MP, Gorakhpur + Patna -> UP & Bihar)
+    if (canonicalStateSlug && !p.isInternational) {
+      if (p.coveredStateSlugs && p.coveredStateSlugs.includes(canonicalStateSlug)) {
+        return true;
+      }
+      if (stateSlug === canonicalStateSlug) {
+        return true;
+      }
+    }
 
     // 1. Ayodhya & Varanasi multi-city package matching
     if (rawSlug === 'ayodhya-varanasi' || rawSlug === 'varanasi-ayodhya') {
