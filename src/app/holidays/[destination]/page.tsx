@@ -26,7 +26,8 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'abu-dhabi', 'sharjah', 'ras-al-khaimah', 'fujairah', 'al-ain', 'yas-island',
     'oman', 'muscat', 'jabal-akhdar', 'nizwa', 'wahiba', 'qatar', 'doha', 'alula', 'saudi-arabia', 'jeddah', 'riyadh', 'abha',
     'cairo', 'egypt', 'nile-river', 'hurghada', 'luxor', 'aswan', 'alexandria', 'esna', 'abu-simbel', 'bali', 'indonesia', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu', 'hong-kong', 'macau', 'shenzhen', 'china', 'shanghai', 'beijing', 'thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang', 'singapore', 'singapore-cruise', 'maldives', 'hulhumale', 'maafushi', 'south-ari-atoll',
-    'georgia', 'tbilisi', 'batumi', 'gudauri', 'borjomi', 'kutaisi', 'japan', 'tokyo', 'osaka', 'kyoto', 'malaysia',
+    'georgia', 'tbilisi', 'batumi', 'gudauri', 'borjomi', 'kutaisi', 'japan', 'tokyo', 'osaka', 'kyoto', 'hiroshima', 'hakone', 'sapporo', 'fukuoka', 'nagoya', 'kanazawa', 'takayama', 'kawaguchiko', 'hokkaido', 'kobe', 'mount-koya', 'matsumoto', 'hamamatsu', 'otaru', 'asahikawa', 'sendai', 'morioka', 'odawara', 'nagano', 'okayama', 'matsuyama', 'toyama', 'ikaho', 'kyushu', 'tohoku',
+    'south-korea', 'korea', 'seoul', 'busan', 'jeju', 'daegu', 'taiwan', 'taipei', 'malaysia',
     'kuala-lumpur', 'genting', 'langkawi', 'penang', 'johor-bahru', 'port-dickson', 'cameron-highlands', 'kota-kinabalu', 'perth', 'vietnam', 'hanoi', 'da-nang', 'danang', 'ho-chi-minh-city', 'ho-chi-minh', 'saigon', 'phu-quoc', 'ha-long', 'halong', 'hoi-an', 'sapa', 'dalat', 'hue', 'cambodia', 'siem-reap', 'phnom-penh', 'angkor-wat', 'pak-beng', 'vientiane', 'vang-vieng', 'philippines', 'manila', 'cebu', 'boracay', 'bohol', 'puerto-princesa', 'el-nido', 'palawan', 'nepal', 'kathmandu', 'pokhara', 'nagarkot', 'chitwan', 'muktinath', 'armenia', 'yerevan',
     'azerbaijan', 'baku', 'gabala', 'sheki', 'almaty', 'kazakhstan', 'tashkent', 'samarkand', 'bukhara', 'uzbekistan', 'south-africa', 'southafrica',
     'kruger', 'kruger-national-park', 'kenya', 'tanzania', 'morocco', 'zimbabwe', 'africa', 'nairobi', 'masai-mara', 'amboseli', 'lake-naivasha', 'lake-elementaita', 'lake-nakuru', 'mt-kenya', 'tsavo', 'diani-beach', 'samburu', 'ol-pejeta', 'aberdare', 'serengeti', 'ngorongoro', 'arusha', 'zanzibar', 'johannesburg', 'sun-city', 'port-elizabeth', 'cape-town', 'mossel-bay', 'victoria-falls', 'marrakech', 'casablanca', 'tangier', 'rabat', 'safi', 'agadir',
@@ -34,7 +35,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'cappadocia', 'antalya', 'kusadasi', 'marmaris', 'nigde', 'ankara', 'safranbolu', 'konya', 'pamukkale', 'ephesus',
     'australia', 'sydney', 'new-zealand', 'fiji', 'nadi', 'denarau', 'denarau-island', 'turkey', 'greece', 'mauritius', 'seychelles', 'mahe-island', 'praslin', 'praslin-island',
     'sri-lanka', 'colombo', 'kandy', 'bentota', 'nuwara-eliya', 'yala', 'galle', 'mirissa', 'sigiriya', 'dambulla', 'negombo', 'trincomalee', 'anuradhapura',
-    'canada', 'bhutan', 'thimphu', 'thimpu', 'paro', 'punakha', 'phuentsholing'
+    'canada', 'toronto', 'niagara-falls', 'ottawa', 'montreal', 'quebec', 'vancouver', 'banff', 'bhutan', 'thimphu', 'thimpu', 'paro', 'punakha', 'phuentsholing'
   ].some((s) => rawSlug.includes(s)) || ['uk', 'uae', 'nz', 'usa', 'nice', 'wales', 'fes', 'george'].some((code) => slugTokens.includes(code));
 
   const isDomesticSlug = [
@@ -230,9 +231,35 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       ) return true;
     }
 
-    // 4. Japan & South Korea
-    if (rawSlug === 'japan' || rawSlug === 'tokyo' || rawSlug === 'kyoto' || rawSlug === 'osaka') {
-      if (dSlug === 'japan' || dest.includes('japan') || country.includes('japan') || name.includes('japan')) return true;
+    // 4. East Asia (Japan, South Korea, Taiwan) & Canada
+    const JAPAN_CITIES = ['tokyo', 'osaka', 'kyoto', 'hiroshima', 'hakone', 'sapporo', 'fukuoka', 'nagoya', 'kanazawa', 'takayama', 'kawaguchiko', 'hokkaido', 'kobe', 'mount-koya', 'matsumoto', 'hamamatsu', 'otaru', 'asahikawa', 'sendai', 'morioka', 'odawara', 'nagano', 'okayama', 'matsuyama', 'toyama', 'ikaho', 'kyushu', 'tohoku'];
+    const KOREA_CITIES = ['seoul', 'busan', 'jeju', 'daegu'];
+    const CANADA_CITIES = ['toronto', 'niagara-falls-ca', 'niagara-falls', 'ottawa', 'montreal', 'quebec-city', 'vancouver', 'banff'];
+    if (['japan', ...JAPAN_CITIES].includes(rawSlug)) {
+      if (rawSlug === 'japan') {
+        if (dSlug === 'japan' || dest.includes('japan') || country.includes('japan') || name.includes('japan') || (p.coveredStateSlugs && p.coveredStateSlugs.includes('japan')) || (p.citySlugs && JAPAN_CITIES.some(c => p.citySlugs!.includes(c)))) return true;
+      } else {
+        const kw = rawSlug.replace(/-/g, ' ');
+        if (dSlug === rawSlug || dest.includes(kw) || name.includes(kw) || (p.citySlugs && p.citySlugs.includes(rawSlug)) || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(kw)))) return true;
+      }
+    }
+    if (['south-korea', 'korea', ...KOREA_CITIES].includes(rawSlug)) {
+      if (rawSlug === 'south-korea' || rawSlug === 'korea') {
+        if (dSlug === 'south-korea' || country.includes('korea') || dest.includes('korea') || name.includes('korea') || name.includes('seoul') || (p.coveredStateSlugs && p.coveredStateSlugs.includes('south-korea')) || (p.citySlugs && KOREA_CITIES.some(c => p.citySlugs!.includes(c)))) return true;
+      } else {
+        if (dSlug === rawSlug || dest.includes(rawSlug) || name.includes(rawSlug) || (p.citySlugs && p.citySlugs.includes(rawSlug)) || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(rawSlug)))) return true;
+      }
+    }
+    if (rawSlug === 'taiwan' || rawSlug === 'taipei') {
+      if (dSlug === 'taiwan' || country.includes('taiwan') || dest.includes('taiwan') || dest.includes('taipei') || name.includes('taiwan') || (p.coveredStateSlugs && p.coveredStateSlugs.includes('taiwan')) || (p.citySlugs && p.citySlugs.includes('taipei'))) return true;
+    }
+    if (['canada', ...CANADA_CITIES].includes(rawSlug)) {
+      if (rawSlug === 'canada') {
+        if (dSlug === 'canada' || country.includes('canada') || dest.includes('canada') || name.includes('canada') || (p.coveredStateSlugs && p.coveredStateSlugs.includes('canada'))) return true;
+      } else {
+        const kw = rawSlug.replace(/-/g, ' ');
+        if (dSlug === rawSlug || dest.includes(kw) || name.includes(kw) || (p.citySlugs && p.citySlugs.includes(rawSlug)) || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(kw)))) return true;
+      }
     }
 
     // 5. Africa (Kenya, Tanzania, Morocco, South Africa & Victoria Falls)
