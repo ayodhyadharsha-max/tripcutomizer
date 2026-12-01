@@ -29,10 +29,13 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'georgia', 'tbilisi', 'batumi', 'gudauri', 'borjomi', 'kutaisi', 'japan', 'tokyo', 'osaka', 'kyoto', 'malaysia',
     'kuala-lumpur', 'genting', 'langkawi', 'penang', 'johor-bahru', 'port-dickson', 'cameron-highlands', 'kota-kinabalu', 'perth', 'vietnam', 'hanoi', 'da-nang', 'danang', 'ho-chi-minh-city', 'ho-chi-minh', 'saigon', 'phu-quoc', 'ha-long', 'halong', 'hoi-an', 'sapa', 'dalat', 'hue', 'cambodia', 'siem-reap', 'phnom-penh', 'angkor-wat', 'pak-beng', 'vientiane', 'vang-vieng', 'philippines', 'manila', 'cebu', 'boracay', 'bohol', 'puerto-princesa', 'el-nido', 'palawan', 'nepal', 'kathmandu', 'pokhara', 'nagarkot', 'chitwan', 'muktinath', 'armenia', 'yerevan',
     'azerbaijan', 'baku', 'gabala', 'sheki', 'almaty', 'kazakhstan', 'tashkent', 'samarkand', 'bukhara', 'uzbekistan', 'south-africa', 'southafrica',
-    'kruger', 'australia', 'sydney', 'new-zealand', 'fiji', 'nadi', 'denarau', 'denarau-island', 'turkey', 'greece', 'mauritius', 'seychelles', 'mahe-island', 'praslin', 'praslin-island',
+    'kruger', 'kenya', 'tanzania', 'morocco', 'zimbabwe', 'africa', 'nairobi', 'masai-mara', 'amboseli', 'lake-naivasha', 'lake-elementaita', 'lake-nakuru', 'mt-kenya', 'tsavo', 'diani-beach', 'samburu', 'ol-pejeta', 'aberdare', 'serengeti', 'ngorongoro', 'arusha', 'zanzibar', 'johannesburg', 'sun-city', 'port-elizabeth', 'cape-town', 'victoria-falls', 'marrakech', 'casablanca', 'tangier', 'rabat', 'safi', 'agadir',
+    'jordan', 'amman', 'petra', 'dead-sea', 'wadi-rum', 'aqaba', 'jerash',
+    'cappadocia', 'antalya', 'kusadasi', 'marmaris', 'nigde', 'ankara', 'safranbolu', 'konya', 'pamukkale', 'ephesus',
+    'australia', 'sydney', 'new-zealand', 'fiji', 'nadi', 'denarau', 'denarau-island', 'turkey', 'greece', 'mauritius', 'seychelles', 'mahe-island', 'praslin', 'praslin-island',
     'sri-lanka', 'colombo', 'kandy', 'bentota', 'nuwara-eliya', 'yala', 'galle', 'mirissa', 'sigiriya', 'dambulla', 'negombo', 'trincomalee', 'anuradhapura',
     'canada', 'bhutan', 'thimphu', 'thimpu', 'paro', 'punakha', 'phuentsholing'
-  ].some((s) => rawSlug.includes(s)) || ['uk', 'uae', 'nz', 'usa', 'nice', 'wales'].some((code) => slugTokens.includes(code));
+  ].some((s) => rawSlug.includes(s)) || ['uk', 'uae', 'nz', 'usa', 'nice', 'wales', 'fes', 'george'].some((code) => slugTokens.includes(code));
 
   const isDomesticSlug = [
     'india', 'auli', 'chopta', 'tungnath', 'deoria-tal', 'nainital', 'manali', 'shimla', 'kashmir', 'srinagar', 'gulmarg', 'pahalgam', 'sonmarg', 'patnitop',
@@ -232,12 +235,34 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       if (dSlug === 'japan' || dest.includes('japan') || country.includes('japan') || name.includes('japan')) return true;
     }
 
-    // 5. South Africa Safari
-    if (rawSlug === 'south-africa' || rawSlug === 'southafrica' || rawSlug === 'kruger') {
-      if (dSlug === 'south-africa' || dest.includes('south africa') || country.includes('south africa') || name.includes('south africa')) return true;
+    // 5. Africa (Kenya, Tanzania, Morocco, South Africa & Victoria Falls)
+    const AFRICA_CITIES = [
+      'nairobi', 'masai-mara', 'lake-naivasha', 'amboseli', 'lake-elementaita', 'lake-nakuru', 'mt-kenya', 'tsavo-west', 'diani-beach', 'samburu', 'ol-pejeta-conservancy', 'aberdare-national-park',
+      'serengeti', 'ngorongoro', 'arusha', 'zanzibar',
+      'johannesburg', 'sun-city', 'port-elizabeth', 'george', 'cape-town', 'victoria-falls',
+      'marrakech', 'casablanca', 'fes', 'tangier', 'rabat', 'safi', 'agadir'
+    ];
+    if (['africa', 'south-africa', 'southafrica', 'kruger', 'kenya', 'tanzania', 'morocco', 'zimbabwe', ...AFRICA_CITIES].includes(rawSlug)) {
+      const targetAfricaKey = rawSlug === 'southafrica' || rawSlug === 'kruger' ? 'south-africa' : rawSlug.replace(/-/g, ' ');
+      if (rawSlug === 'africa') {
+        if (region.includes('africa') || (p.coveredStateSlugs && p.coveredStateSlugs.some(s => ['kenya', 'tanzania', 'morocco', 'south-africa', 'zimbabwe', 'egypt'].includes(s)))) return true;
+      } else if (['south-africa', 'southafrica', 'kruger', 'kenya', 'tanzania', 'morocco', 'zimbabwe'].includes(rawSlug)) {
+        const stSlug = rawSlug === 'southafrica' || rawSlug === 'kruger' ? 'south-africa' : rawSlug;
+        if (
+          dSlug === stSlug || country.includes(stSlug.replace(/-/g, ' ')) || dest.includes(stSlug.replace(/-/g, ' ')) || name.includes(stSlug.replace(/-/g, ' ')) ||
+          (p.coveredStateSlugs && p.coveredStateSlugs.includes(stSlug))
+        ) return true;
+      } else {
+        if (
+          dSlug === rawSlug || dest.includes(targetAfricaKey) || name.includes(targetAfricaKey) ||
+          (p.citySlugs && p.citySlugs.includes(rawSlug)) ||
+          (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(targetAfricaKey)))
+        ) return true;
+      }
     }
 
     // 6. Greece, Turkey & Mediterranean
+    const TURKEY_CITIES = ['istanbul', 'cappadocia', 'antalya', 'kusadasi', 'marmaris', 'nigde', 'ankara', 'safranbolu', 'konya', 'pamukkale', 'ephesus'];
     if (rawSlug === 'greece') {
       if (
         dSlug === 'greece' || country.includes('greece') || dest.includes('greece') || name.includes('greece') ||
@@ -245,13 +270,22 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
         (p.citySlugs && ['athens', 'mykonos', 'santorini', 'kalambaka'].some(c => p.citySlugs!.includes(c)))
       ) return true;
     }
-    if (rawSlug === 'turkey' || rawSlug === 'turkey-greece' || rawSlug === 'istanbul') {
-      if (
-        dSlug === 'turkey' || country.includes('turkey') || dest.includes('turkey') || dest.includes('istanbul') || name.includes('turkey') || name.includes('istanbul') ||
-        (rawSlug === 'turkey-greece' && (country.includes('greece') || dSlug === 'greece')) ||
-        (p.coveredStateSlugs && p.coveredStateSlugs.includes('turkey')) ||
-        (p.citySlugs && p.citySlugs.includes('istanbul'))
-      ) return true;
+    if (['turkey', 'turkey-greece', ...TURKEY_CITIES].includes(rawSlug)) {
+      const cleanTrKw = rawSlug.replace(/-/g, ' ');
+      if (rawSlug === 'turkey' || rawSlug === 'turkey-greece') {
+        if (
+          dSlug === 'turkey' || country.includes('turkey') || country.includes('turkiye') || dest.includes('turkey') || name.includes('turkey') || name.includes('turkiye') || name.includes('turkish') ||
+          (rawSlug === 'turkey-greece' && (country.includes('greece') || dSlug === 'greece')) ||
+          (p.coveredStateSlugs && p.coveredStateSlugs.includes('turkey')) ||
+          (p.citySlugs && TURKEY_CITIES.some(c => p.citySlugs!.includes(c)))
+        ) return true;
+      } else {
+        if (
+          dSlug === rawSlug || dest.includes(cleanTrKw) || name.includes(cleanTrKw) ||
+          (p.citySlugs && p.citySlugs.includes(rawSlug)) ||
+          (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(cleanTrKw)))
+        ) return true;
+      }
     }
 
     // 7. Australia, New Zealand & Fiji
@@ -586,6 +620,16 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
           (p.citySlugs && (p.citySlugs.includes(rawSlug) || (rawSlug === 'nile' && p.citySlugs.includes('nile-river')))) ||
           (p.coveredCities && p.coveredCities.some((c) => c.toLowerCase().includes(kw)))
         ) return true;
+      }
+    }
+
+    // 10i. Jordan (Amman, Petra, Dead Sea, Wadi Rum, Aqaba)
+    if (['jordan', 'amman', 'petra', 'dead-sea', 'wadi-rum', 'aqaba', 'jerash'].includes(rawSlug)) {
+      if (rawSlug === 'jordan') {
+        if (dSlug === 'jordan' || country.includes('jordan') || dest.includes('jordan') || name.includes('jordan') || (p.coveredStateSlugs && p.coveredStateSlugs.includes('jordan'))) return true;
+      } else {
+        const kw = rawSlug.replace(/-/g, ' ');
+        if (dSlug === rawSlug || dest.includes(kw) || name.includes(kw) || (p.citySlugs && p.citySlugs.includes(rawSlug)) || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(kw)))) return true;
       }
     }
 
