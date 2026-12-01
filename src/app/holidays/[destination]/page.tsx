@@ -18,7 +18,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'germany', 'austria', 'belgium', 'netherlands', 'italy', 'vatican', 'dubai',
     'abu-dhabi', 'sharjah', 'ras-al-khaimah', 'fujairah', 'al-ain', 'yas-island',
     'oman', 'muscat', 'jabal-akhdar', 'nizwa', 'wahiba', 'qatar', 'doha', 'alula', 'saudi-arabia', 'jeddah', 'riyadh', 'abha',
-    'cairo', 'egypt', 'bali', 'indonesia', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu', 'hong-kong', 'thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang', 'singapore', 'singapore-cruise', 'maldives',
+    'cairo', 'egypt', 'bali', 'indonesia', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu', 'hong-kong', 'thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang', 'singapore', 'singapore-cruise', 'maldives', 'hulhumale', 'maafushi', 'south-ari-atoll',
     'georgia', 'tbilisi', 'batumi', 'japan', 'tokyo', 'osaka', 'kyoto', 'malaysia',
     'kuala-lumpur', 'genting', 'langkawi', 'penang', 'johor-bahru', 'port-dickson', 'cameron-highlands', 'kota-kinabalu', 'perth', 'vietnam', 'hanoi', 'da-nang', 'danang', 'ho-chi-minh-city', 'ho-chi-minh', 'saigon', 'phu-quoc', 'ha-long', 'halong', 'hoi-an', 'sapa', 'dalat', 'hue', 'cambodia', 'siem-reap', 'phnom-penh', 'angkor-wat', 'pak-beng', 'vientiane', 'vang-vieng', 'philippines', 'manila', 'cebu', 'boracay', 'bohol', 'puerto-princesa', 'el-nido', 'palawan', 'nepal', 'kathmandu', 'pokhara', 'nagarkot', 'chitwan', 'muktinath', 'armenia', 'yerevan',
     'azerbaijan', 'baku', 'gabala', 'almaty', 'kazakhstan', 'south-africa', 'southafrica',
@@ -1133,8 +1133,8 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     ) return true;
 
     if (
-      rawSlug === 'maldives' && p.isInternational &&
-      (dest.includes('maldives') || name.includes('maldives') || p.id === 'pkg-intl-maldives')
+      ['maldives', 'male', 'hulhumale', 'maafushi', 'south-ari-atoll'].includes(rawSlug) && p.isInternational &&
+      (dSlug === 'maldives' || country.includes('maldives') || dest.includes('maldives') || name.includes('maldives') || (p.citySlugs && p.citySlugs.includes(rawSlug)) || p.id === 'pkg-intl-maldives')
     ) return true;
 
     return false;
