@@ -17,10 +17,11 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'international', 'europe', 'switzerland', 'swiss', 'zurich', 'lucerne', 'interlaken', 'engelberg', 'zermatt', 'st-moritz', 'montreux', 'geneva', 'chur', 'lugano', 'leysin', 'lausanne',
     'france', 'paris', 'lyon', 'reims', 'strasbourg', 'ajaccio', 'corsica', 'chambery', 'rouen', 'lourdes', 'andorra',
     'london', 'united-kingdom', 'scotland', 'england', 'britain', 'edinburgh', 'glasgow', 'manchester', 'birmingham', 'coventry', 'durham', 'inverness', 'windermere', 'cardiff', 'liverpool', 'belfast', 'dublin', 'cork', 'limerick', 'galway', 'ireland',
-    'germany', 'mannheim', 'berlin', 'frankfurt', 'munich', 'cologne', 'freiburg',
-    'austria', 'innsbruck', 'salzburg', 'vienna', 'belgium', 'brussels', 'netherlands', 'amsterdam',
+    'germany', 'mannheim', 'berlin', 'frankfurt', 'munich', 'cologne', 'freiburg', 'hannover', 'dusseldorf', 'stuttgart',
+    'austria', 'innsbruck', 'salzburg', 'vienna', 'hungary', 'budapest', 'belgium', 'brussels', 'netherlands', 'amsterdam',
     'italy', 'vatican', 'rome', 'florence', 'venice', 'milan', 'naples', 'sorrento', 'padova', 'siena', 'genoa', 'verona', 'arezzo', 'perugia', 'chiasso',
-    'prague', 'czech', 'spain', 'madrid', 'barcelona', 'girona', 'valencia', 'granada', 'seville', 'portugal', 'lisbon', 'porto', 'albufeira', 'evora', 'fatima', 'dubai',
+    'prague', 'czech', 'spain', 'madrid', 'barcelona', 'girona', 'valencia', 'granada', 'seville', 'zaragoza', 'ibiza', 'tenerife', 'portugal', 'lisbon', 'porto', 'albufeira', 'evora', 'fatima',
+    'athens', 'mykonos', 'santorini', 'kalambaka', 'istanbul', 'balkans', 'croatia', 'zagreb', 'dubrovnik', 'sarajevo', 'tirana', 'ohrid', 'dubai',
     'abu-dhabi', 'sharjah', 'ras-al-khaimah', 'fujairah', 'al-ain', 'yas-island',
     'oman', 'muscat', 'jabal-akhdar', 'nizwa', 'wahiba', 'qatar', 'doha', 'alula', 'saudi-arabia', 'jeddah', 'riyadh', 'abha',
     'cairo', 'egypt', 'bali', 'indonesia', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu', 'hong-kong', 'thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang', 'singapore', 'singapore-cruise', 'maldives', 'hulhumale', 'maafushi', 'south-ari-atoll',
@@ -137,18 +138,20 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     }
 
     // 3. Europe, Switzerland, Italy, France, UK & Schengen Countries/Cities
-    const EURO_COUNTRY_SLUGS = ['europe', 'switzerland', 'italy', 'france', 'united-kingdom', 'uk', 'scotland', 'england', 'wales', 'britain', 'netherlands', 'belgium', 'germany', 'austria', 'czech-republic', 'spain', 'portugal', 'ireland', 'andorra'];
+    const EURO_COUNTRY_SLUGS = ['europe', 'switzerland', 'italy', 'france', 'united-kingdom', 'uk', 'scotland', 'england', 'wales', 'britain', 'netherlands', 'belgium', 'germany', 'austria', 'czech-republic', 'hungary', 'spain', 'portugal', 'ireland', 'andorra', 'greece', 'turkey', 'croatia', 'balkans'];
     const SWISS_CITIES = ['zurich', 'lucerne', 'interlaken', 'engelberg', 'zermatt', 'st-moritz', 'montreux', 'geneva', 'chur', 'lugano', 'leysin', 'lausanne', 'jungfraujoch', 'bern'];
     const ITALY_CITIES = ['rome', 'florence', 'venice', 'milan', 'naples', 'sorrento', 'padova', 'siena', 'genoa', 'verona', 'arezzo', 'perugia', 'chiasso'];
     const UK_CITIES = ['london', 'liverpool', 'manchester', 'edinburgh', 'glasgow', 'inverness', 'coventry', 'durham', 'windermere', 'cardiff', 'birmingham', 'belfast'];
     const IRELAND_CITIES = ['dublin', 'cork', 'limerick', 'galway', 'belfast'];
     const FRANCE_CITIES = ['paris', 'nice', 'reims', 'strasbourg', 'ajaccio', 'lyon', 'chambery', 'rouen', 'tours', 'lourdes'];
     const PORTUGAL_CITIES = ['lisbon', 'porto', 'albufeira', 'evora', 'fatima'];
-    const SPAIN_CITIES = ['madrid', 'barcelona', 'girona-costa-brava', 'girona', 'valencia', 'granada', 'seville'];
+    const SPAIN_CITIES = ['madrid', 'barcelona', 'girona-costa-brava', 'girona', 'valencia', 'granada', 'seville', 'zaragoza', 'ibiza', 'tenerife'];
+    const GERMANY_CITIES = ['mannheim', 'berlin', 'frankfurt', 'munich', 'cologne', 'freiburg', 'hannover', 'dusseldorf', 'stuttgart'];
+    const GREECE_CITIES = ['athens', 'mykonos', 'santorini', 'kalambaka'];
+    const BALKAN_CITIES = ['zagreb', 'sarajevo', 'dubrovnik', 'tirana', 'ohrid'];
     const EURO_CITIES = [
-      ...SWISS_CITIES, ...ITALY_CITIES, ...UK_CITIES, ...IRELAND_CITIES, ...FRANCE_CITIES, ...PORTUGAL_CITIES, ...SPAIN_CITIES,
-      'dublin', 'amsterdam', 'brussels', 'mannheim', 'berlin', 'frankfurt', 'munich', 'cologne', 'freiburg',
-      'innsbruck', 'salzburg', 'vienna', 'prague', 'andorra'
+      ...SWISS_CITIES, ...ITALY_CITIES, ...UK_CITIES, ...IRELAND_CITIES, ...FRANCE_CITIES, ...PORTUGAL_CITIES, ...SPAIN_CITIES, ...GERMANY_CITIES, ...GREECE_CITIES, ...BALKAN_CITIES,
+      'dublin', 'amsterdam', 'brussels', 'innsbruck', 'salzburg', 'vienna', 'prague', 'budapest', 'istanbul', 'andorra'
     ];
     if (rawSlug === 'europe') {
       if (
@@ -179,7 +182,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
         (p.citySlugs && targetUk.some(c => p.citySlugs!.includes(c)))
       ) return true;
     }
-    if (['france', 'corsica', 'portugal', 'spain', 'ireland', 'netherlands', 'belgium', 'germany', 'austria', 'czech', 'czech-republic', 'vatican', 'andorra'].includes(rawSlug)) {
+    if (['france', 'corsica', 'portugal', 'spain', 'ireland', 'netherlands', 'belgium', 'germany', 'austria', 'czech', 'czech-republic', 'hungary', 'croatia', 'balkans', 'vatican', 'andorra'].includes(rawSlug)) {
       const targetMap: Record<string, string[]> = {
         france: FRANCE_CITIES,
         corsica: ['ajaccio'],
@@ -188,10 +191,13 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
         ireland: IRELAND_CITIES,
         netherlands: ['amsterdam'],
         belgium: ['brussels'],
-        germany: ['mannheim', 'berlin', 'frankfurt', 'munich', 'cologne', 'freiburg'],
+        germany: GERMANY_CITIES,
         austria: ['innsbruck', 'salzburg', 'vienna'],
         czech: ['prague'],
         'czech-republic': ['prague'],
+        hungary: ['budapest'],
+        croatia: ['zagreb', 'dubrovnik'],
+        balkans: BALKAN_CITIES,
         andorra: ['andorra'],
       };
       const kwList = targetMap[rawSlug] || [rawSlug];
@@ -220,9 +226,21 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       if (dSlug === 'south-africa' || dest.includes('south africa') || country.includes('south africa') || name.includes('south africa')) return true;
     }
 
-    // 6. Greece & Mediterranean
-    if (rawSlug === 'greece' || rawSlug === 'turkey-greece') {
-      if (dSlug === 'turkey' || dest.includes('turkey') || dest.includes('greece') || name.includes('turkey') || name.includes('greece')) return true;
+    // 6. Greece, Turkey & Mediterranean
+    if (rawSlug === 'greece') {
+      if (
+        dSlug === 'greece' || country.includes('greece') || dest.includes('greece') || name.includes('greece') ||
+        (p.coveredStateSlugs && p.coveredStateSlugs.includes('greece')) ||
+        (p.citySlugs && ['athens', 'mykonos', 'santorini', 'kalambaka'].some(c => p.citySlugs!.includes(c)))
+      ) return true;
+    }
+    if (rawSlug === 'turkey' || rawSlug === 'turkey-greece' || rawSlug === 'istanbul') {
+      if (
+        dSlug === 'turkey' || country.includes('turkey') || dest.includes('turkey') || dest.includes('istanbul') || name.includes('turkey') || name.includes('istanbul') ||
+        (rawSlug === 'turkey-greece' && (country.includes('greece') || dSlug === 'greece')) ||
+        (p.coveredStateSlugs && p.coveredStateSlugs.includes('turkey')) ||
+        (p.citySlugs && p.citySlugs.includes('istanbul'))
+      ) return true;
     }
 
     // 7. Australia, New Zealand & Fiji
