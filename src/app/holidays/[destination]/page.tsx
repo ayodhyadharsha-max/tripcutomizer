@@ -35,7 +35,8 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'cappadocia', 'antalya', 'kusadasi', 'marmaris', 'nigde', 'ankara', 'safranbolu', 'konya', 'pamukkale', 'ephesus',
     'australia', 'sydney', 'new-zealand', 'fiji', 'nadi', 'denarau', 'denarau-island', 'turkey', 'greece', 'mauritius', 'seychelles', 'mahe-island', 'praslin', 'praslin-island',
     'sri-lanka', 'colombo', 'kandy', 'bentota', 'nuwara-eliya', 'yala', 'galle', 'mirissa', 'sigiriya', 'dambulla', 'negombo', 'trincomalee', 'anuradhapura',
-    'canada', 'toronto', 'niagara-falls', 'ottawa', 'montreal', 'quebec', 'vancouver', 'banff', 'bhutan', 'thimphu', 'thimpu', 'paro', 'punakha', 'phuentsholing'
+    'canada', 'toronto', 'niagara-falls', 'ottawa', 'montreal', 'quebec', 'vancouver', 'banff', 'bhutan', 'thimphu', 'thimpu', 'paro', 'punakha', 'phuentsholing',
+    'united-states', 'america', 'california', 'florida', 'hawaii', 'east-coast', 'west-coast', 'new-york', 'washington-dc', 'harrisburg', 'las-vegas', 'los-angeles', 'san-luis-obispo', 'san-francisco', 'orlando', 'philadelphia', 'honolulu', 'miami', 'chicago', 'seattle', 'new-orleans', 'san-diego', 'anaheim', 'buena-park', 'boston'
   ].some((s) => rawSlug.includes(s)) || ['uk', 'uae', 'nz', 'usa', 'nice', 'wales', 'fes', 'george'].some((code) => slugTokens.includes(code));
 
   const isDomesticSlug = [
@@ -259,6 +260,21 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       } else {
         const kw = rawSlug.replace(/-/g, ' ');
         if (dSlug === rawSlug || dest.includes(kw) || name.includes(kw) || (p.citySlugs && p.citySlugs.includes(rawSlug)) || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(kw)))) return true;
+      }
+    }
+    const USA_CITIES = ['new-york', 'washington-dc', 'harrisburg', 'niagara-falls-ny', 'niagara-falls', 'las-vegas', 'los-angeles', 'san-luis-obispo', 'san-francisco', 'orlando', 'philadelphia', 'honolulu', 'miami', 'chicago', 'seattle', 'new-orleans-la', 'new-orleans', 'san-diego', 'anaheim', 'buena-park', 'boston'];
+    if (['usa', 'united-states', 'america', 'california', 'florida', 'hawaii', 'east-coast', 'west-coast', ...USA_CITIES].includes(rawSlug)) {
+      if (['usa', 'united-states', 'america'].includes(rawSlug)) {
+        if (dSlug === 'usa' || country.includes('usa') || country.includes('united states') || dest.includes('usa') || name.includes('usa') || (p.coveredStateSlugs && p.coveredStateSlugs.includes('usa')) || (p.citySlugs && USA_CITIES.some(c => p.citySlugs!.includes(c)))) return true;
+      } else if (rawSlug === 'california') {
+        if (name.includes('california') || name.includes('west coast') || (p.citySlugs && ['los-angeles', 'san-francisco', 'san-diego', 'san-luis-obispo', 'anaheim-buena-park'].some(c => p.citySlugs!.includes(c)))) return true;
+      } else if (rawSlug === 'florida') {
+        if (name.includes('florida') || (p.citySlugs && ['orlando', 'miami'].some(c => p.citySlugs!.includes(c)))) return true;
+      } else if (rawSlug === 'hawaii') {
+        if (name.includes('hawai') || (p.citySlugs && p.citySlugs.includes('honolulu'))) return true;
+      } else {
+        const kw = rawSlug.replace(/-/g, ' ');
+        if (dSlug === rawSlug || dest.includes(kw) || name.includes(kw) || (p.citySlugs && p.citySlugs.some(c => c.includes(rawSlug))) || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(kw)))) return true;
       }
     }
 
