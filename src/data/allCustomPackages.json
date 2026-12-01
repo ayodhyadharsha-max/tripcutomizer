@@ -460330,5 +460330,321 @@
     "transfersIncluded": false,
     "departureCity": "Delhi / Mumbai / Kolkata / Bengaluru (Flexible)",
     "batch_source": "intl_indochina_curated"
+  },
+  {
+    "id": "pkg-laos-capital-charm-vientiane-4n5d",
+    "name": "Capital Charm Vientiane (4N/5D)",
+    "slug": "laos-capital-charm-vientiane-4n5d",
+    "destination": "Vientiane",
+    "destinationSlug": "laos",
+    "state": "Laos",
+    "stateSlug": "laos",
+    "coveredStates": [
+      "Laos"
+    ],
+    "coveredStateSlugs": [
+      "laos"
+    ],
+    "coveredCities": [
+      "Vientiane"
+    ],
+    "citySlugs": [
+      "vientiane"
+    ],
+    "country": "Laos",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 20503,
+    "discountPrice": 22963,
+    "rating": 4.8,
+    "reviewsCount": 112,
+    "heroImage": "/destinations/verified/thailand-wat-arun.jpg",
+    "gallery": [
+      "/destinations/verified/thailand-wat-arun.jpg",
+      "/destinations/verified/vietnam-sapa.jpg",
+      "/destinations/verified/thailand-sanctuary-truth.jpg"
+    ],
+    "highlights": [
+      "4N Vientiane Stay in Verified 4-Star Deluxe Hotel",
+      "Vientiane City Tour (Pha That Luang, Patuxai & Wat Si Saket)",
+      "Airport Pickup & Drop Transfers in Private AC Vehicle",
+      "Laos e-Visa / Visa on Arrival Documentation Assistance"
+    ],
+    "inclusions": [
+      "4 Nights (4N Vientiane) accommodation in verified 4-Star Deluxe Hotel",
+      "Daily Hotel Breakfast",
+      "Private AC Airport Pickup & Drop Transfers Included",
+      "Guided Vientiane Capital City Tour covering Pha That Luang & Patuxai",
+      "Laos e-Visa / Visa on Arrival Documentation Support"
+    ],
+    "exclusions": [
+      "Laos Visa fee & optional monument/excursion tickets unless noted",
+      "International airfare from India (available upon request)",
+      "Personal expenses, laundry, beverages & TCS/GST"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Vientiane & Mekong Riverfront Sunset",
+        "description": "Arrive at Wattay International Airport (VTE), complete Visa on Arrival or e-Visa formalities, and transfer privately to your 4-star hotel. Enjoy a peaceful sunset walk along the Mekong Riverfront Night Market.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Pickup & Hotel Check-in",
+          "Mekong Night Market Leisure"
+        ],
+        "hotel": "Crowne Plaza Vientiane / Landmark Mekong Riverside",
+        "transfers": "Private AC Airport Pickup"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Vientiane Heritage City Tour: Pha That Luang & Patuxai",
+        "description": "After breakfast, embark on a guided Vientiane City Tour featuring the golden Pha That Luang stupa, Patuxai Victory Monument, Wat Si Saket, and Ho Phra Keo museum.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Vientiane City Tour",
+          "Pha That Luang & Patuxai Visit"
+        ],
+        "hotel": "Crowne Plaza Vientiane / Landmark Mekong Riverside",
+        "transfers": "Private AC Sightseeing Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Buddha Park (Xieng Khuan) & Cafe Culture Leisure",
+        "description": "Enjoy breakfast at the hotel. Opt to visit the surreal riverside sculptures of Buddha Park (Xieng Khuan) or relax at French-colonial cafes in downtown Vientiane.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Buddha Park Leisure Option",
+          "French Quarter Cafe Walk"
+        ],
+        "hotel": "Crowne Plaza Vientiane / Landmark Mekong Riverside",
+        "transfers": "On Leisure / Optional Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Morning Market Shopping & Lao Heritage Crafts",
+        "description": "After breakfast, browse Talat Sao Morning Market and COPE Visitor Centre for handicrafts, handwoven Lao silk, and local cuisine.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Talat Sao Local Market",
+          "Lao Silk & Handicraft Walk"
+        ],
+        "hotel": "Crowne Plaza Vientiane / Landmark Mekong Riverside",
+        "transfers": "On Leisure"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Departure from Vientiane",
+        "description": "After breakfast at your hotel, check out and take your private AC drop transfer to Wattay International Airport for your return flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Private Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Vientiane)",
+        "transfers": "Private AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Crowne Plaza Vientiane / Landmark Mekong Riverside",
+        "city": "Vientiane",
+        "rating": "4-Star Deluxe",
+        "nights": 4
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Laos Visa on Arrival available for Indian passport holders?",
+        "answer": "Yes! Indian passport holders get Visa on Arrival at Vientiane Wattay Airport and can also opt for Laos e-Visa prior to travel with our assistance."
+      },
+      {
+        "question": "Can we combine Vientiane with Luang Prabang via high-speed railway?",
+        "answer": "Yes, we can easily extend this itinerary with the Laos-China high-speed train to Vang Vieng and Luang Prabang."
+      }
+    ],
+    "theme": "Heritage & Culture",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Kolkata / Bengaluru (Flexible)",
+    "batch_source": "intl_indochina_curated"
+  },
+  {
+    "id": "pkg-laos-explore-the-charm-of-vientiane-5n6d",
+    "name": "Explore the Charm of Vientiane (5N/6D)",
+    "slug": "laos-explore-the-charm-of-vientiane-5n6d",
+    "destination": "Vientiane",
+    "destinationSlug": "laos",
+    "state": "Laos",
+    "stateSlug": "laos",
+    "coveredStates": [
+      "Laos"
+    ],
+    "coveredStateSlugs": [
+      "laos"
+    ],
+    "coveredCities": [
+      "Vientiane"
+    ],
+    "citySlugs": [
+      "vientiane"
+    ],
+    "country": "Laos",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 21656,
+    "discountPrice": 24255,
+    "rating": 4.8,
+    "reviewsCount": 128,
+    "heroImage": "/destinations/verified/vietnam-sapa.jpg",
+    "gallery": [
+      "/destinations/verified/vietnam-sapa.jpg",
+      "/destinations/verified/thailand-wat-arun.jpg",
+      "/destinations/verified/thailand-sanctuary-truth.jpg"
+    ],
+    "highlights": [
+      "5N Vientiane Stay in Verified 4-Star Deluxe Hotel",
+      "Vientiane City Tour (Pha That Luang, Patuxai & Wat Si Saket)",
+      "Airport Pickup & Drop Transfers in Private AC Vehicle",
+      "Laos e-Visa / Visa on Arrival Documentation Assistance"
+    ],
+    "inclusions": [
+      "5 Nights (5N Vientiane) accommodation in verified 4-Star Deluxe Hotel",
+      "Daily Hotel Breakfast",
+      "Private AC Airport Pickup & Drop Transfers Included",
+      "Guided Vientiane City Tour covering Pha That Luang & Patuxai",
+      "Laos e-Visa / Visa on Arrival Documentation Support"
+    ],
+    "exclusions": [
+      "Laos Visa fee & optional excursion tickets unless noted",
+      "International airfare from India (available upon request)",
+      "Personal expenses, laundry, beverages & TCS/GST"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Vientiane & Mekong Promenade",
+        "description": "Arrive at Wattay International Airport (VTE) and take a private AC transfer to your 4-star hotel. Spend the evening strolling along the Mekong waterfront.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Pickup & Hotel Check-in",
+          "Mekong Waterfront Walk"
+        ],
+        "hotel": "Crowne Plaza Vientiane / Landmark Mekong Riverside",
+        "transfers": "Private AC Airport Pickup"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Vientiane Full City Tour: Pha That Luang & Patuxai",
+        "description": "After breakfast, explore Vientiane's sacred monuments including Pha That Luang, Patuxai Victory Gate, Wat Si Saket, and That Dam stupa.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Vientiane City Tour",
+          "Pha That Luang & Patuxai Monument"
+        ],
+        "hotel": "Crowne Plaza Vientiane / Landmark Mekong Riverside",
+        "transfers": "Private AC Sightseeing Cab"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Buddha Park & Mekong Cultural Discovery",
+        "description": "After breakfast, enjoy a leisurely day exploring Buddha Park's 200+ sculptures or unwinding at a traditional Lao herbal sauna and spa.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Buddha Park Optional Excursion",
+          "Lao Herbal Spa Leisure"
+        ],
+        "hotel": "Crowne Plaza Vientiane / Landmark Mekong Riverside",
+        "transfers": "On Leisure"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Optional Day Excursion to Nam Ngum Lake or Vang Vieng",
+        "description": "Enjoy breakfast and take an optional day trip to emerald Nam Ngum Reservoir islands or high-speed train excursion to Vang Vieng karsts.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Nam Ngum Lake Boat Option",
+          "Riverside Sunset Leisure"
+        ],
+        "hotel": "Crowne Plaza Vientiane / Landmark Mekong Riverside",
+        "transfers": "On Leisure"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Souvenir Trails & Lao Gastronomy Evening",
+        "description": "Spend your final full day exploring Talat Sao market, French bakery lanes, and enjoying riverside dining along Fa Ngum Road.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Local Market Shopping",
+          "Fa Ngum Riverside Dining"
+        ],
+        "hotel": "Crowne Plaza Vientiane / Landmark Mekong Riverside",
+        "transfers": "On Leisure"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Departure from Vientiane",
+        "description": "After breakfast, check out from the hotel and board your private transfer to Wattay International Airport.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Private Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Vientiane)",
+        "transfers": "Private AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Crowne Plaza Vientiane / Landmark Mekong Riverside",
+        "city": "Vientiane",
+        "rating": "4-Star Deluxe",
+        "nights": 5
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Laos Visa on Arrival available for Indian passport holders?",
+        "answer": "Yes! Indian passport holders qualify for Visa on Arrival at Vientiane Wattay Airport and Laos e-Visa prior to travel."
+      },
+      {
+        "question": "Can private Vang Vieng or Luang Prabang train trips be added?",
+        "answer": "Yes, high-speed train tickets and private day transfers can be tailored to this itinerary."
+      }
+    ],
+    "theme": "Heritage & Culture",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast Included",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Kolkata / Bengaluru (Flexible)",
+    "batch_source": "intl_indochina_curated"
   }
 ]
