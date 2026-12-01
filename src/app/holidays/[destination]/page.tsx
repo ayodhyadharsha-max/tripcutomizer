@@ -718,8 +718,13 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     }
 
     if (
-      (rawSlug === 'north-east' || rawSlug === 'northeast' || rawSlug === 'sikkim') &&
-      (dest.includes('meghalaya') ||
+      (rawSlug === 'north-east' || rawSlug === 'northeast') &&
+      ((p.coveredStateSlugs &&
+        ['assam', 'meghalaya', 'arunachal-pradesh', 'nagaland', 'manipur', 'mizoram', 'tripura', 'sikkim'].some((s) =>
+          p.coveredStateSlugs!.includes(s)
+        )) ||
+        ['assam', 'meghalaya', 'arunachal-pradesh', 'nagaland', 'manipur', 'mizoram', 'tripura', 'sikkim'].includes(stateSlug) ||
+        dest.includes('meghalaya') ||
         dest.includes('kaziranga') ||
         dest.includes('tawang') ||
         dest.includes('sikkim') ||

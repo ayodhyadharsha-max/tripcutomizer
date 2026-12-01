@@ -204,14 +204,31 @@ export function HolidayListingView({
     const rawQuery = searchTerm.toLowerCase().trim();
     const allCatalog = getAllCatalogPackages();
 
-    // Guard against routes silently locking to old 50/80/130 DEMO_PACKAGES subset
-    const isOldDemoSubset =
-      Boolean(initialPackages) &&
-      (initialPackages.length === 50 || initialPackages.length === 80 || initialPackages.length === 130) &&
-      !defaultDestinationSlug;
-
-    const poolCandidates = [allCatalog, initialPackages].filter((arr) => Array.isArray(arr) && arr.length > 0);
-    const sourcePool = poolCandidates.reduce((best, curr) => (curr.length > best.length ? curr : best), allCatalog);
+    // Strictly scope sourcePool to initialPackages whenever a dedicated destination/state route (defaultDestinationSlug)
+    // is active. Only fall back to allCatalog on global hub routes (/holidays) or when no scoped packages were provided.
+    let sourcePool: HolidayPackage[] = allCatalog;
+    if (defaultDestinationSlug && Array.isArray(initialPackages) && initialPackages.length > 0) {
+      const liveByKey = new Map<string, HolidayPackage>();
+      allCatalog.forEach((p) => {
+        if (p.id) liveByKey.set(p.id.toLowerCase().trim(), p);
+        if (p.slug) liveByKey.set(p.slug.toLowerCase().trim(), p);
+      });
+      sourcePool = initialPackages.map((p) => {
+        return (
+          liveByKey.get((p.id || '').toLowerCase().trim()) ||
+          liveByKey.get((p.slug || '').toLowerCase().trim()) ||
+          p
+        );
+      });
+    } else {
+      const isOldDemoSubset =
+        Boolean(initialPackages) &&
+        (initialPackages.length === 50 || initialPackages.length === 80 || initialPackages.length === 130) &&
+        !defaultDestinationSlug;
+      if (!isOldDemoSubset && Array.isArray(initialPackages) && initialPackages.length > 0 && defaultCategory !== 'ALL' && selectedCategory === defaultCategory) {
+        sourcePool = initialPackages;
+      }
+    }
 
     const deletedIds = new Set(cloudStore.getDeletedPackageIds().map((s) => s.toLowerCase().trim()));
     const nonDeletedPool = sourcePool.filter(
