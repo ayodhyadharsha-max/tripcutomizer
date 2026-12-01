@@ -47,7 +47,13 @@ export const metadata: Metadata = {
 
 export default function ThailandPage() {
   const matchedPackages = getAllCatalogPackages().filter(
-    (p) => p.isInternational && (p.destinationSlug.toLowerCase().includes('thailand') || p.name.toLowerCase().includes('thailand'))
+    (p) =>
+      p.isInternational &&
+      (p.destinationSlug.toLowerCase().includes('thailand') ||
+        p.name.toLowerCase().includes('thailand') ||
+        p.country.toLowerCase().includes('thailand') ||
+        (p.coveredStates && p.coveredStates.some((s) => s.toLowerCase() === 'thailand')) ||
+        (p.citySlugs && ['phuket', 'krabi', 'bangkok', 'pattaya', 'koh-samui', 'chiang-mai'].some((c) => p.citySlugs!.includes(c))))
   );
 
   const faqSchema = {

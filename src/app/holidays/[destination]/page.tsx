@@ -18,7 +18,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'germany', 'austria', 'belgium', 'netherlands', 'italy', 'vatican', 'dubai',
     'abu-dhabi', 'sharjah', 'ras-al-khaimah', 'fujairah', 'al-ain', 'yas-island',
     'oman', 'muscat', 'qatar', 'doha', 'alula', 'saudi-arabia',
-    'cairo', 'egypt', 'bali', 'indonesia', 'thailand', 'phuket', 'singapore', 'maldives',
+    'cairo', 'egypt', 'bali', 'indonesia', 'thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang', 'singapore', 'maldives',
     'georgia', 'tbilisi', 'batumi', 'japan', 'tokyo', 'osaka', 'kyoto', 'malaysia',
     'kuala-lumpur', 'nepal', 'kathmandu', 'pokhara', 'muktinath', 'armenia', 'yerevan',
     'azerbaijan', 'baku', 'gabala', 'almaty', 'kazakhstan', 'south-africa', 'southafrica',
@@ -188,6 +188,34 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
           country.includes(cleanKeyword) ||
           (p.citySlugs && p.citySlugs.includes(rawSlug)) ||
           (rawSlug === 'yas-island' && (name.includes('yas island') || dest.includes('abu dhabi')))
+        ) {
+          return true;
+        }
+      }
+    }
+
+    // 10b. Thailand & Laos Cities/Islands
+    if (
+      ['thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang'].includes(rawSlug)
+    ) {
+      if (rawSlug === 'thailand') {
+        if (
+          dSlug === 'thailand' ||
+          country.includes('thailand') ||
+          dest.includes('thailand') ||
+          (p.coveredStates && p.coveredStates.some((s) => s.toLowerCase().includes('thailand'))) ||
+          (p.citySlugs && ['phuket', 'krabi', 'bangkok', 'pattaya', 'koh-samui', 'chiang-mai'].some((c) => p.citySlugs!.includes(c)))
+        ) {
+          return true;
+        }
+      } else {
+        const cleanKeyword = rawSlug.replace(/-/g, ' ');
+        if (
+          dSlug === rawSlug ||
+          dest.includes(cleanKeyword) ||
+          name.includes(cleanKeyword) ||
+          country.includes(cleanKeyword) ||
+          (p.citySlugs && p.citySlugs.includes(rawSlug))
         ) {
           return true;
         }
