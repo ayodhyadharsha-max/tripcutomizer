@@ -371,6 +371,30 @@ export function getPackageStatesInfo(pkg: HolidayPackage): {
   return { states, statesLabel, isMultiState, locationLabel };
 }
 
+/**
+ * Strips heavy detail-only fields (multi-day itinerary text, FAQs, exclusions, full gallery)
+ * from HolidayPackage objects before serializing into listing SSR payloads or summary API responses.
+ */
+export function toPackageListingSummary(pkg: HolidayPackage): HolidayPackage {
+  return {
+    ...pkg,
+    gallery: [],
+    highlights: Array.isArray(pkg.highlights) ? pkg.highlights.slice(0, 4) : [],
+    inclusions: Array.isArray(pkg.inclusions) ? pkg.inclusions.slice(0, 4) : [],
+    exclusions: [],
+    itinerary: [],
+    faqs: [],
+    hotels: Array.isArray(pkg.hotels)
+      ? pkg.hotels.slice(0, 3).map((h) => ({
+          name: h.name,
+          city: h.city,
+          rating: h.rating,
+          nights: h.nights,
+        }))
+      : [],
+  };
+}
+
 
 
 

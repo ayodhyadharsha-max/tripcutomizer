@@ -2,6 +2,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { getAllCatalogPackages } from '@/data/packageCatalog';
 import { HolidayListingView } from '@/components/holidays/HolidayListingView';
+import { toPackageListingSummary } from '@/lib/packageUtils';
 
 export const metadata: Metadata = {
   title: 'Kedarnath Badrinath Divine Yatra Package Price 2026',
@@ -86,7 +87,7 @@ export default function KedarnathPage() {
         title="Kedarnath Badrinath Divine Yatra Package Price 2026"
         subtitle="Perform sacred Do Dham Yatra covering Kedarnath Ji & Badrinath Ji with private AC transport, hotel stays & registration assistance."
         defaultDestinationSlug="kedarnath"
-        initialPackages={matchedPackages.length > 0 ? matchedPackages : getAllCatalogPackages().slice(0, 3)}
+        initialPackages={(matchedPackages.length > 0 ? matchedPackages : getAllCatalogPackages().slice(0, 3)).map(toPackageListingSummary)}
       />
     </>
   );

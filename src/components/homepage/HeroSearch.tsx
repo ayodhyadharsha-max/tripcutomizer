@@ -167,7 +167,8 @@ export const HeroSearch: React.FC = () => {
                   alt={slide.mainTitle}
                   fill
                   priority={idx === 0}
-                  fetchPriority={idx === 0 ? 'high' : 'auto'}
+                  loading={idx === 0 ? undefined : 'lazy'}
+                  fetchPriority={idx === 0 ? 'high' : 'low'}
                   sizes="(max-width: 768px) 100vw, (max-width: 1280px) 100vw, 1200px"
                   quality={idx === 0 ? 80 : 70}
                   className="object-cover"

@@ -2,6 +2,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { getAllCatalogPackages } from '@/data/packageCatalog';
 import { HolidayListingView } from '@/components/holidays/HolidayListingView';
+import { toPackageListingSummary } from '@/lib/packageUtils';
 
 export const metadata: Metadata = {
   title: 'Budget Thailand Tour Packages for Couple Under 30k 2026 | Trip Customizer',
@@ -82,7 +83,7 @@ export default function ThailandPage() {
         title="Budget Thailand Tour Package for Couple Under 30k"
         subtitle="Explore Bangkok & Pattaya with 4-star hotel stay, Coral Island speedboat tour, temple visits, and airport transfers."
         defaultDestinationSlug="thailand"
-        initialPackages={matchedPackages.length > 0 ? matchedPackages : getAllCatalogPackages().slice(0, 3)}
+        initialPackages={(matchedPackages.length > 0 ? matchedPackages : getAllCatalogPackages().slice(0, 3)).map(toPackageListingSummary)}
       />
     </>
   );

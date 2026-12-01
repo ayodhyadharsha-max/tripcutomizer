@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { HolidayPackage } from '@/data/packagesData';
 import { findCatalogPackage } from '@/data/packageCatalog';
+import { toPackageListingSummary } from '@/lib/packageUtils';
 import {
   saveServerCustomPackages,
   getServerCustomPackages,
@@ -16,6 +17,7 @@ export async function GET(req: Request) {
     const { searchParams } = new URL(req.url);
     const slug = searchParams.get('slug')?.toLowerCase().trim();
     const id = searchParams.get('id')?.toLowerCase().trim();
+    const isSummary = searchParams.get('summary') === '1' || searchParams.get('summary') === 'true';
     const queryParam = slug || id || '';
 
     // 1. Single package lookup by slug or id
@@ -46,15 +48,16 @@ export async function GET(req: Request) {
       return NextResponse.json({ success: false, error: 'Package not found' }, { status: 404 });
     }
 
-    // 2. Query all packages (master 338 packages directly from GitHub code file)
+    // 2. Query all packages (optionally trimmed to lightweight card summaries)
     const masterList = getServerCustomPackages();
+    const responsePackages = isSummary ? masterList.map(toPackageListingSummary) : masterList;
 
     return NextResponse.json(
       {
         success: true,
-        packages: masterList,
+        packages: responsePackages,
         isLegacyDeleted: true,
-        total: masterList.length,
+        total: responsePackages.length,
         source: 'server_store',
       },
       {

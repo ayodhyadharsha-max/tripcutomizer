@@ -9,7 +9,6 @@ import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { Badge } from '@/components/ui/Badge';
 import { HolidayPackage } from '@/data/packagesData';
-import { findCatalogPackage, getAllCatalogPackages } from '@/data/packageCatalog';
 import { formatCurrency } from '@/lib/utils';
 import {
   getPackageBaselineTier,
@@ -31,6 +30,36 @@ import {
   CheckCircle, XCircle, FileText, Plus, Minus, Calendar, ArrowLeft, Baby, UserCheck, AlertTriangle, Loader2,
   Pencil, Camera
 } from 'lucide-react';
+
+const FALLBACK_PACKAGE_SKELETON: HolidayPackage = {
+  id: 'pkg-loading',
+  name: 'Loading Package...',
+  slug: 'loading-package',
+  destination: 'India',
+  destinationSlug: 'india',
+  country: 'India',
+  region: 'India',
+  isInternational: false,
+  durationDays: 4,
+  durationNights: 3,
+  startingPrice: 14999,
+  rating: 4.8,
+  reviewsCount: 120,
+  heroImage: '/destinations/hero-holidays.jpg',
+  gallery: [],
+  highlights: [],
+  inclusions: [],
+  exclusions: [],
+  theme: 'Holiday Explorer',
+  hotelCategory: '4-Star Deluxe',
+  mealPlan: 'Breakfast Included',
+  flightsIncluded: false,
+  transfersIncluded: true,
+  departureCity: 'Delhi',
+  itinerary: [],
+  hotels: [],
+  faqs: [],
+};
 
 export type ChildAgeCategory = 'under5' | 'age5to9' | 'age10to14' | 'age15to17' | 'age18plus';
 
@@ -638,7 +667,7 @@ export function PackageDetailClientView({
   // Multi-tier package lookup:
   // 1. Direct check in cloudStore custom packages (browser) - guarantees user edits take immediate effect!
   // 2. initialPackage (from server SSR)
-  // 3. Exact match in catalog
+  // 3. API fetch fallback (/api/packages?slug=...) if missing from SSR
   const [activePkg, setActivePkg] = useState<HolidayPackage | null>(() => {
     if (typeof window !== 'undefined') {
       const customList = cloudStore.getCustomPackages();
@@ -647,11 +676,6 @@ export function PackageDetailClientView({
     }
 
     if (initialPackage) return initialPackage;
-
-    const found = findCatalogPackage(decodedDestParam, decodedPkgParam);
-    if (found && isStrictMatch(found)) {
-      return found;
-    }
 
     return null;
   });
@@ -703,7 +727,7 @@ export function PackageDetailClientView({
   }, [activePkg?.name]);
 
   // Safe reference for state hooks before render (strictly typed)
-  const pkg: HolidayPackage = activePkg || getAllCatalogPackages()[0];
+  const pkg: HolidayPackage = activePkg || FALLBACK_PACKAGE_SKELETON;
   const cityNightSplit = useMemo(() => deriveMultiCityNightSplit(pkg), [pkg]);
 
   // Active Main Sub-Tab State

@@ -2,6 +2,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { getAllCatalogPackages } from '@/data/packageCatalog';
 import { HolidayListingView } from '@/components/holidays/HolidayListingView';
+import { toPackageListingSummary } from '@/lib/packageUtils';
 
 export const metadata: Metadata = {
   title: 'Vietnam Customized Itinerary 7 Days Packages 2026 | Trip Customizer',
@@ -82,7 +83,7 @@ export default function VietnamPage() {
         title="Vietnam Customized Itinerary 7 Days Package"
         subtitle="Discover Hanoi, Ha Long Bay overnight cruise, Ba Na Hills Golden Bridge, Hoi An & express e-visa."
         defaultDestinationSlug="vietnam"
-        initialPackages={matchedPackages.length > 0 ? matchedPackages : getAllCatalogPackages().slice(0, 3)}
+        initialPackages={(matchedPackages.length > 0 ? matchedPackages : getAllCatalogPackages().slice(0, 3)).map(toPackageListingSummary)}
       />
     </>
   );

@@ -2,6 +2,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { getAllCatalogPackages } from '@/data/packageCatalog';
 import { HolidayListingView } from '@/components/holidays/HolidayListingView';
+import { toPackageListingSummary } from '@/lib/packageUtils';
 
 export const metadata: Metadata = {
   title: 'Char Dham Yatra Sacred Tour Package 2026 (Ayodhya & Delhi Departure) | Trip Customizer',
@@ -127,7 +128,7 @@ export default function CharDhamPage() {
         title="Char Dham Yatra Sacred Tour Package 2026 (Ayodhya & Delhi Departure)"
         subtitle="Embark on the holy 10N/11D yatra covering Yamunotri, Gangotri, Kedarnath & Badrinath with AC transport, hotel stays, and puja assistance."
         defaultDestinationSlug="char-dham"
-        initialPackages={matchedPackages.length > 0 ? matchedPackages : allCatalog.slice(0, 3)}
+        initialPackages={(matchedPackages.length > 0 ? matchedPackages : allCatalog.slice(0, 3)).map(toPackageListingSummary)}
       />
     </>
   );

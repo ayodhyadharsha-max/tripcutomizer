@@ -41,6 +41,12 @@
   scrollbar-width: none;  /* Firefox */
 }
 
+/* Defer offscreen layout & paint work for heavy below-the-fold sections */
+.defer-render-section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}
+
 /* Instant Page Navigation Loading Bar */
 @keyframes loading-bar {
   0% {

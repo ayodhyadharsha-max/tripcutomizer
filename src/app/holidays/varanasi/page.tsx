@@ -2,6 +2,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { getAllCatalogPackages } from '@/data/packageCatalog';
 import { HolidayListingView } from '@/components/holidays/HolidayListingView';
+import { toPackageListingSummary } from '@/lib/packageUtils';
 
 export const metadata: Metadata = {
   title: 'Varanasi Luxury Ganga Aarti Ghat Tour Packages 2026 | Trip Customizer',
@@ -87,7 +88,7 @@ export default function VaranasiPage() {
         title="Varanasi Luxury Ganga Aarti Ghat Tour Package"
         subtitle="Experience Shri Kashi Vishwanath Temple VIP Darshan, Reserved Ganga Aarti boat view, Morning Subah-e-Banaras & Sarnath."
         defaultDestinationSlug="varanasi"
-        initialPackages={matchedPackages.length > 0 ? matchedPackages : getAllCatalogPackages().slice(0, 3)}
+        initialPackages={(matchedPackages.length > 0 ? matchedPackages : getAllCatalogPackages().slice(0, 3)).map(toPackageListingSummary)}
       />
     </>
   );

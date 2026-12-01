@@ -8,7 +8,6 @@ import { Container } from '@/components/ui/Container';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { HolidayPackage } from '@/data/packagesData';
-import { getAllCatalogPackages } from '@/data/packageCatalog';
 import { formatCurrency } from '@/lib/utils';
 import { getPackageHotelBadgeInfo } from '@/lib/packageUtils';
 import { HolidayListingView } from '@/components/holidays/HolidayListingView';
@@ -54,7 +53,17 @@ function SearchTabSync({ onQueryFound }: { onQueryFound: () => void }) {
   return null;
 }
 
-export function tripcustomizerHolidayView() {
+export interface ThomasCookHolidayViewProps {
+  bestSellingIntl?: HolidayPackage[];
+  bestSellingIndia?: HolidayPackage[];
+  destMinPrices?: Record<string, number>;
+}
+
+export function tripcustomizerHolidayView({
+  bestSellingIntl = [],
+  bestSellingIndia = [],
+  destMinPrices = {},
+}: ThomasCookHolidayViewProps = {}) {
   // State for Trending Destinations toggle
   const [trendingCategory, setTrendingCategory] = useState<'INTERNATIONAL' | 'INDIA'>('INTERNATIONAL');
 
@@ -113,26 +122,13 @@ export function tripcustomizerHolidayView() {
 
   const currentTrending = trendingCategory === 'INTERNATIONAL' ? internationalTrending : indiaTrending;
 
-  // Best Selling Packages Data
-  const allVerifiedCatalog = getAllCatalogPackages();
-  const bestSellingIntl = allVerifiedCatalog.filter((p) => p.isInternational).slice(0, 3);
-  const bestSellingIndia = allVerifiedCatalog.filter((p) => !p.isInternational).slice(0, 3);
+  // Best Selling Packages Data (passed from server to keep client bundle tiny)
   const currentBestSelling = bestSellingCategory === 'INTERNATIONAL' ? bestSellingIntl : bestSellingIndia;
 
-  // Dynamic Starting Price Resolution Helper
+  // Dynamic Starting Price Resolution Helper (precomputed on server)
   const getDestPrice = (slug: string, fallback: number) => {
     const clean = slug.toLowerCase().trim();
-    const matched = allVerifiedCatalog.filter(
-      (p) =>
-        p.destinationSlug.toLowerCase() === clean ||
-        (p.citySlugs && p.citySlugs.includes(clean)) ||
-        (p.stateSlug && p.stateSlug.toLowerCase() === clean) ||
-        p.destination.toLowerCase().includes(clean)
-    );
-    if (matched.length > 0) {
-      return Math.min(...matched.map((p) => p.startingPrice));
-    }
-    return fallback;
+    return destMinPrices[clean] || fallback;
   };
 
   // International Holiday Region Cards (Matched 100% to live verified package starting prices)
@@ -369,7 +365,7 @@ export function tripcustomizerHolidayView() {
           </Container>
         </div>
         <HolidayListingView
-          initialPackages={getAllCatalogPackages()}
+          initialPackages={[]}
           title="Holiday Tour Packages & Destinations"
           subtitle="Discover 3,500+ curated international and domestic India tour itineraries with flights, luxury hotels & private transfers."
           badgeText="3,500+ Verified Tour Packages"

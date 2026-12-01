@@ -2,9 +2,9 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { HolidayListingView } from '@/components/holidays/HolidayListingView';
 import { getAllCatalogPackages } from '@/data/packageCatalog';
+import { toPackageListingSummary } from '@/lib/packageUtils';
 
-export const dynamic = 'force-dynamic';
-export const revalidate = 0;
+export const revalidate = 300;
 
 export const metadata: Metadata = {
   title: 'International Tour Packages 2026: 2,080+ Curated Worldwide Trips',
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
 };
 
 export default async function InternationalHolidaysPage() {
-  const initialPackages = getAllCatalogPackages().filter((p) => p.isInternational);
+  const initialPackages = getAllCatalogPackages().filter((p) => p.isInternational).map(toPackageListingSummary);
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'OfferCatalog',

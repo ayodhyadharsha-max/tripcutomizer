@@ -4,6 +4,9 @@ import { notFound } from 'next/navigation';
 import { getAllCatalogPackages } from '@/data/packageCatalog';
 import { HolidayListingView } from '@/components/holidays/HolidayListingView';
 import { AEODirectAnswerBox } from '@/components/holidays/AEODirectAnswerBox';
+import { toPackageListingSummary } from '@/lib/packageUtils';
+
+export const revalidate = 300;
 
 interface HoneymoonPageProps {
   params: {
@@ -301,7 +304,7 @@ export default function HoneymoonDestinationPage({ params }: HoneymoonPageProps)
       />
       <Suspense fallback={<div className="min-h-screen bg-slate-900 py-20 text-center text-white font-bold">Loading Honeymoon Packages...</div>}>
         <HolidayListingView
-          initialPackages={displayPackages.slice(0, 12)}
+          initialPackages={displayPackages.slice(0, 12).map(toPackageListingSummary)}
           title={`${destName} Honeymoon Packages`}
           subtitle={`Romantic Couple Escapes in ${destName} with luxury resorts, candlelight dinners, private cabs & 24x7 honeymoon support.`}
           badgeText={`${destName} Couple Specials & Honeymoon Offers`}

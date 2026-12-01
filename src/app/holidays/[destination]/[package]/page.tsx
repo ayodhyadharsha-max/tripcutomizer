@@ -5,8 +5,7 @@ import { findCatalogPackage } from '@/data/packageCatalog';
 import { findServerPackage } from '@/lib/serverPackageStore';
 import { PackageDetailClientView } from '@/components/holidays/PackageDetailClientView';
 
-export const dynamic = 'force-dynamic';
-export const revalidate = 0;
+export const revalidate = 300;
 
 const getMatchedPackage = cache(async (destinationParam: string, packageParam: string): Promise<HolidayPackage | null> => {
   const decodedPkgParam = decodeURIComponent(packageParam || '').toLowerCase().trim();

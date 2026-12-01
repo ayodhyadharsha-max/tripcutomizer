@@ -1,6 +1,10 @@
 import React, { Suspense } from 'react';
 import type { Metadata } from 'next';
 import { ThomasCookHolidayView } from '@/components/holidays/ThomasCookHolidayView';
+import { getAllCatalogPackages } from '@/data/packageCatalog';
+import { toPackageListingSummary } from '@/lib/packageUtils';
+
+export const revalidate = 300;
 
 export const metadata: Metadata = {
   title: 'Customized Tour Packages 2026: Domestic & International Holidays | Trip Customizer',
@@ -30,6 +34,29 @@ export const metadata: Metadata = {
 };
 
 export default function HolidayListingPage() {
+  const allCatalog = getAllCatalogPackages();
+  const bestSellingIntl = allCatalog.filter((p) => p.isInternational).slice(0, 3).map(toPackageListingSummary);
+  const bestSellingIndia = allCatalog.filter((p) => !p.isInternational).slice(0, 3).map(toPackageListingSummary);
+  const showcaseSlugs = [
+    'switzerland', 'europe', 'singapore', 'bali', 'japan', 'australia', 'dubai', 'turkey',
+    'south-africa', 'egypt', 'usa', 'kashmir', 'himachal', 'uttarakhand', 'ayodhya',
+    'kerala', 'coorg', 'tamilnadu', 'sikkim', 'north-east', 'puri', 'rajasthan',
+    'goa', 'gujarat', 'bhutan', 'nepal', 'sri-lanka',
+  ];
+  const destMinPrices: Record<string, number> = {};
+  showcaseSlugs.forEach((slug) => {
+    const matched = allCatalog.filter(
+      (p) =>
+        p.destinationSlug.toLowerCase() === slug ||
+        (p.citySlugs && p.citySlugs.includes(slug)) ||
+        (p.stateSlug && p.stateSlug.toLowerCase() === slug) ||
+        p.destination.toLowerCase().includes(slug)
+    );
+    if (matched.length > 0) {
+      destMinPrices[slug] = Math.min(...matched.map((p) => p.startingPrice));
+    }
+  });
+
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'OfferCatalog',
@@ -81,7 +108,11 @@ export default function HolidayListingPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <Suspense fallback={<div className="min-h-screen bg-slate-900 py-20 text-center text-white font-bold">Loading holiday packages...</div>}>
-        <ThomasCookHolidayView />
+        <ThomasCookHolidayView
+          bestSellingIntl={bestSellingIntl}
+          bestSellingIndia={bestSellingIndia}
+          destMinPrices={destMinPrices}
+        />
       </Suspense>
     </>
   );

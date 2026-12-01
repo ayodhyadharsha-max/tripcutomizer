@@ -148,7 +148,7 @@ export const TrendingEditorialGuides: React.FC = () => {
           <div className="flex items-center gap-3 shrink-0 self-start sm:self-auto">
             <Link
               href="/blog"
-              prefetch={true}
+              prefetch={false}
               className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-700 hover:text-amber-800 transition-colors mr-1 group"
             >
               <span>View All ({editorialGuides.length})</span>
@@ -254,7 +254,7 @@ export const TrendingEditorialGuides: React.FC = () => {
                       <span className="font-semibold text-slate-500">{guide.duration}</span>
                       <Link
                         href={`/blog/${guide.slug}`}
-                        prefetch={true}
+                        prefetch={false}
                         className="inline-flex items-center gap-1 font-bold text-amber-700 hover:text-amber-800"
                       >
                         <span>Read &rarr;</span>

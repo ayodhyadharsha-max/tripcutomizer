@@ -7,9 +7,9 @@ import { getServerCustomPackages } from '@/lib/serverPackageStore';
 import { getAllProgrammaticPackages } from '@/data/programmaticPackages';
 import { HolidayListingView } from '@/components/holidays/HolidayListingView';
 import { AEODirectAnswerBox } from '@/components/holidays/AEODirectAnswerBox';
+import { toPackageListingSummary } from '@/lib/packageUtils';
 
-export const dynamic = 'force-dynamic';
-export const revalidate = 0;
+export const revalidate = 300;
 
 function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typeof getAllCatalogPackages>) {
   const slugTokens = rawSlug.split('-');
@@ -1124,7 +1124,7 @@ export default function DestinationListingPage({ params }: { params: { destinati
       />
       <Suspense fallback={<div className="min-h-screen bg-slate-900 py-20 text-center text-white font-bold">Loading holiday packages...</div>}>
         <HolidayListingView
-          initialPackages={displayPackages}
+          initialPackages={displayPackages.map(toPackageListingSummary)}
           title={`${destName} Tour Packages`}
           subtitle={`Explore handcrafted ${destName} holiday packages with flights, luxury hotels, private cabs & 24x7 travel support.`}
           badgeText={`${destName} Verified Itineraries`}

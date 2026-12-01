@@ -8,7 +8,6 @@ import { Container } from '@/components/ui/Container';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 import { HolidayPackage } from '@/data/packagesData';
-import { getAllCatalogPackages } from '@/data/packageCatalog';
 import { formatCurrency } from '@/lib/utils';
 import { getPackageHotelBadgeInfo, getPackageStatesInfo } from '@/lib/packageUtils';
 import { cloudStore } from '@/lib/cloudStore';
@@ -182,6 +181,27 @@ export function HolidayListingView({
   const PAGE_SIZE = 24;
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [liveCatalogVersion, setLiveCatalogVersion] = useState(0);
+  const [fetchedCatalog, setFetchedCatalog] = useState<HolidayPackage[] | null>(null);
+
+  const needsFullCatalog =
+    !defaultDestinationSlug &&
+    (initialPackages.length === 0 || (defaultCategory !== 'ALL' && selectedCategory !== defaultCategory));
+
+  React.useEffect(() => {
+    if (!needsFullCatalog || fetchedCatalog !== null) return;
+    let cancelled = false;
+    fetch('/api/packages?summary=1')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!cancelled && data?.success && Array.isArray(data.packages)) {
+          setFetchedCatalog(data.packages);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [needsFullCatalog, fetchedCatalog]);
 
   React.useEffect(() => {
     const handleUpdate = () => {
@@ -202,17 +222,31 @@ export function HolidayListingView({
 
   const filteredPackages = useMemo(() => {
     const rawQuery = searchTerm.toLowerCase().trim();
-    const allCatalog = getAllCatalogPackages();
+    const clientCustom = typeof window !== 'undefined' ? cloudStore.getCustomPackages() : [];
+    const liveByKey = new Map<string, HolidayPackage>();
+    (fetchedCatalog || []).forEach((p) => {
+      if (p.id) liveByKey.set(p.id.toLowerCase().trim(), p);
+      if (p.slug) liveByKey.set(p.slug.toLowerCase().trim(), p);
+    });
+    clientCustom.forEach((p) => {
+      if (p.id) liveByKey.set(p.id.toLowerCase().trim(), p);
+      if (p.slug) liveByKey.set(p.slug.toLowerCase().trim(), p);
+    });
 
     // Strictly scope sourcePool to initialPackages whenever a dedicated destination/state route (defaultDestinationSlug)
-    // is active. Only fall back to allCatalog on global hub routes (/holidays) or when no scoped packages were provided.
-    let sourcePool: HolidayPackage[] = allCatalog;
+    // is active. Only use fetched full catalog summaries on global hub routes or when widening category filters.
+    let sourcePool: HolidayPackage[] = initialPackages;
     if (defaultDestinationSlug && Array.isArray(initialPackages) && initialPackages.length > 0) {
-      const liveByKey = new Map<string, HolidayPackage>();
-      allCatalog.forEach((p) => {
-        if (p.id) liveByKey.set(p.id.toLowerCase().trim(), p);
-        if (p.slug) liveByKey.set(p.slug.toLowerCase().trim(), p);
+      sourcePool = initialPackages.map((p) => {
+        return (
+          liveByKey.get((p.id || '').toLowerCase().trim()) ||
+          liveByKey.get((p.slug || '').toLowerCase().trim()) ||
+          p
+        );
       });
+    } else if (needsFullCatalog && fetchedCatalog && fetchedCatalog.length > 0) {
+      sourcePool = [...clientCustom, ...fetchedCatalog];
+    } else if (Array.isArray(initialPackages) && initialPackages.length > 0) {
       sourcePool = initialPackages.map((p) => {
         return (
           liveByKey.get((p.id || '').toLowerCase().trim()) ||
@@ -221,13 +255,7 @@ export function HolidayListingView({
         );
       });
     } else {
-      const isOldDemoSubset =
-        Boolean(initialPackages) &&
-        (initialPackages.length === 50 || initialPackages.length === 80 || initialPackages.length === 130) &&
-        !defaultDestinationSlug;
-      if (!isOldDemoSubset && Array.isArray(initialPackages) && initialPackages.length > 0 && defaultCategory !== 'ALL' && selectedCategory === defaultCategory) {
-        sourcePool = initialPackages;
-      }
+      sourcePool = clientCustom;
     }
 
     const deletedIds = new Set(cloudStore.getDeletedPackageIds().map((s) => s.toLowerCase().trim()));
@@ -460,6 +488,8 @@ export function HolidayListingView({
     });
   }, [
     initialPackages,
+    fetchedCatalog,
+    needsFullCatalog,
     isFilterModified,
     defaultCategory,
     defaultDestinationSlug,
@@ -809,8 +839,14 @@ export function HolidayListingView({
               </div>
             </div>
 
-            {/* Zero Results State */}
+            {/* Loading / Zero Results State */}
             {filteredPackages.length === 0 ? (
+              needsFullCatalog && fetchedCatalog === null ? (
+                <div className="bg-white p-12 rounded-3xl text-center border border-slate-200 shadow-xs">
+                  <p className="text-slate-700 text-sm font-bold mb-1">Loading tour packages...</p>
+                  <p className="text-slate-400 text-xs">Fetching verified holiday itineraries for you.</p>
+                </div>
+              ) : (
               <div className="bg-white p-12 rounded-3xl text-center border border-slate-200 shadow-xs">
                 <p className="text-slate-700 text-sm font-bold mb-2">No tour packages match your filters.</p>
                 <p className="text-slate-400 text-xs mb-4">Try adjusting your budget slider, theme selection, or region keywords.</p>
@@ -823,6 +859,7 @@ export function HolidayListingView({
                   Reset All Filters
                 </Button>
               </div>
+              )
             ) : (
               /* Packages Listing Array */
               <div className="space-y-6">
@@ -836,7 +873,7 @@ export function HolidayListingView({
                   <Card
                     key={pkg.id}
                     hoverable
-                    className="border-slate-200 overflow-hidden group bg-white rounded-3xl shadow-sm transition-all"
+                    className={`border-slate-200 overflow-hidden group bg-white rounded-3xl shadow-sm transition-all ${idx >= 4 ? 'defer-render-section' : ''}`}
                   >
                     <div className="grid grid-cols-1 md:grid-cols-12">
                       {/* Image Thumbnail */}
@@ -846,7 +883,8 @@ export function HolidayListingView({
                           alt={pkg.name}
                           fill
                           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 25vw"
-                          priority={idx < 4}
+                          priority={idx === 0}
+                          loading={idx === 0 ? undefined : idx < 3 ? 'eager' : 'lazy'}
                           className="object-cover group-hover:scale-105 transition-transform duration-500"
                         />
                         <div className="absolute top-3 left-3 bg-brand-900/90 backdrop-blur-xs text-white text-[10px] font-bold px-2.5 py-1 rounded-full shadow-xs">

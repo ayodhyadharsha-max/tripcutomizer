@@ -33,7 +33,7 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="relative bg-brand-900 text-slate-300 text-xs">
+    <footer className="relative bg-brand-900 text-slate-300 text-xs defer-render-section">
       {/* Overlapping "Stay in the Loop!" Newsletter Card */}
       <Container className="relative z-20">
         <div className="bg-brand-950 rounded-2xl sm:rounded-3xl p-6 sm:p-10 border border-white/10 shadow-2xl relative overflow-hidden -mb-16">

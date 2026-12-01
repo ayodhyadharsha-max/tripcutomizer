@@ -259,35 +259,40 @@ export default function Home() {
       {/* Download App Banner with Scanner & APK Download Buttons */}
       <AppDownloadBanner />
 
-      {/* Tourism Board Recommends */}
-      <TourismBoardSection />
+      {/* Below-the-fold sections deferred via CSS content-visibility for instant initial render */}
+      <div className="defer-render-section">
+        {/* Tourism Board Recommends */}
+        <TourismBoardSection />
 
-      {/* Curated Specials */}
-      <SpecialsSection />
+        {/* Curated Specials */}
+        <SpecialsSection />
 
-      {/* Top Flight Routes */}
-      <FlightPromotions />
+        {/* Top Flight Routes */}
+        <FlightPromotions />
 
-      {/* Explore Hotel Stays */}
-      <HotelStaysSection />
+        {/* Explore Hotel Stays */}
+        <HotelStaysSection />
 
-      {/* Why Choose Us */}
-      <WhyChooseUs />
+        {/* Why Choose Us */}
+        <WhyChooseUs />
+      </div>
 
-      {/* Trending Editorial Guides & Peak Season Festivals */}
-      <TrendingEditorialGuides />
+      <div className="defer-render-section">
+        {/* Trending Editorial Guides & Peak Season Festivals */}
+        <TrendingEditorialGuides />
 
-      {/* Travel Insights / Insta Moments */}
-      <TravelInsights />
+        {/* Travel Insights / Insta Moments */}
+        <TravelInsights />
 
-      {/* Trust Metrics & FAQs */}
-      <TestimonialsMetrics />
+        {/* Trust Metrics & FAQs */}
+        <TestimonialsMetrics />
 
-      {/* AEO & GEO Structured FAQ Section */}
-      <HomepageFAQ />
+        {/* AEO & GEO Structured FAQ Section */}
+        <HomepageFAQ />
 
-      {/* SEO Tour Package Tag Directory (Tours and Travel Agency – tripcustomizer) */}
-      <SEOTagDirectory />
+        {/* SEO Tour Package Tag Directory (Tours and Travel Agency – tripcustomizer) */}
+        <SEOTagDirectory />
+      </div>
     </div>
   );
 }

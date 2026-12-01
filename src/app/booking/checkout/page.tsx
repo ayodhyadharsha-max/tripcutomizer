@@ -12,7 +12,6 @@ import { useAuth } from '@/context/AuthContext';
 import { cloudStore, CustomerBooking } from '@/lib/cloudStore';
 import { sendWeb3FormLead } from '@/lib/web3forms';
 import { HolidayPackage } from '@/data/packagesData';
-import { findCatalogPackage, getAllCatalogPackages } from '@/data/packageCatalog';
 
 export default function BookingCheckoutPage() {
   const { user, login } = useAuth();
@@ -46,25 +45,20 @@ export default function BookingCheckoutPage() {
         return;
       }
 
+      const customPackages = cloudStore.getCustomPackages();
       let matched: HolidayPackage | undefined = undefined;
       if (slug) {
-        matched = findCatalogPackage(slug);
-        if (!matched && dest) {
-          matched = findCatalogPackage(dest, slug);
-        }
-        if (!matched) {
-          const s = slug.toLowerCase();
-          matched = getAllCatalogPackages().find((p) =>
-            p.slug.toLowerCase() === s ||
-            p.destinationSlug.toLowerCase() === s ||
-            p.destination.toLowerCase().includes(s) ||
-            p.name.toLowerCase().includes(s)
-          );
-        }
+        const s = slug.toLowerCase();
+        matched = customPackages.find((p) =>
+          p.slug.toLowerCase() === s ||
+          p.destinationSlug.toLowerCase() === s ||
+          p.destination.toLowerCase().includes(s) ||
+          p.name.toLowerCase().includes(s)
+        );
       }
 
       if (!matched && title) {
-        matched = getAllCatalogPackages().find((p) => p.name.toLowerCase().includes(title.toLowerCase()));
+        matched = customPackages.find((p) => p.name.toLowerCase().includes(title.toLowerCase()));
       }
 
       const parsedUrlPrice = priceStr ? parseInt(priceStr, 10) : null;
@@ -90,6 +84,23 @@ export default function BookingCheckoutPage() {
           travelersCount: travelersCount,
         });
         setHasBookingContext(true);
+      } else if (slug) {
+        setHasBookingContext(true);
+        fetch(`/api/packages?slug=${encodeURIComponent(slug)}`)
+          .then((r) => (r.ok ? r.json() : null))
+          .then((data) => {
+            if (data?.success && data.package) {
+              const apiPkg: HolidayPackage = data.package;
+              setPkgInfo({
+                name: apiPkg.name,
+                destination: apiPkg.destination,
+                duration: `${apiPkg.durationDays} Days / ${apiPkg.durationNights} Nights`,
+                pricePerPerson: parsedUrlPrice && parsedUrlPrice > 0 ? parsedUrlPrice : apiPkg.startingPrice,
+                travelersCount,
+              });
+            }
+          })
+          .catch(() => {});
       } else {
         setHasBookingContext(false);
       }

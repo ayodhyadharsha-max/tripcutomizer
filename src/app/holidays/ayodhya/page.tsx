@@ -2,6 +2,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { getAllCatalogPackages } from '@/data/packageCatalog';
 import { HolidayListingView } from '@/components/holidays/HolidayListingView';
+import { toPackageListingSummary } from '@/lib/packageUtils';
 
 export const metadata: Metadata = {
   title: 'Ayodhya Ram Mandir VIP Darshan Tour Packages 2026 | Trip Customizer',
@@ -83,7 +84,7 @@ export default function AyodhyaPage() {
         title="Ayodhya Ram Mandir VIP Darshan Tour Package"
         subtitle="Experience Ram Janmabhoomi VIP Darshan, Hanuman Garhi, Saryu River Aarti, 4-star accommodation, and private AC transfers."
         defaultDestinationSlug="ayodhya"
-        initialPackages={matchedPackages.length > 0 ? matchedPackages : getAllCatalogPackages().slice(0, 3)}
+        initialPackages={(matchedPackages.length > 0 ? matchedPackages : getAllCatalogPackages().slice(0, 3)).map(toPackageListingSummary)}
       />
     </>
   );
