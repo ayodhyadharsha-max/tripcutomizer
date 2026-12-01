@@ -22,7 +22,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'georgia', 'tbilisi', 'batumi', 'japan', 'tokyo', 'osaka', 'kyoto', 'malaysia',
     'kuala-lumpur', 'genting', 'langkawi', 'penang', 'johor-bahru', 'port-dickson', 'cameron-highlands', 'kota-kinabalu', 'perth', 'vietnam', 'hanoi', 'da-nang', 'danang', 'ho-chi-minh-city', 'ho-chi-minh', 'saigon', 'phu-quoc', 'ha-long', 'halong', 'hoi-an', 'sapa', 'dalat', 'hue', 'cambodia', 'siem-reap', 'phnom-penh', 'angkor-wat', 'pak-beng', 'vientiane', 'vang-vieng', 'philippines', 'manila', 'cebu', 'boracay', 'bohol', 'puerto-princesa', 'el-nido', 'palawan', 'nepal', 'kathmandu', 'pokhara', 'nagarkot', 'chitwan', 'muktinath', 'armenia', 'yerevan',
     'azerbaijan', 'baku', 'gabala', 'almaty', 'kazakhstan', 'south-africa', 'southafrica',
-    'kruger', 'australia', 'new-zealand', 'turkey', 'greece', 'mauritius', 'seychelles',
+    'kruger', 'australia', 'sydney', 'new-zealand', 'fiji', 'nadi', 'denarau', 'denarau-island', 'turkey', 'greece', 'mauritius', 'seychelles', 'mahe-island', 'praslin', 'praslin-island',
     'sri-lanka', 'colombo', 'kandy', 'bentota', 'nuwara-eliya', 'yala', 'galle', 'mirissa', 'sigiriya', 'dambulla', 'negombo', 'trincomalee', 'anuradhapura',
     'canada', 'bhutan', 'thimphu', 'thimpu', 'paro', 'punakha', 'phuentsholing'
   ].some((s) => rawSlug.includes(s)) || ['uk', 'uae', 'nz', 'usa'].some((code) => slugTokens.includes(code));
@@ -151,9 +151,45 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       if (dSlug === 'turkey' || dest.includes('turkey') || dest.includes('greece') || name.includes('turkey') || name.includes('greece')) return true;
     }
 
-    // 7. Australia & New Zealand
+    // 7. Australia, New Zealand & Fiji
     if (rawSlug === 'new-zealand' || rawSlug === 'nz') {
       if (dSlug === 'australia' || dest.includes('australia') || dest.includes('new zealand') || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes('auckland') || c.toLowerCase().includes('queenstown')))) return true;
+    }
+    if (rawSlug === 'australia' || rawSlug === 'sydney') {
+      if (
+        dSlug === 'australia' ||
+        country.includes('australia') ||
+        dest.includes('australia') ||
+        dest.includes(rawSlug) ||
+        name.includes(rawSlug) ||
+        (p.citySlugs && p.citySlugs.includes(rawSlug))
+      ) return true;
+    }
+    if (['fiji', 'nadi', 'denarau', 'denarau-island'].includes(rawSlug)) {
+      const cleanFijiKw = rawSlug.replace(/-/g, ' ');
+      if (
+        dSlug === 'fiji' ||
+        country.includes('fiji') ||
+        dest.includes('fiji') ||
+        name.includes('fiji') ||
+        dest.includes(cleanFijiKw) ||
+        (p.citySlugs && (p.citySlugs.includes(rawSlug) || (rawSlug === 'denarau' && p.citySlugs.includes('denarau-island'))))
+      ) return true;
+    }
+    if (['seychelles', 'mahe', 'mahe-island', 'praslin', 'praslin-island'].includes(rawSlug)) {
+      const cleanSeyKw = rawSlug.replace(/-/g, ' ');
+      if (
+        dSlug === 'seychelles' ||
+        country.includes('seychelles') ||
+        dest.includes('seychelles') ||
+        name.includes('seychelles') ||
+        dest.includes(cleanSeyKw) ||
+        (p.citySlugs && (
+          p.citySlugs.includes(rawSlug) ||
+          (rawSlug === 'mahe' && p.citySlugs.includes('mahe-island')) ||
+          (rawSlug === 'praslin' && p.citySlugs.includes('praslin-island'))
+        ))
+      ) return true;
     }
 
     // 8. Nepal & Bhutan
