@@ -17,7 +17,8 @@ import {
   isPremiumPackage,
   getPackageAllowedTiers,
   getPackageTierPrices,
-  getPackageTierHotels
+  getPackageTierHotels,
+  getPackageStatesInfo
 } from '@/lib/packageUtils';
 import { useAuth } from '@/context/AuthContext';
 import { cloudStore, CoTraveller } from '@/lib/cloudStore';
@@ -1979,6 +1980,21 @@ export function PackageDetailClientView({
           <Link href={`/holidays/${pkg.destinationSlug}`} className="hover:text-brand-600 transition-colors">
             {pkg.destination} Packages
           </Link>
+          {getPackageStatesInfo(pkg).states.length > 0 && (
+            <>
+              <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+              <div className="flex flex-wrap items-center gap-1">
+                {getPackageStatesInfo(pkg).states.map((st, idx) => (
+                  <React.Fragment key={st.slug}>
+                    <Link href={`/holidays/${st.slug}`} className="hover:text-brand-600 transition-colors font-semibold">
+                      {st.name}
+                    </Link>
+                    {idx < getPackageStatesInfo(pkg).states.length - 1 && <span>&amp;</span>}
+                  </React.Fragment>
+                ))}
+              </div>
+            </>
+          )}
           <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
           <span className="font-bold text-slate-800 line-clamp-1">{pkg.name}</span>
         </nav>
@@ -1990,6 +2006,16 @@ export function PackageDetailClientView({
             <span className="bg-slate-900 text-white font-black text-xs px-3 py-1 rounded-full uppercase tracking-wider">
               {pkg.durationNights}N / {pkg.durationDays}D
             </span>
+            {getPackageStatesInfo(pkg).states.map((st) => (
+              <Link
+                key={st.slug}
+                href={`/holidays/${st.slug}`}
+                className="bg-brand-50 text-brand-700 border border-brand-200 hover:bg-brand-100 font-bold text-xs px-3 py-1 rounded-full flex items-center space-x-1 transition-colors"
+              >
+                <MapPin className="w-3 h-3 text-brand-600" />
+                <span>{st.name}</span>
+              </Link>
+            ))}
             <span className="bg-amber-100 text-amber-900 border border-amber-300 font-bold text-xs px-3 py-1 rounded-full flex items-center space-x-1">
               <Sparkles className="w-3 h-3 text-amber-600 fill-amber-500" />
               <span>Customized Tour</span>

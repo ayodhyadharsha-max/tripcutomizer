@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/Button';
 import { HolidayPackage } from '@/data/packagesData';
 import { cloudStore } from '@/lib/cloudStore';
 import { formatCurrency } from '@/lib/utils';
+import { toStateSlug } from '@/lib/packageUtils';
 import {
   X,
   Sparkles,
@@ -95,6 +96,7 @@ export function QuickPackageCreatorModal({
   // 1. Basic Package Details
   const [name, setName] = useState('');
   const [destination, setDestination] = useState('Ayodhya');
+  const [coveredStatesInput, setCoveredStatesInput] = useState('Uttar Pradesh');
   const [durationDays, setDurationDays] = useState(5);
   const [durationNights, setDurationNights] = useState(4);
   const [baselineTier, setBaselineTier] = useState<'3-Star Standard' | '4-Star Deluxe' | '5-Star Luxury'>('3-Star Standard');
@@ -311,6 +313,11 @@ export function QuickPackageCreatorModal({
     if (packageToEdit && isOpen) {
       setName(packageToEdit.name || '');
       setDestination(packageToEdit.destination || 'Andhra Pradesh');
+      setCoveredStatesInput(
+        packageToEdit.coveredStates && packageToEdit.coveredStates.length > 0
+          ? packageToEdit.coveredStates.join(', ')
+          : packageToEdit.state || packageToEdit.destination || ''
+      );
       setDurationDays(packageToEdit.durationDays || 5);
       setDurationNights(packageToEdit.durationNights || Math.max(0, (packageToEdit.durationDays || 5) - 1));
 
@@ -903,14 +910,26 @@ Morning breakfast, check out from hotel and transfer smoothly to airport/railway
         }
       }
 
+      const parsedStatesList = coveredStatesInput
+        .split(/\s*[,&]\s*/)
+        .map((s) => s.trim())
+        .filter(Boolean);
+      const finalCoveredStates =
+        parsedStatesList.length > 0 ? parsedStatesList : [destination.trim()];
+      const finalCoveredStateSlugs = Array.from(
+        new Set(finalCoveredStates.map((s) => toStateSlug(s)))
+      );
+
       const newPackage: HolidayPackage = {
         id: targetId,
         slug: targetSlug,
         name: name.trim(),
         destination: destination.trim(),
         destinationSlug: destinationSlug,
-        state: destination.trim(),
-        stateSlug: destinationSlug,
+        state: finalCoveredStates.join(' & '),
+        stateSlug: finalCoveredStateSlugs[0] || destinationSlug,
+        coveredStates: finalCoveredStates,
+        coveredStateSlugs: finalCoveredStateSlugs,
         country: packageToEdit?.country || 'India',
         region: packageToEdit?.region || 'India',
         isInternational: Boolean(packageToEdit?.isInternational),
@@ -1073,13 +1092,26 @@ Morning breakfast, check out from hotel and transfer smoothly to airport/railway
                   </div>
 
                   <div className="md:col-span-4">
-                    <label className="block text-[11px] font-bold text-slate-700 mb-1">State / Destination *</label>
+                    <label className="block text-[11px] font-bold text-slate-700 mb-1">Primary Destination *</label>
                     <input
                       type="text"
                       required
-                      placeholder="e.g. Andhra Pradesh, Kerala, Kashmir"
+                      placeholder="e.g. Ayodhya & Varanasi, Ujjain"
                       value={destination}
                       onChange={(e) => setDestination(e.target.value)}
+                      className="w-full bg-white border border-slate-200 rounded-xl px-3 py-2 text-slate-900 font-semibold focus:outline-none focus:border-brand-500"
+                    />
+                  </div>
+
+                  <div className="md:col-span-12">
+                    <label className="block text-[11px] font-bold text-slate-700 mb-1">
+                      Covered State(s) / Union Territory (comma-separated for multi-state packages)
+                    </label>
+                    <input
+                      type="text"
+                      placeholder="e.g. Uttar Pradesh, Bihar (if visiting Varanasi & Bodhgaya)"
+                      value={coveredStatesInput}
+                      onChange={(e) => setCoveredStatesInput(e.target.value)}
                       className="w-full bg-white border border-slate-200 rounded-xl px-3 py-2 text-slate-900 font-semibold focus:outline-none focus:border-brand-500"
                     />
                   </div>

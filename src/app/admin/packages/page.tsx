@@ -8,6 +8,7 @@ import { HolidayPackage } from '@/data/packagesData';
 import { getAllCatalogPackages } from '@/data/packageCatalog';
 import { cloudStore } from '@/lib/cloudStore';
 import { formatCurrency } from '@/lib/utils';
+import { getPackageStatesInfo } from '@/lib/packageUtils';
 import { QuickPackageCreatorModal } from '@/components/admin/QuickPackageCreatorModal';
 import {
   downloadSampleCsv,
@@ -48,6 +49,7 @@ export default function AdminPackagesPage() {
   const [activeBatchFilter, setActiveBatchFilter] = useState<'all' | 'legacy' | 'mmt_sync'>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedDestination, setSelectedDestination] = useState<string>('all');
+  const [selectedState, setSelectedState] = useState<string>('all');
   const [sortField, setSortField] = useState<'name' | 'price' | 'duration'>('name');
   const [sortDirection, setSortDirection] = useState<'asc' | 'desc'>('asc');
 
@@ -197,6 +199,22 @@ export default function AdminPackagesPage() {
     return Object.keys(destinationCounts).sort();
   }, [destinationCounts]);
 
+  // Unique states/UTs list across coveredStates for State filter dropdown
+  const stateCounts = useMemo(() => {
+    const counts: Record<string, number> = {};
+    packages.forEach((p) => {
+      const info = getPackageStatesInfo(p);
+      info.states.forEach((st) => {
+        counts[st.name] = (counts[st.name] || 0) + 1;
+      });
+    });
+    return counts;
+  }, [packages]);
+
+  const statesList = useMemo(() => {
+    return Object.keys(stateCounts).sort();
+  }, [stateCounts]);
+
   // Filtered & Sorted packages
   const filteredPackages = useMemo(() => {
     return packages
@@ -208,15 +226,22 @@ export default function AdminPackagesPage() {
         // 2. Destination filter
         if (selectedDestination !== 'all' && pkg.destination !== selectedDestination) return false;
 
+        // 2B. State / Union Territory filter (includes multi-state packages)
+        if (selectedState !== 'all') {
+          const info = getPackageStatesInfo(pkg);
+          if (!info.states.some((st) => st.name === selectedState)) return false;
+        }
+
         // 3. Search query
         if (searchQuery.trim()) {
           const q = searchQuery.toLowerCase().trim();
           const matchName = pkg.name?.toLowerCase().includes(q);
           const matchDest = pkg.destination?.toLowerCase().includes(q);
+          const matchState = pkg.state?.toLowerCase().includes(q) || pkg.coveredStates?.some((s) => s.toLowerCase().includes(q));
           const matchSlug = pkg.slug?.toLowerCase().includes(q);
           const matchId = pkg.id?.toLowerCase().includes(q);
           const matchTheme = pkg.theme?.toLowerCase().includes(q);
-          if (!matchName && !matchDest && !matchSlug && !matchId && !matchTheme) return false;
+          if (!matchName && !matchDest && !matchState && !matchSlug && !matchId && !matchTheme) return false;
         }
 
         return true;
@@ -230,7 +255,7 @@ export default function AdminPackagesPage() {
         }
         return sortDirection === 'asc' ? a.name.localeCompare(b.name) : b.name.localeCompare(a.name);
       });
-  }, [packages, activeBatchFilter, selectedDestination, searchQuery, sortField, sortDirection]);
+      }, [packages, activeBatchFilter, selectedDestination, selectedState, searchQuery, sortField, sortDirection]);
 
   // Pagination calculation
   const totalPages = Math.max(1, Math.ceil(filteredPackages.length / pageSize));
@@ -710,6 +735,23 @@ export default function AdminPackagesPage() {
               ))}
             </select>
 
+            {/* State / UT Dropdown */}
+            <select
+              value={selectedState}
+              onChange={(e) => {
+                setSelectedState(e.target.value);
+                setCurrentPage(1);
+              }}
+              className="text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-700 font-bold focus:outline-none focus:ring-1 focus:ring-brand-500"
+            >
+              <option value="all">All States &amp; UTs ({statesList.length})</option>
+              {statesList.map((st) => (
+                <option key={st} value={st}>
+                  {st} ({stateCounts[st] || 0})
+                </option>
+              ))}
+            </select>
+
             {/* Page Size Selector */}
             <select
               value={pageSize}
@@ -732,7 +774,7 @@ export default function AdminPackagesPage() {
             <thead>
               <tr className="bg-slate-50 border-b border-slate-200 text-slate-400 font-black uppercase text-[10px] tracking-wider">
                 <th className="p-3">Package Details</th>
-                <th className="p-3">Destination</th>
+                <th className="p-3">Destination &amp; State(s)</th>
                 <th className="p-3">Duration</th>
                 <th className="p-3">Starting Price</th>
                 <th className="p-3">Category / Theme</th>
@@ -756,10 +798,30 @@ export default function AdminPackagesPage() {
                       <div className="text-[10px] text-slate-400 font-mono mt-0.5">ID: {pkg.id}</div>
                     </td>
 
-                    {/* Destination */}
-                    <td className="p-3 whitespace-nowrap">
-                      <span className="font-bold text-slate-800">{pkg.destination}</span>
-                      <span className="block text-[10px] text-slate-400">{pkg.country}</span>
+                    {/* Destination & Covered State(s) */}
+                    <td className="p-3">
+                      <span className="font-bold text-slate-800 block">{pkg.destination}</span>
+                      {(() => {
+                        const info = getPackageStatesInfo(pkg);
+                        return info.states.length > 0 ? (
+                          <div className="flex flex-wrap gap-1 mt-1">
+                            {info.states.map((st) => (
+                              <span
+                                key={st.slug}
+                                className={`text-[9px] font-bold px-1.5 py-0.5 rounded border ${
+                                  info.isMultiState
+                                    ? 'bg-indigo-50 text-indigo-700 border-indigo-200'
+                                    : 'bg-brand-50 text-brand-700 border-brand-200/60'
+                                }`}
+                              >
+                                {st.name}
+                              </span>
+                            ))}
+                          </div>
+                        ) : (
+                          <span className="block text-[10px] text-slate-400">{pkg.country}</span>
+                        );
+                      })()}
                     </td>
 
                     {/* Duration */}

@@ -10,7 +10,7 @@ import { Button } from '@/components/ui/Button';
 import { HolidayPackage } from '@/data/packagesData';
 import { getAllCatalogPackages } from '@/data/packageCatalog';
 import { formatCurrency } from '@/lib/utils';
-import { getPackageHotelBadgeInfo } from '@/lib/packageUtils';
+import { getPackageHotelBadgeInfo, getPackageStatesInfo } from '@/lib/packageUtils';
 import { cloudStore } from '@/lib/cloudStore';
 import { sendWeb3FormLead } from '@/lib/web3forms';
 import {
@@ -845,12 +845,12 @@ export function HolidayListingView({
                       {/* Package Details Content */}
                       <div className="md:col-span-8 p-5 sm:p-6 flex flex-col justify-between">
                         <div>
-                          <div className="flex items-center justify-between mb-1.5">
+                          <div className="flex items-center justify-between gap-2 mb-1.5">
                             <span className="text-xs font-bold text-brand-600 flex items-center space-x-1">
                               <MapPin className="w-3.5 h-3.5 shrink-0" />
-                              <span>{pkg.destination}, {pkg.country}</span>
+                              <span>{getPackageStatesInfo(pkg).locationLabel}</span>
                             </span>
-                            <div className="flex items-center space-x-1 text-amber-500 font-bold text-xs bg-amber-50 px-2 py-0.5 rounded-full border border-amber-200/50">
+                            <div className="flex items-center space-x-1 text-amber-500 font-bold text-xs bg-amber-50 px-2 py-0.5 rounded-full border border-amber-200/50 shrink-0">
                               <Star className="w-3.5 h-3.5 fill-amber-400" />
                               <span>{pkg.rating} ({pkg.reviewsCount})</span>
                             </div>

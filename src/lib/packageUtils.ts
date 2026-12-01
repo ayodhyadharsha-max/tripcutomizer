@@ -289,5 +289,88 @@ export function getPackageHotelBadgeInfo(
   };
 }
 
+const STATE_NAME_TO_SLUG: Record<string, string> = {
+  'andhra pradesh': 'andhra-pradesh',
+  'arunachal pradesh': 'arunachal-pradesh',
+  'assam': 'assam',
+  'bihar': 'bihar',
+  'chhattisgarh': 'chhattisgarh',
+  'goa': 'goa',
+  'gujarat': 'gujarat',
+  'haryana': 'haryana',
+  'himachal pradesh': 'himachal-pradesh',
+  'jharkhand': 'jharkhand',
+  'karnataka': 'karnataka',
+  'kerala': 'kerala',
+  'madhya pradesh': 'madhya-pradesh',
+  'maharashtra': 'maharashtra',
+  'manipur': 'manipur',
+  'meghalaya': 'meghalaya',
+  'mizoram': 'mizoram',
+  'nagaland': 'nagaland',
+  'odisha': 'odisha',
+  'punjab': 'punjab',
+  'rajasthan': 'rajasthan',
+  'sikkim': 'sikkim',
+  'tamil nadu': 'tamil-nadu',
+  'telangana': 'telangana',
+  'tripura': 'tripura',
+  'uttar pradesh': 'uttar-pradesh',
+  'uttarakhand': 'uttarakhand',
+  'west bengal': 'west-bengal',
+  'andaman and nicobar islands': 'andaman',
+  'chandigarh': 'chandigarh',
+  'dadra and nagar haveli and daman and diu': 'daman-and-diu',
+  'daman and diu': 'daman-and-diu',
+  'delhi': 'delhi',
+  'jammu and kashmir': 'jammu-and-kashmir',
+  'ladakh': 'ladakh',
+  'lakshadweep': 'lakshadweep',
+  'puducherry': 'puducherry',
+};
+
+export function toStateSlug(stateName: string): string {
+  const clean = stateName.trim().toLowerCase();
+  if (STATE_NAME_TO_SLUG[clean]) return STATE_NAME_TO_SLUG[clean];
+  return clean.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+
+/**
+ * Returns normalized covered Indian States / UTs for a package, formatted cleanly for UI & Admin.
+ */
+export function getPackageStatesInfo(pkg: HolidayPackage): {
+  states: { name: string; slug: string }[];
+  statesLabel: string;
+  isMultiState: boolean;
+  locationLabel: string;
+} {
+  const rawNames =
+    pkg.coveredStates && pkg.coveredStates.length > 0
+      ? pkg.coveredStates
+      : pkg.state
+        ? pkg.state.split(/\s*[&,]\s*/).filter(Boolean)
+        : [];
+
+  const uniqueNames = Array.from(new Set(rawNames.map((s) => s.trim()).filter(Boolean)));
+  const states = uniqueNames.map((name) => ({ name, slug: toStateSlug(name) }));
+  const statesLabel = uniqueNames.join(' & ');
+  const isMultiState = uniqueNames.length > 1;
+
+  const dest = (pkg.destination || '').trim();
+  const country = (pkg.country || 'India').trim();
+  const isSameAsDest =
+    statesLabel.length > 0 && dest.toLowerCase() === statesLabel.toLowerCase();
+
+  let locationLabel = `${dest}, ${country}`;
+  if (statesLabel && !isSameAsDest) {
+    locationLabel = `${dest} (${statesLabel}), ${country}`;
+  } else if (statesLabel) {
+    locationLabel = `${statesLabel}, ${country}`;
+  }
+
+  return { states, statesLabel, isMultiState, locationLabel };
+}
+
+
 
 
