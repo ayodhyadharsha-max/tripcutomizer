@@ -25,11 +25,11 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'scandinavia', 'nordic', 'norway', 'sweden', 'finland', 'iceland', 'denmark', 'estonia', 'lapland', 'oslo', 'tromso', 'bergen', 'bodo', 'svolvaer', 'voss', 'geilo', 'stavanger', 'narvik', 'kiruna', 'stockholm', 'helsinki', 'rovaniemi', 'saariselka', 'oulu', 'turku', 'copenhagen', 'aarhus', 'reykjavik', 'akureyri', 'myvatn', 'egilsstadir', 'tallinn', 'dubai',
     'abu-dhabi', 'sharjah', 'ras-al-khaimah', 'fujairah', 'al-ain', 'yas-island',
     'oman', 'muscat', 'jabal-akhdar', 'nizwa', 'wahiba', 'qatar', 'doha', 'alula', 'saudi-arabia', 'jeddah', 'riyadh', 'abha',
-    'cairo', 'egypt', 'nile-river', 'hurghada', 'luxor', 'aswan', 'alexandria', 'esna', 'abu-simbel', 'bali', 'indonesia', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu', 'hong-kong', 'thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang', 'singapore', 'singapore-cruise', 'maldives', 'hulhumale', 'maafushi', 'south-ari-atoll',
+    'cairo', 'egypt', 'nile-river', 'hurghada', 'luxor', 'aswan', 'alexandria', 'esna', 'abu-simbel', 'bali', 'indonesia', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu', 'hong-kong', 'macau', 'shenzhen', 'china', 'shanghai', 'beijing', 'thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang', 'singapore', 'singapore-cruise', 'maldives', 'hulhumale', 'maafushi', 'south-ari-atoll',
     'georgia', 'tbilisi', 'batumi', 'gudauri', 'borjomi', 'kutaisi', 'japan', 'tokyo', 'osaka', 'kyoto', 'malaysia',
     'kuala-lumpur', 'genting', 'langkawi', 'penang', 'johor-bahru', 'port-dickson', 'cameron-highlands', 'kota-kinabalu', 'perth', 'vietnam', 'hanoi', 'da-nang', 'danang', 'ho-chi-minh-city', 'ho-chi-minh', 'saigon', 'phu-quoc', 'ha-long', 'halong', 'hoi-an', 'sapa', 'dalat', 'hue', 'cambodia', 'siem-reap', 'phnom-penh', 'angkor-wat', 'pak-beng', 'vientiane', 'vang-vieng', 'philippines', 'manila', 'cebu', 'boracay', 'bohol', 'puerto-princesa', 'el-nido', 'palawan', 'nepal', 'kathmandu', 'pokhara', 'nagarkot', 'chitwan', 'muktinath', 'armenia', 'yerevan',
     'azerbaijan', 'baku', 'gabala', 'sheki', 'almaty', 'kazakhstan', 'tashkent', 'samarkand', 'bukhara', 'uzbekistan', 'south-africa', 'southafrica',
-    'kruger', 'kenya', 'tanzania', 'morocco', 'zimbabwe', 'africa', 'nairobi', 'masai-mara', 'amboseli', 'lake-naivasha', 'lake-elementaita', 'lake-nakuru', 'mt-kenya', 'tsavo', 'diani-beach', 'samburu', 'ol-pejeta', 'aberdare', 'serengeti', 'ngorongoro', 'arusha', 'zanzibar', 'johannesburg', 'sun-city', 'port-elizabeth', 'cape-town', 'victoria-falls', 'marrakech', 'casablanca', 'tangier', 'rabat', 'safi', 'agadir',
+    'kruger', 'kruger-national-park', 'kenya', 'tanzania', 'morocco', 'zimbabwe', 'africa', 'nairobi', 'masai-mara', 'amboseli', 'lake-naivasha', 'lake-elementaita', 'lake-nakuru', 'mt-kenya', 'tsavo', 'diani-beach', 'samburu', 'ol-pejeta', 'aberdare', 'serengeti', 'ngorongoro', 'arusha', 'zanzibar', 'johannesburg', 'sun-city', 'port-elizabeth', 'cape-town', 'mossel-bay', 'victoria-falls', 'marrakech', 'casablanca', 'tangier', 'rabat', 'safi', 'agadir',
     'jordan', 'amman', 'petra', 'dead-sea', 'wadi-rum', 'aqaba', 'jerash',
     'cappadocia', 'antalya', 'kusadasi', 'marmaris', 'nigde', 'ankara', 'safranbolu', 'konya', 'pamukkale', 'ephesus',
     'australia', 'sydney', 'new-zealand', 'fiji', 'nadi', 'denarau', 'denarau-island', 'turkey', 'greece', 'mauritius', 'seychelles', 'mahe-island', 'praslin', 'praslin-island',
@@ -239,7 +239,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     const AFRICA_CITIES = [
       'nairobi', 'masai-mara', 'lake-naivasha', 'amboseli', 'lake-elementaita', 'lake-nakuru', 'mt-kenya', 'tsavo-west', 'diani-beach', 'samburu', 'ol-pejeta-conservancy', 'aberdare-national-park',
       'serengeti', 'ngorongoro', 'arusha', 'zanzibar',
-      'johannesburg', 'sun-city', 'port-elizabeth', 'george', 'cape-town', 'victoria-falls',
+      'johannesburg', 'sun-city', 'port-elizabeth', 'george', 'cape-town', 'mossel-bay', 'kruger-national-park', 'victoria-falls',
       'marrakech', 'casablanca', 'fes', 'tangier', 'rabat', 'safi', 'agadir'
     ];
     if (['africa', 'south-africa', 'southafrica', 'kruger', 'kenya', 'tanzania', 'morocco', 'zimbabwe', ...AFRICA_CITIES].includes(rawSlug)) {
@@ -455,7 +455,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
 
     // 10c. Bali & Indonesia Islands
     if (
-      ['indonesia', 'bali', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu', 'hong-kong'].includes(rawSlug)
+      ['indonesia', 'bali', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu'].includes(rawSlug)
     ) {
       if (rawSlug === 'indonesia' || rawSlug === 'bali') {
         if (
@@ -479,6 +479,22 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
         ) {
           return true;
         }
+      }
+    }
+
+    // 10j. Hong Kong, Macau & China
+    if (['hong-kong', 'macau', 'shenzhen', 'china', 'shanghai', 'beijing'].includes(rawSlug)) {
+      const kw = rawSlug.replace(/-/g, ' ');
+      if (
+        dSlug === rawSlug ||
+        country.includes(kw) ||
+        dest.includes(kw) ||
+        name.includes(kw) ||
+        (p.coveredStateSlugs && p.coveredStateSlugs.includes(rawSlug)) ||
+        (p.citySlugs && p.citySlugs.includes(rawSlug)) ||
+        (rawSlug === 'china' && p.citySlugs && ['beijing', 'shanghai', 'shenzhen'].some(c => p.citySlugs!.includes(c)))
+      ) {
+        return true;
       }
     }
 
