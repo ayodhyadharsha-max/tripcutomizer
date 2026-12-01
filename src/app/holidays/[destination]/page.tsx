@@ -16,6 +16,8 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
   const isIntlSlug = [
     'international', 'europe', 'switzerland', 'swiss', 'france', 'london', 'united-kingdom',
     'germany', 'austria', 'belgium', 'netherlands', 'italy', 'vatican', 'dubai',
+    'abu-dhabi', 'sharjah', 'ras-al-khaimah', 'fujairah', 'al-ain', 'yas-island',
+    'oman', 'muscat', 'qatar', 'doha', 'alula', 'saudi-arabia',
     'cairo', 'egypt', 'bali', 'indonesia', 'thailand', 'phuket', 'singapore', 'maldives',
     'georgia', 'tbilisi', 'batumi', 'japan', 'tokyo', 'osaka', 'kyoto', 'malaysia',
     'kuala-lumpur', 'nepal', 'kathmandu', 'pokhara', 'muktinath', 'armenia', 'yerevan',
@@ -163,9 +165,33 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       if (dSlug === 'singapore' || dest.includes('singapore') || dest.includes('malaysia') || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes('kuala') || c.toLowerCase().includes('genting')))) return true;
     }
 
-    // 10. Dubai & UAE
-    if (rawSlug === 'uae') {
-      if (dSlug === 'dubai' || dest.includes('dubai') || dest.includes('uae')) return true;
+    // 10. Dubai, Abu Dhabi, Sharjah, Ras Al Khaimah, Fujairah, Al Ain & UAE Combos
+    if (
+      ['uae', 'dubai', 'abu-dhabi', 'sharjah', 'ras-al-khaimah', 'fujairah', 'al-ain', 'yas-island', 'oman', 'muscat', 'qatar', 'doha', 'alula', 'saudi-arabia', 'mauritius'].includes(rawSlug)
+    ) {
+      if (rawSlug === 'uae') {
+        if (
+          dSlug === 'uae' || dSlug === 'dubai' || country.includes('uae') ||
+          dest.includes('dubai') || dest.includes('uae') || dest.includes('abu dhabi') ||
+          dest.includes('sharjah') || dest.includes('ras al khaimah') || dest.includes('fujairah') ||
+          (p.coveredStates && p.coveredStates.some((s) => s.toLowerCase().includes('uae') || s.toLowerCase().includes('emirates'))) ||
+          (p.citySlugs && p.citySlugs.some((c) => ['dubai', 'abu-dhabi', 'sharjah', 'ras-al-khaimah', 'fujairah', 'al-ain'].includes(c)))
+        ) {
+          return true;
+        }
+      } else {
+        const cleanKeyword = rawSlug.replace(/-/g, ' ');
+        if (
+          dSlug === rawSlug ||
+          dest.includes(cleanKeyword) ||
+          name.includes(cleanKeyword) ||
+          country.includes(cleanKeyword) ||
+          (p.citySlugs && p.citySlugs.includes(rawSlug)) ||
+          (rawSlug === 'yas-island' && (name.includes('yas island') || dest.includes('abu dhabi')))
+        ) {
+          return true;
+        }
+      }
     }
 
     // 11. Central Asia / Azerbaijan / Baku

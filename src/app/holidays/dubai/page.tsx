@@ -47,7 +47,12 @@ export const metadata: Metadata = {
 
 export default function DubaiPage() {
   const matchedPackages = getAllCatalogPackages().filter(
-    (p) => p.isInternational && (p.destinationSlug.toLowerCase().includes('dubai') || p.name.toLowerCase().includes('dubai'))
+    (p) =>
+      p.isInternational &&
+      (p.destinationSlug.toLowerCase().includes('dubai') ||
+        p.name.toLowerCase().includes('dubai') ||
+        p.destination.toLowerCase().includes('dubai') ||
+        (p.citySlugs && p.citySlugs.includes('dubai')))
   );
 
   const faqSchema = {
