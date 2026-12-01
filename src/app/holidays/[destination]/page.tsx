@@ -21,7 +21,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'cairo', 'egypt', 'bali', 'indonesia', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu', 'hong-kong', 'thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang', 'singapore', 'singapore-cruise', 'maldives', 'hulhumale', 'maafushi', 'south-ari-atoll',
     'georgia', 'tbilisi', 'batumi', 'japan', 'tokyo', 'osaka', 'kyoto', 'malaysia',
     'kuala-lumpur', 'genting', 'langkawi', 'penang', 'johor-bahru', 'port-dickson', 'cameron-highlands', 'kota-kinabalu', 'perth', 'vietnam', 'hanoi', 'da-nang', 'danang', 'ho-chi-minh-city', 'ho-chi-minh', 'saigon', 'phu-quoc', 'ha-long', 'halong', 'hoi-an', 'sapa', 'dalat', 'hue', 'cambodia', 'siem-reap', 'phnom-penh', 'angkor-wat', 'pak-beng', 'vientiane', 'vang-vieng', 'philippines', 'manila', 'cebu', 'boracay', 'bohol', 'puerto-princesa', 'el-nido', 'palawan', 'nepal', 'kathmandu', 'pokhara', 'nagarkot', 'chitwan', 'muktinath', 'armenia', 'yerevan',
-    'azerbaijan', 'baku', 'gabala', 'almaty', 'kazakhstan', 'south-africa', 'southafrica',
+    'azerbaijan', 'baku', 'gabala', 'sheki', 'almaty', 'kazakhstan', 'tashkent', 'uzbekistan', 'south-africa', 'southafrica',
     'kruger', 'australia', 'sydney', 'new-zealand', 'fiji', 'nadi', 'denarau', 'denarau-island', 'turkey', 'greece', 'mauritius', 'seychelles', 'mahe-island', 'praslin', 'praslin-island',
     'sri-lanka', 'colombo', 'kandy', 'bentota', 'nuwara-eliya', 'yala', 'galle', 'mirissa', 'sigiriya', 'dambulla', 'negombo', 'trincomalee', 'anuradhapura',
     'canada', 'bhutan', 'thimphu', 'thimpu', 'paro', 'punakha', 'phuentsholing'
@@ -469,9 +469,19 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       }
     }
 
-    // 11. Central Asia / Azerbaijan / Baku
-    if (rawSlug === 'azerbaijan' || rawSlug === 'almaty' || rawSlug === 'kazakhstan' || rawSlug === 'georgia' || rawSlug === 'tbilisi') {
-      if (dSlug === 'baku' || dest.includes('baku') || dest.includes('central asia') || country.includes('azerbaijan')) return true;
+    // 11. Caucasus & Central Asia (Azerbaijan, Georgia, Kazakhstan, Uzbekistan)
+    if (['azerbaijan', 'baku', 'gabala', 'sheki', 'georgia', 'tbilisi', 'batumi', 'almaty', 'kazakhstan', 'tashkent', 'uzbekistan'].includes(rawSlug)) {
+      if (rawSlug === 'azerbaijan' || rawSlug === 'baku') {
+        if (dSlug === 'azerbaijan' || dSlug === 'baku' || country.includes('azerbaijan') || dest.includes('baku') || (p.citySlugs && p.citySlugs.includes('baku'))) return true;
+      } else if (rawSlug === 'georgia' || rawSlug === 'tbilisi' || rawSlug === 'batumi') {
+        if (dSlug === 'georgia' || country.includes('georgia') || dest.includes(rawSlug) || (p.citySlugs && p.citySlugs.includes(rawSlug === 'georgia' ? 'tbilisi' : rawSlug))) return true;
+      } else if (rawSlug === 'kazakhstan' || rawSlug === 'almaty') {
+        if (dSlug === 'kazakhstan' || country.includes('kazakhstan') || dest.includes('almaty') || (p.citySlugs && p.citySlugs.includes('almaty'))) return true;
+      } else if (rawSlug === 'uzbekistan' || rawSlug === 'tashkent') {
+        if (dSlug === 'uzbekistan' || country.includes('uzbekistan') || dest.includes('tashkent') || (p.citySlugs && p.citySlugs.includes('tashkent'))) return true;
+      } else {
+        if (dest.includes(rawSlug) || name.includes(rawSlug) || (p.citySlugs && p.citySlugs.includes(rawSlug))) return true;
+      }
     }
 
     // 12. Uttarakhand Hill Stations, Char Dham & Excursions

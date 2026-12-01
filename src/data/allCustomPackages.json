@@ -499887,5 +499887,3357 @@
     "transfersIncluded": true,
     "departureCity": "Mauritius (MRU) Arrival / Ex Mumbai, Delhi & Bengaluru",
     "batch_source": "intl_mauritius_curated"
+  },
+  {
+    "id": "pkg-az-splendid-baku-gabala-sheki-deluxe-stay-6n7d",
+    "name": "Splendid Baku, Gabala & Sheki (Deluxe Stay) (6N/7D)",
+    "slug": "azerbaijan-splendid-baku-gabala-sheki-deluxe-stay-6n7d",
+    "destination": "Baku & Gabala & Sheki",
+    "destinationSlug": "azerbaijan",
+    "state": "Azerbaijan",
+    "stateSlug": "azerbaijan",
+    "coveredStates": [
+      "Azerbaijan"
+    ],
+    "coveredStateSlugs": [
+      "azerbaijan"
+    ],
+    "coveredCities": [
+      "Baku",
+      "Gabala",
+      "Sheki"
+    ],
+    "citySlugs": [
+      "baku",
+      "gabala",
+      "sheki"
+    ],
+    "country": "Azerbaijan",
+    "region": "Caucasus",
+    "isInternational": true,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 50335,
+    "discountPrice": 56375,
+    "rating": 4.8,
+    "reviewsCount": 107,
+    "heroImage": "/destinations/verified/baku-flame-towers.jpg",
+    "gallery": [
+      "/destinations/verified/baku-flame-towers.jpg",
+      "/destinations/azerbaijan.jpg",
+      "/destinations/verified/georgia-kazbegi.jpg",
+      "/destinations/verified/almaty-city.jpg"
+    ],
+    "highlights": [
+      "4N Baku + 1N Gabala + 1N Sheki Stay in 4-Star & 3-Star Combo",
+      "Qobustan Tour",
+      "Baku City Tour",
+      "Ateshgah Tour"
+    ],
+    "inclusions": [
+      "Verified 4-Star & 3-Star Combo accommodation (4N Baku + 1N Gabala + 1N Sheki)",
+      "Daily Hotel Breakfast & Selected Lunches/Dinners as per itinerary",
+      "Airport Pickup, Drop & Guided Sightseeing Transfers",
+      "5 Activities Excursions across Baku Old City, Ateshgah & Mountain Resorts",
+      "Azerbaijan ASAN e-Visa Included / Guided for Indians"
+    ],
+    "exclusions": [
+      "International flights from India (Delhi/Mumbai to Baku/Tbilisi/Almaty) unless flight-inclusive option selected",
+      "Cable car rides (Tufandag/Shahdag/Shymbulak/Narikala), monument tickets & optional rifle shooting unless listed",
+      "TCS/GST as per Government of India regulations & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Baku & Hotel Check-in",
+        "description": "Arrive at Baku International Airport, meet our representative, and transfer to your 4-Star & 3-Star Combo hotel. Spend the evening strolling illuminated city promenades and savoring local cuisine.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Check-in",
+          "Qobustan Tour"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Private / Group AC Transfer in Baku"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Baku City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Travel from Baku to Gabala via Scenic Overland Highway",
+        "description": "After breakfast in Baku, proceed via scenic overland highway to Gabala. Enjoy curated sightseeing featuring Qobustan Tour and settle into your 4-Star & 3-Star Combo hotel.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Qobustan Tour",
+          "Gabala Landmarks & Local Leisure"
+        ],
+        "hotel": "Qafqaz Riverside Hotel Gabala / Qafqaz Tufandag Mountain Resort",
+        "transfers": "Intercity Coach/Car Transfer: Baku to Gabala"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Travel from Gabala to Sheki via Scenic Overland Highway",
+        "description": "After breakfast in Gabala, proceed via scenic overland highway to Sheki. Enjoy curated sightseeing featuring Baku City Tour and settle into your 4-Star & 3-Star Combo hotel.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour",
+          "Sheki Landmarks & Local Leisure"
+        ],
+        "hotel": "Sheki Saray Hotel / Marxal Resort & Spa",
+        "transfers": "Intercity Coach/Car Transfer: Gabala to Sheki"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Travel from Sheki to Baku via Scenic Overland Highway",
+        "description": "After breakfast in Sheki, proceed via scenic overland highway to Baku. Enjoy curated sightseeing featuring Ateshgah Tour and settle into your 4-Star & 3-Star Combo hotel.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Intercity Coach/Car Transfer: Sheki to Baku"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Breakfast & Airport Departure from Baku",
+        "description": "Enjoy breakfast at your 4-Star & 3-Star Combo property in Baku. Complete check-out and transfer to the airport with unforgettable Silk Road & Caucasus memories of Splendid Baku, Gabala & Sheki (Deluxe Stay).",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Baku Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "city": "Baku",
+        "rating": "4-Star & 3-Star Combo",
+        "nights": 4
+      },
+      {
+        "name": "Qafqaz Riverside Hotel Gabala / Qafqaz Tufandag Mountain Resort",
+        "city": "Gabala",
+        "rating": "4-Star & 3-Star Combo",
+        "nights": 1
+      },
+      {
+        "name": "Sheki Saray Hotel / Marxal Resort & Spa",
+        "city": "Sheki",
+        "rating": "4-Star & 3-Star Combo",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the visa requirements for Indians on Splendid Baku, Gabala & Sheki (Deluxe Stay)?",
+        "answer": "Indian passport holders apply online for the fast Azerbaijan ASAN e-Visa (typically processed within 3 working days, 6+ months passport validity). Packages marked Visa include ASAN e-Visa assistance/processing."
+      },
+      {
+        "question": "What is the best time to visit Baku, Gabala, Georgia & Almaty?",
+        "answer": "March to June and September to November offer crisp spring/autumn mountain views, while December–February is prime for Shahdag, Tufandag & Shymbulak snow and ski experiences."
+      }
+    ],
+    "theme": "Cultural & Mountain Discovery",
+    "hotelCategory": "4-Star & 3-Star Combo",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Baku (GYD) / Tbilisi (TBS) / Almaty (ALA) — Ex Delhi & Mumbai",
+    "batch_source": "intl_caucasus_central_asia_curated"
+  },
+  {
+    "id": "pkg-az-experience-baku-5n6d",
+    "name": "Experience Baku (5N/6D)",
+    "slug": "azerbaijan-experience-baku-5n6d",
+    "destination": "Baku",
+    "destinationSlug": "azerbaijan",
+    "state": "Azerbaijan",
+    "stateSlug": "azerbaijan",
+    "coveredStates": [
+      "Azerbaijan"
+    ],
+    "coveredStateSlugs": [
+      "azerbaijan"
+    ],
+    "coveredCities": [
+      "Baku"
+    ],
+    "citySlugs": [
+      "baku"
+    ],
+    "country": "Azerbaijan",
+    "region": "Caucasus",
+    "isInternational": true,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 20985,
+    "discountPrice": 23503,
+    "rating": 4.9,
+    "reviewsCount": 116,
+    "heroImage": "/destinations/azerbaijan.jpg",
+    "gallery": [
+      "/destinations/azerbaijan.jpg",
+      "/destinations/verified/baku-flame-towers.jpg",
+      "/destinations/verified/georgia-kazbegi.jpg",
+      "/destinations/verified/almaty-city.jpg"
+    ],
+    "highlights": [
+      "5N Baku Stay in 4-Star Deluxe",
+      "Ateshgah Tour"
+    ],
+    "inclusions": [
+      "Verified 4-Star Deluxe accommodation (5N Baku)",
+      "Daily Hotel Breakfast & Selected Lunches/Dinners as per itinerary",
+      "Airport Pickup, Drop & Guided Sightseeing Transfers",
+      "1 Activity Excursions across Baku Old City, Ateshgah & Mountain Resorts",
+      "Azerbaijan ASAN e-Visa Included / Guided for Indians"
+    ],
+    "exclusions": [
+      "International flights from India (Delhi/Mumbai to Baku/Tbilisi/Almaty) unless flight-inclusive option selected",
+      "Cable car rides (Tufandag/Shahdag/Shymbulak/Narikala), monument tickets & optional rifle shooting unless listed",
+      "TCS/GST as per Government of India regulations & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Baku & Hotel Check-in",
+        "description": "Arrive at Baku International Airport, meet our representative, and transfer to your 4-Star Deluxe hotel. Spend the evening strolling illuminated city promenades and savoring local cuisine.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Check-in",
+          "Ateshgah Tour"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Private / Group AC Transfer in Baku"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Breakfast & Airport Departure from Baku",
+        "description": "Enjoy breakfast at your 4-Star Deluxe property in Baku. Complete check-out and transfer to the airport with unforgettable Silk Road & Caucasus memories of Experience Baku.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Baku Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "city": "Baku",
+        "rating": "4-Star Deluxe",
+        "nights": 5
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the visa requirements for Indians on Experience Baku?",
+        "answer": "Indian passport holders apply online for the fast Azerbaijan ASAN e-Visa (typically processed within 3 working days, 6+ months passport validity). Packages marked Visa include ASAN e-Visa assistance/processing."
+      },
+      {
+        "question": "What is the best time to visit Baku, Gabala, Georgia & Almaty?",
+        "answer": "March to June and September to November offer crisp spring/autumn mountain views, while December–February is prime for Shahdag, Tufandag & Shymbulak snow and ski experiences."
+      }
+    ],
+    "theme": "Budget Saver",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Baku (GYD) / Tbilisi (TBS) / Almaty (ALA) — Ex Delhi & Mumbai",
+    "batch_source": "intl_caucasus_central_asia_curated"
+  },
+  {
+    "id": "pkg-az-experience-baku-indian-meal-special-5n6d",
+    "name": "Experience Baku - Indian Meal Special (5N/6D)",
+    "slug": "azerbaijan-experience-baku-indian-meal-special-5n6d",
+    "destination": "Baku",
+    "destinationSlug": "azerbaijan",
+    "state": "Azerbaijan",
+    "stateSlug": "azerbaijan",
+    "coveredStates": [
+      "Azerbaijan"
+    ],
+    "coveredStateSlugs": [
+      "azerbaijan"
+    ],
+    "coveredCities": [
+      "Baku"
+    ],
+    "citySlugs": [
+      "baku"
+    ],
+    "country": "Azerbaijan",
+    "region": "Caucasus",
+    "isInternational": true,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 33703,
+    "discountPrice": 37747,
+    "rating": 4.7,
+    "reviewsCount": 125,
+    "heroImage": "/destinations/verified/georgia-kazbegi.jpg",
+    "gallery": [
+      "/destinations/verified/georgia-kazbegi.jpg",
+      "/destinations/verified/baku-flame-towers.jpg",
+      "/destinations/azerbaijan.jpg",
+      "/destinations/verified/almaty-city.jpg"
+    ],
+    "highlights": [
+      "5N Baku Stay in 4-Star Deluxe",
+      "Indian Meal Coupon",
+      "Indian Meal",
+      "Ateshgah Tour"
+    ],
+    "inclusions": [
+      "Verified 4-Star Deluxe accommodation (5N Baku)",
+      "Daily Hotel Breakfast & Selected Lunches/Dinners as per itinerary",
+      "Airport Pickup, Drop & Guided Sightseeing Transfers",
+      "5 Activities Excursions across Baku Old City, Ateshgah & Mountain Resorts",
+      "Azerbaijan ASAN e-Visa Included / Guided for Indians"
+    ],
+    "exclusions": [
+      "International flights from India (Delhi/Mumbai to Baku/Tbilisi/Almaty) unless flight-inclusive option selected",
+      "Cable car rides (Tufandag/Shahdag/Shymbulak/Narikala), monument tickets & optional rifle shooting unless listed",
+      "TCS/GST as per Government of India regulations & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Baku & Hotel Check-in",
+        "description": "Arrive at Baku International Airport, meet our representative, and transfer to your 4-Star Deluxe hotel. Spend the evening strolling illuminated city promenades and savoring local cuisine.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Check-in",
+          "Indian Meal Coupon"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Private / Group AC Transfer in Baku"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Indian Meal, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Indian Meal",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Indian Meal Coupon, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Indian Meal Coupon",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Indian Meal, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Indian Meal",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Breakfast & Airport Departure from Baku",
+        "description": "Enjoy breakfast at your 4-Star Deluxe property in Baku. Complete check-out and transfer to the airport with unforgettable Silk Road & Caucasus memories of Experience Baku - Indian Meal Special.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Baku Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "city": "Baku",
+        "rating": "4-Star Deluxe",
+        "nights": 5
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the visa requirements for Indians on Experience Baku - Indian Meal Special?",
+        "answer": "Indian passport holders apply online for the fast Azerbaijan ASAN e-Visa (typically processed within 3 working days, 6+ months passport validity). Packages marked Visa include ASAN e-Visa assistance/processing."
+      },
+      {
+        "question": "What is the best time to visit Baku, Gabala, Georgia & Almaty?",
+        "answer": "March to June and September to November offer crisp spring/autumn mountain views, while December–February is prime for Shahdag, Tufandag & Shymbulak snow and ski experiences."
+      }
+    ],
+    "theme": "Budget Saver",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals (Incl. Indian Meal Options)",
+    "flightsIncluded": false,
+    "transfersIncluded": false,
+    "departureCity": "Baku (GYD) / Tbilisi (TBS) / Almaty (ALA) — Ex Delhi & Mumbai",
+    "batch_source": "intl_caucasus_central_asia_curated"
+  },
+  {
+    "id": "pkg-az-quick-getaway-to-baku-3n4d",
+    "name": "Quick Getaway to Baku (3N/4D)",
+    "slug": "azerbaijan-quick-getaway-to-baku-3n4d",
+    "destination": "Baku",
+    "destinationSlug": "azerbaijan",
+    "state": "Azerbaijan",
+    "stateSlug": "azerbaijan",
+    "coveredStates": [
+      "Azerbaijan"
+    ],
+    "coveredStateSlugs": [
+      "azerbaijan"
+    ],
+    "coveredCities": [
+      "Baku"
+    ],
+    "citySlugs": [
+      "baku"
+    ],
+    "country": "Azerbaijan",
+    "region": "Caucasus",
+    "isInternational": true,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 24010,
+    "discountPrice": 26891,
+    "rating": 4.8,
+    "reviewsCount": 134,
+    "heroImage": "/destinations/verified/almaty-city.jpg",
+    "gallery": [
+      "/destinations/verified/almaty-city.jpg",
+      "/destinations/verified/baku-flame-towers.jpg",
+      "/destinations/azerbaijan.jpg",
+      "/destinations/verified/georgia-kazbegi.jpg"
+    ],
+    "highlights": [
+      "3N Baku Stay in 4-Star Deluxe",
+      "Gabala Tour"
+    ],
+    "inclusions": [
+      "Verified 4-Star Deluxe accommodation (3N Baku)",
+      "Daily Hotel Breakfast & Selected Lunches/Dinners as per itinerary",
+      "Airport Pickup, Drop & Guided Sightseeing Transfers",
+      "1 Activity Excursions across Baku Old City, Ateshgah & Mountain Resorts",
+      "Azerbaijan ASAN e-Visa Included / Guided for Indians"
+    ],
+    "exclusions": [
+      "International flights from India (Delhi/Mumbai to Baku/Tbilisi/Almaty) unless flight-inclusive option selected",
+      "Cable car rides (Tufandag/Shahdag/Shymbulak/Narikala), monument tickets & optional rifle shooting unless listed",
+      "TCS/GST as per Government of India regulations & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Baku & Hotel Check-in",
+        "description": "Arrive at Baku International Airport, meet our representative, and transfer to your 4-Star Deluxe hotel. Spend the evening strolling illuminated city promenades and savoring local cuisine.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Check-in",
+          "Gabala Tour"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Private / Group AC Transfer in Baku"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Gabala Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Gabala Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Gabala Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Gabala Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Breakfast & Airport Departure from Baku",
+        "description": "Enjoy breakfast at your 4-Star Deluxe property in Baku. Complete check-out and transfer to the airport with unforgettable Silk Road & Caucasus memories of Quick Getaway to Baku.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Baku Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "city": "Baku",
+        "rating": "4-Star Deluxe",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the visa requirements for Indians on Quick Getaway to Baku?",
+        "answer": "Indian passport holders apply online for the fast Azerbaijan ASAN e-Visa (typically processed within 3 working days, 6+ months passport validity). Packages marked Visa include ASAN e-Visa assistance/processing."
+      },
+      {
+        "question": "What is the best time to visit Baku, Gabala, Georgia & Almaty?",
+        "answer": "March to June and September to November offer crisp spring/autumn mountain views, while December–February is prime for Shahdag, Tufandag & Shymbulak snow and ski experiences."
+      }
+    ],
+    "theme": "Budget Saver",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Baku (GYD) / Tbilisi (TBS) / Almaty (ALA) — Ex Delhi & Mumbai",
+    "batch_source": "intl_caucasus_central_asia_curated"
+  },
+  {
+    "id": "pkg-az-magical-baku-holiday-6n7d",
+    "name": "Magical Baku Holiday (6N/7D)",
+    "slug": "azerbaijan-magical-baku-holiday-6n7d",
+    "destination": "Baku",
+    "destinationSlug": "azerbaijan",
+    "state": "Azerbaijan",
+    "stateSlug": "azerbaijan",
+    "coveredStates": [
+      "Azerbaijan"
+    ],
+    "coveredStateSlugs": [
+      "azerbaijan"
+    ],
+    "coveredCities": [
+      "Baku"
+    ],
+    "citySlugs": [
+      "baku"
+    ],
+    "country": "Azerbaijan",
+    "region": "Caucasus",
+    "isInternational": true,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 55973,
+    "discountPrice": 62690,
+    "rating": 4.9,
+    "reviewsCount": 143,
+    "heroImage": "/destinations/verified/baku-flame-towers.jpg",
+    "gallery": [
+      "/destinations/verified/baku-flame-towers.jpg",
+      "/destinations/azerbaijan.jpg",
+      "/destinations/verified/georgia-kazbegi.jpg",
+      "/destinations/verified/almaty-city.jpg"
+    ],
+    "highlights": [
+      "6N Baku Stay in 3-Star Comfort",
+      "Baku City Tour",
+      "Ateshgah Tour",
+      "Shahdag Tour"
+    ],
+    "inclusions": [
+      "Verified 3-Star Comfort accommodation (6N Baku)",
+      "Daily Hotel Breakfast & Selected Lunches/Dinners as per itinerary",
+      "Airport Pickup, Drop & Guided Sightseeing Transfers",
+      "4 Activities Excursions across Baku Old City, Ateshgah & Mountain Resorts",
+      "Azerbaijan ASAN e-Visa Included / Guided for Indians"
+    ],
+    "exclusions": [
+      "International flights from India (Delhi/Mumbai to Baku/Tbilisi/Almaty) unless flight-inclusive option selected",
+      "Cable car rides (Tufandag/Shahdag/Shymbulak/Narikala), monument tickets & optional rifle shooting unless listed",
+      "TCS/GST as per Government of India regulations & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Baku & Hotel Check-in",
+        "description": "Arrive at Baku International Airport, meet our representative, and transfer to your 3-Star Comfort hotel. Spend the evening strolling illuminated city promenades and savoring local cuisine.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Check-in",
+          "Baku City Tour"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Private / Group AC Transfer in Baku"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Shahdag Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Shahdag Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Baku City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Shahdag Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Shahdag Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Breakfast & Airport Departure from Baku",
+        "description": "Enjoy breakfast at your 3-Star Comfort property in Baku. Complete check-out and transfer to the airport with unforgettable Silk Road & Caucasus memories of Magical Baku Holiday.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Baku Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "city": "Baku",
+        "rating": "3-Star Comfort",
+        "nights": 6
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the visa requirements for Indians on Magical Baku Holiday?",
+        "answer": "Indian passport holders apply online for the fast Azerbaijan ASAN e-Visa (typically processed within 3 working days, 6+ months passport validity). Packages marked Visa include ASAN e-Visa assistance/processing."
+      },
+      {
+        "question": "What is the best time to visit Baku, Gabala, Georgia & Almaty?",
+        "answer": "March to June and September to November offer crisp spring/autumn mountain views, while December–February is prime for Shahdag, Tufandag & Shymbulak snow and ski experiences."
+      }
+    ],
+    "theme": "Cultural & Mountain Discovery",
+    "hotelCategory": "3-Star Comfort",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Baku (GYD) / Tbilisi (TBS) / Almaty (ALA) — Ex Delhi & Mumbai",
+    "batch_source": "intl_caucasus_central_asia_curated"
+  },
+  {
+    "id": "pkg-az-unbeatable-baku-4n5d",
+    "name": "Unbeatable Baku (4N/5D)",
+    "slug": "azerbaijan-unbeatable-baku-4n5d",
+    "destination": "Baku",
+    "destinationSlug": "azerbaijan",
+    "state": "Azerbaijan",
+    "stateSlug": "azerbaijan",
+    "coveredStates": [
+      "Azerbaijan"
+    ],
+    "coveredStateSlugs": [
+      "azerbaijan"
+    ],
+    "coveredCities": [
+      "Baku"
+    ],
+    "citySlugs": [
+      "baku"
+    ],
+    "country": "Azerbaijan",
+    "region": "Caucasus",
+    "isInternational": true,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 32483,
+    "discountPrice": 36381,
+    "rating": 4.7,
+    "reviewsCount": 152,
+    "heroImage": "/destinations/azerbaijan.jpg",
+    "gallery": [
+      "/destinations/azerbaijan.jpg",
+      "/destinations/verified/baku-flame-towers.jpg",
+      "/destinations/verified/georgia-kazbegi.jpg",
+      "/destinations/verified/almaty-city.jpg"
+    ],
+    "highlights": [
+      "4N Baku Stay in 4-Star Deluxe",
+      "Baku City Tour",
+      "Shahdag Tour"
+    ],
+    "inclusions": [
+      "Verified 4-Star Deluxe accommodation (4N Baku)",
+      "Daily Hotel Breakfast & Selected Lunches/Dinners as per itinerary",
+      "Airport Pickup, Drop & Guided Sightseeing Transfers",
+      "2 Activities Excursions across Baku Old City, Ateshgah & Mountain Resorts",
+      "Azerbaijan ASAN e-Visa Included / Guided for Indians"
+    ],
+    "exclusions": [
+      "International flights from India (Delhi/Mumbai to Baku/Tbilisi/Almaty) unless flight-inclusive option selected",
+      "Cable car rides (Tufandag/Shahdag/Shymbulak/Narikala), monument tickets & optional rifle shooting unless listed",
+      "TCS/GST as per Government of India regulations & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Baku & Hotel Check-in",
+        "description": "Arrive at Baku International Airport, meet our representative, and transfer to your 4-Star Deluxe hotel. Spend the evening strolling illuminated city promenades and savoring local cuisine.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Check-in",
+          "Baku City Tour"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Private / Group AC Transfer in Baku"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Shahdag Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Shahdag Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Baku City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Shahdag Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Shahdag Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Breakfast & Airport Departure from Baku",
+        "description": "Enjoy breakfast at your 4-Star Deluxe property in Baku. Complete check-out and transfer to the airport with unforgettable Silk Road & Caucasus memories of Unbeatable Baku.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Baku Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "city": "Baku",
+        "rating": "4-Star Deluxe",
+        "nights": 4
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the visa requirements for Indians on Unbeatable Baku?",
+        "answer": "Indian passport holders apply online for the fast Azerbaijan ASAN e-Visa (typically processed within 3 working days, 6+ months passport validity). Packages marked Visa include ASAN e-Visa assistance/processing."
+      },
+      {
+        "question": "What is the best time to visit Baku, Gabala, Georgia & Almaty?",
+        "answer": "March to June and September to November offer crisp spring/autumn mountain views, while December–February is prime for Shahdag, Tufandag & Shymbulak snow and ski experiences."
+      }
+    ],
+    "theme": "Budget Saver",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": false,
+    "departureCity": "Baku (GYD) / Tbilisi (TBS) / Almaty (ALA) — Ex Delhi & Mumbai",
+    "batch_source": "intl_caucasus_central_asia_curated"
+  },
+  {
+    "id": "pkg-az-baku-gabala-holiday-6n7d",
+    "name": "Baku & Gabala Holiday (6N/7D)",
+    "slug": "azerbaijan-baku-gabala-holiday-6n7d",
+    "destination": "Baku & Gabala",
+    "destinationSlug": "azerbaijan",
+    "state": "Azerbaijan",
+    "stateSlug": "azerbaijan",
+    "coveredStates": [
+      "Azerbaijan"
+    ],
+    "coveredStateSlugs": [
+      "azerbaijan"
+    ],
+    "coveredCities": [
+      "Baku",
+      "Gabala"
+    ],
+    "citySlugs": [
+      "baku",
+      "gabala"
+    ],
+    "country": "Azerbaijan",
+    "region": "Caucasus",
+    "isInternational": true,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 41749,
+    "discountPrice": 46759,
+    "rating": 4.8,
+    "reviewsCount": 161,
+    "heroImage": "/destinations/verified/georgia-kazbegi.jpg",
+    "gallery": [
+      "/destinations/verified/georgia-kazbegi.jpg",
+      "/destinations/verified/baku-flame-towers.jpg",
+      "/destinations/azerbaijan.jpg",
+      "/destinations/verified/almaty-city.jpg"
+    ],
+    "highlights": [
+      "4N Baku + 2N Gabala Stay in 4-Star Deluxe",
+      "Baku City Tour",
+      "Ateshgah Tour"
+    ],
+    "inclusions": [
+      "Verified 4-Star Deluxe accommodation (4N Baku + 2N Gabala)",
+      "Daily Hotel Breakfast & Selected Lunches/Dinners as per itinerary",
+      "Airport Pickup, Drop & Guided Sightseeing Transfers",
+      "2 Activities Excursions across Baku Old City, Ateshgah & Mountain Resorts",
+      "Azerbaijan ASAN e-Visa Included / Guided for Indians"
+    ],
+    "exclusions": [
+      "International flights from India (Delhi/Mumbai to Baku/Tbilisi/Almaty) unless flight-inclusive option selected",
+      "Cable car rides (Tufandag/Shahdag/Shymbulak/Narikala), monument tickets & optional rifle shooting unless listed",
+      "TCS/GST as per Government of India regulations & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Baku & Hotel Check-in",
+        "description": "Arrive at Baku International Airport, meet our representative, and transfer to your 4-Star Deluxe hotel. Spend the evening strolling illuminated city promenades and savoring local cuisine.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Check-in",
+          "Baku City Tour"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Private / Group AC Transfer in Baku"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Travel from Baku to Gabala via Scenic Overland Highway",
+        "description": "After breakfast in Baku, proceed via scenic overland highway to Gabala. Enjoy curated sightseeing featuring Baku City Tour and settle into your 4-Star Deluxe hotel.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour",
+          "Gabala Landmarks & Local Leisure"
+        ],
+        "hotel": "Qafqaz Riverside Hotel Gabala / Qafqaz Tufandag Mountain Resort",
+        "transfers": "Intercity Coach/Car Transfer: Baku to Gabala"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Gabala Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Gabala featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Gabala Landmarks & Local Leisure"
+        ],
+        "hotel": "Qafqaz Riverside Hotel Gabala / Qafqaz Tufandag Mountain Resort",
+        "transfers": "Guided Sightseeing Transport in Gabala"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Travel from Gabala to Baku via Scenic Overland Highway",
+        "description": "After breakfast in Gabala, proceed via scenic overland highway to Baku. Enjoy curated sightseeing featuring Baku City Tour and settle into your 4-Star Deluxe hotel.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Intercity Coach/Car Transfer: Gabala to Baku"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Breakfast & Airport Departure from Baku",
+        "description": "Enjoy breakfast at your 4-Star Deluxe property in Baku. Complete check-out and transfer to the airport with unforgettable Silk Road & Caucasus memories of Baku & Gabala Holiday.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Baku Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "city": "Baku",
+        "rating": "4-Star Deluxe",
+        "nights": 4
+      },
+      {
+        "name": "Qafqaz Riverside Hotel Gabala / Qafqaz Tufandag Mountain Resort",
+        "city": "Gabala",
+        "rating": "4-Star Deluxe",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the visa requirements for Indians on Baku & Gabala Holiday?",
+        "answer": "Indian passport holders apply online for the fast Azerbaijan ASAN e-Visa (typically processed within 3 working days, 6+ months passport validity). Packages marked Visa include ASAN e-Visa assistance/processing."
+      },
+      {
+        "question": "What is the best time to visit Baku, Gabala, Georgia & Almaty?",
+        "answer": "March to June and September to November offer crisp spring/autumn mountain views, while December–February is prime for Shahdag, Tufandag & Shymbulak snow and ski experiences."
+      }
+    ],
+    "theme": "Cultural & Mountain Discovery",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Baku (GYD) / Tbilisi (TBS) / Almaty (ALA) — Ex Delhi & Mumbai",
+    "batch_source": "intl_caucasus_central_asia_curated"
+  },
+  {
+    "id": "pkg-az-memorable-baku-tashkent-holiday-8n9d",
+    "name": "Memorable Baku & Tashkent Holiday (8N/9D)",
+    "slug": "azerbaijan-memorable-baku-tashkent-holiday-8n9d",
+    "destination": "Baku & Tashkent",
+    "destinationSlug": "azerbaijan",
+    "state": "Azerbaijan & Uzbekistan",
+    "stateSlug": "azerbaijan",
+    "coveredStates": [
+      "Azerbaijan",
+      "Uzbekistan"
+    ],
+    "coveredStateSlugs": [
+      "azerbaijan",
+      "uzbekistan"
+    ],
+    "coveredCities": [
+      "Baku",
+      "Tashkent"
+    ],
+    "citySlugs": [
+      "baku",
+      "tashkent"
+    ],
+    "country": "Azerbaijan & Uzbekistan",
+    "region": "Caucasus & Central Asia",
+    "isInternational": true,
+    "durationDays": 9,
+    "durationNights": 8,
+    "startingPrice": 105884,
+    "discountPrice": 118590,
+    "rating": 4.9,
+    "reviewsCount": 170,
+    "heroImage": "/destinations/verified/almaty-charyn-canyon.jpg",
+    "gallery": [
+      "/destinations/verified/almaty-charyn-canyon.jpg",
+      "/destinations/verified/baku-flame-towers.jpg",
+      "/destinations/verified/almaty-city.jpg",
+      "/destinations/azerbaijan.jpg"
+    ],
+    "highlights": [
+      "4N Baku + 4N Tashkent Stay in 4-Star Deluxe",
+      "Chimgan Mountain Trip",
+      "Baku City Tour",
+      "Ateshgah Tour"
+    ],
+    "inclusions": [
+      "Verified 4-Star Deluxe accommodation (4N Baku + 4N Tashkent)",
+      "Daily Hotel Breakfast & Selected Lunches/Dinners as per itinerary",
+      "Intercity Regional Flights & Airport Pickup, Drop & Guided Sightseeing Transfers",
+      "6 Activities Excursions across Baku Old City, Ateshgah & Mountain Resorts",
+      "Azerbaijan ASAN e-Visa & Partner Country Visa Included / Guided for Indians"
+    ],
+    "exclusions": [
+      "International flights from India (Delhi/Mumbai to Baku/Tbilisi/Almaty) unless flight-inclusive option selected",
+      "Cable car rides (Tufandag/Shahdag/Shymbulak/Narikala), monument tickets & optional rifle shooting unless listed",
+      "TCS/GST as per Government of India regulations & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Baku & Hotel Check-in",
+        "description": "Arrive at Baku International Airport, meet our representative, and transfer to your 4-Star Deluxe hotel. Spend the evening strolling illuminated city promenades and savoring local cuisine.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Check-in",
+          "Chimgan Mountain Trip"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Private / Group AC Transfer in Baku"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Baku City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Chimgan Mountain Trip, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Chimgan Mountain Trip",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Travel from Baku to Tashkent via Regional Flight",
+        "description": "After breakfast in Baku, proceed via regional flight to Tashkent. Enjoy curated sightseeing featuring Baku City Tour and settle into your 4-Star Deluxe hotel.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour",
+          "Tashkent Landmarks & Local Leisure"
+        ],
+        "hotel": "Hilton Tashkent City / Wyndham Tashkent / Lotte City Hotel Tashkent Palace",
+        "transfers": "Flight + Airport Transfers: Baku to Tashkent"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Tashkent Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Tashkent featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Tashkent Landmarks & Local Leisure"
+        ],
+        "hotel": "Hilton Tashkent City / Wyndham Tashkent / Lotte City Hotel Tashkent Palace",
+        "transfers": "Guided Sightseeing Transport in Tashkent"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Tashkent Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Tashkent featuring Chimgan Mountain Trip, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Chimgan Mountain Trip",
+          "Tashkent Landmarks & Local Leisure"
+        ],
+        "hotel": "Hilton Tashkent City / Wyndham Tashkent / Lotte City Hotel Tashkent Palace",
+        "transfers": "Guided Sightseeing Transport in Tashkent"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Tashkent Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Tashkent featuring Baku City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour",
+          "Tashkent Landmarks & Local Leisure"
+        ],
+        "hotel": "Hilton Tashkent City / Wyndham Tashkent / Lotte City Hotel Tashkent Palace",
+        "transfers": "Guided Sightseeing Transport in Tashkent"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Breakfast & Airport Departure from Tashkent",
+        "description": "Enjoy breakfast at your 4-Star Deluxe property in Tashkent. Complete check-out and transfer to the airport with unforgettable Silk Road & Caucasus memories of Memorable Baku & Tashkent Holiday.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Tashkent Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "city": "Baku",
+        "rating": "4-Star Deluxe",
+        "nights": 4
+      },
+      {
+        "name": "Hilton Tashkent City / Wyndham Tashkent / Lotte City Hotel Tashkent Palace",
+        "city": "Tashkent",
+        "rating": "4-Star Deluxe",
+        "nights": 4
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the visa requirements for Indians on Memorable Baku & Tashkent Holiday?",
+        "answer": "Both Azerbaijan (ASAN e-Visa) and Uzbekistan (e-Visa.gov.uz) offer straightforward online e-Visas for Indian passport holders in 3 working days."
+      },
+      {
+        "question": "What is the best time to visit Baku, Gabala, Georgia & Almaty?",
+        "answer": "March to June and September to November offer crisp spring/autumn mountain views, while December–February is prime for Shahdag, Tufandag & Shymbulak snow and ski experiences."
+      }
+    ],
+    "theme": "Family & Group Tour",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Baku (GYD) / Tbilisi (TBS) / Almaty (ALA) — Ex Delhi & Mumbai",
+    "batch_source": "intl_caucasus_central_asia_curated"
+  },
+  {
+    "id": "pkg-az-stunning-baku-indian-group-tour-2027-5n6d",
+    "name": "Stunning Baku - Indian Group Tour (2027) (5N/6D)",
+    "slug": "azerbaijan-stunning-baku-indian-group-tour-2027-5n6d",
+    "destination": "Baku",
+    "destinationSlug": "azerbaijan",
+    "state": "Azerbaijan",
+    "stateSlug": "azerbaijan",
+    "coveredStates": [
+      "Azerbaijan"
+    ],
+    "coveredStateSlugs": [
+      "azerbaijan"
+    ],
+    "coveredCities": [
+      "Baku"
+    ],
+    "citySlugs": [
+      "baku"
+    ],
+    "country": "Azerbaijan",
+    "region": "Caucasus",
+    "isInternational": true,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 64699,
+    "discountPrice": 72463,
+    "rating": 4.7,
+    "reviewsCount": 179,
+    "heroImage": "/destinations/verified/baku-flame-towers.jpg",
+    "gallery": [
+      "/destinations/verified/baku-flame-towers.jpg",
+      "/destinations/azerbaijan.jpg",
+      "/destinations/verified/georgia-kazbegi.jpg",
+      "/destinations/verified/almaty-city.jpg"
+    ],
+    "highlights": [
+      "5N Baku Stay in 4-Star Deluxe",
+      "Baku City Tour & Rifle Shooting",
+      "Ateshgah Tour",
+      "Qobustan Tour"
+    ],
+    "inclusions": [
+      "Verified 4-Star Deluxe accommodation (5N Baku)",
+      "Daily Hotel Breakfast & Selected Lunches/Dinners as per itinerary",
+      "Airport Pickup, Drop & Guided Sightseeing Transfers",
+      "4 Activities Excursions across Baku Old City, Ateshgah & Mountain Resorts",
+      "Azerbaijan ASAN e-Visa Included / Guided for Indians"
+    ],
+    "exclusions": [
+      "International flights from India (Delhi/Mumbai to Baku/Tbilisi/Almaty) unless flight-inclusive option selected",
+      "Cable car rides (Tufandag/Shahdag/Shymbulak/Narikala), monument tickets & optional rifle shooting unless listed",
+      "TCS/GST as per Government of India regulations & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Baku & Hotel Check-in",
+        "description": "Arrive at Baku International Airport, meet our representative, and transfer to your 4-Star Deluxe hotel. Spend the evening strolling illuminated city promenades and savoring local cuisine.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Check-in",
+          "Baku City Tour & Rifle Shooting"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Private / Group AC Transfer in Baku"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Qobustan Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Qobustan Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Baku City Tour & Rifle Shooting, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour & Rifle Shooting",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Breakfast & Airport Departure from Baku",
+        "description": "Enjoy breakfast at your 4-Star Deluxe property in Baku. Complete check-out and transfer to the airport with unforgettable Silk Road & Caucasus memories of Stunning Baku - Indian Group Tour (2027).",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Baku Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "city": "Baku",
+        "rating": "4-Star Deluxe",
+        "nights": 5
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the visa requirements for Indians on Stunning Baku - Indian Group Tour (2027)?",
+        "answer": "Indian passport holders apply online for the fast Azerbaijan ASAN e-Visa (typically processed within 3 working days, 6+ months passport validity). Packages marked Visa include ASAN e-Visa assistance/processing."
+      },
+      {
+        "question": "What is the best time to visit Baku, Gabala, Georgia & Almaty?",
+        "answer": "March to June and September to November offer crisp spring/autumn mountain views, while December–February is prime for Shahdag, Tufandag & Shymbulak snow and ski experiences."
+      }
+    ],
+    "theme": "Family & Group Tour",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals (Incl. Indian Meal Options)",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Baku (GYD) / Tbilisi (TBS) / Almaty (ALA) — Ex Delhi & Mumbai",
+    "batch_source": "intl_caucasus_central_asia_curated"
+  },
+  {
+    "id": "pkg-az-stunning-baku-indian-group-tour-5n6d",
+    "name": "Stunning Baku - Indian Group Tour (5N/6D)",
+    "slug": "azerbaijan-stunning-baku-indian-group-tour-5n6d",
+    "destination": "Baku",
+    "destinationSlug": "azerbaijan",
+    "state": "Azerbaijan",
+    "stateSlug": "azerbaijan",
+    "coveredStates": [
+      "Azerbaijan"
+    ],
+    "coveredStateSlugs": [
+      "azerbaijan"
+    ],
+    "coveredCities": [
+      "Baku"
+    ],
+    "citySlugs": [
+      "baku"
+    ],
+    "country": "Azerbaijan",
+    "region": "Caucasus",
+    "isInternational": true,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 60022,
+    "discountPrice": 67225,
+    "rating": 4.8,
+    "reviewsCount": 188,
+    "heroImage": "/destinations/azerbaijan.jpg",
+    "gallery": [
+      "/destinations/azerbaijan.jpg",
+      "/destinations/verified/baku-flame-towers.jpg",
+      "/destinations/verified/georgia-kazbegi.jpg",
+      "/destinations/verified/almaty-city.jpg"
+    ],
+    "highlights": [
+      "5N Baku Stay in 4-Star Deluxe",
+      "Baku City Tour & Rifle Shooting",
+      "Ateshgah Tour",
+      "Qobustan Tour"
+    ],
+    "inclusions": [
+      "Verified 4-Star Deluxe accommodation (5N Baku)",
+      "Daily Hotel Breakfast & Selected Lunches/Dinners as per itinerary",
+      "Airport Pickup, Drop & Guided Sightseeing Transfers",
+      "4 Activities Excursions across Baku Old City, Ateshgah & Mountain Resorts",
+      "Azerbaijan ASAN e-Visa Included / Guided for Indians"
+    ],
+    "exclusions": [
+      "International flights from India (Delhi/Mumbai to Baku/Tbilisi/Almaty) unless flight-inclusive option selected",
+      "Cable car rides (Tufandag/Shahdag/Shymbulak/Narikala), monument tickets & optional rifle shooting unless listed",
+      "TCS/GST as per Government of India regulations & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Baku & Hotel Check-in",
+        "description": "Arrive at Baku International Airport, meet our representative, and transfer to your 4-Star Deluxe hotel. Spend the evening strolling illuminated city promenades and savoring local cuisine.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Check-in",
+          "Baku City Tour & Rifle Shooting"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Private / Group AC Transfer in Baku"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Qobustan Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Qobustan Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Baku City Tour & Rifle Shooting, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour & Rifle Shooting",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Breakfast & Airport Departure from Baku",
+        "description": "Enjoy breakfast at your 4-Star Deluxe property in Baku. Complete check-out and transfer to the airport with unforgettable Silk Road & Caucasus memories of Stunning Baku - Indian Group Tour.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Baku Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "city": "Baku",
+        "rating": "4-Star Deluxe",
+        "nights": 5
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the visa requirements for Indians on Stunning Baku - Indian Group Tour?",
+        "answer": "Indian passport holders apply online for the fast Azerbaijan ASAN e-Visa (typically processed within 3 working days, 6+ months passport validity). Packages marked Visa include ASAN e-Visa assistance/processing."
+      },
+      {
+        "question": "What is the best time to visit Baku, Gabala, Georgia & Almaty?",
+        "answer": "March to June and September to November offer crisp spring/autumn mountain views, while December–February is prime for Shahdag, Tufandag & Shymbulak snow and ski experiences."
+      }
+    ],
+    "theme": "Family & Group Tour",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals (Incl. Indian Meal Options)",
+    "flightsIncluded": false,
+    "transfersIncluded": false,
+    "departureCity": "Baku (GYD) / Tbilisi (TBS) / Almaty (ALA) — Ex Delhi & Mumbai",
+    "batch_source": "intl_caucasus_central_asia_curated"
+  },
+  {
+    "id": "pkg-az-delightful-baku-almaty-6n7d",
+    "name": "Delightful Baku & Almaty (6N/7D)",
+    "slug": "azerbaijan-delightful-baku-almaty-6n7d",
+    "destination": "Baku & Almaty",
+    "destinationSlug": "azerbaijan",
+    "state": "Azerbaijan & Kazakhstan",
+    "stateSlug": "azerbaijan",
+    "coveredStates": [
+      "Azerbaijan",
+      "Kazakhstan"
+    ],
+    "coveredStateSlugs": [
+      "azerbaijan",
+      "kazakhstan"
+    ],
+    "coveredCities": [
+      "Baku",
+      "Almaty"
+    ],
+    "citySlugs": [
+      "baku",
+      "almaty"
+    ],
+    "country": "Azerbaijan & Kazakhstan",
+    "region": "Caucasus & Central Asia",
+    "isInternational": true,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 83842,
+    "discountPrice": 93903,
+    "rating": 4.9,
+    "reviewsCount": 197,
+    "heroImage": "/destinations/verified/almaty-city.jpg",
+    "gallery": [
+      "/destinations/verified/almaty-city.jpg",
+      "/destinations/verified/almaty-charyn-canyon.jpg",
+      "/destinations/verified/baku-flame-towers.jpg",
+      "/destinations/azerbaijan.jpg"
+    ],
+    "highlights": [
+      "3N Baku + 3N Almaty Stay in 3-Star Comfort",
+      "Baku City Tour",
+      "Almaty City Tour",
+      "Shymbulak Ski Resort"
+    ],
+    "inclusions": [
+      "Verified 3-Star Comfort accommodation (3N Baku + 3N Almaty)",
+      "Daily Hotel Breakfast & Selected Lunches/Dinners as per itinerary",
+      "Intercity Regional Flights & Airport Pickup, Drop & Guided Sightseeing Transfers",
+      "4 Activities Excursions across Baku Old City, Ateshgah & Mountain Resorts",
+      "Azerbaijan ASAN e-Visa & Partner Country Visa Included / Guided for Indians"
+    ],
+    "exclusions": [
+      "International flights from India (Delhi/Mumbai to Baku/Tbilisi/Almaty) unless flight-inclusive option selected",
+      "Cable car rides (Tufandag/Shahdag/Shymbulak/Narikala), monument tickets & optional rifle shooting unless listed",
+      "TCS/GST as per Government of India regulations & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Baku & Hotel Check-in",
+        "description": "Arrive at Baku International Airport, meet our representative, and transfer to your 3-Star Comfort hotel. Spend the evening strolling illuminated city promenades and savoring local cuisine.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Check-in",
+          "Baku City Tour"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Private / Group AC Transfer in Baku"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Almaty City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Almaty City Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Shymbulak Ski Resort, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Shymbulak Ski Resort",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Travel from Baku to Almaty via Regional Flight",
+        "description": "After breakfast in Baku, proceed via regional flight to Almaty. Enjoy curated sightseeing featuring Baku City Tour and settle into your 3-Star Comfort hotel.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour",
+          "Almaty Landmarks & Local Leisure"
+        ],
+        "hotel": "ibs / Kazakhstan Express Hotel / Shera Inn Hotel Almaty",
+        "transfers": "Flight + Airport Transfers: Baku to Almaty"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Almaty Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Almaty featuring Almaty City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Almaty City Tour",
+          "Almaty Landmarks & Local Leisure"
+        ],
+        "hotel": "ibs / Kazakhstan Express Hotel / Shera Inn Hotel Almaty",
+        "transfers": "Guided Sightseeing Transport in Almaty"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Almaty Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Almaty featuring Shymbulak Ski Resort, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Shymbulak Ski Resort",
+          "Almaty Landmarks & Local Leisure"
+        ],
+        "hotel": "ibs / Kazakhstan Express Hotel / Shera Inn Hotel Almaty",
+        "transfers": "Guided Sightseeing Transport in Almaty"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Breakfast & Airport Departure from Almaty",
+        "description": "Enjoy breakfast at your 3-Star Comfort property in Almaty. Complete check-out and transfer to the airport with unforgettable Silk Road & Caucasus memories of Delightful Baku & Almaty.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Almaty Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "city": "Baku",
+        "rating": "3-Star Comfort",
+        "nights": 3
+      },
+      {
+        "name": "ibs / Kazakhstan Express Hotel / Shera Inn Hotel Almaty",
+        "city": "Almaty",
+        "rating": "3-Star Comfort",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the visa requirements for Indians on Delightful Baku & Almaty?",
+        "answer": "Kazakhstan grants 14-day visa-free entry to Indian passport holders, while Azerbaijan requires an easy ASAN e-Visa (3 working days online)."
+      },
+      {
+        "question": "What is the best time to visit Baku, Gabala, Georgia & Almaty?",
+        "answer": "March to June and September to November offer crisp spring/autumn mountain views, while December–February is prime for Shahdag, Tufandag & Shymbulak snow and ski experiences."
+      }
+    ],
+    "theme": "Cultural & Mountain Discovery",
+    "hotelCategory": "3-Star Comfort",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Baku (GYD) / Tbilisi (TBS) / Almaty (ALA) — Ex Delhi & Mumbai",
+    "batch_source": "intl_caucasus_central_asia_curated"
+  },
+  {
+    "id": "pkg-az-explore-baku-almaty-8n9d",
+    "name": "Explore Baku & Almaty (8N/9D)",
+    "slug": "azerbaijan-explore-baku-almaty-8n9d",
+    "destination": "Baku & Almaty",
+    "destinationSlug": "azerbaijan",
+    "state": "Azerbaijan & Kazakhstan",
+    "stateSlug": "azerbaijan",
+    "coveredStates": [
+      "Azerbaijan",
+      "Kazakhstan"
+    ],
+    "coveredStateSlugs": [
+      "azerbaijan",
+      "kazakhstan"
+    ],
+    "coveredCities": [
+      "Baku",
+      "Almaty"
+    ],
+    "citySlugs": [
+      "baku",
+      "almaty"
+    ],
+    "country": "Azerbaijan & Kazakhstan",
+    "region": "Caucasus & Central Asia",
+    "isInternational": true,
+    "durationDays": 9,
+    "durationNights": 8,
+    "startingPrice": 92785,
+    "discountPrice": 103919,
+    "rating": 4.7,
+    "reviewsCount": 206,
+    "heroImage": "/destinations/azerbaijan.jpg",
+    "gallery": [
+      "/destinations/azerbaijan.jpg",
+      "/destinations/verified/almaty-charyn-canyon.jpg",
+      "/destinations/verified/baku-flame-towers.jpg",
+      "/destinations/verified/almaty-city.jpg"
+    ],
+    "highlights": [
+      "4N Baku + 4N Almaty Stay in 3-Star Comfort",
+      "Ateshgah Tour",
+      "Gabala Tour",
+      "Almarasan Gorge"
+    ],
+    "inclusions": [
+      "Verified 3-Star Comfort accommodation (4N Baku + 4N Almaty)",
+      "Daily Hotel Breakfast & Selected Lunches/Dinners as per itinerary",
+      "Intercity Regional Flights & Airport Pickup, Drop & Guided Sightseeing Transfers",
+      "3 Activities Excursions across Baku Old City, Ateshgah & Mountain Resorts",
+      "Azerbaijan ASAN e-Visa & Partner Country Visa Included / Guided for Indians"
+    ],
+    "exclusions": [
+      "International flights from India (Delhi/Mumbai to Baku/Tbilisi/Almaty) unless flight-inclusive option selected",
+      "Cable car rides (Tufandag/Shahdag/Shymbulak/Narikala), monument tickets & optional rifle shooting unless listed",
+      "TCS/GST as per Government of India regulations & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Baku & Hotel Check-in",
+        "description": "Arrive at Baku International Airport, meet our representative, and transfer to your 3-Star Comfort hotel. Spend the evening strolling illuminated city promenades and savoring local cuisine.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Check-in",
+          "Ateshgah Tour"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Private / Group AC Transfer in Baku"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Gabala Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Gabala Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Almarasan Gorge, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Almarasan Gorge",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Travel from Baku to Almaty via Regional Flight",
+        "description": "After breakfast in Baku, proceed via regional flight to Almaty. Enjoy curated sightseeing featuring Gabala Tour and settle into your 3-Star Comfort hotel.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Gabala Tour",
+          "Almaty Landmarks & Local Leisure"
+        ],
+        "hotel": "ibs / Kazakhstan Express Hotel / Shera Inn Hotel Almaty",
+        "transfers": "Flight + Airport Transfers: Baku to Almaty"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Almaty Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Almaty featuring Almarasan Gorge, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Almarasan Gorge",
+          "Almaty Landmarks & Local Leisure"
+        ],
+        "hotel": "ibs / Kazakhstan Express Hotel / Shera Inn Hotel Almaty",
+        "transfers": "Guided Sightseeing Transport in Almaty"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Almaty Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Almaty featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Almaty Landmarks & Local Leisure"
+        ],
+        "hotel": "ibs / Kazakhstan Express Hotel / Shera Inn Hotel Almaty",
+        "transfers": "Guided Sightseeing Transport in Almaty"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Almaty Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Almaty featuring Gabala Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Gabala Tour",
+          "Almaty Landmarks & Local Leisure"
+        ],
+        "hotel": "ibs / Kazakhstan Express Hotel / Shera Inn Hotel Almaty",
+        "transfers": "Guided Sightseeing Transport in Almaty"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Breakfast & Airport Departure from Almaty",
+        "description": "Enjoy breakfast at your 3-Star Comfort property in Almaty. Complete check-out and transfer to the airport with unforgettable Silk Road & Caucasus memories of Explore Baku & Almaty.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Almaty Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "city": "Baku",
+        "rating": "3-Star Comfort",
+        "nights": 4
+      },
+      {
+        "name": "ibs / Kazakhstan Express Hotel / Shera Inn Hotel Almaty",
+        "city": "Almaty",
+        "rating": "3-Star Comfort",
+        "nights": 4
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the visa requirements for Indians on Explore Baku & Almaty?",
+        "answer": "Kazakhstan grants 14-day visa-free entry to Indian passport holders, while Azerbaijan requires an easy ASAN e-Visa (3 working days online)."
+      },
+      {
+        "question": "What is the best time to visit Baku, Gabala, Georgia & Almaty?",
+        "answer": "March to June and September to November offer crisp spring/autumn mountain views, while December–February is prime for Shahdag, Tufandag & Shymbulak snow and ski experiences."
+      }
+    ],
+    "theme": "Family & Group Tour",
+    "hotelCategory": "3-Star Comfort",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Baku (GYD) / Tbilisi (TBS) / Almaty (ALA) — Ex Delhi & Mumbai",
+    "batch_source": "intl_caucasus_central_asia_curated"
+  },
+  {
+    "id": "pkg-az-memorable-almaty-baku-holiday-7n8d",
+    "name": "Memorable Almaty & Baku Holiday (7N/8D)",
+    "slug": "kazakhstan-memorable-almaty-baku-holiday-7n8d",
+    "destination": "Almaty & Baku",
+    "destinationSlug": "kazakhstan",
+    "state": "Azerbaijan & Kazakhstan",
+    "stateSlug": "kazakhstan",
+    "coveredStates": [
+      "Azerbaijan",
+      "Kazakhstan"
+    ],
+    "coveredStateSlugs": [
+      "azerbaijan",
+      "kazakhstan"
+    ],
+    "coveredCities": [
+      "Almaty",
+      "Baku"
+    ],
+    "citySlugs": [
+      "almaty",
+      "baku"
+    ],
+    "country": "Azerbaijan & Kazakhstan",
+    "region": "Caucasus & Central Asia",
+    "isInternational": true,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 116375,
+    "discountPrice": 130340,
+    "rating": 4.8,
+    "reviewsCount": 215,
+    "heroImage": "/destinations/verified/almaty-charyn-canyon.jpg",
+    "gallery": [
+      "/destinations/verified/almaty-charyn-canyon.jpg",
+      "/destinations/verified/baku-flame-towers.jpg",
+      "/destinations/verified/almaty-city.jpg",
+      "/destinations/azerbaijan.jpg"
+    ],
+    "highlights": [
+      "4N Almaty + 3N Baku Stay in 4-Star Deluxe",
+      "Baku City Tour",
+      "Shymbulak Ski Resort",
+      "Qobustan Tour"
+    ],
+    "inclusions": [
+      "Verified 4-Star Deluxe accommodation (4N Almaty + 3N Baku)",
+      "Daily Hotel Breakfast & Selected Lunches/Dinners as per itinerary",
+      "Intercity Regional Flights & Airport Pickup, Drop & Guided Sightseeing Transfers",
+      "4 Activities Excursions across Baku Old City, Ateshgah & Mountain Resorts",
+      "Azerbaijan ASAN e-Visa & Partner Country Visa Included / Guided for Indians"
+    ],
+    "exclusions": [
+      "International flights from India (Delhi/Mumbai to Baku/Tbilisi/Almaty) unless flight-inclusive option selected",
+      "Cable car rides (Tufandag/Shahdag/Shymbulak/Narikala), monument tickets & optional rifle shooting unless listed",
+      "TCS/GST as per Government of India regulations & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Almaty & Hotel Check-in",
+        "description": "Arrive at Almaty International Airport, meet our representative, and transfer to your 4-Star Deluxe hotel. Spend the evening strolling illuminated city promenades and savoring local cuisine.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Check-in",
+          "Baku City Tour"
+        ],
+        "hotel": "Novotel Almaty City Center / Holiday Inn Almaty / Kazzhol Park Hotel",
+        "transfers": "Private / Group AC Transfer in Almaty"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Almaty Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Almaty featuring Shymbulak Ski Resort, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Shymbulak Ski Resort",
+          "Almaty Landmarks & Local Leisure"
+        ],
+        "hotel": "Novotel Almaty City Center / Holiday Inn Almaty / Kazzhol Park Hotel",
+        "transfers": "Guided Sightseeing Transport in Almaty"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Almaty Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Almaty featuring Qobustan Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Qobustan Tour",
+          "Almaty Landmarks & Local Leisure"
+        ],
+        "hotel": "Novotel Almaty City Center / Holiday Inn Almaty / Kazzhol Park Hotel",
+        "transfers": "Guided Sightseeing Transport in Almaty"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Almaty Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Almaty featuring Baku City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour",
+          "Almaty Landmarks & Local Leisure"
+        ],
+        "hotel": "Novotel Almaty City Center / Holiday Inn Almaty / Kazzhol Park Hotel",
+        "transfers": "Guided Sightseeing Transport in Almaty"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Travel from Almaty to Baku via Regional Flight",
+        "description": "After breakfast in Almaty, proceed via regional flight to Baku. Enjoy curated sightseeing featuring Shymbulak Ski Resort and settle into your 4-Star Deluxe hotel.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Shymbulak Ski Resort",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Flight + Airport Transfers: Almaty to Baku"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Qobustan Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Qobustan Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Baku City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Breakfast & Airport Departure from Baku",
+        "description": "Enjoy breakfast at your 4-Star Deluxe property in Baku. Complete check-out and transfer to the airport with unforgettable Silk Road & Caucasus memories of Memorable Almaty & Baku Holiday.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Baku Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Novotel Almaty City Center / Holiday Inn Almaty / Kazzhol Park Hotel",
+        "city": "Almaty",
+        "rating": "4-Star Deluxe",
+        "nights": 4
+      },
+      {
+        "name": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "city": "Baku",
+        "rating": "4-Star Deluxe",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the visa requirements for Indians on Memorable Almaty & Baku Holiday?",
+        "answer": "Kazakhstan grants 14-day visa-free entry to Indian passport holders, while Azerbaijan requires an easy ASAN e-Visa (3 working days online)."
+      },
+      {
+        "question": "What is the best time to visit Baku, Gabala, Georgia & Almaty?",
+        "answer": "March to June and September to November offer crisp spring/autumn mountain views, while December–February is prime for Shahdag, Tufandag & Shymbulak snow and ski experiences."
+      }
+    ],
+    "theme": "Family & Group Tour",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Baku (GYD) / Tbilisi (TBS) / Almaty (ALA) — Ex Delhi & Mumbai",
+    "batch_source": "intl_caucasus_central_asia_curated"
+  },
+  {
+    "id": "pkg-az-unforgettable-baku-tbilisi-holiday-7n8d",
+    "name": "Unforgettable Baku & Tbilisi Holiday (7N/8D)",
+    "slug": "azerbaijan-unforgettable-baku-tbilisi-holiday-7n8d",
+    "destination": "Baku & Tbilisi",
+    "destinationSlug": "azerbaijan",
+    "state": "Azerbaijan & Georgia",
+    "stateSlug": "azerbaijan",
+    "coveredStates": [
+      "Azerbaijan",
+      "Georgia"
+    ],
+    "coveredStateSlugs": [
+      "azerbaijan",
+      "georgia"
+    ],
+    "coveredCities": [
+      "Baku",
+      "Tbilisi"
+    ],
+    "citySlugs": [
+      "baku",
+      "tbilisi"
+    ],
+    "country": "Azerbaijan & Georgia",
+    "region": "Caucasus",
+    "isInternational": true,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 107972,
+    "discountPrice": 120929,
+    "rating": 4.9,
+    "reviewsCount": 224,
+    "heroImage": "/destinations/verified/baku-flame-towers.jpg",
+    "gallery": [
+      "/destinations/verified/baku-flame-towers.jpg",
+      "/destinations/verified/georgia-tbilisi.jpg",
+      "/destinations/verified/georgia-batumi.jpg",
+      "/destinations/verified/georgia-kazbegi.jpg"
+    ],
+    "highlights": [
+      "4N Baku + 3N Tbilisi Stay in 3-Star Comfort",
+      "Tbilisi City Tour",
+      "Baku City Tour",
+      "Kakheti Wineyard Tour"
+    ],
+    "inclusions": [
+      "Verified 3-Star Comfort accommodation (4N Baku + 3N Tbilisi)",
+      "Daily Hotel Breakfast & Selected Lunches/Dinners as per itinerary",
+      "Intercity Regional Flights & Airport Pickup, Drop & Guided Sightseeing Transfers",
+      "5 Activities Excursions across Baku Old City, Ateshgah & Mountain Resorts",
+      "Azerbaijan ASAN e-Visa & Partner Country Visa Included / Guided for Indians"
+    ],
+    "exclusions": [
+      "International flights from India (Delhi/Mumbai to Baku/Tbilisi/Almaty) unless flight-inclusive option selected",
+      "Cable car rides (Tufandag/Shahdag/Shymbulak/Narikala), monument tickets & optional rifle shooting unless listed",
+      "TCS/GST as per Government of India regulations & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Baku & Hotel Check-in",
+        "description": "Arrive at Baku International Airport, meet our representative, and transfer to your 3-Star Comfort hotel. Spend the evening strolling illuminated city promenades and savoring local cuisine.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Check-in",
+          "Tbilisi City Tour"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Private / Group AC Transfer in Baku"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Baku City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Kakheti Wineyard Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Kakheti Wineyard Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Tbilisi City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Tbilisi City Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Travel from Baku to Tbilisi via Regional Flight",
+        "description": "After breakfast in Baku, proceed via regional flight to Tbilisi. Enjoy curated sightseeing featuring Baku City Tour and settle into your 3-Star Comfort hotel.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour",
+          "Tbilisi Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Tbilisi Stadium / Tbilisi Terrace Hotel / Old Meidan Hotel",
+        "transfers": "Flight + Airport Transfers: Baku to Tbilisi"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Tbilisi Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Tbilisi featuring Kakheti Wineyard Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Kakheti Wineyard Tour",
+          "Tbilisi Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Tbilisi Stadium / Tbilisi Terrace Hotel / Old Meidan Hotel",
+        "transfers": "Guided Sightseeing Transport in Tbilisi"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Tbilisi Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Tbilisi featuring Tbilisi City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Tbilisi City Tour",
+          "Tbilisi Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Tbilisi Stadium / Tbilisi Terrace Hotel / Old Meidan Hotel",
+        "transfers": "Guided Sightseeing Transport in Tbilisi"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Breakfast & Airport Departure from Tbilisi",
+        "description": "Enjoy breakfast at your 3-Star Comfort property in Tbilisi. Complete check-out and transfer to the airport with unforgettable Silk Road & Caucasus memories of Unforgettable Baku & Tbilisi Holiday.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Tbilisi Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "city": "Baku",
+        "rating": "3-Star Comfort",
+        "nights": 4
+      },
+      {
+        "name": "ibis Tbilisi Stadium / Tbilisi Terrace Hotel / Old Meidan Hotel",
+        "city": "Tbilisi",
+        "rating": "3-Star Comfort",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the visa requirements for Indians on Unforgettable Baku & Tbilisi Holiday?",
+        "answer": "Azerbaijan issues a 3-day ASAN e-Visa online; Georgia offers Georgian e-Visa (or visa-free entry up to 90 days for Indians holding valid US, UK, Schengen, Canada, Japan or UAE residence visas)."
+      },
+      {
+        "question": "What is the best time to visit Baku, Gabala, Georgia & Almaty?",
+        "answer": "March to June and September to November offer crisp spring/autumn mountain views, while December–February is prime for Shahdag, Tufandag & Shymbulak snow and ski experiences."
+      }
+    ],
+    "theme": "Family & Group Tour",
+    "hotelCategory": "3-Star Comfort",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Baku (GYD) / Tbilisi (TBS) / Almaty (ALA) — Ex Delhi & Mumbai",
+    "batch_source": "intl_caucasus_central_asia_curated"
+  },
+  {
+    "id": "pkg-az-jewels-of-georgia-azerbaijan-indian-group-tour-11n12d",
+    "name": "Jewels of Georgia & Azerbaijan - Indian Group Tour (11N/12D)",
+    "slug": "georgia-jewels-of-georgia-azerbaijan-indian-group-tour-11n12d",
+    "destination": "Tbilisi & Batumi & Baku",
+    "destinationSlug": "georgia",
+    "state": "Azerbaijan & Georgia",
+    "stateSlug": "georgia",
+    "coveredStates": [
+      "Azerbaijan",
+      "Georgia"
+    ],
+    "coveredStateSlugs": [
+      "azerbaijan",
+      "georgia"
+    ],
+    "coveredCities": [
+      "Tbilisi",
+      "Batumi",
+      "Baku"
+    ],
+    "citySlugs": [
+      "tbilisi",
+      "batumi",
+      "baku"
+    ],
+    "country": "Azerbaijan & Georgia",
+    "region": "Caucasus",
+    "isInternational": true,
+    "durationDays": 12,
+    "durationNights": 11,
+    "startingPrice": 190804,
+    "discountPrice": 213700,
+    "rating": 4.7,
+    "reviewsCount": 233,
+    "heroImage": "/destinations/verified/georgia-batumi.jpg",
+    "gallery": [
+      "/destinations/verified/georgia-batumi.jpg",
+      "/destinations/verified/georgia-tbilisi.jpg",
+      "/destinations/verified/baku-flame-towers.jpg",
+      "/destinations/verified/georgia-kazbegi.jpg"
+    ],
+    "highlights": [
+      "4N Tbilisi + 2N Batumi + 5N Baku Stay in 4-Star Deluxe",
+      "Tbilisi City Tour",
+      "Kakheti Wineyard Tour",
+      "Baku City Tour & Rifle Shooting"
+    ],
+    "inclusions": [
+      "Verified 4-Star Deluxe accommodation (4N Tbilisi + 2N Batumi + 5N Baku)",
+      "Daily Hotel Breakfast & Selected Lunches/Dinners as per itinerary",
+      "Airport Pickup, Drop & Guided Sightseeing Transfers",
+      "9 Activities Excursions across Baku Old City, Ateshgah & Mountain Resorts",
+      "Azerbaijan ASAN e-Visa & Partner Country Visa Included / Guided for Indians"
+    ],
+    "exclusions": [
+      "International flights from India (Delhi/Mumbai to Baku/Tbilisi/Almaty) unless flight-inclusive option selected",
+      "Cable car rides (Tufandag/Shahdag/Shymbulak/Narikala), monument tickets & optional rifle shooting unless listed",
+      "TCS/GST as per Government of India regulations & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Tbilisi & Hotel Check-in",
+        "description": "Arrive at Tbilisi International Airport, meet our representative, and transfer to your 4-Star Deluxe hotel. Spend the evening strolling illuminated city promenades and savoring local cuisine.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Check-in",
+          "Tbilisi City Tour"
+        ],
+        "hotel": "Courtyard by Marriott Tbilisi / Mercure Tbilisi Old Town / Hilton Garden Inn",
+        "transfers": "Private / Group AC Transfer in Tbilisi"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Tbilisi Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Tbilisi featuring Kakheti Wineyard Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Kakheti Wineyard Tour",
+          "Tbilisi Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Tbilisi / Mercure Tbilisi Old Town / Hilton Garden Inn",
+        "transfers": "Guided Sightseeing Transport in Tbilisi"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Tbilisi Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Tbilisi featuring Baku City Tour & Rifle Shooting, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour & Rifle Shooting",
+          "Tbilisi Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Tbilisi / Mercure Tbilisi Old Town / Hilton Garden Inn",
+        "transfers": "Guided Sightseeing Transport in Tbilisi"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Travel from Tbilisi to Batumi via Scenic Overland Highway",
+        "description": "After breakfast in Tbilisi, proceed via scenic overland highway to Batumi. Enjoy curated sightseeing featuring Tbilisi City Tour and settle into your 4-Star Deluxe hotel.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Tbilisi City Tour",
+          "Batumi Landmarks & Local Leisure"
+        ],
+        "hotel": "Radisson Blu Hotel Batumi / Courtyard by Marriott Batumi / Le Port",
+        "transfers": "Intercity Coach/Car Transfer: Tbilisi to Batumi"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Batumi Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Batumi featuring Kakheti Wineyard Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Kakheti Wineyard Tour",
+          "Batumi Landmarks & Local Leisure"
+        ],
+        "hotel": "Radisson Blu Hotel Batumi / Courtyard by Marriott Batumi / Le Port",
+        "transfers": "Guided Sightseeing Transport in Batumi"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Travel from Batumi to Tbilisi via Scenic Overland Highway",
+        "description": "After breakfast in Batumi, proceed via scenic overland highway to Tbilisi. Enjoy curated sightseeing featuring Baku City Tour & Rifle Shooting and settle into your 4-Star Deluxe hotel.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour & Rifle Shooting",
+          "Tbilisi Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Tbilisi / Mercure Tbilisi Old Town / Hilton Garden Inn",
+        "transfers": "Intercity Coach/Car Transfer: Batumi to Tbilisi"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Travel from Tbilisi to Baku via Scenic Overland Highway",
+        "description": "After breakfast in Tbilisi, proceed via scenic overland highway to Baku. Enjoy curated sightseeing featuring Tbilisi City Tour and settle into your 4-Star Deluxe hotel.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Tbilisi City Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Intercity Coach/Car Transfer: Tbilisi to Baku"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Kakheti Wineyard Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Kakheti Wineyard Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Baku City Tour & Rifle Shooting, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour & Rifle Shooting",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 10,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Tbilisi City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Tbilisi City Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 11,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Kakheti Wineyard Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Kakheti Wineyard Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 12,
+        "title": "Breakfast & Airport Departure from Baku",
+        "description": "Enjoy breakfast at your 4-Star Deluxe property in Baku. Complete check-out and transfer to the airport with unforgettable Silk Road & Caucasus memories of Jewels of Georgia & Azerbaijan - Indian Group Tour.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Baku Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Courtyard by Marriott Tbilisi / Mercure Tbilisi Old Town / Hilton Garden Inn",
+        "city": "Tbilisi",
+        "rating": "4-Star Deluxe",
+        "nights": 4
+      },
+      {
+        "name": "Radisson Blu Hotel Batumi / Courtyard by Marriott Batumi / Le Port",
+        "city": "Batumi",
+        "rating": "4-Star Deluxe",
+        "nights": 2
+      },
+      {
+        "name": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "city": "Baku",
+        "rating": "4-Star Deluxe",
+        "nights": 5
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the visa requirements for Indians on Jewels of Georgia & Azerbaijan - Indian Group Tour?",
+        "answer": "Azerbaijan issues a 3-day ASAN e-Visa online; Georgia offers Georgian e-Visa (or visa-free entry up to 90 days for Indians holding valid US, UK, Schengen, Canada, Japan or UAE residence visas)."
+      },
+      {
+        "question": "What is the best time to visit Baku, Gabala, Georgia & Almaty?",
+        "answer": "March to June and September to November offer crisp spring/autumn mountain views, while December–February is prime for Shahdag, Tufandag & Shymbulak snow and ski experiences."
+      }
+    ],
+    "theme": "Family & Group Tour",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals (Incl. Indian Meal Options)",
+    "flightsIncluded": false,
+    "transfersIncluded": false,
+    "departureCity": "Baku (GYD) / Tbilisi (TBS) / Almaty (ALA) — Ex Delhi & Mumbai",
+    "batch_source": "intl_caucasus_central_asia_curated"
+  },
+  {
+    "id": "pkg-az-jewels-of-georgia-azerbaijan-indian-group-tour-2027-11n12d",
+    "name": "Jewels of Georgia & Azerbaijan - Indian Group Tour (2027) (11N/12D)",
+    "slug": "georgia-jewels-of-georgia-azerbaijan-indian-group-tour-2027-11n12d",
+    "destination": "Tbilisi & Batumi & Baku",
+    "destinationSlug": "georgia",
+    "state": "Azerbaijan & Georgia",
+    "stateSlug": "georgia",
+    "coveredStates": [
+      "Azerbaijan",
+      "Georgia"
+    ],
+    "coveredStateSlugs": [
+      "azerbaijan",
+      "georgia"
+    ],
+    "coveredCities": [
+      "Tbilisi",
+      "Batumi",
+      "Baku"
+    ],
+    "citySlugs": [
+      "tbilisi",
+      "batumi",
+      "baku"
+    ],
+    "country": "Azerbaijan & Georgia",
+    "region": "Caucasus",
+    "isInternational": true,
+    "durationDays": 12,
+    "durationNights": 11,
+    "startingPrice": 179263,
+    "discountPrice": 200775,
+    "rating": 4.8,
+    "reviewsCount": 242,
+    "heroImage": "/destinations/verified/georgia-kazbegi.jpg",
+    "gallery": [
+      "/destinations/verified/georgia-kazbegi.jpg",
+      "/destinations/verified/georgia-tbilisi.jpg",
+      "/destinations/verified/baku-flame-towers.jpg",
+      "/destinations/verified/georgia-batumi.jpg"
+    ],
+    "highlights": [
+      "4N Tbilisi + 2N Batumi + 5N Baku Stay in 4-Star Deluxe",
+      "Tbilisi City Tour",
+      "Kakheti Wineyard Tour",
+      "Batumi City Tour"
+    ],
+    "inclusions": [
+      "Verified 4-Star Deluxe accommodation (4N Tbilisi + 2N Batumi + 5N Baku)",
+      "Daily Hotel Breakfast & Selected Lunches/Dinners as per itinerary",
+      "Intercity Regional Flights & Airport Pickup, Drop & Guided Sightseeing Transfers",
+      "10 Activities Excursions across Baku Old City, Ateshgah & Mountain Resorts",
+      "Azerbaijan ASAN e-Visa & Partner Country Visa Included / Guided for Indians"
+    ],
+    "exclusions": [
+      "International flights from India (Delhi/Mumbai to Baku/Tbilisi/Almaty) unless flight-inclusive option selected",
+      "Cable car rides (Tufandag/Shahdag/Shymbulak/Narikala), monument tickets & optional rifle shooting unless listed",
+      "TCS/GST as per Government of India regulations & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Tbilisi & Hotel Check-in",
+        "description": "Arrive at Tbilisi International Airport, meet our representative, and transfer to your 4-Star Deluxe hotel. Spend the evening strolling illuminated city promenades and savoring local cuisine.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Check-in",
+          "Tbilisi City Tour"
+        ],
+        "hotel": "Courtyard by Marriott Tbilisi / Mercure Tbilisi Old Town / Hilton Garden Inn",
+        "transfers": "Private / Group AC Transfer in Tbilisi"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Tbilisi Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Tbilisi featuring Kakheti Wineyard Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Kakheti Wineyard Tour",
+          "Tbilisi Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Tbilisi / Mercure Tbilisi Old Town / Hilton Garden Inn",
+        "transfers": "Guided Sightseeing Transport in Tbilisi"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Tbilisi Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Tbilisi featuring Batumi City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Batumi City Tour",
+          "Tbilisi Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Tbilisi / Mercure Tbilisi Old Town / Hilton Garden Inn",
+        "transfers": "Guided Sightseeing Transport in Tbilisi"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Travel from Tbilisi to Batumi via Scenic Overland Highway",
+        "description": "After breakfast in Tbilisi, proceed via scenic overland highway to Batumi. Enjoy curated sightseeing featuring Tbilisi City Tour and settle into your 4-Star Deluxe hotel.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Tbilisi City Tour",
+          "Batumi Landmarks & Local Leisure"
+        ],
+        "hotel": "Radisson Blu Hotel Batumi / Courtyard by Marriott Batumi / Le Port",
+        "transfers": "Intercity Coach/Car Transfer: Tbilisi to Batumi"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Batumi Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Batumi featuring Kakheti Wineyard Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Kakheti Wineyard Tour",
+          "Batumi Landmarks & Local Leisure"
+        ],
+        "hotel": "Radisson Blu Hotel Batumi / Courtyard by Marriott Batumi / Le Port",
+        "transfers": "Guided Sightseeing Transport in Batumi"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Travel from Batumi to Tbilisi via Scenic Overland Highway",
+        "description": "After breakfast in Batumi, proceed via scenic overland highway to Tbilisi. Enjoy curated sightseeing featuring Batumi City Tour and settle into your 4-Star Deluxe hotel.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Batumi City Tour",
+          "Tbilisi Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Tbilisi / Mercure Tbilisi Old Town / Hilton Garden Inn",
+        "transfers": "Intercity Coach/Car Transfer: Batumi to Tbilisi"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Travel from Tbilisi to Baku via Regional Flight",
+        "description": "After breakfast in Tbilisi, proceed via regional flight to Baku. Enjoy curated sightseeing featuring Tbilisi City Tour and settle into your 4-Star Deluxe hotel.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Tbilisi City Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Flight + Airport Transfers: Tbilisi to Baku"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Kakheti Wineyard Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Kakheti Wineyard Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Batumi City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Batumi City Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 10,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Tbilisi City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Tbilisi City Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 11,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Kakheti Wineyard Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Kakheti Wineyard Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 12,
+        "title": "Breakfast & Airport Departure from Baku",
+        "description": "Enjoy breakfast at your 4-Star Deluxe property in Baku. Complete check-out and transfer to the airport with unforgettable Silk Road & Caucasus memories of Jewels of Georgia & Azerbaijan - Indian Group Tour (2027).",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Baku Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Courtyard by Marriott Tbilisi / Mercure Tbilisi Old Town / Hilton Garden Inn",
+        "city": "Tbilisi",
+        "rating": "4-Star Deluxe",
+        "nights": 4
+      },
+      {
+        "name": "Radisson Blu Hotel Batumi / Courtyard by Marriott Batumi / Le Port",
+        "city": "Batumi",
+        "rating": "4-Star Deluxe",
+        "nights": 2
+      },
+      {
+        "name": "Courtyard by Marriott Baku / Hilton Garden Inn Baku / Winter Park Hotel Baku",
+        "city": "Baku",
+        "rating": "4-Star Deluxe",
+        "nights": 5
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the visa requirements for Indians on Jewels of Georgia & Azerbaijan - Indian Group Tour (2027)?",
+        "answer": "Azerbaijan issues a 3-day ASAN e-Visa online; Georgia offers Georgian e-Visa (or visa-free entry up to 90 days for Indians holding valid US, UK, Schengen, Canada, Japan or UAE residence visas)."
+      },
+      {
+        "question": "What is the best time to visit Baku, Gabala, Georgia & Almaty?",
+        "answer": "March to June and September to November offer crisp spring/autumn mountain views, while December–February is prime for Shahdag, Tufandag & Shymbulak snow and ski experiences."
+      }
+    ],
+    "theme": "Family & Group Tour",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals (Incl. Indian Meal Options)",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Baku (GYD) / Tbilisi (TBS) / Almaty (ALA) — Ex Delhi & Mumbai",
+    "batch_source": "intl_caucasus_central_asia_curated"
+  },
+  {
+    "id": "pkg-az-spectacular-week-in-baku-7n8d",
+    "name": "Spectacular Week in Baku (7N/8D)",
+    "slug": "azerbaijan-spectacular-week-in-baku-7n8d",
+    "destination": "Baku",
+    "destinationSlug": "azerbaijan",
+    "state": "Azerbaijan",
+    "stateSlug": "azerbaijan",
+    "coveredStates": [
+      "Azerbaijan"
+    ],
+    "coveredStateSlugs": [
+      "azerbaijan"
+    ],
+    "coveredCities": [
+      "Baku"
+    ],
+    "citySlugs": [
+      "baku"
+    ],
+    "country": "Azerbaijan",
+    "region": "Caucasus",
+    "isInternational": true,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 61731,
+    "discountPrice": 69139,
+    "rating": 4.9,
+    "reviewsCount": 251,
+    "heroImage": "/destinations/verified/baku-flame-towers.jpg",
+    "gallery": [
+      "/destinations/verified/baku-flame-towers.jpg",
+      "/destinations/azerbaijan.jpg",
+      "/destinations/verified/georgia-kazbegi.jpg",
+      "/destinations/verified/almaty-city.jpg"
+    ],
+    "highlights": [
+      "7N Baku Stay in 3-Star Comfort",
+      "Baku City Tour",
+      "Ateshgah Tour",
+      "Qobustan Tour"
+    ],
+    "inclusions": [
+      "Verified 3-Star Comfort accommodation (7N Baku)",
+      "Daily Hotel Breakfast & Selected Lunches/Dinners as per itinerary",
+      "Airport Pickup, Drop & Guided Sightseeing Transfers",
+      "4 Activities Excursions across Baku Old City, Ateshgah & Mountain Resorts",
+      "Azerbaijan ASAN e-Visa Included / Guided for Indians"
+    ],
+    "exclusions": [
+      "International flights from India (Delhi/Mumbai to Baku/Tbilisi/Almaty) unless flight-inclusive option selected",
+      "Cable car rides (Tufandag/Shahdag/Shymbulak/Narikala), monument tickets & optional rifle shooting unless listed",
+      "TCS/GST as per Government of India regulations & personal expenses"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Baku & Hotel Check-in",
+        "description": "Arrive at Baku International Airport, meet our representative, and transfer to your 3-Star Comfort hotel. Spend the evening strolling illuminated city promenades and savoring local cuisine.",
+        "meals": [
+          "Selected Meals / Welcome Dinner"
+        ],
+        "activities": [
+          "Airport Pickup & Check-in",
+          "Baku City Tour"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Private / Group AC Transfer in Baku"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Qobustan Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Qobustan Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Baku City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Ateshgah Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Ateshgah Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Qobustan Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Qobustan Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Baku Heritage, Mountain & Cultural Sightseeing",
+        "description": "Full-day exploration around Baku featuring Baku City Tour, architectural landmarks, local bazaars, and authentic culinary experiences.",
+        "meals": [
+          "Daily Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Baku City Tour",
+          "Baku Landmarks & Local Leisure"
+        ],
+        "hotel": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "transfers": "Guided Sightseeing Transport in Baku"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Breakfast & Airport Departure from Baku",
+        "description": "Enjoy breakfast at your 3-Star Comfort property in Baku. Complete check-out and transfer to the airport with unforgettable Silk Road & Caucasus memories of Spectacular Week in Baku.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Breakfast, Check-out & Airport Drop"
+        ],
+        "hotel": "N/A (Departure Day)",
+        "transfers": "AC Departure Transfer to Baku Airport"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "ibis Baku City / Sahil Boutique Hotel / Central Baku Inn",
+        "city": "Baku",
+        "rating": "3-Star Comfort",
+        "nights": 7
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the visa requirements for Indians on Spectacular Week in Baku?",
+        "answer": "Indian passport holders apply online for the fast Azerbaijan ASAN e-Visa (typically processed within 3 working days, 6+ months passport validity). Packages marked Visa include ASAN e-Visa assistance/processing."
+      },
+      {
+        "question": "What is the best time to visit Baku, Gabala, Georgia & Almaty?",
+        "answer": "March to June and September to November offer crisp spring/autumn mountain views, while December–February is prime for Shahdag, Tufandag & Shymbulak snow and ski experiences."
+      }
+    ],
+    "theme": "Family & Group Tour",
+    "hotelCategory": "3-Star Comfort",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Baku (GYD) / Tbilisi (TBS) / Almaty (ALA) — Ex Delhi & Mumbai",
+    "batch_source": "intl_caucasus_central_asia_curated"
   }
 ]
