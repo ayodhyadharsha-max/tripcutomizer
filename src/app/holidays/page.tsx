@@ -38,7 +38,7 @@ export default function HolidayListingPage() {
   const bestSellingIntl = allCatalog.filter((p) => p.isInternational).slice(0, 3).map(toPackageListingSummary);
   const bestSellingIndia = allCatalog.filter((p) => !p.isInternational).slice(0, 3).map(toPackageListingSummary);
   const showcaseSlugs = [
-    'switzerland', 'europe', 'singapore', 'bali', 'japan', 'australia', 'dubai', 'turkey',
+    'switzerland', 'europe', 'singapore', 'bali', 'japan', 'australia', 'new-zealand', 'antarctica', 'canada', 'russia', 'brazil', 'dubai', 'turkey',
     'south-africa', 'egypt', 'usa', 'kashmir', 'himachal', 'uttarakhand', 'ayodhya',
     'kerala', 'coorg', 'tamilnadu', 'sikkim', 'north-east', 'puri', 'rajasthan',
     'goa', 'gujarat', 'bhutan', 'nepal', 'sri-lanka',

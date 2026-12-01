@@ -145,7 +145,7 @@ export function tripcustomizerHolidayView({
     ],
     Oceania: [
       { title: 'Australia Extravaganza', price: getDestPrice('australia', 61499), image: '/destinations/australia.jpg', slug: 'australia' },
-      { title: 'New Zealand Adventure', price: getDestPrice('australia', 61499), image: '/destinations/new-zealand.jpg', slug: 'australia' },
+      { title: 'New Zealand Adventure', price: getDestPrice('new-zealand', 184999), image: '/destinations/new-zealand.jpg', slug: 'new-zealand' },
     ],
     'Middle East': [
       { title: 'Dubai & Abu Dhabi', price: getDestPrice('dubai', 25999), image: '/destinations/dubai.jpg', slug: 'dubai' },
@@ -157,6 +157,8 @@ export function tripcustomizerHolidayView({
     ],
     America: [
       { title: 'USA East Coast & West Coast', price: getDestPrice('usa', 61499), image: '/destinations/usa.jpg', slug: 'usa' },
+      { title: 'Canada Rockies & Niagara', price: getDestPrice('canada', 219999), image: '/destinations/new-zealand.jpg', slug: 'canada' },
+      { title: 'Brazil, Peru & South America', price: getDestPrice('brazil', 249999), image: '/destinations/adventure.jpg', slug: 'brazil' },
     ],
   };
 

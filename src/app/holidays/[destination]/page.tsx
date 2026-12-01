@@ -35,8 +35,17 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'cappadocia', 'antalya', 'kusadasi', 'marmaris', 'nigde', 'ankara', 'safranbolu', 'konya', 'pamukkale', 'ephesus',
     'australia', 'sydney', 'melbourne', 'gold-coast', 'cairns', 'brisbane', 'canberra', 'hamilton-island', 'byron-bay', 'tangalooma', 'sunshine-coast', 'yarra-valley', 'phillip-island', 'mornington', 'geelong', 'hunter-valley', 'port-stephens', 'kiama', 'wollongong', 'coffs-harbour', 'alice-springs', 'perth', 'new-zealand', 'auckland', 'rotorua', 'queenstown', 'twizel', 'christchurch', 'wellington', 'fiji', 'nadi', 'denarau', 'denarau-island', 'turkey', 'greece', 'mauritius', 'seychelles', 'mahe-island', 'praslin', 'praslin-island',
     'sri-lanka', 'colombo', 'kandy', 'bentota', 'nuwara-eliya', 'yala', 'galle', 'mirissa', 'sigiriya', 'dambulla', 'negombo', 'trincomalee', 'anuradhapura',
-    'canada', 'toronto', 'niagara-falls', 'ottawa', 'montreal', 'quebec', 'vancouver', 'banff', 'bhutan', 'thimphu', 'thimpu', 'paro', 'punakha', 'phuentsholing',
-    'united-states', 'america', 'california', 'florida', 'hawaii', 'east-coast', 'west-coast', 'new-york', 'washington-dc', 'harrisburg', 'las-vegas', 'los-angeles', 'san-luis-obispo', 'san-francisco', 'orlando', 'philadelphia', 'honolulu', 'miami', 'chicago', 'seattle', 'new-orleans', 'san-diego', 'anaheim', 'buena-park', 'boston'
+    'canada', 'toronto', 'niagara-falls', 'ottawa', 'montreal', 'quebec', 'vancouver', 'banff', 'lake-louise', 'jasper', 'whistler', 'victoria', 'yellowknife', 'bhutan', 'thimphu', 'thimpu', 'paro', 'punakha', 'phuentsholing',
+    'united-states', 'america', 'california', 'florida', 'hawaii', 'east-coast', 'west-coast', 'new-york', 'washington-dc', 'harrisburg', 'las-vegas', 'los-angeles', 'san-luis-obispo', 'san-francisco', 'orlando', 'philadelphia', 'honolulu', 'miami', 'chicago', 'seattle', 'new-orleans', 'san-diego', 'anaheim', 'buena-park', 'boston',
+    'antarctica', 'ushuaia', 'south-georgia', 'falkland', 'russia', 'moscow', 'st-petersburg', 'murmansk', 'kazan', 'irkutsk', 'lake-baikal', 'sochi',
+    'south-america', 'brazil', 'rio-de-janeiro', 'iguazu', 'manaus', 'salvador', 'peru', 'lima', 'cusco', 'sacred-valley', 'machu-picchu', 'puno', 'lake-titicaca',
+    'argentina', 'buenos-aires', 'mendoza', 'el-calafate', 'patagonia', 'bariloche', 'chile', 'santiago', 'atacama', 'easter-island', 'torres-del-paine', 'vina-del-mar',
+    'mexico', 'mexico-city', 'cancun', 'riviera-maya', 'tulum', 'oaxaca', 'los-cabos', 'costa-rica', 'san-jose', 'arenal', 'monteverde', 'manuel-antonio', 'cuba', 'havana', 'varadero', 'vinales', 'bahamas', 'nassau', 'exuma', 'jamaica', 'montego-bay', 'ocho-rios',
+    'poland', 'warsaw', 'krakow', 'gdansk', 'wroclaw', 'romania', 'bucharest', 'brasov', 'transylvania', 'bulgaria', 'sofia', 'plovdiv', 'slovakia', 'bratislava', 'slovenia', 'ljubljana', 'bled', 'montenegro', 'kotor', 'budva', 'split', 'hvar', 'plitvice',
+    'kyrgyzstan', 'bishkek', 'issyk-kul', 'karakol', 'mongolia', 'ulaanbaatar', 'gobi-desert', 'terelj', 'tajikistan', 'dushanbe', 'pamir',
+    'namibia', 'windhoek', 'sossusvlei', 'etosha', 'botswana', 'okavango', 'chobe', 'maun', 'madagascar', 'antananarivo', 'nosy-be', 'morondava', 'tunisia', 'tunis', 'hammamet', 'douz', 'ethiopia', 'addis-ababa', 'lalibela', 'gondar',
+    'chefchaouen', 'essaouira', 'waitomo', 'milford-sound', 'mount-cook', 'wanaka', 'franz-josef', 'paihia', 'mamanuca', 'coral-coast', 'yasawa',
+    'jiufen', 'sun-moon-lake', 'taroko', 'alishan', 'kaohsiung', 'kenting', 'xian', 'guilin', 'zhangjiajie', 'chengdu', 'lake-sevan', 'dilijan', 'tatev', 'gyumri'
   ].some((s) => rawSlug.includes(s)) || ['uk', 'uae', 'nz', 'usa', 'nice', 'wales', 'fes', 'george'].some((code) => slugTokens.includes(code));
 
   const isDomesticSlug = [
@@ -744,6 +753,44 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
         if (dSlug === 'uzbekistan' || country.includes('uzbekistan') || dest.includes(rawSlug) || (p.citySlugs && p.citySlugs.includes(rawSlug === 'uzbekistan' ? 'tashkent' : rawSlug))) return true;
       } else {
         if (dest.includes(rawSlug) || name.includes(rawSlug) || (p.citySlugs && p.citySlugs.includes(rawSlug))) return true;
+      }
+    }
+
+    // 11b. Polar, Russia, South America, Caribbean, Eastern Europe & Central/African Expansions
+    const RUSSIA_CITIES = ['moscow', 'st-petersburg', 'murmansk', 'kazan', 'irkutsk', 'lake-baikal', 'sochi'];
+    const ANTARCTICA_CITIES = ['antarctica', 'ushuaia', 'south-georgia', 'falkland-islands'];
+    const BRAZIL_CITIES = ['rio-de-janeiro', 'iguazu-falls', 'manaus', 'salvador', 'sao-paulo'];
+    const PERU_CITIES = ['lima', 'cusco', 'sacred-valley', 'machu-picchu', 'puno', 'lake-titicaca'];
+    const ARGENTINA_CITIES = ['buenos-aires', 'mendoza', 'el-calafate', 'patagonia', 'bariloche'];
+    const CHILE_CITIES = ['santiago', 'atacama', 'easter-island', 'torres-del-paine', 'vina-del-mar'];
+    const MEXICO_CITIES = ['mexico-city', 'cancun', 'riviera-maya', 'tulum', 'oaxaca', 'los-cabos'];
+    const CENTRAL_CARIB_CITIES = ['san-jose', 'arenal', 'monteverde', 'manuel-antonio', 'havana', 'varadero', 'vinales', 'nassau', 'exuma', 'montego-bay', 'ocho-rios'];
+    const EAST_EURO_SLUGS = ['poland', 'warsaw', 'krakow', 'gdansk', 'wroclaw', 'romania', 'bucharest', 'brasov', 'transylvania', 'bulgaria', 'sofia', 'plovdiv', 'slovakia', 'bratislava', 'slovenia', 'ljubljana', 'bled', 'montenegro', 'kotor', 'budva', 'split', 'hvar', 'plitvice'];
+    const NEW_CA_MN_SLUGS = ['kyrgyzstan', 'bishkek', 'issyk-kul', 'karakol', 'mongolia', 'ulaanbaatar', 'gobi-desert', 'terelj', 'tajikistan', 'dushanbe', 'pamir'];
+    const NEW_AFRICA_SLUGS = ['namibia', 'windhoek', 'sossusvlei', 'etosha', 'botswana', 'okavango', 'chobe', 'maun', 'madagascar', 'antananarivo', 'nosy-be', 'morondava', 'tunisia', 'tunis', 'hammamet', 'douz', 'ethiopia', 'addis-ababa', 'lalibela', 'gondar', 'chefchaouen', 'essaouira'];
+    const EXTRA_EXPANSION_SLUGS = [
+      'antarctica', ...ANTARCTICA_CITIES, 'russia', ...RUSSIA_CITIES,
+      'south-america', 'brazil', ...BRAZIL_CITIES, 'peru', ...PERU_CITIES, 'argentina', ...ARGENTINA_CITIES, 'chile', ...CHILE_CITIES,
+      'mexico', ...MEXICO_CITIES, 'costa-rica', 'cuba', 'bahamas', 'jamaica', ...CENTRAL_CARIB_CITIES,
+      ...EAST_EURO_SLUGS, ...NEW_CA_MN_SLUGS, ...NEW_AFRICA_SLUGS,
+      'mamanuca', 'coral-coast', 'yasawa', 'jiufen', 'sun-moon-lake', 'taroko', 'alishan', 'kaohsiung', 'kenting',
+      'xian', 'guilin', 'zhangjiajie', 'chengdu', 'lake-sevan', 'dilijan', 'tatev', 'gyumri',
+      'waitomo', 'milford-sound', 'mount-cook', 'wanaka', 'franz-josef', 'paihia',
+      'lake-louise', 'jasper', 'whistler', 'victoria', 'yellowknife',
+    ];
+    if (EXTRA_EXPANSION_SLUGS.includes(rawSlug)) {
+      const kw = rawSlug.replace(/-/g, ' ');
+      if (
+        dSlug === rawSlug ||
+        country.includes(kw) ||
+        dest.includes(kw) ||
+        name.includes(kw) ||
+        (p.coveredStateSlugs && p.coveredStateSlugs.includes(rawSlug)) ||
+        (p.citySlugs && p.citySlugs.includes(rawSlug)) ||
+        (p.coveredCities && p.coveredCities.some((c) => c.toLowerCase().includes(kw))) ||
+        (rawSlug === 'south-america' && p.region?.toLowerCase().includes('south america'))
+      ) {
+        return true;
       }
     }
 
