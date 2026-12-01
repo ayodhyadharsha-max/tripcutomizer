@@ -17,13 +17,14 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'international', 'europe', 'switzerland', 'swiss', 'france', 'london', 'united-kingdom',
     'germany', 'austria', 'belgium', 'netherlands', 'italy', 'vatican', 'dubai',
     'abu-dhabi', 'sharjah', 'ras-al-khaimah', 'fujairah', 'al-ain', 'yas-island',
-    'oman', 'muscat', 'qatar', 'doha', 'alula', 'saudi-arabia',
+    'oman', 'muscat', 'jabal-akhdar', 'nizwa', 'wahiba', 'qatar', 'doha', 'alula', 'saudi-arabia', 'jeddah', 'riyadh', 'abha',
     'cairo', 'egypt', 'bali', 'indonesia', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu', 'hong-kong', 'thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang', 'singapore', 'singapore-cruise', 'maldives',
     'georgia', 'tbilisi', 'batumi', 'japan', 'tokyo', 'osaka', 'kyoto', 'malaysia',
-    'kuala-lumpur', 'genting', 'langkawi', 'penang', 'johor-bahru', 'port-dickson', 'cameron-highlands', 'kota-kinabalu', 'perth', 'vietnam', 'hanoi', 'da-nang', 'danang', 'ho-chi-minh-city', 'ho-chi-minh', 'saigon', 'phu-quoc', 'ha-long', 'halong', 'hoi-an', 'sapa', 'dalat', 'hue', 'cambodia', 'siem-reap', 'phnom-penh', 'angkor-wat', 'pak-beng', 'vientiane', 'vang-vieng', 'philippines', 'manila', 'cebu', 'boracay', 'bohol', 'puerto-princesa', 'el-nido', 'palawan', 'nepal', 'kathmandu', 'pokhara', 'muktinath', 'armenia', 'yerevan',
+    'kuala-lumpur', 'genting', 'langkawi', 'penang', 'johor-bahru', 'port-dickson', 'cameron-highlands', 'kota-kinabalu', 'perth', 'vietnam', 'hanoi', 'da-nang', 'danang', 'ho-chi-minh-city', 'ho-chi-minh', 'saigon', 'phu-quoc', 'ha-long', 'halong', 'hoi-an', 'sapa', 'dalat', 'hue', 'cambodia', 'siem-reap', 'phnom-penh', 'angkor-wat', 'pak-beng', 'vientiane', 'vang-vieng', 'philippines', 'manila', 'cebu', 'boracay', 'bohol', 'puerto-princesa', 'el-nido', 'palawan', 'nepal', 'kathmandu', 'pokhara', 'nagarkot', 'chitwan', 'muktinath', 'armenia', 'yerevan',
     'azerbaijan', 'baku', 'gabala', 'almaty', 'kazakhstan', 'south-africa', 'southafrica',
     'kruger', 'australia', 'new-zealand', 'turkey', 'greece', 'mauritius', 'seychelles',
-    'sri-lanka', 'canada', 'bhutan'
+    'sri-lanka', 'colombo', 'kandy', 'bentota', 'nuwara-eliya', 'yala', 'galle', 'mirissa', 'sigiriya', 'dambulla', 'negombo', 'trincomalee', 'anuradhapura',
+    'canada', 'bhutan', 'thimphu', 'thimpu', 'paro', 'punakha', 'phuentsholing'
   ].some((s) => rawSlug.includes(s)) || ['uk', 'uae', 'nz', 'usa'].some((code) => slugTokens.includes(code));
 
   const isDomesticSlug = [
@@ -156,8 +157,32 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     }
 
     // 8. Nepal & Bhutan
-    if (rawSlug === 'bhutan') {
-      if (dSlug === 'nepal' || dest.includes('nepal') || dest.includes('bhutan') || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes('thimphu') || c.toLowerCase().includes('paro')))) return true;
+    if (['bhutan', 'thimphu', 'thimpu', 'paro', 'punakha', 'phuentsholing'].includes(rawSlug)) {
+      const normalizedBhutanSlug = rawSlug === 'thimpu' ? 'thimphu' : rawSlug;
+      if (
+        dSlug === 'bhutan' ||
+        country.includes('bhutan') ||
+        dest.includes('bhutan') ||
+        name.includes('bhutan') ||
+        (p.coveredStates && p.coveredStates.some((s) => s.toLowerCase().includes('bhutan'))) ||
+        (p.citySlugs && p.citySlugs.includes(normalizedBhutanSlug)) ||
+        (p.coveredCities && p.coveredCities.some((c) => c.toLowerCase().includes(normalizedBhutanSlug)))
+      ) {
+        return true;
+      }
+    }
+    if (['nepal', 'kathmandu', 'pokhara', 'nagarkot', 'chitwan', 'muktinath'].includes(rawSlug)) {
+      if (
+        dSlug === 'nepal' ||
+        country.includes('nepal') ||
+        dest.includes('nepal') ||
+        name.includes('nepal') ||
+        (p.coveredStates && p.coveredStates.some((s) => s.toLowerCase().includes('nepal'))) ||
+        (p.citySlugs && p.citySlugs.includes(rawSlug)) ||
+        (p.coveredCities && p.coveredCities.some((c) => c.toLowerCase().includes(rawSlug)))
+      ) {
+        return true;
+      }
     }
 
     // 9. Singapore & Malaysia
@@ -198,9 +223,9 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       }
     }
 
-    // 10. Dubai, Abu Dhabi, Sharjah, Ras Al Khaimah, Fujairah, Al Ain & UAE Combos
+    // 10. Dubai, Abu Dhabi, Sharjah, Ras Al Khaimah, Fujairah, Al Ain, Oman, Qatar, Saudi Arabia & UAE Combos
     if (
-      ['uae', 'dubai', 'abu-dhabi', 'sharjah', 'ras-al-khaimah', 'fujairah', 'al-ain', 'yas-island', 'oman', 'muscat', 'qatar', 'doha', 'alula', 'saudi-arabia', 'mauritius'].includes(rawSlug)
+      ['uae', 'dubai', 'abu-dhabi', 'sharjah', 'ras-al-khaimah', 'fujairah', 'al-ain', 'yas-island', 'oman', 'muscat', 'jabal-akhdar', 'nizwa', 'wahiba', 'qatar', 'doha', 'alula', 'saudi-arabia', 'jeddah', 'riyadh', 'abha', 'mauritius'].includes(rawSlug)
     ) {
       if (rawSlug === 'uae') {
         if (
@@ -373,6 +398,35 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
           dest.includes(cleanKeyword) ||
           name.includes(cleanKeyword) ||
           (p.citySlugs && p.citySlugs.includes(rawSlug))
+        ) {
+          return true;
+        }
+      }
+    }
+
+    // 10g. Sri Lanka & Sri Lanka Cities
+    if (
+      ['sri-lanka', 'colombo', 'kandy', 'bentota', 'nuwara-eliya', 'yala', 'galle', 'mirissa', 'sigiriya', 'dambulla', 'negombo', 'trincomalee', 'anuradhapura'].includes(rawSlug)
+    ) {
+      if (rawSlug === 'sri-lanka') {
+        if (
+          dSlug === 'sri-lanka' ||
+          country.includes('sri lanka') ||
+          dest.includes('sri lanka') ||
+          name.includes('sri lanka') ||
+          (p.coveredStates && p.coveredStates.some((s) => s.toLowerCase().includes('sri lanka'))) ||
+          (p.citySlugs && ['colombo', 'kandy', 'bentota', 'nuwara-eliya', 'yala', 'galle'].some((c) => p.citySlugs!.includes(c)))
+        ) {
+          return true;
+        }
+      } else {
+        const cleanKeyword = rawSlug.replace(/-/g, ' ');
+        if (
+          dSlug === rawSlug ||
+          dest.includes(cleanKeyword) ||
+          name.includes(cleanKeyword) ||
+          (p.citySlugs && p.citySlugs.includes(rawSlug)) ||
+          (p.coveredCities && p.coveredCities.some((c) => c.toLowerCase().includes(cleanKeyword)))
         ) {
           return true;
         }
