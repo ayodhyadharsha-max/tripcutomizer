@@ -458847,5 +458847,1488 @@
     "transfersIncluded": true,
     "departureCity": "Delhi / Mumbai / Ahmedabad / Bengaluru / Kolkata (Flexible)",
     "batch_source": "intl_vietnam_curated"
+  },
+  {
+    "id": "pkg-laos-explore-the-soul-of-laos-6n7d",
+    "name": "Explore the Soul of Laos (6N/7D)",
+    "slug": "laos-explore-the-soul-of-laos-6n7d",
+    "destination": "Luang Prabang",
+    "destinationSlug": "laos",
+    "state": "Laos",
+    "stateSlug": "laos",
+    "coveredStates": [
+      "Laos"
+    ],
+    "coveredStateSlugs": [
+      "laos"
+    ],
+    "coveredCities": [
+      "Luang Prabang"
+    ],
+    "citySlugs": [
+      "luang-prabang"
+    ],
+    "country": "Laos",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 51137,
+    "discountPrice": 57273,
+    "rating": 4.8,
+    "reviewsCount": 95,
+    "heroImage": "/destinations/verified/vietnam-sapa.jpg",
+    "gallery": [
+      "/destinations/verified/vietnam-sapa.jpg",
+      "/destinations/verified/thailand-sanctuary-truth.jpg",
+      "/destinations/verified/thailand-wat-arun.jpg",
+      "/destinations/verified/vietnam-ho-chi-minh.jpg"
+    ],
+    "highlights": [
+      "6N Luang Prabang Stay in Verified 4-Star Deluxe",
+      "Mekong Sunset River Cruise",
+      "Luang Prabang City Tours",
+      "Kuang Si Falls & Pak Ou Caves"
+    ],
+    "inclusions": [
+      "6 Nights (6N Luang Prabang) accommodation in verified 4-Star Deluxe",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Private AC Airport Pickup & Drop Transfers Included",
+      "3 Guided Cultural & River Excursions",
+      "Laos e-Visa / Visa on Arrival Documentation Support for Indian Nationals"
+    ],
+    "exclusions": [
+      "Angkor Archaeological Park temple entry pass / National park fees unless noted",
+      "Optional airfare from India & personal expenses",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Luang Prabang & Heritage Evening Welcome",
+        "description": "Arrive at Luang Prabang International Airport, complete seamless e-Visa / Visa on Arrival formalities, and settle into your 4-Star Deluxe. Spend the evening exploring local riverside promenades and night markets.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Mekong Sunset River Cruise"
+        ],
+        "hotel": "Avani+ Luang Prabang / Maison Dalabua Boutique Resort",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Luang Prabang Exploration: Mekong Sunset River Cruise",
+        "description": "Enjoy breakfast at your Luang Prabang hotel. Experience Mekong Sunset River Cruise along with Mekong River Sunset Cruise to Pak Ou Sacred Buddha Caves, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Mekong Sunset River Cruise",
+          "Mekong River Sunset Cruise to Pak Ou Sacred Buddha Caves"
+        ],
+        "hotel": "Avani+ Luang Prabang / Maison Dalabua Boutique Resort",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Luang Prabang Exploration: Luang Prabang City Tours",
+        "description": "Enjoy breakfast at your Luang Prabang hotel. Experience Luang Prabang City Tours along with Kuang Si Turquoise Waterfalls, Bear Rescue Sanctuary & Mount Phousi Sunset, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Luang Prabang City Tours",
+          "Kuang Si Turquoise Waterfalls, Bear Rescue Sanctuary & Mount Phousi Sunset"
+        ],
+        "hotel": "Avani+ Luang Prabang / Maison Dalabua Boutique Resort",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Luang Prabang Exploration: Kuang Si Falls & Pak Ou Caves",
+        "description": "Enjoy breakfast at your Luang Prabang hotel. Experience Kuang Si Falls & Pak Ou Caves along with Luang Prabang Old Quarter UNESCO City Tour, Royal Palace Museum & Tak Bat Alms Ceremony, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Kuang Si Falls & Pak Ou Caves",
+          "Luang Prabang Old Quarter UNESCO City Tour, Royal Palace Museum & Tak Bat Alms Ceremony"
+        ],
+        "hotel": "Avani+ Luang Prabang / Maison Dalabua Boutique Resort",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Luang Prabang Exploration: Mekong Sunset River Cruise",
+        "description": "Enjoy breakfast at your Luang Prabang hotel. Experience Mekong Sunset River Cruise along with Mekong River Sunset Cruise to Pak Ou Sacred Buddha Caves, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Mekong Sunset River Cruise",
+          "Mekong River Sunset Cruise to Pak Ou Sacred Buddha Caves"
+        ],
+        "hotel": "Avani+ Luang Prabang / Maison Dalabua Boutique Resort",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Luang Prabang Exploration: Luang Prabang City Tours",
+        "description": "Enjoy breakfast at your Luang Prabang hotel. Experience Luang Prabang City Tours along with Kuang Si Turquoise Waterfalls, Bear Rescue Sanctuary & Mount Phousi Sunset, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Luang Prabang City Tours",
+          "Kuang Si Turquoise Waterfalls, Bear Rescue Sanctuary & Mount Phousi Sunset"
+        ],
+        "hotel": "Avani+ Luang Prabang / Maison Dalabua Boutique Resort",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Departure from Luang Prabang",
+        "description": "After breakfast in Luang Prabang, check out and pick up local silk textiles or Kampot spices before heading to the airport for your departure flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Luang Prabang)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Avani+ Luang Prabang / Maison Dalabua Boutique Resort",
+        "city": "Luang Prabang",
+        "rating": "4-Star Deluxe",
+        "nights": 6
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get a visa for Laos?",
+        "answer": "Indian passport holders can easily get Laos e-Visa online or Visa on Arrival at Luang Prabang International Airport with our step-by-step documentation guidance."
+      },
+      {
+        "question": "Can private Angkor Wat passes or domestic flights be customized?",
+        "answer": "Yes! Angkor Archaeological Park 1-day/3-day passes, Phnom Penh–Siem Reap domestic flights, and Indian meals can be tailored into your booking."
+      }
+    ],
+    "theme": "Heritage & Culture",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Kolkata / Bengaluru (Flexible)",
+    "batch_source": "intl_indochina_curated"
+  },
+  {
+    "id": "pkg-laos-quick-gateway-to-laos-3n4d",
+    "name": "Quick Gateway to Laos (3N/4D)",
+    "slug": "laos-quick-gateway-to-laos-3n4d",
+    "destination": "Luang Prabang",
+    "destinationSlug": "laos",
+    "state": "Laos",
+    "stateSlug": "laos",
+    "coveredStates": [
+      "Laos"
+    ],
+    "coveredStateSlugs": [
+      "laos"
+    ],
+    "coveredCities": [
+      "Luang Prabang"
+    ],
+    "citySlugs": [
+      "luang-prabang"
+    ],
+    "country": "Laos",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 40880,
+    "discountPrice": 45786,
+    "rating": 4.8,
+    "reviewsCount": 112,
+    "heroImage": "/destinations/verified/thailand-wat-arun.jpg",
+    "gallery": [
+      "/destinations/verified/thailand-wat-arun.jpg",
+      "/destinations/verified/thailand-sanctuary-truth.jpg",
+      "/destinations/verified/vietnam-sapa.jpg",
+      "/destinations/verified/vietnam-ho-chi-minh.jpg"
+    ],
+    "highlights": [
+      "3N Luang Prabang Stay in Verified 4-Star Deluxe",
+      "Mekong Sunset River Cruise",
+      "Luang Prabang City Tours",
+      "Royal Palace & Night Market"
+    ],
+    "inclusions": [
+      "3 Nights (3N Luang Prabang) accommodation in verified 4-Star Deluxe",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Private AC Airport Pickup & Drop Transfers Included",
+      "3 Guided Cultural & River Excursions",
+      "Laos e-Visa / Visa on Arrival Documentation Support for Indian Nationals"
+    ],
+    "exclusions": [
+      "Angkor Archaeological Park temple entry pass / National park fees unless noted",
+      "Optional airfare from India & personal expenses",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Luang Prabang & Heritage Evening Welcome",
+        "description": "Arrive at Luang Prabang International Airport, complete seamless e-Visa / Visa on Arrival formalities, and settle into your 4-Star Deluxe. Spend the evening exploring local riverside promenades and night markets.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Mekong Sunset River Cruise"
+        ],
+        "hotel": "Avani+ Luang Prabang / Maison Dalabua Boutique Resort",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Luang Prabang Exploration: Mekong Sunset River Cruise",
+        "description": "Enjoy breakfast at your Luang Prabang hotel. Experience Mekong Sunset River Cruise along with Mekong River Sunset Cruise to Pak Ou Sacred Buddha Caves, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Mekong Sunset River Cruise",
+          "Mekong River Sunset Cruise to Pak Ou Sacred Buddha Caves"
+        ],
+        "hotel": "Avani+ Luang Prabang / Maison Dalabua Boutique Resort",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Luang Prabang Exploration: Luang Prabang City Tours",
+        "description": "Enjoy breakfast at your Luang Prabang hotel. Experience Luang Prabang City Tours along with Kuang Si Turquoise Waterfalls, Bear Rescue Sanctuary & Mount Phousi Sunset, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Luang Prabang City Tours",
+          "Kuang Si Turquoise Waterfalls, Bear Rescue Sanctuary & Mount Phousi Sunset"
+        ],
+        "hotel": "Avani+ Luang Prabang / Maison Dalabua Boutique Resort",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Departure from Luang Prabang",
+        "description": "After breakfast in Luang Prabang, check out and pick up local silk textiles or Kampot spices before heading to the airport for your departure flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Luang Prabang)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Avani+ Luang Prabang / Maison Dalabua Boutique Resort",
+        "city": "Luang Prabang",
+        "rating": "4-Star Deluxe",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get a visa for Laos?",
+        "answer": "Indian passport holders can easily get Laos e-Visa online or Visa on Arrival at Luang Prabang International Airport with our step-by-step documentation guidance."
+      },
+      {
+        "question": "Can private Angkor Wat passes or domestic flights be customized?",
+        "answer": "Yes! Angkor Archaeological Park 1-day/3-day passes, Phnom Penh–Siem Reap domestic flights, and Indian meals can be tailored into your booking."
+      }
+    ],
+    "theme": "Short Break",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Kolkata / Bengaluru (Flexible)",
+    "batch_source": "intl_indochina_curated"
+  },
+  {
+    "id": "pkg-kh-cambodia-with-siem-reap-stay-at-karma-group-hotel-4n5d",
+    "name": "Cambodia with Siem Reap & Stay at Karma Group Hotel (4N/5D)",
+    "slug": "kh-cambodia-with-siem-reap-stay-at-karma-group-hotel-4n5d",
+    "destination": "Siem Reap",
+    "destinationSlug": "cambodia",
+    "state": "Cambodia",
+    "stateSlug": "cambodia",
+    "coveredStates": [
+      "Cambodia"
+    ],
+    "coveredStateSlugs": [
+      "cambodia"
+    ],
+    "coveredCities": [
+      "Siem Reap"
+    ],
+    "citySlugs": [
+      "siem-reap"
+    ],
+    "country": "Cambodia",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 8033,
+    "discountPrice": 8997,
+    "rating": 4.8,
+    "reviewsCount": 129,
+    "heroImage": "/destinations/verified/thailand-sanctuary-truth.jpg",
+    "gallery": [
+      "/destinations/verified/thailand-sanctuary-truth.jpg",
+      "/destinations/verified/thailand-wat-arun.jpg",
+      "/destinations/verified/vietnam-sapa.jpg",
+      "/destinations/verified/vietnam-ho-chi-minh.jpg"
+    ],
+    "highlights": [
+      "4N Siem Reap Stay in Verified 4-Star Deluxe",
+      "4 Nights 4-Star Karma Group Boutique Stay",
+      "Angkor Wat UNESCO Gateway",
+      "Selected Meals Included"
+    ],
+    "inclusions": [
+      "4 Nights (4N Siem Reap) accommodation in verified 4-Star Deluxe",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "2 Guided Cultural & River Excursions",
+      "Cambodia e-Visa / Visa on Arrival Documentation Support for Indian Nationals"
+    ],
+    "exclusions": [
+      "Angkor Archaeological Park temple entry pass / National park fees unless noted",
+      "Optional airfare from India & personal expenses",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Siem Reap & Heritage Evening Welcome",
+        "description": "Arrive at Siem Reap International Airport, complete seamless e-Visa / Visa on Arrival formalities, and settle into your 4-Star Deluxe. Spend the evening exploring local riverside promenades and night markets.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "4 Nights 4-Star Karma Group Boutique Stay"
+        ],
+        "hotel": "Tara Angkor Hotel / Karma Lotus / Lotus Blanc Resort",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Siem Reap Exploration: 4 Nights 4-Star Karma Group Boutique Stay",
+        "description": "Enjoy breakfast at your Siem Reap hotel. Experience 4 Nights 4-Star Karma Group Boutique Stay along with Angkor Wat Sunrise UNESCO Heritage Complex, Bayon Smiling Faces & Ta Prohm Temple, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "4 Nights 4-Star Karma Group Boutique Stay",
+          "Angkor Wat Sunrise UNESCO Heritage Complex, Bayon Smiling Faces & Ta Prohm Temple"
+        ],
+        "hotel": "Tara Angkor Hotel / Karma Lotus / Lotus Blanc Resort",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Siem Reap Exploration: Angkor Wat UNESCO Gateway",
+        "description": "Enjoy breakfast at your Siem Reap hotel. Experience Angkor Wat UNESCO Gateway along with Banteay Srei Pink Sandstone Citadel, Preah Khan & Pub Street Night Market, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Angkor Wat UNESCO Gateway",
+          "Banteay Srei Pink Sandstone Citadel, Preah Khan & Pub Street Night Market"
+        ],
+        "hotel": "Tara Angkor Hotel / Karma Lotus / Lotus Blanc Resort",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Siem Reap Exploration: Selected Meals Included",
+        "description": "Enjoy breakfast at your Siem Reap hotel. Experience Selected Meals Included along with Tonle Sap Lake Kampong Phluk Floating Village Boat Tour, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Selected Meals Included",
+          "Tonle Sap Lake Kampong Phluk Floating Village Boat Tour"
+        ],
+        "hotel": "Tara Angkor Hotel / Karma Lotus / Lotus Blanc Resort",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Departure from Siem Reap",
+        "description": "After breakfast in Siem Reap, check out and pick up local silk textiles or Kampot spices before heading to the airport for your departure flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Siem Reap)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Tara Angkor Hotel / Karma Lotus / Lotus Blanc Resort",
+        "city": "Siem Reap",
+        "rating": "4-Star Deluxe",
+        "nights": 4
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get a visa for Cambodia?",
+        "answer": "Indian passport holders can easily get Cambodia e-Visa online or Visa on Arrival at Siem Reap International Airport with our step-by-step documentation guidance."
+      },
+      {
+        "question": "Can private Angkor Wat passes or domestic flights be customized?",
+        "answer": "Yes! Angkor Archaeological Park 1-day/3-day passes, Phnom Penh–Siem Reap domestic flights, and Indian meals can be tailored into your booking."
+      }
+    ],
+    "theme": "Luxury",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": false,
+    "departureCity": "Delhi / Mumbai / Kolkata / Bengaluru (Flexible)",
+    "batch_source": "intl_indochina_curated"
+  },
+  {
+    "id": "pkg-kh-simply-phnom-penh-4n5d",
+    "name": "Simply Phnom Penh (4N/5D)",
+    "slug": "kh-simply-phnom-penh-4n5d",
+    "destination": "Phnom Penh",
+    "destinationSlug": "cambodia",
+    "state": "Cambodia",
+    "stateSlug": "cambodia",
+    "coveredStates": [
+      "Cambodia"
+    ],
+    "coveredStateSlugs": [
+      "cambodia"
+    ],
+    "coveredCities": [
+      "Phnom Penh"
+    ],
+    "citySlugs": [
+      "phnom-penh"
+    ],
+    "country": "Cambodia",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 26524,
+    "discountPrice": 29707,
+    "rating": 4.8,
+    "reviewsCount": 146,
+    "heroImage": "/destinations/verified/thailand-wat-arun.jpg",
+    "gallery": [
+      "/destinations/verified/thailand-wat-arun.jpg",
+      "/destinations/verified/thailand-sanctuary-truth.jpg",
+      "/destinations/verified/vietnam-sapa.jpg",
+      "/destinations/verified/vietnam-ho-chi-minh.jpg"
+    ],
+    "highlights": [
+      "4N Phnom Penh Stay in Verified 3-Star Standard",
+      "Phnom Penh Sunset Cruise",
+      "Full Day Oudong Day Tour from Phnom Penh"
+    ],
+    "inclusions": [
+      "4 Nights (4N Phnom Penh) accommodation in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "2 Guided Cultural & River Excursions",
+      "Cambodia e-Visa / Visa on Arrival Documentation Support for Indian Nationals"
+    ],
+    "exclusions": [
+      "Angkor Archaeological Park temple entry pass / National park fees unless noted",
+      "Optional airfare from India & personal expenses",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Phnom Penh & Heritage Evening Welcome",
+        "description": "Arrive at Phnom Penh International Airport, complete seamless e-Visa / Visa on Arrival formalities, and settle into your 3-Star Standard. Spend the evening exploring local riverside promenades and night markets.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Phnom Penh Sunset Cruise"
+        ],
+        "hotel": "Pavilion Hotel / Frangipani Royal Palace Hotel",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Phnom Penh Exploration: Phnom Penh Sunset Cruise",
+        "description": "Enjoy breakfast at your Phnom Penh hotel. Experience Phnom Penh Sunset Cruise along with Mekong & Tonle Sap River Sunset Cruise along Phnom Penh Sisowath Quay, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Phnom Penh Sunset Cruise",
+          "Mekong & Tonle Sap River Sunset Cruise along Phnom Penh Sisowath Quay"
+        ],
+        "hotel": "Pavilion Hotel / Frangipani Royal Palace Hotel",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Phnom Penh Exploration: Full Day Oudong Day Tour from Phnom Penh",
+        "description": "Enjoy breakfast at your Phnom Penh hotel. Experience Full Day Oudong Day Tour from Phnom Penh along with Full-Day Oudong Ancient Royal Capital & Koh Dach Silk Island Excursion, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Full Day Oudong Day Tour from Phnom Penh",
+          "Full-Day Oudong Ancient Royal Capital & Koh Dach Silk Island Excursion"
+        ],
+        "hotel": "Pavilion Hotel / Frangipani Royal Palace Hotel",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Phnom Penh Exploration: Phnom Penh Sunset Cruise",
+        "description": "Enjoy breakfast at your Phnom Penh hotel. Experience Phnom Penh Sunset Cruise along with Royal Palace Silver Pagoda, National Museum & Wat Phnom City Tour, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Phnom Penh Sunset Cruise",
+          "Royal Palace Silver Pagoda, National Museum & Wat Phnom City Tour"
+        ],
+        "hotel": "Pavilion Hotel / Frangipani Royal Palace Hotel",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Departure from Phnom Penh",
+        "description": "After breakfast in Phnom Penh, check out and pick up local silk textiles or Kampot spices before heading to the airport for your departure flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Phnom Penh)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Pavilion Hotel / Frangipani Royal Palace Hotel",
+        "city": "Phnom Penh",
+        "rating": "3-Star Standard",
+        "nights": 4
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get a visa for Cambodia?",
+        "answer": "Indian passport holders can easily get Cambodia e-Visa online or Visa on Arrival at Phnom Penh International Airport with our step-by-step documentation guidance."
+      },
+      {
+        "question": "Can private Angkor Wat passes or domestic flights be customized?",
+        "answer": "Yes! Angkor Archaeological Park 1-day/3-day passes, Phnom Penh–Siem Reap domestic flights, and Indian meals can be tailored into your booking."
+      }
+    ],
+    "theme": "Heritage & Culture",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": false,
+    "departureCity": "Delhi / Mumbai / Kolkata / Bengaluru (Flexible)",
+    "batch_source": "intl_indochina_curated"
+  },
+  {
+    "id": "pkg-kh-city-of-wonders-phnom-penh-5n6d",
+    "name": "City of Wonders - Phnom Penh (5N/6D)",
+    "slug": "kh-city-of-wonders-phnom-penh-5n6d",
+    "destination": "Phnom Penh",
+    "destinationSlug": "cambodia",
+    "state": "Cambodia",
+    "stateSlug": "cambodia",
+    "coveredStates": [
+      "Cambodia"
+    ],
+    "coveredStateSlugs": [
+      "cambodia"
+    ],
+    "coveredCities": [
+      "Phnom Penh"
+    ],
+    "citySlugs": [
+      "phnom-penh"
+    ],
+    "country": "Cambodia",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 9676,
+    "discountPrice": 10837,
+    "rating": 4.8,
+    "reviewsCount": 163,
+    "heroImage": "/destinations/verified/vietnam-ho-chi-minh.jpg",
+    "gallery": [
+      "/destinations/verified/vietnam-ho-chi-minh.jpg",
+      "/destinations/verified/thailand-sanctuary-truth.jpg",
+      "/destinations/verified/thailand-wat-arun.jpg",
+      "/destinations/verified/vietnam-sapa.jpg"
+    ],
+    "highlights": [
+      "5N Phnom Penh Stay in Verified 3-Star Standard",
+      "5 Nights 3-Star Phnom Penh Heritage Stay",
+      "Royal Palace & Riverfront Exploration"
+    ],
+    "inclusions": [
+      "5 Nights (5N Phnom Penh) accommodation in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "1 Guided Cultural & River Excursions",
+      "Cambodia e-Visa / Visa on Arrival Documentation Support for Indian Nationals"
+    ],
+    "exclusions": [
+      "Angkor Archaeological Park temple entry pass / National park fees unless noted",
+      "Optional airfare from India & personal expenses",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Phnom Penh & Heritage Evening Welcome",
+        "description": "Arrive at Phnom Penh International Airport, complete seamless e-Visa / Visa on Arrival formalities, and settle into your 3-Star Standard. Spend the evening exploring local riverside promenades and night markets.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "5 Nights 3-Star Phnom Penh Heritage Stay"
+        ],
+        "hotel": "Pavilion Hotel / Frangipani Royal Palace Hotel",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Phnom Penh Exploration: 5 Nights 3-Star Phnom Penh Heritage Stay",
+        "description": "Enjoy breakfast at your Phnom Penh hotel. Experience 5 Nights 3-Star Phnom Penh Heritage Stay along with Mekong & Tonle Sap River Sunset Cruise along Phnom Penh Sisowath Quay, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "5 Nights 3-Star Phnom Penh Heritage Stay",
+          "Mekong & Tonle Sap River Sunset Cruise along Phnom Penh Sisowath Quay"
+        ],
+        "hotel": "Pavilion Hotel / Frangipani Royal Palace Hotel",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Phnom Penh Exploration: Royal Palace & Riverfront Exploration",
+        "description": "Enjoy breakfast at your Phnom Penh hotel. Experience Royal Palace & Riverfront Exploration along with Full-Day Oudong Ancient Royal Capital & Koh Dach Silk Island Excursion, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Royal Palace & Riverfront Exploration",
+          "Full-Day Oudong Ancient Royal Capital & Koh Dach Silk Island Excursion"
+        ],
+        "hotel": "Pavilion Hotel / Frangipani Royal Palace Hotel",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Phnom Penh Exploration: 5 Nights 3-Star Phnom Penh Heritage Stay",
+        "description": "Enjoy breakfast at your Phnom Penh hotel. Experience 5 Nights 3-Star Phnom Penh Heritage Stay along with Royal Palace Silver Pagoda, National Museum & Wat Phnom City Tour, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "5 Nights 3-Star Phnom Penh Heritage Stay",
+          "Royal Palace Silver Pagoda, National Museum & Wat Phnom City Tour"
+        ],
+        "hotel": "Pavilion Hotel / Frangipani Royal Palace Hotel",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Phnom Penh Exploration: Royal Palace & Riverfront Exploration",
+        "description": "Enjoy breakfast at your Phnom Penh hotel. Experience Royal Palace & Riverfront Exploration along with Mekong & Tonle Sap River Sunset Cruise along Phnom Penh Sisowath Quay, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Royal Palace & Riverfront Exploration",
+          "Mekong & Tonle Sap River Sunset Cruise along Phnom Penh Sisowath Quay"
+        ],
+        "hotel": "Pavilion Hotel / Frangipani Royal Palace Hotel",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Departure from Phnom Penh",
+        "description": "After breakfast in Phnom Penh, check out and pick up local silk textiles or Kampot spices before heading to the airport for your departure flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Phnom Penh)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Pavilion Hotel / Frangipani Royal Palace Hotel",
+        "city": "Phnom Penh",
+        "rating": "3-Star Standard",
+        "nights": 5
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get a visa for Cambodia?",
+        "answer": "Indian passport holders can easily get Cambodia e-Visa online or Visa on Arrival at Phnom Penh International Airport with our step-by-step documentation guidance."
+      },
+      {
+        "question": "Can private Angkor Wat passes or domestic flights be customized?",
+        "answer": "Yes! Angkor Archaeological Park 1-day/3-day passes, Phnom Penh–Siem Reap domestic flights, and Indian meals can be tailored into your booking."
+      }
+    ],
+    "theme": "Heritage & Culture",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": false,
+    "departureCity": "Delhi / Mumbai / Kolkata / Bengaluru (Flexible)",
+    "batch_source": "intl_indochina_curated"
+  },
+  {
+    "id": "pkg-kh-amazing-cambodia-4n5d",
+    "name": "Amazing Cambodia (4N/5D)",
+    "slug": "kh-amazing-cambodia-4n5d",
+    "destination": "Phnom Penh & Siem Reap",
+    "destinationSlug": "cambodia",
+    "state": "Cambodia",
+    "stateSlug": "cambodia",
+    "coveredStates": [
+      "Cambodia"
+    ],
+    "coveredStateSlugs": [
+      "cambodia"
+    ],
+    "coveredCities": [
+      "Phnom Penh",
+      "Siem Reap"
+    ],
+    "citySlugs": [
+      "phnom-penh",
+      "siem-reap"
+    ],
+    "country": "Cambodia",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 7302,
+    "discountPrice": 8178,
+    "rating": 4.8,
+    "reviewsCount": 180,
+    "heroImage": "/destinations/verified/thailand-wat-arun.jpg",
+    "gallery": [
+      "/destinations/verified/thailand-wat-arun.jpg",
+      "/destinations/verified/thailand-sanctuary-truth.jpg",
+      "/destinations/verified/vietnam-sapa.jpg",
+      "/destinations/verified/vietnam-ho-chi-minh.jpg"
+    ],
+    "highlights": [
+      "1N Phnom Penh + 2N Siem Reap + 1N Phnom Penh Stay in Verified 3-Star Standard",
+      "Phnom Penh & Siem Reap Twin-City Circuit",
+      "Angkor Archaeological Gateway"
+    ],
+    "inclusions": [
+      "4 Nights (1N Phnom Penh + 2N Siem Reap + 1N Phnom Penh) accommodation in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "2 Guided Cultural & River Excursions",
+      "Cambodia e-Visa / Visa on Arrival Documentation Support for Indian Nationals"
+    ],
+    "exclusions": [
+      "Angkor Archaeological Park temple entry pass / National park fees unless noted",
+      "Optional airfare from India & personal expenses",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Phnom Penh & Heritage Evening Welcome",
+        "description": "Arrive at Phnom Penh International Airport, complete seamless e-Visa / Visa on Arrival formalities, and settle into your 3-Star Standard. Spend the evening exploring local riverside promenades and night markets.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Phnom Penh & Siem Reap Twin-City Circuit"
+        ],
+        "hotel": "Pavilion Hotel / Frangipani Royal Palace Hotel",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Transfer from Phnom Penh to Siem Reap & Angkor Wat Sunrise UNESCO Heritage Complex, Bayon Smiling Faces",
+        "description": "After breakfast, check out from Phnom Penh and transfer to Siem Reap. Check into your 3-Star Standard and head out for Angkor Wat Sunrise UNESCO Heritage Complex, Bayon Smiling Faces & Ta Prohm Temple.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Inter-City Transfer (Phnom Penh to Siem Reap)",
+          "Angkor Wat Sunrise UNESCO Heritage Complex, Bayon Smiling Faces & Ta Prohm Temple"
+        ],
+        "hotel": "Silk d'Angkor Boutique Hotel / Angkoriana Hotel",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Siem Reap Exploration: Angkor Archaeological Gateway",
+        "description": "Enjoy breakfast at your Siem Reap hotel. Experience Angkor Archaeological Gateway along with Banteay Srei Pink Sandstone Citadel, Preah Khan & Pub Street Night Market, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Angkor Archaeological Gateway",
+          "Banteay Srei Pink Sandstone Citadel, Preah Khan & Pub Street Night Market"
+        ],
+        "hotel": "Silk d'Angkor Boutique Hotel / Angkoriana Hotel",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Transfer from Siem Reap to Phnom Penh & Mekong",
+        "description": "After breakfast, check out from Siem Reap and transfer to Phnom Penh. Check into your 3-Star Standard and head out for Mekong & Tonle Sap River Sunset Cruise along Phnom Penh Sisowath Quay.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Inter-City Transfer (Siem Reap to Phnom Penh)",
+          "Mekong & Tonle Sap River Sunset Cruise along Phnom Penh Sisowath Quay"
+        ],
+        "hotel": "Pavilion Hotel / Frangipani Royal Palace Hotel",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Departure from Phnom Penh",
+        "description": "After breakfast in Phnom Penh, check out and pick up local silk textiles or Kampot spices before heading to the airport for your departure flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Phnom Penh)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Pavilion Hotel / Frangipani Royal Palace Hotel",
+        "city": "Phnom Penh",
+        "rating": "3-Star Standard",
+        "nights": 2
+      },
+      {
+        "name": "Silk d'Angkor Boutique Hotel / Angkoriana Hotel",
+        "city": "Siem Reap",
+        "rating": "3-Star Standard",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get a visa for Cambodia?",
+        "answer": "Indian passport holders can easily get Cambodia e-Visa online or Visa on Arrival at Phnom Penh International Airport with our step-by-step documentation guidance."
+      },
+      {
+        "question": "Can private Angkor Wat passes or domestic flights be customized?",
+        "answer": "Yes! Angkor Archaeological Park 1-day/3-day passes, Phnom Penh–Siem Reap domestic flights, and Indian meals can be tailored into your booking."
+      }
+    ],
+    "theme": "Heritage & Culture",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": false,
+    "departureCity": "Delhi / Mumbai / Kolkata / Bengaluru (Flexible)",
+    "batch_source": "intl_indochina_curated"
+  },
+  {
+    "id": "pkg-kh-angkor-airways-special-cambodia-5n6d",
+    "name": "Angkor Airways Special - Cambodia (5N/6D)",
+    "slug": "kh-angkor-airways-special-cambodia-5n6d",
+    "destination": "Phnom Penh & Siem Reap",
+    "destinationSlug": "cambodia",
+    "state": "Cambodia",
+    "stateSlug": "cambodia",
+    "coveredStates": [
+      "Cambodia"
+    ],
+    "coveredStateSlugs": [
+      "cambodia"
+    ],
+    "coveredCities": [
+      "Phnom Penh",
+      "Siem Reap"
+    ],
+    "citySlugs": [
+      "phnom-penh",
+      "siem-reap"
+    ],
+    "country": "Cambodia",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 8609,
+    "discountPrice": 9642,
+    "rating": 4.8,
+    "reviewsCount": 197,
+    "heroImage": "/destinations/verified/thailand-sanctuary-truth.jpg",
+    "gallery": [
+      "/destinations/verified/thailand-sanctuary-truth.jpg",
+      "/destinations/verified/thailand-wat-arun.jpg",
+      "/destinations/verified/vietnam-sapa.jpg",
+      "/destinations/verified/vietnam-ho-chi-minh.jpg"
+    ],
+    "highlights": [
+      "2N Phnom Penh + 2N Siem Reap + 1N Phnom Penh Stay in Verified 4-Star Deluxe",
+      "2N+1N Phnom Penh & 2N Siem Reap 4-Star Stays",
+      "Angkor Wat & Mekong Cultural Circuit"
+    ],
+    "inclusions": [
+      "5 Nights (2N Phnom Penh + 2N Siem Reap + 1N Phnom Penh) accommodation in verified 4-Star Deluxe",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "2 Guided Cultural & River Excursions",
+      "Cambodia e-Visa / Visa on Arrival Documentation Support for Indian Nationals"
+    ],
+    "exclusions": [
+      "Angkor Archaeological Park temple entry pass / National park fees unless noted",
+      "Optional airfare from India & personal expenses",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Phnom Penh & Heritage Evening Welcome",
+        "description": "Arrive at Phnom Penh International Airport, complete seamless e-Visa / Visa on Arrival formalities, and settle into your 4-Star Deluxe. Spend the evening exploring local riverside promenades and night markets.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "2N+1N Phnom Penh & 2N Siem Reap 4-Star Stays"
+        ],
+        "hotel": "Sun & Moon Urban Hotel / Palace Gate Hotel & Residence",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Phnom Penh Exploration: 2N+1N Phnom Penh & 2N Siem Reap 4-Star Stays",
+        "description": "Enjoy breakfast at your Phnom Penh hotel. Experience 2N+1N Phnom Penh & 2N Siem Reap 4-Star Stays along with Mekong & Tonle Sap River Sunset Cruise along Phnom Penh Sisowath Quay, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "2N+1N Phnom Penh & 2N Siem Reap 4-Star Stays",
+          "Mekong & Tonle Sap River Sunset Cruise along Phnom Penh Sisowath Quay"
+        ],
+        "hotel": "Sun & Moon Urban Hotel / Palace Gate Hotel & Residence",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Transfer from Phnom Penh to Siem Reap & Angkor Wat Sunrise UNESCO Heritage Complex, Bayon Smiling Faces",
+        "description": "After breakfast, check out from Phnom Penh and transfer to Siem Reap. Check into your 4-Star Deluxe and head out for Angkor Wat Sunrise UNESCO Heritage Complex, Bayon Smiling Faces & Ta Prohm Temple.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Inter-City Transfer (Phnom Penh to Siem Reap)",
+          "Angkor Wat Sunrise UNESCO Heritage Complex, Bayon Smiling Faces & Ta Prohm Temple"
+        ],
+        "hotel": "Tara Angkor Hotel / Karma Lotus / Lotus Blanc Resort",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Siem Reap Exploration: 2N+1N Phnom Penh & 2N Siem Reap 4-Star Stays",
+        "description": "Enjoy breakfast at your Siem Reap hotel. Experience 2N+1N Phnom Penh & 2N Siem Reap 4-Star Stays along with Banteay Srei Pink Sandstone Citadel, Preah Khan & Pub Street Night Market, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "2N+1N Phnom Penh & 2N Siem Reap 4-Star Stays",
+          "Banteay Srei Pink Sandstone Citadel, Preah Khan & Pub Street Night Market"
+        ],
+        "hotel": "Tara Angkor Hotel / Karma Lotus / Lotus Blanc Resort",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Transfer from Siem Reap to Phnom Penh & Full-Day Oudong Ancient Royal Capital",
+        "description": "After breakfast, check out from Siem Reap and transfer to Phnom Penh. Check into your 4-Star Deluxe and head out for Full-Day Oudong Ancient Royal Capital & Koh Dach Silk Island Excursion.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Inter-City Transfer (Siem Reap to Phnom Penh)",
+          "Full-Day Oudong Ancient Royal Capital & Koh Dach Silk Island Excursion"
+        ],
+        "hotel": "Sun & Moon Urban Hotel / Palace Gate Hotel & Residence",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Departure from Phnom Penh",
+        "description": "After breakfast in Phnom Penh, check out and pick up local silk textiles or Kampot spices before heading to the airport for your departure flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Phnom Penh)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Sun & Moon Urban Hotel / Palace Gate Hotel & Residence",
+        "city": "Phnom Penh",
+        "rating": "4-Star Deluxe",
+        "nights": 3
+      },
+      {
+        "name": "Tara Angkor Hotel / Karma Lotus / Lotus Blanc Resort",
+        "city": "Siem Reap",
+        "rating": "4-Star Deluxe",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get a visa for Cambodia?",
+        "answer": "Indian passport holders can easily get Cambodia e-Visa online or Visa on Arrival at Phnom Penh International Airport with our step-by-step documentation guidance."
+      },
+      {
+        "question": "Can private Angkor Wat passes or domestic flights be customized?",
+        "answer": "Yes! Angkor Archaeological Park 1-day/3-day passes, Phnom Penh–Siem Reap domestic flights, and Indian meals can be tailored into your booking."
+      }
+    ],
+    "theme": "Heritage & Culture",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": false,
+    "departureCity": "Delhi / Mumbai / Kolkata / Bengaluru (Flexible)",
+    "batch_source": "intl_indochina_curated"
+  },
+  {
+    "id": "pkg-kh-gorgeous-cambodia-with-stay-at-karma-group-hotel-7n8d",
+    "name": "Gorgeous Cambodia with Stay at Karma Group Hotel (7N/8D)",
+    "slug": "kh-gorgeous-cambodia-with-stay-at-karma-group-hotel-7n8d",
+    "destination": "Phnom Penh & Siem Reap",
+    "destinationSlug": "cambodia",
+    "state": "Cambodia",
+    "stateSlug": "cambodia",
+    "coveredStates": [
+      "Cambodia"
+    ],
+    "coveredStateSlugs": [
+      "cambodia"
+    ],
+    "coveredCities": [
+      "Phnom Penh",
+      "Siem Reap"
+    ],
+    "citySlugs": [
+      "phnom-penh",
+      "siem-reap"
+    ],
+    "country": "Cambodia",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 41863,
+    "discountPrice": 46887,
+    "rating": 4.8,
+    "reviewsCount": 214,
+    "heroImage": "/destinations/verified/thailand-wat-arun.jpg",
+    "gallery": [
+      "/destinations/verified/thailand-wat-arun.jpg",
+      "/destinations/verified/thailand-sanctuary-truth.jpg",
+      "/destinations/verified/vietnam-sapa.jpg",
+      "/destinations/verified/vietnam-ho-chi-minh.jpg"
+    ],
+    "highlights": [
+      "3N Phnom Penh + 4N Siem Reap Stay in Verified 4-Star Deluxe",
+      "Full Day Oudong Day Tour from Phnom Penh",
+      "Full Day Siem Reap Sightseeing Tour",
+      "Karma Group 4-Star Boutique Hotels"
+    ],
+    "inclusions": [
+      "7 Nights (3N Phnom Penh + 4N Siem Reap) accommodation in verified 4-Star Deluxe",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Private AC Airport Pickup & Drop Transfers Included",
+      "2 Guided Cultural & River Excursions",
+      "Cambodia e-Visa / Visa on Arrival Documentation Support for Indian Nationals"
+    ],
+    "exclusions": [
+      "Angkor Archaeological Park temple entry pass / National park fees unless noted",
+      "Optional airfare from India & personal expenses",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Phnom Penh & Heritage Evening Welcome",
+        "description": "Arrive at Phnom Penh International Airport, complete seamless e-Visa / Visa on Arrival formalities, and settle into your 4-Star Deluxe. Spend the evening exploring local riverside promenades and night markets.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Full Day Oudong Day Tour from Phnom Penh"
+        ],
+        "hotel": "Sun & Moon Urban Hotel / Palace Gate Hotel & Residence",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Phnom Penh Exploration: Full Day Oudong Day Tour from Phnom Penh",
+        "description": "Enjoy breakfast at your Phnom Penh hotel. Experience Full Day Oudong Day Tour from Phnom Penh along with Mekong & Tonle Sap River Sunset Cruise along Phnom Penh Sisowath Quay, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Full Day Oudong Day Tour from Phnom Penh",
+          "Mekong & Tonle Sap River Sunset Cruise along Phnom Penh Sisowath Quay"
+        ],
+        "hotel": "Sun & Moon Urban Hotel / Palace Gate Hotel & Residence",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Phnom Penh Exploration: Full Day Siem Reap Sightseeing Tour",
+        "description": "Enjoy breakfast at your Phnom Penh hotel. Experience Full Day Siem Reap Sightseeing Tour along with Full-Day Oudong Ancient Royal Capital & Koh Dach Silk Island Excursion, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Full Day Siem Reap Sightseeing Tour",
+          "Full-Day Oudong Ancient Royal Capital & Koh Dach Silk Island Excursion"
+        ],
+        "hotel": "Sun & Moon Urban Hotel / Palace Gate Hotel & Residence",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Transfer from Phnom Penh to Siem Reap & Angkor Wat Sunrise UNESCO Heritage Complex, Bayon Smiling Faces",
+        "description": "After breakfast, check out from Phnom Penh and transfer to Siem Reap. Check into your 4-Star Deluxe and head out for Angkor Wat Sunrise UNESCO Heritage Complex, Bayon Smiling Faces & Ta Prohm Temple.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Inter-City Transfer (Phnom Penh to Siem Reap)",
+          "Angkor Wat Sunrise UNESCO Heritage Complex, Bayon Smiling Faces & Ta Prohm Temple"
+        ],
+        "hotel": "Tara Angkor Hotel / Karma Lotus / Lotus Blanc Resort",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Siem Reap Exploration: Full Day Oudong Day Tour from Phnom Penh",
+        "description": "Enjoy breakfast at your Siem Reap hotel. Experience Full Day Oudong Day Tour from Phnom Penh along with Banteay Srei Pink Sandstone Citadel, Preah Khan & Pub Street Night Market, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Full Day Oudong Day Tour from Phnom Penh",
+          "Banteay Srei Pink Sandstone Citadel, Preah Khan & Pub Street Night Market"
+        ],
+        "hotel": "Tara Angkor Hotel / Karma Lotus / Lotus Blanc Resort",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Siem Reap Exploration: Full Day Siem Reap Sightseeing Tour",
+        "description": "Enjoy breakfast at your Siem Reap hotel. Experience Full Day Siem Reap Sightseeing Tour along with Tonle Sap Lake Kampong Phluk Floating Village Boat Tour, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Full Day Siem Reap Sightseeing Tour",
+          "Tonle Sap Lake Kampong Phluk Floating Village Boat Tour"
+        ],
+        "hotel": "Tara Angkor Hotel / Karma Lotus / Lotus Blanc Resort",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Siem Reap Exploration: Karma Group 4-Star Boutique Hotels",
+        "description": "Enjoy breakfast at your Siem Reap hotel. Experience Karma Group 4-Star Boutique Hotels along with Angkor Wat Sunrise UNESCO Heritage Complex, Bayon Smiling Faces & Ta Prohm Temple, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Karma Group 4-Star Boutique Hotels",
+          "Angkor Wat Sunrise UNESCO Heritage Complex, Bayon Smiling Faces & Ta Prohm Temple"
+        ],
+        "hotel": "Tara Angkor Hotel / Karma Lotus / Lotus Blanc Resort",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Departure from Siem Reap",
+        "description": "After breakfast in Siem Reap, check out and pick up local silk textiles or Kampot spices before heading to the airport for your departure flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Siem Reap)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Sun & Moon Urban Hotel / Palace Gate Hotel & Residence",
+        "city": "Phnom Penh",
+        "rating": "4-Star Deluxe",
+        "nights": 3
+      },
+      {
+        "name": "Tara Angkor Hotel / Karma Lotus / Lotus Blanc Resort",
+        "city": "Siem Reap",
+        "rating": "4-Star Deluxe",
+        "nights": 4
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get a visa for Cambodia?",
+        "answer": "Indian passport holders can easily get Cambodia e-Visa online or Visa on Arrival at Phnom Penh International Airport with our step-by-step documentation guidance."
+      },
+      {
+        "question": "Can private Angkor Wat passes or domestic flights be customized?",
+        "answer": "Yes! Angkor Archaeological Park 1-day/3-day passes, Phnom Penh–Siem Reap domestic flights, and Indian meals can be tailored into your booking."
+      }
+    ],
+    "theme": "Luxury",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Kolkata / Bengaluru (Flexible)",
+    "batch_source": "intl_indochina_curated"
+  },
+  {
+    "id": "pkg-kh-weekend-in-siem-reap-3n4d",
+    "name": "Weekend in Siem Reap (3N/4D)",
+    "slug": "kh-weekend-in-siem-reap-3n4d",
+    "destination": "Siem Reap",
+    "destinationSlug": "cambodia",
+    "state": "Cambodia",
+    "stateSlug": "cambodia",
+    "coveredStates": [
+      "Cambodia"
+    ],
+    "coveredStateSlugs": [
+      "cambodia"
+    ],
+    "coveredCities": [
+      "Siem Reap"
+    ],
+    "citySlugs": [
+      "siem-reap"
+    ],
+    "country": "Cambodia",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 5485,
+    "discountPrice": 6143,
+    "rating": 4.8,
+    "reviewsCount": 231,
+    "heroImage": "/destinations/verified/thailand-sanctuary-truth.jpg",
+    "gallery": [
+      "/destinations/verified/thailand-sanctuary-truth.jpg",
+      "/destinations/verified/thailand-wat-arun.jpg",
+      "/destinations/verified/vietnam-sapa.jpg",
+      "/destinations/verified/vietnam-ho-chi-minh.jpg"
+    ],
+    "highlights": [
+      "3N Siem Reap Stay in Verified 3-Star Standard",
+      "3 Nights 3-Star Siem Reap Stay",
+      "Angkor Wat & Pub Street Weekend Escape"
+    ],
+    "inclusions": [
+      "3 Nights (3N Siem Reap) accommodation in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "1 Guided Cultural & River Excursions",
+      "Cambodia e-Visa / Visa on Arrival Documentation Support for Indian Nationals"
+    ],
+    "exclusions": [
+      "Angkor Archaeological Park temple entry pass / National park fees unless noted",
+      "Optional airfare from India & personal expenses",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Siem Reap & Heritage Evening Welcome",
+        "description": "Arrive at Siem Reap International Airport, complete seamless e-Visa / Visa on Arrival formalities, and settle into your 3-Star Standard. Spend the evening exploring local riverside promenades and night markets.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "3 Nights 3-Star Siem Reap Stay"
+        ],
+        "hotel": "Silk d'Angkor Boutique Hotel / Angkoriana Hotel",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Siem Reap Exploration: 3 Nights 3-Star Siem Reap Stay",
+        "description": "Enjoy breakfast at your Siem Reap hotel. Experience 3 Nights 3-Star Siem Reap Stay along with Angkor Wat Sunrise UNESCO Heritage Complex, Bayon Smiling Faces & Ta Prohm Temple, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "3 Nights 3-Star Siem Reap Stay",
+          "Angkor Wat Sunrise UNESCO Heritage Complex, Bayon Smiling Faces & Ta Prohm Temple"
+        ],
+        "hotel": "Silk d'Angkor Boutique Hotel / Angkoriana Hotel",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Siem Reap Exploration: Angkor Wat & Pub Street Weekend Escape",
+        "description": "Enjoy breakfast at your Siem Reap hotel. Experience Angkor Wat & Pub Street Weekend Escape along with Banteay Srei Pink Sandstone Citadel, Preah Khan & Pub Street Night Market, curated with authentic Khmer/Lao cultural hospitality.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Angkor Wat & Pub Street Weekend Escape",
+          "Banteay Srei Pink Sandstone Citadel, Preah Khan & Pub Street Night Market"
+        ],
+        "hotel": "Silk d'Angkor Boutique Hotel / Angkoriana Hotel",
+        "transfers": "AC Sightseeing Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Departure from Siem Reap",
+        "description": "After breakfast in Siem Reap, check out and pick up local silk textiles or Kampot spices before heading to the airport for your departure flight.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Siem Reap)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Silk d'Angkor Boutique Hotel / Angkoriana Hotel",
+        "city": "Siem Reap",
+        "rating": "3-Star Standard",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do Indian citizens get a visa for Cambodia?",
+        "answer": "Indian passport holders can easily get Cambodia e-Visa online or Visa on Arrival at Siem Reap International Airport with our step-by-step documentation guidance."
+      },
+      {
+        "question": "Can private Angkor Wat passes or domestic flights be customized?",
+        "answer": "Yes! Angkor Archaeological Park 1-day/3-day passes, Phnom Penh–Siem Reap domestic flights, and Indian meals can be tailored into your booking."
+      }
+    ],
+    "theme": "Short Break",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": false,
+    "departureCity": "Delhi / Mumbai / Kolkata / Bengaluru (Flexible)",
+    "batch_source": "intl_indochina_curated"
   }
 ]

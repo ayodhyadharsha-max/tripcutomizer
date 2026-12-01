@@ -20,7 +20,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'oman', 'muscat', 'qatar', 'doha', 'alula', 'saudi-arabia',
     'cairo', 'egypt', 'bali', 'indonesia', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu', 'hong-kong', 'thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang', 'singapore', 'singapore-cruise', 'maldives',
     'georgia', 'tbilisi', 'batumi', 'japan', 'tokyo', 'osaka', 'kyoto', 'malaysia',
-    'kuala-lumpur', 'genting', 'langkawi', 'penang', 'johor-bahru', 'port-dickson', 'cameron-highlands', 'kota-kinabalu', 'perth', 'vietnam', 'hanoi', 'da-nang', 'danang', 'ho-chi-minh-city', 'ho-chi-minh', 'saigon', 'phu-quoc', 'ha-long', 'halong', 'hoi-an', 'sapa', 'dalat', 'hue', 'cambodia', 'siem-reap', 'nepal', 'kathmandu', 'pokhara', 'muktinath', 'armenia', 'yerevan',
+    'kuala-lumpur', 'genting', 'langkawi', 'penang', 'johor-bahru', 'port-dickson', 'cameron-highlands', 'kota-kinabalu', 'perth', 'vietnam', 'hanoi', 'da-nang', 'danang', 'ho-chi-minh-city', 'ho-chi-minh', 'saigon', 'phu-quoc', 'ha-long', 'halong', 'hoi-an', 'sapa', 'dalat', 'hue', 'cambodia', 'siem-reap', 'phnom-penh', 'angkor-wat', 'pak-beng', 'vientiane', 'vang-vieng', 'nepal', 'kathmandu', 'pokhara', 'muktinath', 'armenia', 'yerevan',
     'azerbaijan', 'baku', 'gabala', 'almaty', 'kazakhstan', 'south-africa', 'southafrica',
     'kruger', 'australia', 'new-zealand', 'turkey', 'greece', 'mauritius', 'seychelles',
     'sri-lanka', 'canada', 'bhutan'
@@ -310,6 +310,43 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
           (rawSlug === 'ho-chi-minh' && (p.citySlugs && p.citySlugs.includes('ho-chi-minh-city'))) ||
           (rawSlug === 'danang' && (p.citySlugs && p.citySlugs.includes('da-nang'))) ||
           (rawSlug === 'halong' && (p.citySlugs && p.citySlugs.includes('ha-long'))) ||
+          (p.citySlugs && p.citySlugs.includes(rawSlug))
+        ) {
+          return true;
+        }
+      }
+    }
+
+    // 10e. Laos & Cambodia
+    if (['laos', 'luang-prabang', 'pak-beng', 'vientiane', 'vang-vieng', 'cambodia', 'siem-reap', 'phnom-penh', 'angkor-wat'].includes(rawSlug)) {
+      if (rawSlug === 'laos') {
+        if (
+          dSlug === 'laos' ||
+          country.includes('laos') ||
+          dest.includes('laos') ||
+          name.includes('laos') ||
+          (p.coveredStates && p.coveredStates.some((s) => s.toLowerCase().includes('laos'))) ||
+          (p.citySlugs && ['luang-prabang', 'pak-beng', 'vientiane', 'vang-vieng'].some((c) => p.citySlugs!.includes(c)))
+        ) {
+          return true;
+        }
+      } else if (rawSlug === 'cambodia' || rawSlug === 'angkor-wat') {
+        if (
+          dSlug === 'cambodia' ||
+          country.includes('cambodia') ||
+          dest.includes('cambodia') ||
+          name.includes('cambodia') ||
+          (p.coveredStates && p.coveredStates.some((s) => s.toLowerCase().includes('cambodia'))) ||
+          (p.citySlugs && ['siem-reap', 'phnom-penh'].some((c) => p.citySlugs!.includes(c)))
+        ) {
+          return true;
+        }
+      } else {
+        const cleanKeyword = rawSlug.replace(/-/g, ' ');
+        if (
+          dSlug === rawSlug ||
+          dest.includes(cleanKeyword) ||
+          name.includes(cleanKeyword) ||
           (p.citySlugs && p.citySlugs.includes(rawSlug))
         ) {
           return true;
