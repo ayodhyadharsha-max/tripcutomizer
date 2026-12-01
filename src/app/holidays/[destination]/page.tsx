@@ -33,7 +33,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'kruger', 'kruger-national-park', 'kenya', 'tanzania', 'morocco', 'zimbabwe', 'africa', 'nairobi', 'masai-mara', 'amboseli', 'lake-naivasha', 'lake-elementaita', 'lake-nakuru', 'mt-kenya', 'tsavo', 'diani-beach', 'samburu', 'ol-pejeta', 'aberdare', 'serengeti', 'ngorongoro', 'arusha', 'zanzibar', 'johannesburg', 'sun-city', 'port-elizabeth', 'cape-town', 'mossel-bay', 'victoria-falls', 'marrakech', 'casablanca', 'tangier', 'rabat', 'safi', 'agadir',
     'jordan', 'amman', 'petra', 'dead-sea', 'wadi-rum', 'aqaba', 'jerash',
     'cappadocia', 'antalya', 'kusadasi', 'marmaris', 'nigde', 'ankara', 'safranbolu', 'konya', 'pamukkale', 'ephesus',
-    'australia', 'sydney', 'new-zealand', 'fiji', 'nadi', 'denarau', 'denarau-island', 'turkey', 'greece', 'mauritius', 'seychelles', 'mahe-island', 'praslin', 'praslin-island',
+    'australia', 'sydney', 'melbourne', 'gold-coast', 'cairns', 'brisbane', 'canberra', 'hamilton-island', 'byron-bay', 'tangalooma', 'sunshine-coast', 'yarra-valley', 'phillip-island', 'mornington', 'geelong', 'hunter-valley', 'port-stephens', 'kiama', 'wollongong', 'coffs-harbour', 'alice-springs', 'perth', 'new-zealand', 'auckland', 'rotorua', 'queenstown', 'twizel', 'christchurch', 'wellington', 'fiji', 'nadi', 'denarau', 'denarau-island', 'turkey', 'greece', 'mauritius', 'seychelles', 'mahe-island', 'praslin', 'praslin-island',
     'sri-lanka', 'colombo', 'kandy', 'bentota', 'nuwara-eliya', 'yala', 'galle', 'mirissa', 'sigiriya', 'dambulla', 'negombo', 'trincomalee', 'anuradhapura',
     'canada', 'toronto', 'niagara-falls', 'ottawa', 'montreal', 'quebec', 'vancouver', 'banff', 'bhutan', 'thimphu', 'thimpu', 'paro', 'punakha', 'phuentsholing',
     'united-states', 'america', 'california', 'florida', 'hawaii', 'east-coast', 'west-coast', 'new-york', 'washington-dc', 'harrisburg', 'las-vegas', 'los-angeles', 'san-luis-obispo', 'san-francisco', 'orlando', 'philadelphia', 'honolulu', 'miami', 'chicago', 'seattle', 'new-orleans', 'san-diego', 'anaheim', 'buena-park', 'boston'
@@ -332,18 +332,56 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     }
 
     // 7. Australia, New Zealand & Fiji
-    if (rawSlug === 'new-zealand' || rawSlug === 'nz') {
-      if (dSlug === 'australia' || dest.includes('australia') || dest.includes('new zealand') || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes('auckland') || c.toLowerCase().includes('queenstown')))) return true;
+    const AUSTRALIA_CITIES = [
+      'sydney', 'melbourne', 'gold-coast', 'cairns', 'brisbane', 'canberra', 'hamilton-island',
+      'byron-bay', 'tangalooma', 'sunshine-coast', 'yarra-valley', 'phillip-island', 'mornington',
+      'geelong', 'hunter-valley', 'port-stephens', 'kiama', 'wollongong', 'coffs-harbour',
+      'alice-springs', 'perth',
+    ];
+    const NZ_CITIES = ['auckland', 'rotorua', 'queenstown', 'twizel', 'christchurch', 'wellington'];
+    if (rawSlug === 'new-zealand' || rawSlug === 'nz' || NZ_CITIES.includes(rawSlug)) {
+      const cleanNzKw = rawSlug === 'nz' ? 'new zealand' : rawSlug.replace(/-/g, ' ');
+      if (rawSlug === 'new-zealand' || rawSlug === 'nz') {
+        if (
+          dSlug === 'new-zealand' ||
+          country.includes('new zealand') ||
+          dest.includes('new zealand') ||
+          name.includes('new zealand') ||
+          name.includes('nz ') ||
+          (p.coveredStateSlugs && p.coveredStateSlugs.includes('new-zealand')) ||
+          (p.citySlugs && NZ_CITIES.some((c) => p.citySlugs!.includes(c))) ||
+          (p.coveredCities && p.coveredCities.some((c) => NZ_CITIES.some((nzC) => c.toLowerCase().includes(nzC))))
+        ) return true;
+      } else {
+        if (
+          dSlug === rawSlug ||
+          dest.includes(cleanNzKw) ||
+          name.includes(cleanNzKw) ||
+          (p.citySlugs && p.citySlugs.includes(rawSlug)) ||
+          (p.coveredCities && p.coveredCities.some((c) => c.toLowerCase().includes(cleanNzKw)))
+        ) return true;
+      }
     }
-    if (rawSlug === 'australia' || rawSlug === 'sydney') {
-      if (
-        dSlug === 'australia' ||
-        country.includes('australia') ||
-        dest.includes('australia') ||
-        dest.includes(rawSlug) ||
-        name.includes(rawSlug) ||
-        (p.citySlugs && p.citySlugs.includes(rawSlug))
-      ) return true;
+    if (rawSlug === 'australia' || AUSTRALIA_CITIES.includes(rawSlug)) {
+      const cleanAusKw = rawSlug.replace(/-/g, ' ');
+      if (rawSlug === 'australia') {
+        if (
+          dSlug === 'australia' ||
+          country.includes('australia') ||
+          dest.includes('australia') ||
+          name.includes('australia') ||
+          (p.coveredStateSlugs && p.coveredStateSlugs.includes('australia')) ||
+          (p.citySlugs && AUSTRALIA_CITIES.some((c) => p.citySlugs!.includes(c)))
+        ) return true;
+      } else {
+        if (
+          dSlug === rawSlug ||
+          dest.includes(cleanAusKw) ||
+          name.includes(cleanAusKw) ||
+          (p.citySlugs && p.citySlugs.includes(rawSlug)) ||
+          (p.coveredCities && p.coveredCities.some((c) => c.toLowerCase().includes(cleanAusKw)))
+        ) return true;
+      }
     }
     if (['fiji', 'nadi', 'denarau', 'denarau-island'].includes(rawSlug)) {
       const cleanFijiKw = rawSlug.replace(/-/g, ' ');
