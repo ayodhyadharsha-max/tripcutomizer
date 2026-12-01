@@ -21,7 +21,8 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'austria', 'innsbruck', 'salzburg', 'vienna', 'hungary', 'budapest', 'belgium', 'brussels', 'netherlands', 'amsterdam',
     'italy', 'vatican', 'rome', 'florence', 'venice', 'milan', 'naples', 'sorrento', 'padova', 'siena', 'genoa', 'verona', 'arezzo', 'perugia', 'chiasso',
     'prague', 'czech', 'spain', 'madrid', 'barcelona', 'girona', 'valencia', 'granada', 'seville', 'zaragoza', 'ibiza', 'tenerife', 'portugal', 'lisbon', 'porto', 'albufeira', 'evora', 'fatima',
-    'athens', 'mykonos', 'santorini', 'kalambaka', 'istanbul', 'balkans', 'croatia', 'zagreb', 'dubrovnik', 'sarajevo', 'tirana', 'ohrid', 'dubai',
+    'athens', 'mykonos', 'santorini', 'kalambaka', 'istanbul', 'balkans', 'croatia', 'zagreb', 'dubrovnik', 'sarajevo', 'tirana', 'ohrid',
+    'scandinavia', 'nordic', 'norway', 'sweden', 'finland', 'iceland', 'denmark', 'estonia', 'lapland', 'oslo', 'tromso', 'bergen', 'bodo', 'svolvaer', 'voss', 'geilo', 'stavanger', 'narvik', 'kiruna', 'stockholm', 'helsinki', 'rovaniemi', 'saariselka', 'oulu', 'turku', 'copenhagen', 'aarhus', 'reykjavik', 'akureyri', 'myvatn', 'egilsstadir', 'tallinn', 'dubai',
     'abu-dhabi', 'sharjah', 'ras-al-khaimah', 'fujairah', 'al-ain', 'yas-island',
     'oman', 'muscat', 'jabal-akhdar', 'nizwa', 'wahiba', 'qatar', 'doha', 'alula', 'saudi-arabia', 'jeddah', 'riyadh', 'abha',
     'cairo', 'egypt', 'bali', 'indonesia', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu', 'hong-kong', 'thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang', 'singapore', 'singapore-cruise', 'maldives', 'hulhumale', 'maafushi', 'south-ari-atoll',
@@ -138,7 +139,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     }
 
     // 3. Europe, Switzerland, Italy, France, UK & Schengen Countries/Cities
-    const EURO_COUNTRY_SLUGS = ['europe', 'switzerland', 'italy', 'france', 'united-kingdom', 'uk', 'scotland', 'england', 'wales', 'britain', 'netherlands', 'belgium', 'germany', 'austria', 'czech-republic', 'hungary', 'spain', 'portugal', 'ireland', 'andorra', 'greece', 'turkey', 'croatia', 'balkans'];
+    const EURO_COUNTRY_SLUGS = ['europe', 'switzerland', 'italy', 'france', 'united-kingdom', 'uk', 'scotland', 'england', 'wales', 'britain', 'netherlands', 'belgium', 'germany', 'austria', 'czech-republic', 'hungary', 'spain', 'portugal', 'ireland', 'andorra', 'greece', 'turkey', 'croatia', 'balkans', 'scandinavia', 'norway', 'sweden', 'finland', 'iceland', 'denmark', 'estonia'];
     const SWISS_CITIES = ['zurich', 'lucerne', 'interlaken', 'engelberg', 'zermatt', 'st-moritz', 'montreux', 'geneva', 'chur', 'lugano', 'leysin', 'lausanne', 'jungfraujoch', 'bern'];
     const ITALY_CITIES = ['rome', 'florence', 'venice', 'milan', 'naples', 'sorrento', 'padova', 'siena', 'genoa', 'verona', 'arezzo', 'perugia', 'chiasso'];
     const UK_CITIES = ['london', 'liverpool', 'manchester', 'edinburgh', 'glasgow', 'inverness', 'coventry', 'durham', 'windermere', 'cardiff', 'birmingham', 'belfast'];
@@ -149,8 +150,9 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     const GERMANY_CITIES = ['mannheim', 'berlin', 'frankfurt', 'munich', 'cologne', 'freiburg', 'hannover', 'dusseldorf', 'stuttgart'];
     const GREECE_CITIES = ['athens', 'mykonos', 'santorini', 'kalambaka'];
     const BALKAN_CITIES = ['zagreb', 'sarajevo', 'dubrovnik', 'tirana', 'ohrid'];
+    const NORDIC_CITIES = ['oslo', 'tromso', 'bergen', 'bodo', 'svolvaer', 'voss', 'geilo', 'stavanger', 'narvik', 'kiruna', 'stockholm', 'helsinki', 'rovaniemi', 'saariselka-lapland', 'saariselka', 'oulu', 'turku', 'copenhagen', 'aarhus', 'reykjavik', 'akureyri', 'myvatn', 'egilsstadir', 'tallinn'];
     const EURO_CITIES = [
-      ...SWISS_CITIES, ...ITALY_CITIES, ...UK_CITIES, ...IRELAND_CITIES, ...FRANCE_CITIES, ...PORTUGAL_CITIES, ...SPAIN_CITIES, ...GERMANY_CITIES, ...GREECE_CITIES, ...BALKAN_CITIES,
+      ...SWISS_CITIES, ...ITALY_CITIES, ...UK_CITIES, ...IRELAND_CITIES, ...FRANCE_CITIES, ...PORTUGAL_CITIES, ...SPAIN_CITIES, ...GERMANY_CITIES, ...GREECE_CITIES, ...BALKAN_CITIES, ...NORDIC_CITIES,
       'dublin', 'amsterdam', 'brussels', 'innsbruck', 'salzburg', 'vienna', 'prague', 'budapest', 'istanbul', 'andorra'
     ];
     if (rawSlug === 'europe') {
@@ -182,7 +184,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
         (p.citySlugs && targetUk.some(c => p.citySlugs!.includes(c)))
       ) return true;
     }
-    if (['france', 'corsica', 'portugal', 'spain', 'ireland', 'netherlands', 'belgium', 'germany', 'austria', 'czech', 'czech-republic', 'hungary', 'croatia', 'balkans', 'vatican', 'andorra'].includes(rawSlug)) {
+    if (['france', 'corsica', 'portugal', 'spain', 'ireland', 'netherlands', 'belgium', 'germany', 'austria', 'czech', 'czech-republic', 'hungary', 'croatia', 'balkans', 'vatican', 'andorra', 'scandinavia', 'nordic', 'norway', 'sweden', 'finland', 'iceland', 'denmark', 'estonia', 'lapland'].includes(rawSlug)) {
       const targetMap: Record<string, string[]> = {
         france: FRANCE_CITIES,
         corsica: ['ajaccio'],
@@ -199,6 +201,15 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
         croatia: ['zagreb', 'dubrovnik'],
         balkans: BALKAN_CITIES,
         andorra: ['andorra'],
+        scandinavia: NORDIC_CITIES,
+        nordic: NORDIC_CITIES,
+        norway: ['oslo', 'tromso', 'bergen', 'bodo', 'svolvaer', 'voss', 'geilo', 'stavanger', 'narvik'],
+        sweden: ['stockholm', 'kiruna'],
+        finland: ['helsinki', 'rovaniemi', 'saariselka-lapland', 'saariselka', 'oulu', 'turku'],
+        lapland: ['rovaniemi', 'saariselka-lapland', 'saariselka'],
+        iceland: ['reykjavik', 'akureyri', 'myvatn', 'egilsstadir'],
+        denmark: ['copenhagen', 'aarhus'],
+        estonia: ['tallinn'],
       };
       const kwList = targetMap[rawSlug] || [rawSlug];
       if (
