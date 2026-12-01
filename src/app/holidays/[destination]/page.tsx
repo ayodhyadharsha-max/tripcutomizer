@@ -20,7 +20,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'oman', 'muscat', 'qatar', 'doha', 'alula', 'saudi-arabia',
     'cairo', 'egypt', 'bali', 'indonesia', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu', 'hong-kong', 'thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang', 'singapore', 'singapore-cruise', 'maldives',
     'georgia', 'tbilisi', 'batumi', 'japan', 'tokyo', 'osaka', 'kyoto', 'malaysia',
-    'kuala-lumpur', 'genting', 'langkawi', 'nepal', 'kathmandu', 'pokhara', 'muktinath', 'armenia', 'yerevan',
+    'kuala-lumpur', 'genting', 'langkawi', 'penang', 'johor-bahru', 'port-dickson', 'cameron-highlands', 'kota-kinabalu', 'perth', 'nepal', 'kathmandu', 'pokhara', 'muktinath', 'armenia', 'yerevan',
     'azerbaijan', 'baku', 'gabala', 'almaty', 'kazakhstan', 'south-africa', 'southafrica',
     'kruger', 'australia', 'new-zealand', 'turkey', 'greece', 'mauritius', 'seychelles',
     'sri-lanka', 'canada', 'bhutan'
@@ -161,7 +161,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     }
 
     // 9. Singapore & Malaysia
-    if (['singapore', 'singapore-cruise', 'malaysia', 'kuala-lumpur', 'genting', 'langkawi'].includes(rawSlug)) {
+    if (['singapore', 'singapore-cruise', 'malaysia', 'kuala-lumpur', 'genting', 'langkawi', 'penang', 'johor-bahru', 'port-dickson', 'cameron-highlands', 'kota-kinabalu', 'perth'].includes(rawSlug)) {
       if (rawSlug === 'singapore') {
         if (
           dSlug === 'singapore' ||
@@ -181,7 +181,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
           name.includes('kuala lumpur') ||
           name.includes('langkawi') ||
           (p.coveredStates && p.coveredStates.some((s) => s.toLowerCase().includes('malaysia'))) ||
-          (p.citySlugs && ['kuala-lumpur', 'genting', 'langkawi'].some((c) => p.citySlugs!.includes(c)))
+          (p.citySlugs && ['kuala-lumpur', 'genting', 'langkawi', 'penang', 'johor-bahru', 'port-dickson', 'cameron-highlands', 'kota-kinabalu'].some((c) => p.citySlugs!.includes(c)))
         ) {
           return true;
         }
