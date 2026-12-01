@@ -41,7 +41,11 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'punjab', 'amritsar', 'chandigarh', 'ludhiana', 'patiala', 'tripura', 'agartala', 'unakoti', 'neermahal', 'assam', 'guwahati', 'majuli', 'manas',
     'bihar', 'patna', 'bodh-gaya', 'rajgir', 'nalanda', 'jharkhand', 'ranchi', 'netarhat', 'betla', 'patratu', 'jamshedpur',
     'chhattisgarh', 'raipur', 'jagdalpur', 'chitrakote', 'bastar', 'mainpat', 'manipur', 'imphal', 'loktak', 'nagaland', 'kohima', 'dimapur', 'dzukou', 'khonoma', 'haryana', 'kurukshetra', 'morni', 'morni-hills', 'damdama', 'pinjore',
-    'west-bengal', 'kolkata', 'digha', 'sundarbans', 'siliguri', 'kalimpong', 'bengal', 'gangtok', 'pelling', 'lachung', 'lachen', 'zuluk', 'namchi', 'kurseong', 'delhi', 'new-delhi', 'newdelhi', 'gurgaon', 'gurugram', 'ncr', 'noida', 'lakshadweep', 'agatti', 'bangaram', 'thinnakara', 'kavaratti', 'minicoy', 'kadmat', 'daman', 'diu', 'daman-and-diu', 'daman-diu', 'silvassa', 'dadra', 'corbett', 'jim-corbett', 'ranikhet', 'kausani', 'almora', 'kainchi-dham', 'kainchidham', 'dehradun', 'dhanaulti', 'landour'
+    'west-bengal', 'kolkata', 'digha', 'mandarmani', 'tajpur', 'sundarbans', 'shantiniketan', 'bishnupur', 'dooars', 'siliguri', 'kalimpong', 'bengal', 'gangtok', 'pelling', 'lachung', 'lachen', 'zuluk', 'namchi', 'kurseong', 'gurudongmar', 'yumthang', 'nathula',
+    'delhi', 'new-delhi', 'newdelhi', 'gurgaon', 'gurugram', 'ncr', 'noida', 'lakshadweep', 'agatti', 'bangaram', 'thinnakara', 'kavaratti', 'minicoy', 'kadmat', 'daman', 'diu', 'daman-and-diu', 'daman-diu', 'silvassa', 'dadra', 'corbett', 'jim-corbett', 'ranikhet', 'kausani', 'almora', 'kainchi-dham', 'kainchidham', 'dehradun', 'dhanaulti', 'landour',
+    'pachmarhi', 'ujjain', 'omkareshwar', 'orchha', 'maheshwar', 'mandu', 'bhedaghat', 'indore', 'bhopal', 'sanchi',
+    'ajanta', 'ellora', 'ajanta-ellora', 'aurangabad', 'nashik', 'lonar', 'trimbakeshwar', 'badami', 'pattadakal', 'udupi',
+    'statue-of-unity', 'kevadia', 'saputara', 'vadodara', 'gopalpur', 'daringbadi', 'simlipal'
   ].some((s) => rawSlug.includes(s));
 
   return allCatalog.filter((p) => {
@@ -224,24 +228,43 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       ) return true;
     }
 
-    // 16. Madhya Pradesh, Kanha, Bandhavgarh, Chitrakoot & Khajuraho
-    if (
-      rawSlug === 'madhya-pradesh' ||
-      rawSlug === 'mp' ||
-      rawSlug === 'kanha' ||
-      rawSlug === 'bandhavgarh' ||
-      rawSlug === 'chitrakoot' ||
-      rawSlug === 'khajuraho'
-    ) {
+    // 16. Madhya Pradesh, Pachmarhi, Ujjain, Omkareshwar, Khajuraho, Orchha, Kanha, Bandhavgarh
+    const mpCities = ['kanha', 'bandhavgarh', 'chitrakoot', 'khajuraho', 'pachmarhi', 'ujjain', 'omkareshwar', 'orchha', 'maheshwar', 'mandu', 'bhedaghat', 'indore', 'bhopal', 'sanchi', 'panna', 'jabalpur'];
+    if (rawSlug === 'madhya-pradesh' || rawSlug === 'mp') {
       if (
         dSlug === 'madhya-pradesh' ||
         dest.includes('madhya pradesh') ||
         (p.stateSlug && p.stateSlug.includes('madhya-pradesh')) ||
         (p.state && p.state.toLowerCase().includes('madhya pradesh')) ||
-        name.includes('kanha') ||
-        name.includes('bandhavgarh') ||
-        name.includes('chitrakoot') ||
-        name.includes('khajuraho')
+        mpCities.some(c => name.includes(c) || dSlug.includes(c))
+      ) return true;
+    }
+    if (mpCities.includes(rawSlug)) {
+      if (
+        dSlug === rawSlug || dSlug.includes(rawSlug) || dest.includes(rawSlug) || name.includes(rawSlug) || p.slug.includes(rawSlug) ||
+        (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(rawSlug))) ||
+        (p.highlights && p.highlights.some(h => h.toLowerCase().includes(rawSlug))) ||
+        (p.itinerary && p.itinerary.some(day => ((day.title || '') + ' ' + (day.description || '')).toLowerCase().includes(rawSlug)))
+      ) return true;
+    }
+
+    // 16B. Phase 2 City Routes (Ajanta-Ellora, Nashik, Badami, Udupi, Statue of Unity, Saputara, Shantiniketan, Mandarmani, Gopalpur, Daringbadi)
+    const phase2GeoSlugs = [
+      'ajanta-ellora', 'ajanta', 'ellora', 'aurangabad', 'nashik', 'lonar', 'trimbakeshwar',
+      'badami', 'pattadakal', 'udupi', 'statue-of-unity', 'kevadia', 'saputara', 'vadodara',
+      'mandarmani', 'tajpur', 'shantiniketan', 'bishnupur', 'dooars', 'gopalpur', 'daringbadi', 'simlipal',
+      'gurudongmar', 'yumthang', 'nathula'
+    ];
+    if (phase2GeoSlugs.includes(rawSlug)) {
+      if (rawSlug === 'ajanta-ellora') {
+        if (dSlug === 'ajanta-ellora' || name.includes('ajanta') || name.includes('ellora') || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes('ajanta') || c.toLowerCase().includes('ellora')))) return true;
+      }
+      const sp = rawSlug.replace(/-/g, ' ');
+      if (
+        dSlug === rawSlug || dest.includes(sp) || name.includes(sp) || p.slug.includes(rawSlug) ||
+        (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(sp))) ||
+        (p.highlights && p.highlights.some(h => h.toLowerCase().includes(sp))) ||
+        (p.itinerary && p.itinerary.some(day => ((day.title || '') + ' ' + (day.description || '')).toLowerCase().includes(sp)))
       ) return true;
     }
 
