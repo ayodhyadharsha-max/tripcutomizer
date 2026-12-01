@@ -14,8 +14,12 @@ export const revalidate = 300;
 function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typeof getAllCatalogPackages>) {
   const slugTokens = rawSlug.split('-');
   const isIntlSlug = [
-    'international', 'europe', 'switzerland', 'swiss', 'france', 'london', 'united-kingdom',
-    'germany', 'austria', 'belgium', 'netherlands', 'italy', 'vatican', 'dubai',
+    'international', 'europe', 'switzerland', 'swiss', 'zurich', 'lucerne', 'interlaken', 'engelberg', 'zermatt', 'st-moritz', 'montreux', 'geneva', 'chur', 'lugano', 'leysin',
+    'france', 'paris', 'lyon', 'chambery', 'rouen', 'london', 'united-kingdom', 'liverpool', 'dublin', 'ireland',
+    'germany', 'mannheim', 'berlin', 'frankfurt', 'munich', 'cologne', 'freiburg',
+    'austria', 'innsbruck', 'salzburg', 'vienna', 'belgium', 'brussels', 'netherlands', 'amsterdam',
+    'italy', 'vatican', 'rome', 'florence', 'venice', 'milan', 'naples', 'sorrento', 'padova', 'siena', 'genoa', 'verona', 'arezzo', 'perugia', 'chiasso',
+    'prague', 'czech', 'spain', 'madrid', 'barcelona', 'girona', 'portugal', 'lisbon', 'dubai',
     'abu-dhabi', 'sharjah', 'ras-al-khaimah', 'fujairah', 'al-ain', 'yas-island',
     'oman', 'muscat', 'jabal-akhdar', 'nizwa', 'wahiba', 'qatar', 'doha', 'alula', 'saudi-arabia', 'jeddah', 'riyadh', 'abha',
     'cairo', 'egypt', 'bali', 'indonesia', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu', 'hong-kong', 'thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang', 'singapore', 'singapore-cruise', 'maldives', 'hulhumale', 'maafushi', 'south-ari-atoll',
@@ -131,9 +135,52 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       if (dSlug === 'mathura' || dest.includes('mathura') || dest.includes('vrindavan') || name.includes('mathura') || name.includes('vrindavan') || (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes('mathura') || c.toLowerCase().includes('vrindavan')))) return true;
     }
 
-    // 3. Switzerland / Swiss Alps
+    // 3. Europe, Switzerland, Italy, France, UK & Schengen Countries/Cities
+    const EURO_COUNTRY_SLUGS = ['europe', 'switzerland', 'italy', 'france', 'united-kingdom', 'uk', 'netherlands', 'belgium', 'germany', 'austria', 'czech-republic', 'spain', 'portugal', 'ireland'];
+    const SWISS_CITIES = ['zurich', 'lucerne', 'interlaken', 'engelberg', 'zermatt', 'st-moritz', 'montreux', 'geneva', 'chur', 'lugano', 'leysin', 'jungfraujoch', 'bern'];
+    const ITALY_CITIES = ['rome', 'florence', 'venice', 'milan', 'naples', 'sorrento', 'padova', 'siena', 'genoa', 'verona', 'arezzo', 'perugia', 'chiasso'];
+    const EURO_CITIES = [
+      ...SWISS_CITIES, ...ITALY_CITIES,
+      'paris', 'lyon', 'chambery', 'rouen', 'london', 'liverpool', 'dublin',
+      'amsterdam', 'brussels', 'mannheim', 'berlin', 'frankfurt', 'munich', 'cologne', 'freiburg',
+      'innsbruck', 'salzburg', 'vienna', 'prague', 'madrid', 'barcelona', 'girona-costa-brava', 'girona', 'lisbon'
+    ];
+    if (rawSlug === 'europe') {
+      if (
+        dSlug === 'europe' || region.includes('europe') ||
+        (p.coveredStateSlugs && p.coveredStateSlugs.some(s => EURO_COUNTRY_SLUGS.includes(s)))
+      ) return true;
+    }
     if (rawSlug === 'switzerland' || rawSlug === 'swiss') {
-      if (dSlug === 'switzerland' || dSlug === 'europe' || dest.includes('switzerland') || dest.includes('europe') || name.includes('swiss') || name.includes('switzerland') || (p.coveredCities && p.coveredCities.some(c => ['lucerne', 'zurich', 'interlaken', 'jungfraujoch', 'bern', 'geneva'].includes(c.toLowerCase())))) return true;
+      if (
+        dSlug === 'switzerland' || dSlug === 'europe' || country.includes('switzerland') ||
+        dest.includes('switzerland') || name.includes('swiss') || name.includes('switzerland') ||
+        (p.coveredStateSlugs && p.coveredStateSlugs.includes('switzerland')) ||
+        (p.citySlugs && SWISS_CITIES.some(c => p.citySlugs!.includes(c)))
+      ) return true;
+    }
+    if (rawSlug === 'italy') {
+      if (
+        dSlug === 'italy' || country.includes('italy') || dest.includes('italy') || name.includes('italy') || name.includes('italian') ||
+        (p.coveredStateSlugs && p.coveredStateSlugs.includes('italy')) ||
+        (p.citySlugs && ITALY_CITIES.some(c => p.citySlugs!.includes(c)))
+      ) return true;
+    }
+    if (['france', 'united-kingdom', 'uk', 'netherlands', 'belgium', 'germany', 'austria', 'czech', 'czech-republic', 'spain', 'portugal', 'ireland', 'vatican'].includes(rawSlug)) {
+      const kw = rawSlug === 'uk' || rawSlug === 'united-kingdom' ? 'london' : rawSlug === 'czech' || rawSlug === 'czech-republic' ? 'prague' : rawSlug;
+      if (
+        dSlug === rawSlug || country.includes(rawSlug) || name.includes(rawSlug) || dest.includes(kw) ||
+        (p.coveredStateSlugs && p.coveredStateSlugs.includes(rawSlug)) ||
+        (p.citySlugs && p.citySlugs.includes(kw))
+      ) return true;
+    }
+    if (EURO_CITIES.includes(rawSlug)) {
+      const cleanCityKw = rawSlug.replace(/-/g, ' ');
+      if (
+        dSlug === rawSlug || dest.includes(cleanCityKw) || name.includes(cleanCityKw) ||
+        (p.citySlugs && p.citySlugs.includes(rawSlug)) ||
+        (p.coveredCities && p.coveredCities.some(c => c.toLowerCase().includes(cleanCityKw)))
+      ) return true;
     }
 
     // 4. Japan & South Korea
