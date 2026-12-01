@@ -43,9 +43,11 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'chhattisgarh', 'raipur', 'jagdalpur', 'chitrakote', 'bastar', 'mainpat', 'manipur', 'imphal', 'loktak', 'nagaland', 'kohima', 'dimapur', 'dzukou', 'khonoma', 'haryana', 'kurukshetra', 'morni', 'morni-hills', 'damdama', 'pinjore',
     'west-bengal', 'kolkata', 'digha', 'mandarmani', 'tajpur', 'sundarbans', 'shantiniketan', 'bishnupur', 'dooars', 'siliguri', 'kalimpong', 'bengal', 'gangtok', 'pelling', 'lachung', 'lachen', 'zuluk', 'namchi', 'kurseong', 'gurudongmar', 'yumthang', 'nathula',
     'delhi', 'new-delhi', 'newdelhi', 'gurgaon', 'gurugram', 'ncr', 'noida', 'lakshadweep', 'agatti', 'bangaram', 'thinnakara', 'kavaratti', 'minicoy', 'kadmat', 'daman', 'diu', 'daman-and-diu', 'daman-diu', 'silvassa', 'dadra', 'corbett', 'jim-corbett', 'ranikhet', 'kausani', 'almora', 'kainchi-dham', 'kainchidham', 'dehradun', 'dhanaulti', 'landour',
-    'pachmarhi', 'ujjain', 'omkareshwar', 'orchha', 'maheshwar', 'mandu', 'bhedaghat', 'indore', 'bhopal', 'sanchi',
-    'ajanta', 'ellora', 'ajanta-ellora', 'aurangabad', 'nashik', 'lonar', 'trimbakeshwar', 'badami', 'pattadakal', 'udupi',
-    'statue-of-unity', 'kevadia', 'saputara', 'vadodara', 'gopalpur', 'daringbadi', 'simlipal'
+    'pachmarhi', 'ujjain', 'omkareshwar', 'orchha', 'maheshwar', 'mandu', 'bhedaghat', 'indore', 'bhopal', 'sanchi', 'gwalior', 'kuno', 'chanderi', 'pench',
+    'ajanta', 'ellora', 'ajanta-ellora', 'aurangabad', 'nashik', 'lonar', 'trimbakeshwar', 'bhandardara', 'tarkarli', 'ganpatipule', 'kolhapur', 'badami', 'pattadakal', 'udupi', 'dandeli', 'jog-falls', 'agumbe',
+    'statue-of-unity', 'kevadia', 'saputara', 'vadodara', 'dholavira', 'mandvi', 'gopalpur', 'daringbadi', 'simlipal',
+    'doodhpathri', 'gurez', 'bhaderwah', 'lolab', 'bangus', 'yousmarg', 'kasauli', 'bir-billing', 'bir', 'khajjiar',
+    'ziro', 'tawang', 'bum-la', 'chettinad', 'karaikudi', 'sarnath', 'dudhwa', 'chaukori', 'munsiyari'
   ].some((s) => rawSlug.includes(s));
 
   return allCatalog.filter((p) => {
@@ -228,8 +230,8 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       ) return true;
     }
 
-    // 16. Madhya Pradesh, Pachmarhi, Ujjain, Omkareshwar, Khajuraho, Orchha, Kanha, Bandhavgarh
-    const mpCities = ['kanha', 'bandhavgarh', 'chitrakoot', 'khajuraho', 'pachmarhi', 'ujjain', 'omkareshwar', 'orchha', 'maheshwar', 'mandu', 'bhedaghat', 'indore', 'bhopal', 'sanchi', 'panna', 'jabalpur'];
+    // 16. Madhya Pradesh, Pachmarhi, Ujjain, Omkareshwar, Khajuraho, Orchha, Kanha, Bandhavgarh, Gwalior
+    const mpCities = ['kanha', 'bandhavgarh', 'pench', 'chitrakoot', 'khajuraho', 'pachmarhi', 'ujjain', 'omkareshwar', 'orchha', 'maheshwar', 'mandu', 'bhedaghat', 'indore', 'bhopal', 'sanchi', 'panna', 'jabalpur', 'gwalior', 'kuno', 'chanderi'];
     if (rawSlug === 'madhya-pradesh' || rawSlug === 'mp') {
       if (
         dSlug === 'madhya-pradesh' ||
@@ -248,12 +250,15 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       ) return true;
     }
 
-    // 16B. Phase 2 City Routes (Ajanta-Ellora, Nashik, Badami, Udupi, Statue of Unity, Saputara, Shantiniketan, Mandarmani, Gopalpur, Daringbadi)
+    // 16B. Phase 2 & 3 City Routes
     const phase2GeoSlugs = [
-      'ajanta-ellora', 'ajanta', 'ellora', 'aurangabad', 'nashik', 'lonar', 'trimbakeshwar',
-      'badami', 'pattadakal', 'udupi', 'statue-of-unity', 'kevadia', 'saputara', 'vadodara',
+      'ajanta-ellora', 'ajanta', 'ellora', 'aurangabad', 'nashik', 'lonar', 'trimbakeshwar', 'bhandardara', 'tarkarli', 'ganpatipule', 'kolhapur',
+      'badami', 'pattadakal', 'udupi', 'dandeli', 'jog-falls', 'agumbe', 'chikmagalur', 'sakleshpur', 'kabini', 'bandipur',
+      'statue-of-unity', 'kevadia', 'saputara', 'vadodara', 'dholavira', 'mandvi',
       'mandarmani', 'tajpur', 'shantiniketan', 'bishnupur', 'dooars', 'gopalpur', 'daringbadi', 'simlipal',
-      'gurudongmar', 'yumthang', 'nathula'
+      'gurudongmar', 'yumthang', 'nathula', 'ziro', 'tawang', 'bum-la', 'majuli', 'kaziranga',
+      'kasauli', 'bir-billing', 'bir', 'khajjiar', 'chettinad', 'karaikudi', 'yercaud', 'mahabalipuram', 'kanchipuram',
+      'sarnath', 'dudhwa', 'chaukori', 'munsiyari', 'lucknow', 'prayagraj', 'kushinagar', 'mandawa'
     ];
     if (phase2GeoSlugs.includes(rawSlug)) {
       if (rawSlug === 'ajanta-ellora') {
@@ -375,7 +380,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       return true;
     }
 
-    if (['srinagar', 'gulmarg', 'pahalgam', 'sonmarg', 'patnitop'].includes(rawSlug)) {
+    if (['srinagar', 'gulmarg', 'pahalgam', 'sonmarg', 'patnitop', 'doodhpathri', 'gurez', 'bhaderwah', 'lolab', 'bangus', 'yousmarg'].includes(rawSlug)) {
       if (
         dSlug === rawSlug ||
         dest.includes(rawSlug) ||
