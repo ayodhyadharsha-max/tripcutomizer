@@ -460646,5 +460646,3817 @@
     "transfersIncluded": true,
     "departureCity": "Delhi / Kolkata / Bengaluru (Flexible)",
     "batch_source": "intl_indochina_curated"
+  },
+  {
+    "id": "pkg-ph-philippines-uncovered-indian-group-departure-7n8d",
+    "name": "Philippines Uncovered - Indian Group Departure (7N/8D)",
+    "slug": "ph-philippines-uncovered-indian-group-departure-7n8d",
+    "destination": "Cebu & Boracay & Manila",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Cebu",
+      "Boracay",
+      "Manila"
+    ],
+    "citySlugs": [
+      "cebu",
+      "boracay",
+      "manila"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 138632,
+    "discountPrice": 155268,
+    "rating": 4.8,
+    "reviewsCount": 115,
+    "heroImage": "/destinations/verified/bali-kelingking.jpg",
+    "gallery": [
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/thailand-railay.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "3N Cebu + 2N Boracay + 2N Manila Stay in Verified 4-Star Deluxe",
+      "Cebu City Tour",
+      "Bohol Countryside Tour",
+      "Intercity Flight Transfers Included"
+    ],
+    "inclusions": [
+      "7 Nights (3N Cebu + 2N Boracay + 2N Manila) stay in verified 4-Star Deluxe",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "Domestic Inter-Island Philippines Flights Included",
+      "7 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cebu & Island Coastal Welcome",
+        "description": "Arrive at Cebu Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 4-Star Deluxe. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Cebu City Tour"
+        ],
+        "hotel": "Savoy Hotel Mactan Newtown / Seda Ayala Center Cebu",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Cebu Exploration: Cebu City Tour",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Cebu City Tour alongside Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine), curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Cebu City Tour",
+          "Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine)"
+        ],
+        "hotel": "Savoy Hotel Mactan Newtown / Seda Ayala Center Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Cebu Exploration: Bohol Countryside Tour",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Bohol Countryside Tour alongside Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Bohol Countryside Tour",
+          "Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar"
+        ],
+        "hotel": "Savoy Hotel Mactan Newtown / Seda Ayala Center Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Transfer from Cebu to Boracay & Boracay Island Hopping Tour (Crystal Cove, Magic Island",
+        "description": "After breakfast, check out from Cebu and proceed to Boracay via domestic intercity flight transfer. Check into your 4-Star Deluxe in Boracay and experience Boracay Island Hopping Tour (Crystal Cove, Magic Island & Puka Shell Beach).",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Boracay Island Hopping Tour (Crystal Cove, Magic Island & Puka Shell Beach)"
+        ],
+        "hotel": "Henann Crystal Sands / Coast Boracay",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Boracay Exploration: Cebu City Tour",
+        "description": "Enjoy morning breakfast at your Boracay hotel/resort. Head out for Cebu City Tour alongside White Beach Paraw Sailing Sunset & Water Sports Leisure, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Cebu City Tour",
+          "White Beach Paraw Sailing Sunset & Water Sports Leisure"
+        ],
+        "hotel": "Henann Crystal Sands / Coast Boracay",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Transfer from Boracay to Manila & Intramuros Walled City Heritage Tour, Rizal Park",
+        "description": "After breakfast, check out from Boracay and proceed to Manila via domestic intercity flight transfer. Check into your 4-Star Deluxe in Manila and experience Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago"
+        ],
+        "hotel": "The Heritage Hotel Manila / Belmont Hotel Manila",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Manila Exploration: Intercity Flight Transfers Included",
+        "description": "Enjoy morning breakfast at your Manila hotel/resort. Head out for Intercity Flight Transfers Included alongside Binondo Food & Cultural Walk with Filipino Cultural Dinner Show, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Intercity Flight Transfers Included",
+          "Binondo Food & Cultural Walk with Filipino Cultural Dinner Show"
+        ],
+        "hotel": "The Heritage Hotel Manila / Belmont Hotel Manila",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Departure from Manila",
+        "description": "After breakfast at your Manila hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Manila)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Savoy Hotel Mactan Newtown / Seda Ayala Center Cebu",
+        "city": "Cebu",
+        "rating": "4-Star Deluxe",
+        "nights": 3
+      },
+      {
+        "name": "Henann Crystal Sands / Coast Boracay",
+        "city": "Boracay",
+        "rating": "4-Star Deluxe",
+        "nights": 2
+      },
+      {
+        "name": "The Heritage Hotel Manila / Belmont Hotel Manila",
+        "city": "Manila",
+        "rating": "4-Star Deluxe",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Philippines Uncovered - Indian Group Departure?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Yes, domestic Philippine Airlines / Cebu Pacific inter-island flight transfers are included."
+      }
+    ],
+    "theme": "Group Tour",
+    "hotelCategory": "4-Star Deluxe",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-couples-choice-philippines-5n6d",
+    "name": "Couples Choice - Philippines (5N/6D)",
+    "slug": "ph-couples-choice-philippines-5n6d",
+    "destination": "Manila & Cebu",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Manila",
+      "Cebu"
+    ],
+    "citySlugs": [
+      "manila",
+      "cebu"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 108406,
+    "discountPrice": 121415,
+    "rating": 4.8,
+    "reviewsCount": 132,
+    "heroImage": "/destinations/verified/thailand-phi-phi.jpg",
+    "gallery": [
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-railay.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "2N Manila + 3N Cebu Stay in Verified 3-Star Standard",
+      "Twin City Tour - Cebu & Mactan",
+      "Manila City Tour with Indian Lunch",
+      "Chocolate Hills Tour"
+    ],
+    "inclusions": [
+      "5 Nights (2N Manila + 3N Cebu) stay in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "Domestic Inter-Island Philippines Flights Included",
+      "3 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Manila & Island Coastal Welcome",
+        "description": "Arrive at Manila Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 3-Star Standard. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Twin City Tour - Cebu & Mactan"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Manila Exploration: Twin City Tour - Cebu & Mactan",
+        "description": "Enjoy morning breakfast at your Manila hotel/resort. Head out for Twin City Tour - Cebu & Mactan alongside Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Twin City Tour - Cebu & Mactan",
+          "Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Transfer from Manila to Cebu & Twin City Tour (Cebu Basilica, Magellan's Cross",
+        "description": "After breakfast, check out from Manila and proceed to Cebu via domestic intercity flight transfer. Check into your 3-Star Standard in Cebu and experience Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine).",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine)"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Cebu Exploration: Chocolate Hills Tour",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Chocolate Hills Tour alongside Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Chocolate Hills Tour",
+          "Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Cebu Exploration: Twin City Tour - Cebu & Mactan",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Twin City Tour - Cebu & Mactan alongside Bohol Chocolate Hills, Tarsier Sanctuary & Loboc River Cruise Day Trip, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Twin City Tour - Cebu & Mactan",
+          "Bohol Chocolate Hills, Tarsier Sanctuary & Loboc River Cruise Day Trip"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Departure from Cebu",
+        "description": "After breakfast at your Cebu hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Cebu)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "city": "Manila",
+        "rating": "3-Star Standard",
+        "nights": 2
+      },
+      {
+        "name": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "city": "Cebu",
+        "rating": "3-Star Standard",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Couples Choice - Philippines?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Yes, domestic Philippine Airlines / Cebu Pacific inter-island flight transfers are included."
+      }
+    ],
+    "theme": "Honeymoon",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-magical-manila-3n4d",
+    "name": "Magical Manila (3N/4D)",
+    "slug": "ph-magical-manila-3n4d",
+    "destination": "Manila",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Manila"
+    ],
+    "citySlugs": [
+      "manila"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 22813,
+    "discountPrice": 25551,
+    "rating": 4.8,
+    "reviewsCount": 149,
+    "heroImage": "/destinations/verified/srilanka-galle.jpg",
+    "gallery": [
+      "/destinations/verified/srilanka-galle.jpg",
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/thailand-railay.jpg"
+    ],
+    "highlights": [
+      "3N Manila Stay in Verified 3-Star Standard",
+      "Manila Intramuros Heritage Tour",
+      "3 Nights 3-Star Manila Stay & Airport Transfers"
+    ],
+    "inclusions": [
+      "3 Nights (3N Manila) stay in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "1 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Manila & Island Coastal Welcome",
+        "description": "Arrive at Manila Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 3-Star Standard. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Manila Intramuros Heritage Tour"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Manila Exploration: Manila Intramuros Heritage Tour",
+        "description": "Enjoy morning breakfast at your Manila hotel/resort. Head out for Manila Intramuros Heritage Tour alongside Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Manila Intramuros Heritage Tour",
+          "Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Manila Exploration: 3 Nights 3-Star Manila Stay & Airport Transfers",
+        "description": "Enjoy morning breakfast at your Manila hotel/resort. Head out for 3 Nights 3-Star Manila Stay & Airport Transfers alongside Binondo Food & Cultural Walk with Filipino Cultural Dinner Show, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "3 Nights 3-Star Manila Stay & Airport Transfers",
+          "Binondo Food & Cultural Walk with Filipino Cultural Dinner Show"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Departure from Manila",
+        "description": "After breakfast at your Manila hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Manila)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "city": "Manila",
+        "rating": "3-Star Standard",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Magical Manila?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Sightseeing transfers & fast ferries are included, and optional domestic island flights can be added anytime."
+      }
+    ],
+    "theme": "Budget Saver",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-classical-cebu-4n5d",
+    "name": "Classical Cebu (4N/5D)",
+    "slug": "ph-classical-cebu-4n5d",
+    "destination": "Cebu",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Cebu"
+    ],
+    "citySlugs": [
+      "cebu"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 40529,
+    "discountPrice": 45392,
+    "rating": 4.8,
+    "reviewsCount": 166,
+    "heroImage": "/destinations/verified/bali-kelingking.jpg",
+    "gallery": [
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/thailand-railay.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "4N Cebu Stay in Verified 3-Star Standard",
+      "Cebu & Mactan City Tour",
+      "Oslob Whale Watching Excursion"
+    ],
+    "inclusions": [
+      "4 Nights (4N Cebu) stay in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "2 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cebu & Island Coastal Welcome",
+        "description": "Arrive at Cebu Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 3-Star Standard. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Cebu & Mactan City Tour"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Cebu Exploration: Cebu & Mactan City Tour",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Cebu & Mactan City Tour alongside Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine), curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Cebu & Mactan City Tour",
+          "Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine)"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Cebu Exploration: Oslob Whale Watching Excursion",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Oslob Whale Watching Excursion alongside Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Oslob Whale Watching Excursion",
+          "Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Cebu Exploration: Cebu & Mactan City Tour",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Cebu & Mactan City Tour alongside Bohol Chocolate Hills, Tarsier Sanctuary & Loboc River Cruise Day Trip, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Cebu & Mactan City Tour",
+          "Bohol Chocolate Hills, Tarsier Sanctuary & Loboc River Cruise Day Trip"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Departure from Cebu",
+        "description": "After breakfast at your Cebu hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Cebu)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "city": "Cebu",
+        "rating": "3-Star Standard",
+        "nights": 4
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Classical Cebu?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Sightseeing transfers & fast ferries are included, and optional domestic island flights can be added anytime."
+      }
+    ],
+    "theme": "International Holiday",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-a-tropical-paradise-vacay-philippines-4n5d",
+    "name": "A Tropical Paradise Vacay - Philippines (4N/5D)",
+    "slug": "ph-a-tropical-paradise-vacay-philippines-4n5d",
+    "destination": "Manila & Puerto Princesa",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Manila",
+      "Puerto Princesa"
+    ],
+    "citySlugs": [
+      "manila",
+      "puerto-princesa"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 34188,
+    "discountPrice": 38291,
+    "rating": 4.8,
+    "reviewsCount": 183,
+    "heroImage": "/destinations/verified/thailand-phi-phi.jpg",
+    "gallery": [
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-railay.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "2N Manila + 2N Puerto Princesa Stay in Verified 3-Star Standard",
+      "Honda Bay Island Hopping Tour",
+      "Intercity Flight Manila to Palawan"
+    ],
+    "inclusions": [
+      "4 Nights (2N Manila + 2N Puerto Princesa) stay in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "Domestic Inter-Island Philippines Flights Included",
+      "1 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Manila & Island Coastal Welcome",
+        "description": "Arrive at Manila Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 3-Star Standard. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Honda Bay Island Hopping Tour"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Manila Exploration: Honda Bay Island Hopping Tour",
+        "description": "Enjoy morning breakfast at your Manila hotel/resort. Head out for Honda Bay Island Hopping Tour alongside Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Honda Bay Island Hopping Tour",
+          "Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Transfer from Manila to Puerto Princesa & Puerto Princesa Subterranean Underground River UNESCO Boat Tour",
+        "description": "After breakfast, check out from Manila and proceed to Puerto Princesa via domestic intercity flight transfer. Check into your 3-Star Standard in Puerto Princesa and experience Puerto Princesa Subterranean Underground River UNESCO Boat Tour.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Puerto Princesa Subterranean Underground River UNESCO Boat Tour"
+        ],
+        "hotel": "Hue Hotels and Resorts Puerto Princesa",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Puerto Princesa Exploration: Honda Bay Island Hopping Tour",
+        "description": "Enjoy morning breakfast at your Puerto Princesa hotel/resort. Head out for Honda Bay Island Hopping Tour alongside Honda Bay Island Hopping (Starfish Island, Cowrie & Luli Island) & Firefly Watching, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Honda Bay Island Hopping Tour",
+          "Honda Bay Island Hopping (Starfish Island, Cowrie & Luli Island) & Firefly Watching"
+        ],
+        "hotel": "Hue Hotels and Resorts Puerto Princesa",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Departure from Puerto Princesa",
+        "description": "After breakfast at your Puerto Princesa hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Puerto Princesa)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "city": "Manila",
+        "rating": "3-Star Standard",
+        "nights": 2
+      },
+      {
+        "name": "Hue Hotels and Resorts Puerto Princesa",
+        "city": "Puerto Princesa",
+        "rating": "3-Star Standard",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for A Tropical Paradise Vacay - Philippines?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Yes, domestic Philippine Airlines / Cebu Pacific inter-island flight transfers are included."
+      }
+    ],
+    "theme": "International Holiday",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-manila-explorer-4n5d",
+    "name": "Manila Explorer (4N/5D)",
+    "slug": "ph-manila-explorer-4n5d",
+    "destination": "Manila",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Manila"
+    ],
+    "citySlugs": [
+      "manila"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 63633,
+    "discountPrice": 71269,
+    "rating": 4.8,
+    "reviewsCount": 200,
+    "heroImage": "/destinations/verified/srilanka-galle.jpg",
+    "gallery": [
+      "/destinations/verified/srilanka-galle.jpg",
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/thailand-railay.jpg"
+    ],
+    "highlights": [
+      "4N Manila Stay in Verified 3-Star Standard",
+      "Manila City Tour",
+      "Binondo & Intramuros Heritage Tour",
+      "Dinner with Filipino Cultural Show"
+    ],
+    "inclusions": [
+      "4 Nights (4N Manila) stay in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "3 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Manila & Island Coastal Welcome",
+        "description": "Arrive at Manila Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 3-Star Standard. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Manila City Tour"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Manila Exploration: Manila City Tour",
+        "description": "Enjoy morning breakfast at your Manila hotel/resort. Head out for Manila City Tour alongside Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Manila City Tour",
+          "Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Manila Exploration: Binondo & Intramuros Heritage Tour",
+        "description": "Enjoy morning breakfast at your Manila hotel/resort. Head out for Binondo & Intramuros Heritage Tour alongside Binondo Food & Cultural Walk with Filipino Cultural Dinner Show, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Binondo & Intramuros Heritage Tour",
+          "Binondo Food & Cultural Walk with Filipino Cultural Dinner Show"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Manila Exploration: Dinner with Filipino Cultural Show",
+        "description": "Enjoy morning breakfast at your Manila hotel/resort. Head out for Dinner with Filipino Cultural Show alongside Tagaytay Taal Volcano Panorama or Canyon Cove Coastal Leisure, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Dinner with Filipino Cultural Show",
+          "Tagaytay Taal Volcano Panorama or Canyon Cove Coastal Leisure"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Departure from Manila",
+        "description": "After breakfast at your Manila hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Manila)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "city": "Manila",
+        "rating": "3-Star Standard",
+        "nights": 4
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Manila Explorer?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Sightseeing transfers & fast ferries are included, and optional domestic island flights can be added anytime."
+      }
+    ],
+    "theme": "Adventure",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-romance-in-philippines-honeymoon-special-6n7d",
+    "name": "Romance in Philippines - Honeymoon Special (6N/7D)",
+    "slug": "ph-romance-in-philippines-honeymoon-special-6n7d",
+    "destination": "Manila & Puerto Princesa & Cebu",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Manila",
+      "Puerto Princesa",
+      "Cebu"
+    ],
+    "citySlugs": [
+      "manila",
+      "puerto-princesa",
+      "cebu"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPrice": 97436,
+    "discountPrice": 109128,
+    "rating": 4.8,
+    "reviewsCount": 217,
+    "heroImage": "/destinations/verified/thailand-phi-phi.jpg",
+    "gallery": [
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-railay.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "2N Manila + 2N Puerto Princesa + 2N Cebu Stay in Verified 3-Star Standard",
+      "Canyon Cove Leisure",
+      "Palawan Island Hopping",
+      "Cebu Whale Watching & Flights"
+    ],
+    "inclusions": [
+      "6 Nights (2N Manila + 2N Puerto Princesa + 2N Cebu) stay in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "Domestic Inter-Island Philippines Flights Included",
+      "3 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Manila & Island Coastal Welcome",
+        "description": "Arrive at Manila Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 3-Star Standard. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Canyon Cove Leisure"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Manila Exploration: Canyon Cove Leisure",
+        "description": "Enjoy morning breakfast at your Manila hotel/resort. Head out for Canyon Cove Leisure alongside Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Canyon Cove Leisure",
+          "Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Transfer from Manila to Puerto Princesa & Puerto Princesa Subterranean Underground River UNESCO Boat Tour",
+        "description": "After breakfast, check out from Manila and proceed to Puerto Princesa via domestic intercity flight transfer. Check into your 3-Star Standard in Puerto Princesa and experience Puerto Princesa Subterranean Underground River UNESCO Boat Tour.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Puerto Princesa Subterranean Underground River UNESCO Boat Tour"
+        ],
+        "hotel": "Hue Hotels and Resorts Puerto Princesa",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Puerto Princesa Exploration: Cebu Whale Watching & Flights",
+        "description": "Enjoy morning breakfast at your Puerto Princesa hotel/resort. Head out for Cebu Whale Watching & Flights alongside Honda Bay Island Hopping (Starfish Island, Cowrie & Luli Island) & Firefly Watching, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Cebu Whale Watching & Flights",
+          "Honda Bay Island Hopping (Starfish Island, Cowrie & Luli Island) & Firefly Watching"
+        ],
+        "hotel": "Hue Hotels and Resorts Puerto Princesa",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Transfer from Puerto Princesa to Cebu & Twin City Tour (Cebu Basilica, Magellan's Cross",
+        "description": "After breakfast, check out from Puerto Princesa and proceed to Cebu via domestic intercity flight transfer. Check into your 3-Star Standard in Cebu and experience Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine).",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine)"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Cebu Exploration: Palawan Island Hopping",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Palawan Island Hopping alongside Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Palawan Island Hopping",
+          "Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Departure from Cebu",
+        "description": "After breakfast at your Cebu hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Cebu)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "city": "Manila",
+        "rating": "3-Star Standard",
+        "nights": 2
+      },
+      {
+        "name": "Hue Hotels and Resorts Puerto Princesa",
+        "city": "Puerto Princesa",
+        "rating": "3-Star Standard",
+        "nights": 2
+      },
+      {
+        "name": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "city": "Cebu",
+        "rating": "3-Star Standard",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Romance in Philippines - Honeymoon Special?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Yes, domestic Philippine Airlines / Cebu Pacific inter-island flight transfers are included."
+      }
+    ],
+    "theme": "Honeymoon",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-philippines-soulmate-7n8d",
+    "name": "Philippines & Soulmate (7N/8D)",
+    "slug": "ph-philippines-soulmate-7n8d",
+    "destination": "Manila & Puerto Princesa & El Nido + More",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Manila",
+      "Puerto Princesa",
+      "El Nido",
+      "Cebu"
+    ],
+    "citySlugs": [
+      "manila",
+      "puerto-princesa",
+      "el-nido",
+      "cebu"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 100709,
+    "discountPrice": 112794,
+    "rating": 4.8,
+    "reviewsCount": 234,
+    "heroImage": "/destinations/verified/thailand-railay.jpg",
+    "gallery": [
+      "/destinations/verified/thailand-railay.jpg",
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "1N Manila + 2N Puerto Princesa + 2N El Nido + 2N Cebu Stay in Verified 3-Star Standard",
+      "Dinner with Cultural Show",
+      "Palawan Firefly Watching",
+      "El Nido Lagoon Tour A"
+    ],
+    "inclusions": [
+      "7 Nights (1N Manila + 2N Puerto Princesa + 2N El Nido + 2N Cebu) stay in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "Domestic Inter-Island Philippines Flights Included",
+      "5 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Manila & Island Coastal Welcome",
+        "description": "Arrive at Manila Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 3-Star Standard. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Dinner with Cultural Show"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Transfer from Manila to Puerto Princesa & Puerto Princesa Subterranean Underground River UNESCO Boat Tour",
+        "description": "After breakfast, check out from Manila and proceed to Puerto Princesa via domestic intercity flight transfer. Check into your 3-Star Standard in Puerto Princesa and experience Puerto Princesa Subterranean Underground River UNESCO Boat Tour.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Puerto Princesa Subterranean Underground River UNESCO Boat Tour"
+        ],
+        "hotel": "Hue Hotels and Resorts Puerto Princesa",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Puerto Princesa Exploration: Palawan Firefly Watching",
+        "description": "Enjoy morning breakfast at your Puerto Princesa hotel/resort. Head out for Palawan Firefly Watching alongside Honda Bay Island Hopping (Starfish Island, Cowrie & Luli Island) & Firefly Watching, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Palawan Firefly Watching",
+          "Honda Bay Island Hopping (Starfish Island, Cowrie & Luli Island) & Firefly Watching"
+        ],
+        "hotel": "Hue Hotels and Resorts Puerto Princesa",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Transfer from Puerto Princesa to El Nido & El Nido Island Hopping Tour A (Big Lagoon, Secret Lagoon, Shimizu",
+        "description": "After breakfast, check out from Puerto Princesa and proceed to El Nido via domestic intercity flight transfer. Check into your 3-Star Standard in El Nido and experience El Nido Island Hopping Tour A (Big Lagoon, Secret Lagoon, Shimizu & 7 Commandos Beach).",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "El Nido Island Hopping Tour A (Big Lagoon, Secret Lagoon, Shimizu & 7 Commandos Beach)"
+        ],
+        "hotel": "H Hotel El Nido / Spin Designer Resort",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "El Nido Exploration: Dinner with Cultural Show",
+        "description": "Enjoy morning breakfast at your El Nido hotel/resort. Head out for Dinner with Cultural Show alongside Bacuit Bay Kayaking, Limestone Karsts & Las Cabanas Sunset Zip, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Dinner with Cultural Show",
+          "Bacuit Bay Kayaking, Limestone Karsts & Las Cabanas Sunset Zip"
+        ],
+        "hotel": "H Hotel El Nido / Spin Designer Resort",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Transfer from El Nido to Cebu & Twin City Tour (Cebu Basilica, Magellan's Cross",
+        "description": "After breakfast, check out from El Nido and proceed to Cebu via domestic intercity flight transfer. Check into your 3-Star Standard in Cebu and experience Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine).",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine)"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Cebu Exploration: El Nido Lagoon Tour A",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for El Nido Lagoon Tour A alongside Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "El Nido Lagoon Tour A",
+          "Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Departure from Cebu",
+        "description": "After breakfast at your Cebu hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Cebu)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "city": "Manila",
+        "rating": "3-Star Standard",
+        "nights": 1
+      },
+      {
+        "name": "Hue Hotels and Resorts Puerto Princesa",
+        "city": "Puerto Princesa",
+        "rating": "3-Star Standard",
+        "nights": 2
+      },
+      {
+        "name": "H Hotel El Nido / Spin Designer Resort",
+        "city": "El Nido",
+        "rating": "3-Star Standard",
+        "nights": 2
+      },
+      {
+        "name": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "city": "Cebu",
+        "rating": "3-Star Standard",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Philippines & Soulmate?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Yes, domestic Philippine Airlines / Cebu Pacific inter-island flight transfers are included."
+      }
+    ],
+    "theme": "Honeymoon",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-joyful-philippines-8n9d",
+    "name": "Joyful Philippines (8N/9D)",
+    "slug": "ph-joyful-philippines-8n9d",
+    "destination": "Cebu & Boracay & Manila",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Cebu",
+      "Boracay",
+      "Manila"
+    ],
+    "citySlugs": [
+      "cebu",
+      "boracay",
+      "manila"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 9,
+    "durationNights": 8,
+    "startingPrice": 81516,
+    "discountPrice": 91298,
+    "rating": 4.9,
+    "reviewsCount": 251,
+    "heroImage": "/destinations/hero-beach.jpg",
+    "gallery": [
+      "/destinations/hero-beach.jpg",
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/thailand-railay.jpg"
+    ],
+    "highlights": [
+      "3N Cebu + 4N Boracay + 1N Manila Stay in Verified 5-Star Luxury",
+      "Boracay Island Hopping Tour",
+      "Manila Dinner with Cultural Show",
+      "5-Star Luxury Resorts & Internal Flights"
+    ],
+    "inclusions": [
+      "8 Nights (3N Cebu + 4N Boracay + 1N Manila) stay in verified 5-Star Luxury",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "Domestic Inter-Island Philippines Flights Included",
+      "2 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cebu & Island Coastal Welcome",
+        "description": "Arrive at Cebu Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 5-Star Luxury. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Boracay Island Hopping Tour"
+        ],
+        "hotel": "Shangri-La Mactan Cebu / Crimson Resort & Spa Mactan",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Cebu Exploration: Boracay Island Hopping Tour",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Boracay Island Hopping Tour alongside Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine), curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Boracay Island Hopping Tour",
+          "Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine)"
+        ],
+        "hotel": "Shangri-La Mactan Cebu / Crimson Resort & Spa Mactan",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Cebu Exploration: Manila Dinner with Cultural Show",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Manila Dinner with Cultural Show alongside Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Manila Dinner with Cultural Show",
+          "Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar"
+        ],
+        "hotel": "Shangri-La Mactan Cebu / Crimson Resort & Spa Mactan",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Transfer from Cebu to Boracay & Boracay Island Hopping Tour (Crystal Cove, Magic Island",
+        "description": "After breakfast, check out from Cebu and proceed to Boracay via domestic intercity flight transfer. Check into your 5-Star Luxury in Boracay and experience Boracay Island Hopping Tour (Crystal Cove, Magic Island & Puka Shell Beach).",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Boracay Island Hopping Tour (Crystal Cove, Magic Island & Puka Shell Beach)"
+        ],
+        "hotel": "Crimson Resort & Spa Boracay / Shangri-La Boracay",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Boracay Exploration: Boracay Island Hopping Tour",
+        "description": "Enjoy morning breakfast at your Boracay hotel/resort. Head out for Boracay Island Hopping Tour alongside White Beach Paraw Sailing Sunset & Water Sports Leisure, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Boracay Island Hopping Tour",
+          "White Beach Paraw Sailing Sunset & Water Sports Leisure"
+        ],
+        "hotel": "Crimson Resort & Spa Boracay / Shangri-La Boracay",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Boracay Exploration: Manila Dinner with Cultural Show",
+        "description": "Enjoy morning breakfast at your Boracay hotel/resort. Head out for Manila Dinner with Cultural Show alongside Boracay Island Hopping Tour (Crystal Cove, Magic Island & Puka Shell Beach), curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Manila Dinner with Cultural Show",
+          "Boracay Island Hopping Tour (Crystal Cove, Magic Island & Puka Shell Beach)"
+        ],
+        "hotel": "Crimson Resort & Spa Boracay / Shangri-La Boracay",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Boracay Exploration: 5-Star Luxury Resorts & Internal Flights",
+        "description": "Enjoy morning breakfast at your Boracay hotel/resort. Head out for 5-Star Luxury Resorts & Internal Flights alongside White Beach Paraw Sailing Sunset & Water Sports Leisure, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "5-Star Luxury Resorts & Internal Flights",
+          "White Beach Paraw Sailing Sunset & Water Sports Leisure"
+        ],
+        "hotel": "Crimson Resort & Spa Boracay / Shangri-La Boracay",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Transfer from Boracay to Manila & Intramuros Walled City Heritage Tour, Rizal Park",
+        "description": "After breakfast, check out from Boracay and proceed to Manila via domestic intercity flight transfer. Check into your 5-Star Luxury in Manila and experience Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago"
+        ],
+        "hotel": "Conrad Manila / Okada Manila / Fairmont Makati",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Departure from Manila",
+        "description": "After breakfast at your Manila hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Manila)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Shangri-La Mactan Cebu / Crimson Resort & Spa Mactan",
+        "city": "Cebu",
+        "rating": "5-Star Luxury",
+        "nights": 3
+      },
+      {
+        "name": "Crimson Resort & Spa Boracay / Shangri-La Boracay",
+        "city": "Boracay",
+        "rating": "5-Star Luxury",
+        "nights": 4
+      },
+      {
+        "name": "Conrad Manila / Okada Manila / Fairmont Makati",
+        "city": "Manila",
+        "rating": "5-Star Luxury",
+        "nights": 1
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Joyful Philippines?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Yes, domestic Philippine Airlines / Cebu Pacific inter-island flight transfers are included."
+      }
+    ],
+    "theme": "Luxury",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-holiday-in-philippines-soulmate-special-5n6d",
+    "name": "Holiday in Philippines - Soulmate Special (5N/6D)",
+    "slug": "ph-holiday-in-philippines-soulmate-special-5n6d",
+    "destination": "Cebu & Bohol",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Cebu",
+      "Bohol"
+    ],
+    "citySlugs": [
+      "cebu",
+      "bohol"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 54003,
+    "discountPrice": 60483,
+    "rating": 4.9,
+    "reviewsCount": 268,
+    "heroImage": "/destinations/verified/srilanka-galle.jpg",
+    "gallery": [
+      "/destinations/verified/srilanka-galle.jpg",
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/thailand-railay.jpg"
+    ],
+    "highlights": [
+      "2N Cebu + 3N Bohol Stay in Verified 5-Star Luxury",
+      "Hotel to Seaport Fast Ferry",
+      "Chocolate Hills Tour",
+      "5-Star Luxury Cebu & Bohol Resorts"
+    ],
+    "inclusions": [
+      "5 Nights (2N Cebu + 3N Bohol) stay in verified 5-Star Luxury",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "7 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cebu & Island Coastal Welcome",
+        "description": "Arrive at Cebu Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 5-Star Luxury. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Hotel to Seaport Fast Ferry"
+        ],
+        "hotel": "Shangri-La Mactan Cebu / Crimson Resort & Spa Mactan",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Cebu Exploration: Hotel to Seaport Fast Ferry",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Hotel to Seaport Fast Ferry alongside Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine), curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Hotel to Seaport Fast Ferry",
+          "Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine)"
+        ],
+        "hotel": "Shangri-La Mactan Cebu / Crimson Resort & Spa Mactan",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Transfer from Cebu to Bohol & Chocolate Hills Panoramic Deck, Philippine Tarsier Sanctuary",
+        "description": "After breakfast, check out from Cebu and proceed to Bohol via fast ferry / private ac road transfer. Check into your 5-Star Luxury in Bohol and experience Chocolate Hills Panoramic Deck, Philippine Tarsier Sanctuary & Loboc River Cruise.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Fast Ferry / Private AC Road Transfer",
+          "Chocolate Hills Panoramic Deck, Philippine Tarsier Sanctuary & Loboc River Cruise"
+        ],
+        "hotel": "The Bellevue Resort Bohol / Henann Resort Alona Beach",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Bohol Exploration: 5-Star Luxury Cebu & Bohol Resorts",
+        "description": "Enjoy morning breakfast at your Bohol hotel/resort. Head out for 5-Star Luxury Cebu & Bohol Resorts alongside Panglao Alona Beachfront & Balicasag Marine Sanctuary Snorkeling, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "5-Star Luxury Cebu & Bohol Resorts",
+          "Panglao Alona Beachfront & Balicasag Marine Sanctuary Snorkeling"
+        ],
+        "hotel": "The Bellevue Resort Bohol / Henann Resort Alona Beach",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Bohol Exploration: Hotel to Seaport Fast Ferry",
+        "description": "Enjoy morning breakfast at your Bohol hotel/resort. Head out for Hotel to Seaport Fast Ferry alongside Chocolate Hills Panoramic Deck, Philippine Tarsier Sanctuary & Loboc River Cruise, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Hotel to Seaport Fast Ferry",
+          "Chocolate Hills Panoramic Deck, Philippine Tarsier Sanctuary & Loboc River Cruise"
+        ],
+        "hotel": "The Bellevue Resort Bohol / Henann Resort Alona Beach",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Departure from Bohol",
+        "description": "After breakfast at your Bohol hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Bohol)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Shangri-La Mactan Cebu / Crimson Resort & Spa Mactan",
+        "city": "Cebu",
+        "rating": "5-Star Luxury",
+        "nights": 2
+      },
+      {
+        "name": "The Bellevue Resort Bohol / Henann Resort Alona Beach",
+        "city": "Bohol",
+        "rating": "5-Star Luxury",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Holiday in Philippines - Soulmate Special?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Sightseeing transfers & fast ferries are included, and optional domestic island flights can be added anytime."
+      }
+    ],
+    "theme": "Honeymoon",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-super-saver-philippines-7n8d",
+    "name": "Super Saver Philippines (7N/8D)",
+    "slug": "ph-super-saver-philippines-7n8d",
+    "destination": "Cebu & Boracay & Manila",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Cebu",
+      "Boracay",
+      "Manila"
+    ],
+    "citySlugs": [
+      "cebu",
+      "boracay",
+      "manila"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPrice": 81356,
+    "discountPrice": 91119,
+    "rating": 4.8,
+    "reviewsCount": 285,
+    "heroImage": "/destinations/verified/bali-kelingking.jpg",
+    "gallery": [
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/thailand-railay.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "3N Cebu + 2N Boracay + 2N Manila Stay in Verified 3-Star Standard",
+      "Twin City Tour - Cebu & Mactan",
+      "Manila Intramuros Heritage Tour",
+      "Intercity Flight Transfers"
+    ],
+    "inclusions": [
+      "7 Nights (3N Cebu + 2N Boracay + 2N Manila) stay in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "Domestic Inter-Island Philippines Flights Included",
+      "2 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cebu & Island Coastal Welcome",
+        "description": "Arrive at Cebu Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 3-Star Standard. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Twin City Tour - Cebu & Mactan"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Cebu Exploration: Twin City Tour - Cebu & Mactan",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Twin City Tour - Cebu & Mactan alongside Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine), curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Twin City Tour - Cebu & Mactan",
+          "Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine)"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Cebu Exploration: Manila Intramuros Heritage Tour",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Manila Intramuros Heritage Tour alongside Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Manila Intramuros Heritage Tour",
+          "Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Transfer from Cebu to Boracay & Boracay Island Hopping Tour (Crystal Cove, Magic Island",
+        "description": "After breakfast, check out from Cebu and proceed to Boracay via domestic intercity flight transfer. Check into your 3-Star Standard in Boracay and experience Boracay Island Hopping Tour (Crystal Cove, Magic Island & Puka Shell Beach).",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Boracay Island Hopping Tour (Crystal Cove, Magic Island & Puka Shell Beach)"
+        ],
+        "hotel": "La Carmela de Boracay / Fairways & Bluewater Boracay",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Boracay Exploration: Twin City Tour - Cebu & Mactan",
+        "description": "Enjoy morning breakfast at your Boracay hotel/resort. Head out for Twin City Tour - Cebu & Mactan alongside White Beach Paraw Sailing Sunset & Water Sports Leisure, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Twin City Tour - Cebu & Mactan",
+          "White Beach Paraw Sailing Sunset & Water Sports Leisure"
+        ],
+        "hotel": "La Carmela de Boracay / Fairways & Bluewater Boracay",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Transfer from Boracay to Manila & Intramuros Walled City Heritage Tour, Rizal Park",
+        "description": "After breakfast, check out from Boracay and proceed to Manila via domestic intercity flight transfer. Check into your 3-Star Standard in Manila and experience Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Manila Exploration: Intercity Flight Transfers",
+        "description": "Enjoy morning breakfast at your Manila hotel/resort. Head out for Intercity Flight Transfers alongside Binondo Food & Cultural Walk with Filipino Cultural Dinner Show, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Intercity Flight Transfers",
+          "Binondo Food & Cultural Walk with Filipino Cultural Dinner Show"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Departure from Manila",
+        "description": "After breakfast at your Manila hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Manila)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "city": "Cebu",
+        "rating": "3-Star Standard",
+        "nights": 3
+      },
+      {
+        "name": "La Carmela de Boracay / Fairways & Bluewater Boracay",
+        "city": "Boracay",
+        "rating": "3-Star Standard",
+        "nights": 2
+      },
+      {
+        "name": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "city": "Manila",
+        "rating": "3-Star Standard",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Super Saver Philippines?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Yes, domestic Philippine Airlines / Cebu Pacific inter-island flight transfers are included."
+      }
+    ],
+    "theme": "Budget Saver",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-classic-adventures-of-cebu-3n4d",
+    "name": "Classic Adventures of Cebu (3N/4D)",
+    "slug": "ph-classic-adventures-of-cebu-3n4d",
+    "destination": "Cebu",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Cebu"
+    ],
+    "citySlugs": [
+      "cebu"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 4,
+    "durationNights": 3,
+    "startingPrice": 44104,
+    "discountPrice": 49396,
+    "rating": 4.8,
+    "reviewsCount": 122,
+    "heroImage": "/destinations/verified/bali-kelingking.jpg",
+    "gallery": [
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/thailand-railay.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "3N Cebu Stay in Verified 3-Star Standard",
+      "Twin City Tour - Cebu & Mactan",
+      "Oslob Whale Watching Tour"
+    ],
+    "inclusions": [
+      "3 Nights (3N Cebu) stay in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "2 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cebu & Island Coastal Welcome",
+        "description": "Arrive at Cebu Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 3-Star Standard. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Twin City Tour - Cebu & Mactan"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Cebu Exploration: Twin City Tour - Cebu & Mactan",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Twin City Tour - Cebu & Mactan alongside Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine), curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Twin City Tour - Cebu & Mactan",
+          "Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine)"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Cebu Exploration: Oslob Whale Watching Tour",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Oslob Whale Watching Tour alongside Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Oslob Whale Watching Tour",
+          "Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Departure from Cebu",
+        "description": "After breakfast at your Cebu hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Cebu)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "city": "Cebu",
+        "rating": "3-Star Standard",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Classic Adventures of Cebu?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Sightseeing transfers & fast ferries are included, and optional domestic island flights can be added anytime."
+      }
+    ],
+    "theme": "Adventure",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-manila-boracay-adventure-4n5d",
+    "name": "Manila-Boracay Adventure (4N/5D)",
+    "slug": "ph-manila-boracay-adventure-4n5d",
+    "destination": "Manila & Boracay",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Manila",
+      "Boracay"
+    ],
+    "citySlugs": [
+      "manila",
+      "boracay"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 50068,
+    "discountPrice": 56076,
+    "rating": 4.8,
+    "reviewsCount": 139,
+    "heroImage": "/destinations/hero-beach.jpg",
+    "gallery": [
+      "/destinations/hero-beach.jpg",
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/thailand-railay.jpg"
+    ],
+    "highlights": [
+      "2N Manila + 2N Boracay Stay in Verified 3-Star Standard",
+      "Dinner with Filipino Cultural Show",
+      "Manila to Caticlan Boracay Flight Transfer"
+    ],
+    "inclusions": [
+      "4 Nights (2N Manila + 2N Boracay) stay in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "Domestic Inter-Island Philippines Flights Included",
+      "1 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Manila & Island Coastal Welcome",
+        "description": "Arrive at Manila Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 3-Star Standard. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Dinner with Filipino Cultural Show"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Manila Exploration: Dinner with Filipino Cultural Show",
+        "description": "Enjoy morning breakfast at your Manila hotel/resort. Head out for Dinner with Filipino Cultural Show alongside Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Dinner with Filipino Cultural Show",
+          "Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Transfer from Manila to Boracay & Boracay Island Hopping Tour (Crystal Cove, Magic Island",
+        "description": "After breakfast, check out from Manila and proceed to Boracay via domestic intercity flight transfer. Check into your 3-Star Standard in Boracay and experience Boracay Island Hopping Tour (Crystal Cove, Magic Island & Puka Shell Beach).",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Boracay Island Hopping Tour (Crystal Cove, Magic Island & Puka Shell Beach)"
+        ],
+        "hotel": "La Carmela de Boracay / Fairways & Bluewater Boracay",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Boracay Exploration: Dinner with Filipino Cultural Show",
+        "description": "Enjoy morning breakfast at your Boracay hotel/resort. Head out for Dinner with Filipino Cultural Show alongside White Beach Paraw Sailing Sunset & Water Sports Leisure, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Dinner with Filipino Cultural Show",
+          "White Beach Paraw Sailing Sunset & Water Sports Leisure"
+        ],
+        "hotel": "La Carmela de Boracay / Fairways & Bluewater Boracay",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Departure from Boracay",
+        "description": "After breakfast at your Boracay hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Boracay)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "city": "Manila",
+        "rating": "3-Star Standard",
+        "nights": 2
+      },
+      {
+        "name": "La Carmela de Boracay / Fairways & Bluewater Boracay",
+        "city": "Boracay",
+        "rating": "3-Star Standard",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Manila-Boracay Adventure?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Yes, domestic Philippine Airlines / Cebu Pacific inter-island flight transfers are included."
+      }
+    ],
+    "theme": "Adventure",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-enchanting-honeymoon-in-philippines-5n6d",
+    "name": "Enchanting Honeymoon in Philippines (5N/6D)",
+    "slug": "ph-enchanting-honeymoon-in-philippines-5n6d",
+    "destination": "Manila & Cebu",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Manila",
+      "Cebu"
+    ],
+    "citySlugs": [
+      "manila",
+      "cebu"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 93147,
+    "discountPrice": 104325,
+    "rating": 4.8,
+    "reviewsCount": 156,
+    "heroImage": "/destinations/hero-beach.jpg",
+    "gallery": [
+      "/destinations/hero-beach.jpg",
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/thailand-railay.jpg"
+    ],
+    "highlights": [
+      "2N Manila + 3N Cebu Stay in Verified 3-Star Standard",
+      "Dinner with Cultural Show",
+      "Rizal Arts & Crafts Walk",
+      "Twin City Tour - Cebu & Mactan"
+    ],
+    "inclusions": [
+      "5 Nights (2N Manila + 3N Cebu) stay in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "Domestic Inter-Island Philippines Flights Included",
+      "4 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Manila & Island Coastal Welcome",
+        "description": "Arrive at Manila Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 3-Star Standard. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Dinner with Cultural Show"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Manila Exploration: Dinner with Cultural Show",
+        "description": "Enjoy morning breakfast at your Manila hotel/resort. Head out for Dinner with Cultural Show alongside Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Dinner with Cultural Show",
+          "Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Transfer from Manila to Cebu & Twin City Tour (Cebu Basilica, Magellan's Cross",
+        "description": "After breakfast, check out from Manila and proceed to Cebu via domestic intercity flight transfer. Check into your 3-Star Standard in Cebu and experience Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine).",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine)"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Cebu Exploration: Twin City Tour - Cebu & Mactan",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Twin City Tour - Cebu & Mactan alongside Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Twin City Tour - Cebu & Mactan",
+          "Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Cebu Exploration: Dinner with Cultural Show",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Dinner with Cultural Show alongside Bohol Chocolate Hills, Tarsier Sanctuary & Loboc River Cruise Day Trip, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Dinner with Cultural Show",
+          "Bohol Chocolate Hills, Tarsier Sanctuary & Loboc River Cruise Day Trip"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Departure from Cebu",
+        "description": "After breakfast at your Cebu hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Cebu)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "city": "Manila",
+        "rating": "3-Star Standard",
+        "nights": 2
+      },
+      {
+        "name": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "city": "Cebu",
+        "rating": "3-Star Standard",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Enchanting Honeymoon in Philippines?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Yes, domestic Philippine Airlines / Cebu Pacific inter-island flight transfers are included."
+      }
+    ],
+    "theme": "Honeymoon",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-philippines-luxe-escape-10n11d",
+    "name": "Philippines Luxe Escape (10N/11D)",
+    "slug": "ph-philippines-luxe-escape-10n11d",
+    "destination": "Cebu & Boracay & Manila",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Cebu",
+      "Boracay",
+      "Manila"
+    ],
+    "citySlugs": [
+      "cebu",
+      "boracay",
+      "manila"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 11,
+    "durationNights": 10,
+    "startingPrice": 155534,
+    "discountPrice": 174198,
+    "rating": 4.9,
+    "reviewsCount": 173,
+    "heroImage": "/destinations/verified/srilanka-galle.jpg",
+    "gallery": [
+      "/destinations/verified/srilanka-galle.jpg",
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/thailand-railay.jpg"
+    ],
+    "highlights": [
+      "4N Cebu + 3N Boracay + 3N Manila Stay in Verified 5-Star Luxury",
+      "Twin City Tour - Cebu & Mactan",
+      "Whale Watching Excursion",
+      "Boracay Island Hopping & 5-Star Stays"
+    ],
+    "inclusions": [
+      "10 Nights (4N Cebu + 3N Boracay + 3N Manila) stay in verified 5-Star Luxury",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "Domestic Inter-Island Philippines Flights Included",
+      "5 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cebu & Island Coastal Welcome",
+        "description": "Arrive at Cebu Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 5-Star Luxury. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Twin City Tour - Cebu & Mactan"
+        ],
+        "hotel": "Shangri-La Mactan Cebu / Crimson Resort & Spa Mactan",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Cebu Exploration: Twin City Tour - Cebu & Mactan",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Twin City Tour - Cebu & Mactan alongside Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine), curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Twin City Tour - Cebu & Mactan",
+          "Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine)"
+        ],
+        "hotel": "Shangri-La Mactan Cebu / Crimson Resort & Spa Mactan",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Cebu Exploration: Whale Watching Excursion",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Whale Watching Excursion alongside Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Whale Watching Excursion",
+          "Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar"
+        ],
+        "hotel": "Shangri-La Mactan Cebu / Crimson Resort & Spa Mactan",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Cebu Exploration: Boracay Island Hopping & 5-Star Stays",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Boracay Island Hopping & 5-Star Stays alongside Bohol Chocolate Hills, Tarsier Sanctuary & Loboc River Cruise Day Trip, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Boracay Island Hopping & 5-Star Stays",
+          "Bohol Chocolate Hills, Tarsier Sanctuary & Loboc River Cruise Day Trip"
+        ],
+        "hotel": "Shangri-La Mactan Cebu / Crimson Resort & Spa Mactan",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Transfer from Cebu to Boracay & Boracay Island Hopping Tour (Crystal Cove, Magic Island",
+        "description": "After breakfast, check out from Cebu and proceed to Boracay via domestic intercity flight transfer. Check into your 5-Star Luxury in Boracay and experience Boracay Island Hopping Tour (Crystal Cove, Magic Island & Puka Shell Beach).",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Boracay Island Hopping Tour (Crystal Cove, Magic Island & Puka Shell Beach)"
+        ],
+        "hotel": "Crimson Resort & Spa Boracay / Shangri-La Boracay",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Boracay Exploration: Whale Watching Excursion",
+        "description": "Enjoy morning breakfast at your Boracay hotel/resort. Head out for Whale Watching Excursion alongside White Beach Paraw Sailing Sunset & Water Sports Leisure, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Whale Watching Excursion",
+          "White Beach Paraw Sailing Sunset & Water Sports Leisure"
+        ],
+        "hotel": "Crimson Resort & Spa Boracay / Shangri-La Boracay",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Boracay Exploration: Boracay Island Hopping & 5-Star Stays",
+        "description": "Enjoy morning breakfast at your Boracay hotel/resort. Head out for Boracay Island Hopping & 5-Star Stays alongside Boracay Island Hopping Tour (Crystal Cove, Magic Island & Puka Shell Beach), curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Boracay Island Hopping & 5-Star Stays",
+          "Boracay Island Hopping Tour (Crystal Cove, Magic Island & Puka Shell Beach)"
+        ],
+        "hotel": "Crimson Resort & Spa Boracay / Shangri-La Boracay",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Transfer from Boracay to Manila & Intramuros Walled City Heritage Tour, Rizal Park",
+        "description": "After breakfast, check out from Boracay and proceed to Manila via domestic intercity flight transfer. Check into your 5-Star Luxury in Manila and experience Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago"
+        ],
+        "hotel": "Conrad Manila / Okada Manila / Fairmont Makati",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Manila Exploration: Whale Watching Excursion",
+        "description": "Enjoy morning breakfast at your Manila hotel/resort. Head out for Whale Watching Excursion alongside Binondo Food & Cultural Walk with Filipino Cultural Dinner Show, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Whale Watching Excursion",
+          "Binondo Food & Cultural Walk with Filipino Cultural Dinner Show"
+        ],
+        "hotel": "Conrad Manila / Okada Manila / Fairmont Makati",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 10,
+        "title": "Manila Exploration: Boracay Island Hopping & 5-Star Stays",
+        "description": "Enjoy morning breakfast at your Manila hotel/resort. Head out for Boracay Island Hopping & 5-Star Stays alongside Tagaytay Taal Volcano Panorama or Canyon Cove Coastal Leisure, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Boracay Island Hopping & 5-Star Stays",
+          "Tagaytay Taal Volcano Panorama or Canyon Cove Coastal Leisure"
+        ],
+        "hotel": "Conrad Manila / Okada Manila / Fairmont Makati",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 11,
+        "title": "Departure from Manila",
+        "description": "After breakfast at your Manila hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Manila)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Shangri-La Mactan Cebu / Crimson Resort & Spa Mactan",
+        "city": "Cebu",
+        "rating": "5-Star Luxury",
+        "nights": 4
+      },
+      {
+        "name": "Crimson Resort & Spa Boracay / Shangri-La Boracay",
+        "city": "Boracay",
+        "rating": "5-Star Luxury",
+        "nights": 3
+      },
+      {
+        "name": "Conrad Manila / Okada Manila / Fairmont Makati",
+        "city": "Manila",
+        "rating": "5-Star Luxury",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Philippines Luxe Escape?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Yes, domestic Philippine Airlines / Cebu Pacific inter-island flight transfers are included."
+      }
+    ],
+    "theme": "Luxury",
+    "hotelCategory": "5-Star Luxury",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-mesmerising-manila-cebu-4n5d",
+    "name": "Mesmerising Manila & Cebu (4N/5D)",
+    "slug": "ph-mesmerising-manila-cebu-4n5d",
+    "destination": "Manila & Cebu",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Manila",
+      "Cebu"
+    ],
+    "citySlugs": [
+      "manila",
+      "cebu"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPrice": 75333,
+    "discountPrice": 84373,
+    "rating": 4.8,
+    "reviewsCount": 190,
+    "heroImage": "/destinations/verified/bali-kelingking.jpg",
+    "gallery": [
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/thailand-railay.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "2N Manila + 2N Cebu Stay in Verified 3-Star Standard",
+      "Dinner with Cultural Show",
+      "Manila Heritage Tour",
+      "Twin City Tour - Cebu & Mactan"
+    ],
+    "inclusions": [
+      "4 Nights (2N Manila + 2N Cebu) stay in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "Domestic Inter-Island Philippines Flights Included",
+      "3 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Manila & Island Coastal Welcome",
+        "description": "Arrive at Manila Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 3-Star Standard. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Dinner with Cultural Show"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Manila Exploration: Dinner with Cultural Show",
+        "description": "Enjoy morning breakfast at your Manila hotel/resort. Head out for Dinner with Cultural Show alongside Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Dinner with Cultural Show",
+          "Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Transfer from Manila to Cebu & Twin City Tour (Cebu Basilica, Magellan's Cross",
+        "description": "After breakfast, check out from Manila and proceed to Cebu via domestic intercity flight transfer. Check into your 3-Star Standard in Cebu and experience Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine).",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine)"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Cebu Exploration: Twin City Tour - Cebu & Mactan",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Twin City Tour - Cebu & Mactan alongside Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Twin City Tour - Cebu & Mactan",
+          "Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Departure from Cebu",
+        "description": "After breakfast at your Cebu hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Cebu)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "city": "Manila",
+        "rating": "3-Star Standard",
+        "nights": 2
+      },
+      {
+        "name": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "city": "Cebu",
+        "rating": "3-Star Standard",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Mesmerising Manila & Cebu?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Yes, domestic Philippine Airlines / Cebu Pacific inter-island flight transfers are included."
+      }
+    ],
+    "theme": "International Holiday",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-pristine-philippines-8n9d",
+    "name": "Pristine Philippines (8N/9D)",
+    "slug": "ph-pristine-philippines-8n9d",
+    "destination": "Manila & Puerto Princesa & El Nido",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Manila",
+      "Puerto Princesa",
+      "El Nido"
+    ],
+    "citySlugs": [
+      "manila",
+      "puerto-princesa",
+      "el-nido"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 9,
+    "durationNights": 8,
+    "startingPrice": 134363,
+    "discountPrice": 150487,
+    "rating": 4.9,
+    "reviewsCount": 207,
+    "heroImage": "/destinations/verified/thailand-phi-phi.jpg",
+    "gallery": [
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-railay.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "1N Manila + 3N Puerto Princesa + 3N El Nido + 1N Manila Stay in Verified 5-Star & 3-Star Hotels",
+      "Puerto Princesa Island Hopping",
+      "Manila City Tour",
+      "El Nido Tour A Lagoon Discovery"
+    ],
+    "inclusions": [
+      "8 Nights (1N Manila + 3N Puerto Princesa + 3N El Nido + 1N Manila) stay in verified 5-Star & 3-Star Hotels",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "Domestic Inter-Island Philippines Flights Included",
+      "4 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Manila & Island Coastal Welcome",
+        "description": "Arrive at Manila Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 5-Star & 3-Star Hotels. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Puerto Princesa Island Hopping"
+        ],
+        "hotel": "Conrad Manila / Okada Manila / Fairmont Makati",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Transfer from Manila to Puerto Princesa & Puerto Princesa Subterranean Underground River UNESCO Boat Tour",
+        "description": "After breakfast, check out from Manila and proceed to Puerto Princesa via domestic intercity flight transfer. Check into your 5-Star & 3-Star Hotels in Puerto Princesa and experience Puerto Princesa Subterranean Underground River UNESCO Boat Tour.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Puerto Princesa Subterranean Underground River UNESCO Boat Tour"
+        ],
+        "hotel": "Astoria Palawan",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Puerto Princesa Exploration: Manila City Tour",
+        "description": "Enjoy morning breakfast at your Puerto Princesa hotel/resort. Head out for Manila City Tour alongside Honda Bay Island Hopping (Starfish Island, Cowrie & Luli Island) & Firefly Watching, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Manila City Tour",
+          "Honda Bay Island Hopping (Starfish Island, Cowrie & Luli Island) & Firefly Watching"
+        ],
+        "hotel": "Astoria Palawan",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Puerto Princesa Exploration: El Nido Tour A Lagoon Discovery",
+        "description": "Enjoy morning breakfast at your Puerto Princesa hotel/resort. Head out for El Nido Tour A Lagoon Discovery alongside Puerto Princesa Subterranean Underground River UNESCO Boat Tour, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "El Nido Tour A Lagoon Discovery",
+          "Puerto Princesa Subterranean Underground River UNESCO Boat Tour"
+        ],
+        "hotel": "Astoria Palawan",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Transfer from Puerto Princesa to El Nido & El Nido Island Hopping Tour A (Big Lagoon, Secret Lagoon, Shimizu",
+        "description": "After breakfast, check out from Puerto Princesa and proceed to El Nido via domestic intercity flight transfer. Check into your 5-Star & 3-Star Hotels in El Nido and experience El Nido Island Hopping Tour A (Big Lagoon, Secret Lagoon, Shimizu & 7 Commandos Beach).",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "El Nido Island Hopping Tour A (Big Lagoon, Secret Lagoon, Shimizu & 7 Commandos Beach)"
+        ],
+        "hotel": "Cauayan Island Resort / Lihim Resorts El Nido",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "El Nido Exploration: Manila City Tour",
+        "description": "Enjoy morning breakfast at your El Nido hotel/resort. Head out for Manila City Tour alongside Bacuit Bay Kayaking, Limestone Karsts & Las Cabanas Sunset Zip, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Manila City Tour",
+          "Bacuit Bay Kayaking, Limestone Karsts & Las Cabanas Sunset Zip"
+        ],
+        "hotel": "Cauayan Island Resort / Lihim Resorts El Nido",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "El Nido Exploration: El Nido Tour A Lagoon Discovery",
+        "description": "Enjoy morning breakfast at your El Nido hotel/resort. Head out for El Nido Tour A Lagoon Discovery alongside El Nido Island Hopping Tour A (Big Lagoon, Secret Lagoon, Shimizu & 7 Commandos Beach), curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "El Nido Tour A Lagoon Discovery",
+          "El Nido Island Hopping Tour A (Big Lagoon, Secret Lagoon, Shimizu & 7 Commandos Beach)"
+        ],
+        "hotel": "Cauayan Island Resort / Lihim Resorts El Nido",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Transfer from El Nido to Manila & Intramuros Walled City Heritage Tour, Rizal Park",
+        "description": "After breakfast, check out from El Nido and proceed to Manila via domestic intercity flight transfer. Check into your 5-Star & 3-Star Hotels in Manila and experience Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago"
+        ],
+        "hotel": "Conrad Manila / Okada Manila / Fairmont Makati",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 9,
+        "title": "Departure from Manila",
+        "description": "After breakfast at your Manila hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Manila)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Conrad Manila / Okada Manila / Fairmont Makati",
+        "city": "Manila",
+        "rating": "5-Star & 3-Star Hotels",
+        "nights": 2
+      },
+      {
+        "name": "Astoria Palawan",
+        "city": "Puerto Princesa",
+        "rating": "5-Star & 3-Star Hotels",
+        "nights": 3
+      },
+      {
+        "name": "Cauayan Island Resort / Lihim Resorts El Nido",
+        "city": "El Nido",
+        "rating": "5-Star & 3-Star Hotels",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Pristine Philippines?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Yes, domestic Philippine Airlines / Cebu Pacific inter-island flight transfers are included."
+      }
+    ],
+    "theme": "Adventure",
+    "hotelCategory": "5-Star & 3-Star Hotels",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-chill-in-manila-cebu-5n6d",
+    "name": "Chill in Manila & Cebu (5N/6D)",
+    "slug": "ph-chill-in-manila-cebu-5n6d",
+    "destination": "Manila & Cebu",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Manila",
+      "Cebu"
+    ],
+    "citySlugs": [
+      "manila",
+      "cebu"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 64519,
+    "discountPrice": 72261,
+    "rating": 4.8,
+    "reviewsCount": 224,
+    "heroImage": "/destinations/verified/bali-kelingking.jpg",
+    "gallery": [
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/thailand-railay.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "2N Manila + 3N Cebu Stay in Verified 3-Star Standard",
+      "Dinner with Cultural Show",
+      "Manila Intramuros Heritage Tour",
+      "Intercity Flight Transfers"
+    ],
+    "inclusions": [
+      "5 Nights (2N Manila + 3N Cebu) stay in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "Domestic Inter-Island Philippines Flights Included",
+      "2 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Manila & Island Coastal Welcome",
+        "description": "Arrive at Manila Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 3-Star Standard. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Dinner with Cultural Show"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Manila Exploration: Dinner with Cultural Show",
+        "description": "Enjoy morning breakfast at your Manila hotel/resort. Head out for Dinner with Cultural Show alongside Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Dinner with Cultural Show",
+          "Intramuros Walled City Heritage Tour, Rizal Park & Fort Santiago"
+        ],
+        "hotel": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Transfer from Manila to Cebu & Twin City Tour (Cebu Basilica, Magellan's Cross",
+        "description": "After breakfast, check out from Manila and proceed to Cebu via domestic intercity flight transfer. Check into your 3-Star Standard in Cebu and experience Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine).",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine)"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Cebu Exploration: Intercity Flight Transfers",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Intercity Flight Transfers alongside Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Intercity Flight Transfers",
+          "Oslob Whale Shark Encounter, Tumalog Falls & Sumilon Sandbar"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Cebu Exploration: Dinner with Cultural Show",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Dinner with Cultural Show alongside Bohol Chocolate Hills, Tarsier Sanctuary & Loboc River Cruise Day Trip, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Dinner with Cultural Show",
+          "Bohol Chocolate Hills, Tarsier Sanctuary & Loboc River Cruise Day Trip"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Departure from Cebu",
+        "description": "After breakfast at your Cebu hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (Cebu)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Bayview Park Hotel / Hop Inn Hotel Ermita Manila",
+        "city": "Manila",
+        "rating": "3-Star Standard",
+        "nights": 2
+      },
+      {
+        "name": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "city": "Cebu",
+        "rating": "3-Star Standard",
+        "nights": 3
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Chill in Manila & Cebu?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Yes, domestic Philippine Airlines / Cebu Pacific inter-island flight transfers are included."
+      }
+    ],
+    "theme": "Budget Saver",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-tropical-tranquillity-discover-the-philippines-jewel-5n6d",
+    "name": "Tropical Tranquillity - Discover the Philippines Jewel (5N/6D)",
+    "slug": "ph-tropical-tranquillity-discover-the-philippines-jewel-5n6d",
+    "destination": "Puerto Princesa & El Nido",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Puerto Princesa",
+      "El Nido"
+    ],
+    "citySlugs": [
+      "puerto-princesa",
+      "el-nido"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPrice": 34737,
+    "discountPrice": 38905,
+    "rating": 4.8,
+    "reviewsCount": 241,
+    "heroImage": "/destinations/verified/thailand-phi-phi.jpg",
+    "gallery": [
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-railay.jpg",
+      "/destinations/hero-beach.jpg"
+    ],
+    "highlights": [
+      "3N Puerto Princesa + 2N El Nido Stay in Verified 3-Star Standard",
+      "Honda Bay Island Hopping",
+      "El Nido Tour A",
+      "Scenic Palawan AC Transfers"
+    ],
+    "inclusions": [
+      "5 Nights (3N Puerto Princesa + 2N El Nido) stay in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "3 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Puerto Princesa & Island Coastal Welcome",
+        "description": "Arrive at Puerto Princesa Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 3-Star Standard. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Honda Bay Island Hopping"
+        ],
+        "hotel": "Hue Hotels and Resorts Puerto Princesa",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Puerto Princesa Exploration: Honda Bay Island Hopping",
+        "description": "Enjoy morning breakfast at your Puerto Princesa hotel/resort. Head out for Honda Bay Island Hopping alongside Puerto Princesa Subterranean Underground River UNESCO Boat Tour, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Honda Bay Island Hopping",
+          "Puerto Princesa Subterranean Underground River UNESCO Boat Tour"
+        ],
+        "hotel": "Hue Hotels and Resorts Puerto Princesa",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Puerto Princesa Exploration: El Nido Tour A",
+        "description": "Enjoy morning breakfast at your Puerto Princesa hotel/resort. Head out for El Nido Tour A alongside Honda Bay Island Hopping (Starfish Island, Cowrie & Luli Island) & Firefly Watching, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "El Nido Tour A",
+          "Honda Bay Island Hopping (Starfish Island, Cowrie & Luli Island) & Firefly Watching"
+        ],
+        "hotel": "Hue Hotels and Resorts Puerto Princesa",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Transfer from Puerto Princesa to El Nido & El Nido Island Hopping Tour A (Big Lagoon, Secret Lagoon, Shimizu",
+        "description": "After breakfast, check out from Puerto Princesa and proceed to El Nido via fast ferry / private ac road transfer. Check into your 3-Star Standard in El Nido and experience El Nido Island Hopping Tour A (Big Lagoon, Secret Lagoon, Shimizu & 7 Commandos Beach).",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Fast Ferry / Private AC Road Transfer",
+          "El Nido Island Hopping Tour A (Big Lagoon, Secret Lagoon, Shimizu & 7 Commandos Beach)"
+        ],
+        "hotel": "H Hotel El Nido / Spin Designer Resort",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "El Nido Exploration: Honda Bay Island Hopping",
+        "description": "Enjoy morning breakfast at your El Nido hotel/resort. Head out for Honda Bay Island Hopping alongside Bacuit Bay Kayaking, Limestone Karsts & Las Cabanas Sunset Zip, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Honda Bay Island Hopping",
+          "Bacuit Bay Kayaking, Limestone Karsts & Las Cabanas Sunset Zip"
+        ],
+        "hotel": "H Hotel El Nido / Spin Designer Resort",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Departure from El Nido",
+        "description": "After breakfast at your El Nido hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (El Nido)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Hue Hotels and Resorts Puerto Princesa",
+        "city": "Puerto Princesa",
+        "rating": "3-Star Standard",
+        "nights": 3
+      },
+      {
+        "name": "H Hotel El Nido / Spin Designer Resort",
+        "city": "El Nido",
+        "rating": "3-Star Standard",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Tropical Tranquillity - Discover the Philippines Jewel?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Sightseeing transfers & fast ferries are included, and optional domestic island flights can be added anytime."
+      }
+    ],
+    "theme": "International Holiday",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": false,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
+  },
+  {
+    "id": "pkg-ph-pearl-of-the-pacific-escape-9n10d",
+    "name": "Pearl of the Pacific Escape (9N/10D)",
+    "slug": "ph-pearl-of-the-pacific-escape-9n10d",
+    "destination": "Cebu & Boracay & Puerto Princesa + More",
+    "destinationSlug": "philippines",
+    "state": "Philippines",
+    "stateSlug": "philippines",
+    "coveredStates": [
+      "Philippines"
+    ],
+    "coveredStateSlugs": [
+      "philippines"
+    ],
+    "coveredCities": [
+      "Cebu",
+      "Boracay",
+      "Puerto Princesa",
+      "El Nido"
+    ],
+    "citySlugs": [
+      "cebu",
+      "boracay",
+      "puerto-princesa",
+      "el-nido"
+    ],
+    "country": "Philippines",
+    "region": "Southeast Asia",
+    "isInternational": true,
+    "durationDays": 10,
+    "durationNights": 9,
+    "startingPrice": 119998,
+    "discountPrice": 134398,
+    "rating": 4.8,
+    "reviewsCount": 258,
+    "heroImage": "/destinations/verified/srilanka-galle.jpg",
+    "gallery": [
+      "/destinations/verified/srilanka-galle.jpg",
+      "/destinations/verified/bali-kelingking.jpg",
+      "/destinations/verified/thailand-phi-phi.jpg",
+      "/destinations/verified/thailand-railay.jpg"
+    ],
+    "highlights": [
+      "2N Cebu + 2N Boracay + 3N Puerto Princesa + 2N El Nido Stay in Verified 3-Star Standard",
+      "Cebu Whale Watching",
+      "Boracay Island Hopping",
+      "Palawan Firefly Watching & El Nido"
+    ],
+    "inclusions": [
+      "9 Nights (2N Cebu + 2N Boracay + 3N Puerto Princesa + 2N El Nido) stay in verified 3-Star Standard",
+      "Daily Hotel Breakfast & Selected Meals as per itinerary",
+      "Airport Pickup & Drop Transfers in AC Vehicle",
+      "Domestic Inter-Island Philippines Flights Included",
+      "6 Curated Island Hopping, Lagoon & Heritage Tours",
+      "Philippines Visa-Free / eTravel Entry Assistance for Indian Passport Holders"
+    ],
+    "exclusions": [
+      "Environmental / Lagoon ecological terminal fees (Boracay / El Nido) payable locally",
+      "Optional international flights from India, personal expenses & tips",
+      "TCS/GST as per Government of India guidelines"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrival in Cebu & Island Coastal Welcome",
+        "description": "Arrive at Cebu Gateway Airport (MNL/CEB/PPS), clear immigration seamlessly under Indian visa-free/eTravel entry, and transfer to your 3-Star Standard. Spend the evening enjoying sunset bay breezes or waterfront dining.",
+        "meals": [
+          "Selected Meals"
+        ],
+        "activities": [
+          "Airport Greeting & Hotel Check-in",
+          "Cebu Whale Watching"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Vehicle Airport Transfer"
+      },
+      {
+        "dayNumber": 2,
+        "title": "Cebu Exploration: Cebu Whale Watching",
+        "description": "Enjoy morning breakfast at your Cebu hotel/resort. Head out for Cebu Whale Watching alongside Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine), curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Cebu Whale Watching",
+          "Twin City Tour (Cebu Basilica, Magellan's Cross & Mactan Island Shrine)"
+        ],
+        "hotel": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 3,
+        "title": "Transfer from Cebu to Boracay & Boracay Island Hopping Tour (Crystal Cove, Magic Island",
+        "description": "After breakfast, check out from Cebu and proceed to Boracay via domestic intercity flight transfer. Check into your 3-Star Standard in Boracay and experience Boracay Island Hopping Tour (Crystal Cove, Magic Island & Puka Shell Beach).",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Boracay Island Hopping Tour (Crystal Cove, Magic Island & Puka Shell Beach)"
+        ],
+        "hotel": "La Carmela de Boracay / Fairways & Bluewater Boracay",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 4,
+        "title": "Boracay Exploration: Palawan Firefly Watching & El Nido",
+        "description": "Enjoy morning breakfast at your Boracay hotel/resort. Head out for Palawan Firefly Watching & El Nido alongside White Beach Paraw Sailing Sunset & Water Sports Leisure, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Palawan Firefly Watching & El Nido",
+          "White Beach Paraw Sailing Sunset & Water Sports Leisure"
+        ],
+        "hotel": "La Carmela de Boracay / Fairways & Bluewater Boracay",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 5,
+        "title": "Transfer from Boracay to Puerto Princesa & Puerto Princesa Subterranean Underground River UNESCO Boat Tour",
+        "description": "After breakfast, check out from Boracay and proceed to Puerto Princesa via domestic intercity flight transfer. Check into your 3-Star Standard in Puerto Princesa and experience Puerto Princesa Subterranean Underground River UNESCO Boat Tour.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "Puerto Princesa Subterranean Underground River UNESCO Boat Tour"
+        ],
+        "hotel": "Hue Hotels and Resorts Puerto Princesa",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 6,
+        "title": "Puerto Princesa Exploration: Boracay Island Hopping",
+        "description": "Enjoy morning breakfast at your Puerto Princesa hotel/resort. Head out for Boracay Island Hopping alongside Honda Bay Island Hopping (Starfish Island, Cowrie & Luli Island) & Firefly Watching, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Boracay Island Hopping",
+          "Honda Bay Island Hopping (Starfish Island, Cowrie & Luli Island) & Firefly Watching"
+        ],
+        "hotel": "Hue Hotels and Resorts Puerto Princesa",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 7,
+        "title": "Puerto Princesa Exploration: Palawan Firefly Watching & El Nido",
+        "description": "Enjoy morning breakfast at your Puerto Princesa hotel/resort. Head out for Palawan Firefly Watching & El Nido alongside Puerto Princesa Subterranean Underground River UNESCO Boat Tour, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Palawan Firefly Watching & El Nido",
+          "Puerto Princesa Subterranean Underground River UNESCO Boat Tour"
+        ],
+        "hotel": "Hue Hotels and Resorts Puerto Princesa",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 8,
+        "title": "Transfer from Puerto Princesa to El Nido & El Nido Island Hopping Tour A (Big Lagoon, Secret Lagoon, Shimizu",
+        "description": "After breakfast, check out from Puerto Princesa and proceed to El Nido via domestic intercity flight transfer. Check into your 3-Star Standard in El Nido and experience El Nido Island Hopping Tour A (Big Lagoon, Secret Lagoon, Shimizu & 7 Commandos Beach).",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Domestic Intercity Flight Transfer",
+          "El Nido Island Hopping Tour A (Big Lagoon, Secret Lagoon, Shimizu & 7 Commandos Beach)"
+        ],
+        "hotel": "H Hotel El Nido / Spin Designer Resort",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 9,
+        "title": "El Nido Exploration: Boracay Island Hopping",
+        "description": "Enjoy morning breakfast at your El Nido hotel/resort. Head out for Boracay Island Hopping alongside Bacuit Bay Kayaking, Limestone Karsts & Las Cabanas Sunset Zip, curated with island guides and seamless transfers.",
+        "meals": [
+          "Breakfast",
+          "Selected Meals"
+        ],
+        "activities": [
+          "Boracay Island Hopping",
+          "Bacuit Bay Kayaking, Limestone Karsts & Las Cabanas Sunset Zip"
+        ],
+        "hotel": "H Hotel El Nido / Spin Designer Resort",
+        "transfers": "AC Sightseeing / Island Boat Transfers"
+      },
+      {
+        "dayNumber": 10,
+        "title": "Departure from El Nido",
+        "description": "After breakfast at your El Nido hotel, check out and collect Pearl or dried mango souvenirs before your airport drop transfer.",
+        "meals": [
+          "Breakfast"
+        ],
+        "activities": [
+          "Hotel Check-out",
+          "Airport Departure Transfer"
+        ],
+        "hotel": "Check-out (El Nido)",
+        "transfers": "AC Airport Drop"
+      }
+    ],
+    "hotels": [
+      {
+        "name": "Golden Prince Hotel & Suites / Bayfront Hotel Cebu",
+        "city": "Cebu",
+        "rating": "3-Star Standard",
+        "nights": 2
+      },
+      {
+        "name": "La Carmela de Boracay / Fairways & Bluewater Boracay",
+        "city": "Boracay",
+        "rating": "3-Star Standard",
+        "nights": 2
+      },
+      {
+        "name": "Hue Hotels and Resorts Puerto Princesa",
+        "city": "Puerto Princesa",
+        "rating": "3-Star Standard",
+        "nights": 3
+      },
+      {
+        "name": "H Hotel El Nido / Spin Designer Resort",
+        "city": "El Nido",
+        "rating": "3-Star Standard",
+        "nights": 2
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Indian travelers need a prior visa for Pearl of the Pacific Escape?",
+        "answer": "Indian passport holders enjoy 14-day visa-free entry into the Philippines (under latest 2025/2026 rules) or up to 30 days with valid US/UK/Schengen/Australia/Japan visa, plus mandatory eTravel QR registration which our desk completes for you."
+      },
+      {
+        "question": "Are internal island flights between Manila, Cebu, Boracay, and Palawan included?",
+        "answer": "Yes, domestic Philippine Airlines / Cebu Pacific inter-island flight transfers are included."
+      }
+    ],
+    "theme": "International Holiday",
+    "hotelCategory": "3-Star Standard",
+    "mealPlan": "Daily Breakfast & Selected Meals",
+    "flightsIncluded": true,
+    "transfersIncluded": true,
+    "departureCity": "Delhi / Mumbai / Bengaluru / Chennai (Flexible)",
+    "batch_source": "intl_philippines_curated"
   }
 ]

@@ -20,7 +20,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'oman', 'muscat', 'qatar', 'doha', 'alula', 'saudi-arabia',
     'cairo', 'egypt', 'bali', 'indonesia', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu', 'hong-kong', 'thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang', 'singapore', 'singapore-cruise', 'maldives',
     'georgia', 'tbilisi', 'batumi', 'japan', 'tokyo', 'osaka', 'kyoto', 'malaysia',
-    'kuala-lumpur', 'genting', 'langkawi', 'penang', 'johor-bahru', 'port-dickson', 'cameron-highlands', 'kota-kinabalu', 'perth', 'vietnam', 'hanoi', 'da-nang', 'danang', 'ho-chi-minh-city', 'ho-chi-minh', 'saigon', 'phu-quoc', 'ha-long', 'halong', 'hoi-an', 'sapa', 'dalat', 'hue', 'cambodia', 'siem-reap', 'phnom-penh', 'angkor-wat', 'pak-beng', 'vientiane', 'vang-vieng', 'nepal', 'kathmandu', 'pokhara', 'muktinath', 'armenia', 'yerevan',
+    'kuala-lumpur', 'genting', 'langkawi', 'penang', 'johor-bahru', 'port-dickson', 'cameron-highlands', 'kota-kinabalu', 'perth', 'vietnam', 'hanoi', 'da-nang', 'danang', 'ho-chi-minh-city', 'ho-chi-minh', 'saigon', 'phu-quoc', 'ha-long', 'halong', 'hoi-an', 'sapa', 'dalat', 'hue', 'cambodia', 'siem-reap', 'phnom-penh', 'angkor-wat', 'pak-beng', 'vientiane', 'vang-vieng', 'philippines', 'manila', 'cebu', 'boracay', 'bohol', 'puerto-princesa', 'el-nido', 'palawan', 'nepal', 'kathmandu', 'pokhara', 'muktinath', 'armenia', 'yerevan',
     'azerbaijan', 'baku', 'gabala', 'almaty', 'kazakhstan', 'south-africa', 'southafrica',
     'kruger', 'australia', 'new-zealand', 'turkey', 'greece', 'mauritius', 'seychelles',
     'sri-lanka', 'canada', 'bhutan'
@@ -338,6 +338,31 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
           name.includes('cambodia') ||
           (p.coveredStates && p.coveredStates.some((s) => s.toLowerCase().includes('cambodia'))) ||
           (p.citySlugs && ['siem-reap', 'phnom-penh'].some((c) => p.citySlugs!.includes(c)))
+        ) {
+          return true;
+        }
+      } else {
+        const cleanKeyword = rawSlug.replace(/-/g, ' ');
+        if (
+          dSlug === rawSlug ||
+          dest.includes(cleanKeyword) ||
+          name.includes(cleanKeyword) ||
+          (p.citySlugs && p.citySlugs.includes(rawSlug))
+        ) {
+          return true;
+        }
+      }
+    }
+
+    // 10f. Philippines Islands
+    if (['philippines', 'manila', 'cebu', 'boracay', 'bohol', 'puerto-princesa', 'el-nido', 'palawan'].includes(rawSlug)) {
+      if (rawSlug === 'philippines' || rawSlug === 'palawan') {
+        if (
+          dSlug === 'philippines' ||
+          country.includes('philippines') ||
+          dest.includes('philippines') ||
+          name.includes('philippines') ||
+          (rawSlug === 'palawan' && (p.citySlugs && (p.citySlugs.includes('puerto-princesa') || p.citySlugs.includes('el-nido'))))
         ) {
           return true;
         }
