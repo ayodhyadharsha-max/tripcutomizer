@@ -20,7 +20,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     'oman', 'muscat', 'qatar', 'doha', 'alula', 'saudi-arabia',
     'cairo', 'egypt', 'bali', 'indonesia', 'ubud', 'seminyak', 'kuta', 'nusa-penida', 'nusa-lembongan', 'gili', 'lombok', 'komodo', 'canggu', 'hong-kong', 'thailand', 'phuket', 'krabi', 'phi-phi', 'pattaya', 'bangkok', 'hua-hin', 'khao-lak', 'koh-samui', 'koh-samet', 'ko-lanta', 'chiang-mai', 'chiang-rai', 'laos', 'luang-prabang', 'singapore', 'singapore-cruise', 'maldives',
     'georgia', 'tbilisi', 'batumi', 'japan', 'tokyo', 'osaka', 'kyoto', 'malaysia',
-    'kuala-lumpur', 'genting', 'langkawi', 'penang', 'johor-bahru', 'port-dickson', 'cameron-highlands', 'kota-kinabalu', 'perth', 'nepal', 'kathmandu', 'pokhara', 'muktinath', 'armenia', 'yerevan',
+    'kuala-lumpur', 'genting', 'langkawi', 'penang', 'johor-bahru', 'port-dickson', 'cameron-highlands', 'kota-kinabalu', 'perth', 'vietnam', 'hanoi', 'da-nang', 'danang', 'ho-chi-minh-city', 'ho-chi-minh', 'saigon', 'phu-quoc', 'ha-long', 'halong', 'hoi-an', 'sapa', 'dalat', 'hue', 'cambodia', 'siem-reap', 'nepal', 'kathmandu', 'pokhara', 'muktinath', 'armenia', 'yerevan',
     'azerbaijan', 'baku', 'gabala', 'almaty', 'kazakhstan', 'south-africa', 'southafrica',
     'kruger', 'australia', 'new-zealand', 'turkey', 'greece', 'mauritius', 'seychelles',
     'sri-lanka', 'canada', 'bhutan'
@@ -277,6 +277,39 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
           dest.includes(cleanKeyword) ||
           name.includes(cleanKeyword) ||
           country.includes(cleanKeyword) ||
+          (p.citySlugs && p.citySlugs.includes(rawSlug))
+        ) {
+          return true;
+        }
+      }
+    }
+
+    // 10d. Vietnam & Cambodia
+    if (
+      ['vietnam', 'hanoi', 'da-nang', 'danang', 'ho-chi-minh-city', 'ho-chi-minh', 'saigon', 'phu-quoc', 'ha-long', 'halong', 'hoi-an', 'sapa', 'dalat', 'hue', 'cambodia', 'siem-reap'].includes(rawSlug)
+    ) {
+      if (rawSlug === 'vietnam') {
+        if (
+          dSlug === 'vietnam' ||
+          country.includes('vietnam') ||
+          dest.includes('vietnam') ||
+          name.includes('vietnam') ||
+          (p.coveredStates && p.coveredStates.some((s) => s.toLowerCase().includes('vietnam'))) ||
+          (p.citySlugs && ['hanoi', 'da-nang', 'ho-chi-minh-city', 'phu-quoc', 'hoi-an', 'ha-long', 'sapa', 'dalat', 'hue'].some((c) => p.citySlugs!.includes(c)))
+        ) {
+          return true;
+        }
+      } else {
+        const cleanKeyword = rawSlug.replace(/-/g, ' ');
+        if (
+          dSlug === rawSlug ||
+          dest.includes(cleanKeyword) ||
+          name.includes(cleanKeyword) ||
+          country.includes(cleanKeyword) ||
+          (rawSlug === 'saigon' && ((p.citySlugs && p.citySlugs.includes('ho-chi-minh-city')) || dest.includes('ho chi minh'))) ||
+          (rawSlug === 'ho-chi-minh' && (p.citySlugs && p.citySlugs.includes('ho-chi-minh-city'))) ||
+          (rawSlug === 'danang' && (p.citySlugs && p.citySlugs.includes('da-nang'))) ||
+          (rawSlug === 'halong' && (p.citySlugs && p.citySlugs.includes('ha-long'))) ||
           (p.citySlugs && p.citySlugs.includes(rawSlug))
         ) {
           return true;

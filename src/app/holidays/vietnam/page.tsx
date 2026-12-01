@@ -47,7 +47,13 @@ export const metadata: Metadata = {
 
 export default function VietnamPage() {
   const matchedPackages = getAllCatalogPackages().filter(
-    (p) => p.isInternational && (p.destinationSlug.toLowerCase().includes('vietnam') || p.name.toLowerCase().includes('vietnam'))
+    (p) =>
+      p.isInternational &&
+      (p.destinationSlug.toLowerCase().includes('vietnam') ||
+        p.name.toLowerCase().includes('vietnam') ||
+        p.country.toLowerCase().includes('vietnam') ||
+        (p.coveredStates && p.coveredStates.some((s) => s.toLowerCase().includes('vietnam'))) ||
+        (p.citySlugs && ['hanoi', 'da-nang', 'ho-chi-minh-city', 'phu-quoc', 'hoi-an', 'ha-long', 'sapa', 'dalat', 'hue'].some((c) => p.citySlugs!.includes(c))))
   );
 
   const faqSchema = {
