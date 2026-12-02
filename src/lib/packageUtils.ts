@@ -329,20 +329,27 @@ const STATE_NAME_TO_SLUG: Record<string, string> = {
   'puducherry': 'puducherry',
 };
 
+const NON_COUNTRY_REGION_TAGS = new Set(['europe', 'balkans']);
+
 export function toStateSlug(stateName: string): string {
   const clean = stateName.trim().toLowerCase();
   if (STATE_NAME_TO_SLUG[clean]) return STATE_NAME_TO_SLUG[clean];
+  if (clean === 'united kingdom' || clean === 'uk') return 'united-kingdom';
+  if (clean === 'united arab emirates' || clean === 'uae') return 'uae';
+  if (clean === 'united states' || clean === 'usa') return 'usa';
   return clean.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
 
 /**
- * Returns normalized covered Indian States / UTs for a package, formatted cleanly for UI & Admin.
+ * Returns normalized covered Indian States / UTs OR World Countries for a package, formatted cleanly for UI & Admin.
  */
 export function getPackageStatesInfo(pkg: HolidayPackage): {
   states: { name: string; slug: string }[];
   statesLabel: string;
   isMultiState: boolean;
   locationLabel: string;
+  countries: { name: string; slug: string }[];
+  cities: { name: string; slug: string }[];
 } {
   const rawNames =
     pkg.coveredStates && pkg.coveredStates.length > 0
@@ -351,10 +358,20 @@ export function getPackageStatesInfo(pkg: HolidayPackage): {
         ? pkg.state.split(/\s*[&,]\s*/).filter(Boolean)
         : [];
 
-  const uniqueNames = Array.from(new Set(rawNames.map((s) => s.trim()).filter(Boolean)));
+  const cleanedNames = pkg.isInternational
+    ? rawNames.map((s) => s.trim()).filter((s) => s && !NON_COUNTRY_REGION_TAGS.has(s.toLowerCase()))
+    : rawNames.map((s) => s.trim()).filter(Boolean);
+
+  const uniqueNames = Array.from(new Set(cleanedNames));
   const states = uniqueNames.map((name) => ({ name, slug: toStateSlug(name) }));
   const statesLabel = uniqueNames.join(' & ');
   const isMultiState = uniqueNames.length > 1;
+
+  const rawCities = pkg.coveredCities && pkg.coveredCities.length > 0 ? pkg.coveredCities : [];
+  const cities = Array.from(new Set(rawCities.map((c) => c.trim()).filter(Boolean))).map((name) => ({
+    name,
+    slug: name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''),
+  }));
 
   const dest = (pkg.destination || '').trim();
   const country = (pkg.country || 'India').trim();
@@ -368,7 +385,14 @@ export function getPackageStatesInfo(pkg: HolidayPackage): {
     locationLabel = `${statesLabel}, ${country}`;
   }
 
-  return { states, statesLabel, isMultiState, locationLabel };
+  return {
+    states,
+    statesLabel,
+    isMultiState,
+    locationLabel,
+    countries: pkg.isInternational ? states : [],
+    cities,
+  };
 }
 
 /**

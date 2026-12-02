@@ -153,7 +153,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
     }
 
     // 3. Europe, Switzerland, Italy, France, UK & Schengen Countries/Cities
-    const EURO_COUNTRY_SLUGS = ['europe', 'switzerland', 'italy', 'france', 'united-kingdom', 'uk', 'scotland', 'england', 'wales', 'britain', 'netherlands', 'belgium', 'germany', 'austria', 'czech-republic', 'hungary', 'spain', 'portugal', 'ireland', 'andorra', 'greece', 'turkey', 'croatia', 'balkans', 'scandinavia', 'norway', 'sweden', 'finland', 'iceland', 'denmark', 'estonia'];
+    const EURO_COUNTRY_SLUGS = ['europe', 'switzerland', 'italy', 'france', 'united-kingdom', 'uk', 'scotland', 'england', 'wales', 'britain', 'netherlands', 'belgium', 'germany', 'austria', 'czech-republic', 'hungary', 'spain', 'portugal', 'ireland', 'andorra', 'greece', 'turkey', 'croatia', 'balkans', 'scandinavia', 'norway', 'sweden', 'finland', 'iceland', 'denmark', 'estonia', 'poland', 'romania', 'bulgaria', 'slovakia', 'slovenia', 'montenegro', 'bosnia', 'albania', 'north-macedonia'];
     const SWISS_CITIES = ['zurich', 'lucerne', 'interlaken', 'engelberg', 'zermatt', 'st-moritz', 'montreux', 'geneva', 'chur', 'lugano', 'leysin', 'lausanne', 'jungfraujoch', 'bern'];
     const ITALY_CITIES = ['rome', 'florence', 'venice', 'milan', 'naples', 'sorrento', 'padova', 'siena', 'genoa', 'verona', 'arezzo', 'perugia', 'chiasso'];
     const UK_CITIES = ['london', 'liverpool', 'manchester', 'edinburgh', 'glasgow', 'inverness', 'coventry', 'durham', 'windermere', 'cardiff', 'birmingham', 'belfast'];
@@ -507,6 +507,7 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
           dest.includes(cleanKeyword) ||
           name.includes(cleanKeyword) ||
           country.includes(cleanKeyword) ||
+          (p.coveredStateSlugs && p.coveredStateSlugs.includes(rawSlug)) ||
           (p.citySlugs && p.citySlugs.includes(rawSlug)) ||
           (rawSlug === 'yas-island' && (name.includes('yas island') || dest.includes('abu dhabi')))
         ) {
@@ -792,6 +793,11 @@ function matchPackagesForDestination(rawSlug: string, allCatalog: ReturnType<typ
       ) {
         return true;
       }
+    }
+
+    // Universal International Multi-Country Match (ensures multi-country trips show under EVERY covered country route)
+    if (p.isInternational && isIntlSlug && p.coveredStateSlugs && p.coveredStateSlugs.includes(rawSlug)) {
+      return true;
     }
 
     // 12. Uttarakhand Hill Stations, Char Dham & Excursions

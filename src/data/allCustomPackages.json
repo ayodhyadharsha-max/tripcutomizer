@@ -432261,7 +432261,7 @@
     "destination": "Hong Kong & Bali",
     "destinationSlug": "bali",
     "state": "Hong Kong & Indonesia",
-    "stateSlug": "indonesia",
+    "stateSlug": "hong-kong",
     "coveredStates": [
       "Hong Kong",
       "Indonesia"
@@ -433046,7 +433046,7 @@
     "destination": "Singapore & Kuala Lumpur & Bali",
     "destinationSlug": "bali",
     "state": "Singapore & Malaysia & Indonesia",
-    "stateSlug": "indonesia",
+    "stateSlug": "singapore",
     "coveredStates": [
       "Singapore",
       "Malaysia",
@@ -433474,7 +433474,7 @@
     "destination": "Kuala Lumpur & Bali",
     "destinationSlug": "bali",
     "state": "Malaysia & Indonesia",
-    "stateSlug": "indonesia",
+    "stateSlug": "malaysia",
     "coveredStates": [
       "Malaysia",
       "Indonesia"
@@ -434039,7 +434039,7 @@
     "destination": "Hanoi & Bali",
     "destinationSlug": "bali",
     "state": "Vietnam & Indonesia",
-    "stateSlug": "indonesia",
+    "stateSlug": "vietnam",
     "coveredStates": [
       "Vietnam",
       "Indonesia"
@@ -439329,13 +439329,15 @@
     "slug": "sg-starlight-sailing-with-malaysia-cruise-7n8d",
     "destination": "Singapore & Singapore Cruise",
     "destinationSlug": "singapore",
-    "state": "Singapore",
+    "state": "Singapore & Malaysia",
     "stateSlug": "singapore",
     "coveredStates": [
-      "Singapore"
+      "Singapore",
+      "Malaysia"
     ],
     "coveredStateSlugs": [
-      "singapore"
+      "singapore",
+      "malaysia"
     ],
     "coveredCities": [
       "Singapore",
@@ -439345,7 +439347,7 @@
       "singapore",
       "singapore-cruise"
     ],
-    "country": "Singapore",
+    "country": "Singapore & Malaysia",
     "region": "Southeast Asia",
     "isInternational": true,
     "durationDays": 8,
@@ -444475,7 +444477,7 @@
     "destination": "Perth & Kuala Lumpur",
     "destinationSlug": "malaysia",
     "state": "Australia & Malaysia",
-    "stateSlug": "malaysia",
+    "stateSlug": "australia",
     "coveredStates": [
       "Australia",
       "Malaysia"
@@ -445984,7 +445986,7 @@
     "destination": "Perth & Kuala Lumpur",
     "destinationSlug": "malaysia",
     "state": "Australia & Malaysia",
-    "stateSlug": "malaysia",
+    "stateSlug": "australia",
     "coveredStates": [
       "Australia",
       "Malaysia"
@@ -451543,7 +451545,7 @@
     "destination": "Luang Prabang & Hanoi & Da Nang + More",
     "destinationSlug": "vietnam",
     "state": "Laos & Vietnam",
-    "stateSlug": "vietnam",
+    "stateSlug": "laos",
     "coveredStates": [
       "Laos",
       "Vietnam"
@@ -494534,7 +494536,7 @@
     "destination": "Sydney & Nadi",
     "destinationSlug": "fiji",
     "state": "Australia & Fiji",
-    "stateSlug": "fiji",
+    "stateSlug": "australia",
     "coveredStates": [
       "Australia",
       "Fiji"
@@ -502076,7 +502078,7 @@
     "destination": "Almaty & Baku",
     "destinationSlug": "kazakhstan",
     "state": "Azerbaijan & Kazakhstan",
-    "stateSlug": "kazakhstan",
+    "stateSlug": "azerbaijan",
     "coveredStates": [
       "Azerbaijan",
       "Kazakhstan"
@@ -502494,7 +502496,7 @@
     "destination": "Tbilisi & Batumi & Baku",
     "destinationSlug": "georgia",
     "state": "Azerbaijan & Georgia",
-    "stateSlug": "georgia",
+    "stateSlug": "azerbaijan",
     "coveredStates": [
       "Azerbaijan",
       "Georgia"
@@ -502771,7 +502773,7 @@
     "destination": "Tbilisi & Batumi & Baku",
     "destinationSlug": "georgia",
     "state": "Azerbaijan & Georgia",
-    "stateSlug": "georgia",
+    "stateSlug": "azerbaijan",
     "coveredStates": [
       "Azerbaijan",
       "Georgia"
@@ -504495,7 +504497,7 @@
     "destination": "Tashkent & Almaty",
     "destinationSlug": "uzbekistan",
     "state": "Kazakhstan & Uzbekistan",
-    "stateSlug": "uzbekistan",
+    "stateSlug": "kazakhstan",
     "coveredStates": [
       "Kazakhstan",
       "Uzbekistan"
@@ -510739,10 +510741,9 @@
     "slug": "europe-european-eureka-indian-group-tour-2027-17n18d",
     "destination": "London3N Paris2N Amsterdam1N Mannheim2N Engelberg & Innsbruck & Venice + More",
     "destinationSlug": "europe",
-    "state": "Europe & Austria & Italy + More",
-    "stateSlug": "europe",
+    "state": "Austria & Italy & Germany + 6 More",
+    "stateSlug": "austria",
     "coveredStates": [
-      "Europe",
       "Austria",
       "Italy",
       "Germany",
@@ -510750,10 +510751,10 @@
       "France",
       "Netherlands",
       "Czech Republic",
-      "Spain"
+      "Spain",
+      "United Kingdom"
     ],
     "coveredStateSlugs": [
-      "europe",
       "austria",
       "italy",
       "germany",
@@ -510761,43 +510762,46 @@
       "france",
       "netherlands",
       "czech-republic",
-      "spain"
+      "spain",
+      "united-kingdom"
     ],
     "coveredCities": [
-      "London3N Paris2N Amsterdam1N Mannheim2N Engelberg",
+      "London",
+      "Paris",
+      "Amsterdam",
+      "Mannheim",
+      "Engelberg",
       "Innsbruck",
       "Venice",
       "Florence",
       "Rome",
       "Milan",
       "Frankfurt",
-      "Mannheim",
       "Zurich",
       "Lucerne",
-      "Paris",
-      "Amsterdam",
       "Vienna",
       "Prague",
       "Madrid"
     ],
     "citySlugs": [
-      "london3n-paris2n-amsterdam1n-mannheim2n-engelberg",
+      "london",
+      "paris",
+      "amsterdam",
+      "mannheim",
+      "engelberg",
       "innsbruck",
       "venice",
       "florence",
       "rome",
       "milan",
       "frankfurt",
-      "mannheim",
       "zurich",
       "lucerne",
-      "paris",
-      "amsterdam",
       "vienna",
       "prague",
       "madrid"
     ],
-    "country": "Europe & Austria & Italy + More",
+    "country": "Austria & Italy & Germany + 6 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 18,
@@ -511216,49 +511220,53 @@
     "slug": "europe-european-emphasis-indian-group-tour-2027-13n14d",
     "destination": "Paris2N Amsterdam1N Mannheim3N Zurich1N Innsbruck & Lucerne & Zurich + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Germany + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Germany & Austria + 3 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Germany",
       "Austria",
-      "Italy"
+      "Italy",
+      "France",
+      "Netherlands"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "germany",
       "austria",
-      "italy"
+      "italy",
+      "france",
+      "netherlands"
     ],
     "coveredCities": [
-      "Paris2N Amsterdam1N Mannheim3N Zurich1N Innsbruck",
-      "Lucerne",
+      "Paris",
+      "Amsterdam",
+      "Mannheim",
       "Zurich",
+      "Innsbruck",
+      "Lucerne",
       "Interlaken",
       "Geneva",
       "Frankfurt",
-      "Mannheim",
-      "Innsbruck",
       "Venice",
       "Florence",
       "Rome"
     ],
     "citySlugs": [
-      "paris2n-amsterdam1n-mannheim3n-zurich1n-innsbruck",
-      "lucerne",
+      "paris",
+      "amsterdam",
+      "mannheim",
       "zurich",
+      "innsbruck",
+      "lucerne",
       "interlaken",
       "geneva",
       "frankfurt",
-      "mannheim",
-      "innsbruck",
       "venice",
       "florence",
       "rome"
     ],
-    "country": "Europe & Switzerland & Germany + More",
+    "country": "Switzerland & Germany & Austria + 3 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 14,
@@ -511593,59 +511601,59 @@
     "slug": "europe-european-elements-indian-group-tour-2027-15n16d",
     "destination": "London3N Paris2N Amsterdam1N Mannheim3N Zurich & Lucerne & Zurich + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Germany + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Germany & Austria + 4 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Germany",
       "Austria",
       "Italy",
       "France",
-      "Netherlands"
+      "Netherlands",
+      "United Kingdom"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "germany",
       "austria",
       "italy",
       "france",
-      "netherlands"
+      "netherlands",
+      "united-kingdom"
     ],
     "coveredCities": [
-      "London3N Paris2N Amsterdam1N Mannheim3N Zurich",
-      "Lucerne",
+      "London",
+      "Paris",
+      "Amsterdam",
+      "Mannheim",
       "Zurich",
+      "Lucerne",
       "Interlaken",
       "Geneva",
       "Frankfurt",
-      "Mannheim",
       "Innsbruck",
       "Venice",
       "Florence",
       "Rome",
-      "Milan",
-      "Paris",
-      "Amsterdam"
+      "Milan"
     ],
     "citySlugs": [
-      "london3n-paris2n-amsterdam1n-mannheim3n-zurich",
-      "lucerne",
+      "london",
+      "paris",
+      "amsterdam",
+      "mannheim",
       "zurich",
+      "lucerne",
       "interlaken",
       "geneva",
       "frankfurt",
-      "mannheim",
       "innsbruck",
       "venice",
       "florence",
       "rome",
-      "milan",
-      "paris",
-      "amsterdam"
+      "milan"
     ],
-    "country": "Europe & Switzerland & Germany + More",
+    "country": "Switzerland & Germany & Austria + 4 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 16,
@@ -512028,10 +512036,9 @@
     "slug": "europe-european-exprience-indian-group-tour-2027-15n16d",
     "destination": "Paris2N Amsterdam1N Mannheim1N Innsbruck1N Padova & Innsbruck & Frankfurt + More",
     "destinationSlug": "europe",
-    "state": "Europe & Austria & Germany + More",
-    "stateSlug": "europe",
+    "state": "Austria & Germany & Switzerland + 3 More",
+    "stateSlug": "austria",
     "coveredStates": [
-      "Europe",
       "Austria",
       "Germany",
       "Switzerland",
@@ -512040,7 +512047,6 @@
       "Netherlands"
     ],
     "coveredStateSlugs": [
-      "europe",
       "austria",
       "germany",
       "switzerland",
@@ -512049,36 +512055,36 @@
       "netherlands"
     ],
     "coveredCities": [
-      "Paris2N Amsterdam1N Mannheim1N Innsbruck1N Padova",
-      "Innsbruck",
-      "Frankfurt",
+      "Paris",
+      "Amsterdam",
       "Mannheim",
+      "Innsbruck",
+      "Padova",
+      "Frankfurt",
       "Zurich",
       "Lucerne",
       "Venice",
       "Florence",
       "Rome",
       "Milan",
-      "Paris",
-      "Amsterdam",
       "Vienna"
     ],
     "citySlugs": [
-      "paris2n-amsterdam1n-mannheim1n-innsbruck1n-padova",
-      "innsbruck",
-      "frankfurt",
+      "paris",
+      "amsterdam",
       "mannheim",
+      "innsbruck",
+      "padova",
+      "frankfurt",
       "zurich",
       "lucerne",
       "venice",
       "florence",
       "rome",
       "milan",
-      "paris",
-      "amsterdam",
       "vienna"
     ],
-    "country": "Europe & Austria & Germany + More",
+    "country": "Austria & Germany & Switzerland + 3 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 16,
@@ -512456,7 +512462,7 @@
     "destination": "Paris & Engelberg & Zurich",
     "destinationSlug": "europe",
     "state": "France & Switzerland",
-    "stateSlug": "europe",
+    "stateSlug": "france",
     "coveredStates": [
       "France",
       "Switzerland"
@@ -512642,7 +512648,7 @@
     "destination": "Paris & Engelberg & Zurich",
     "destinationSlug": "europe",
     "state": "France & Switzerland",
-    "stateSlug": "europe",
+    "stateSlug": "france",
     "coveredStates": [
       "France",
       "Switzerland"
@@ -513065,55 +513071,57 @@
     "slug": "europe-best-of-europe-group-tour-summer-2027-14n15d",
     "destination": "London3N Paris1N Mannheim1N Innsbruck1N Padova & London & Zurich + More",
     "destinationSlug": "europe",
-    "state": "Europe & United Kingdom & Switzerland + More",
-    "stateSlug": "europe",
+    "state": "United Kingdom & Switzerland & Austria + 4 More",
+    "stateSlug": "united-kingdom",
     "coveredStates": [
-      "Europe",
       "United Kingdom",
       "Switzerland",
       "Austria",
       "Italy",
       "France",
-      "Netherlands"
+      "Netherlands",
+      "Germany"
     ],
     "coveredStateSlugs": [
-      "europe",
       "united-kingdom",
       "switzerland",
       "austria",
       "italy",
       "france",
-      "netherlands"
+      "netherlands",
+      "germany"
     ],
     "coveredCities": [
-      "London3N Paris1N Mannheim1N Innsbruck1N Padova",
       "London",
+      "Paris",
+      "Mannheim",
+      "Innsbruck",
+      "Padova",
       "Zurich",
       "Lucerne",
-      "Innsbruck",
       "Venice",
       "Florence",
       "Rome",
       "Milan",
-      "Paris",
       "Amsterdam",
       "Vienna"
     ],
     "citySlugs": [
-      "london3n-paris1n-mannheim1n-innsbruck1n-padova",
       "london",
+      "paris",
+      "mannheim",
+      "innsbruck",
+      "padova",
       "zurich",
       "lucerne",
-      "innsbruck",
       "venice",
       "florence",
       "rome",
       "milan",
-      "paris",
       "amsterdam",
       "vienna"
     ],
-    "country": "Europe & United Kingdom & Switzerland + More",
+    "country": "United Kingdom & Switzerland & Austria + 4 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 15,
@@ -513469,8 +513477,8 @@
     "slug": "europe-amsterdam-swiss-paris-delight-group-tour-2027-9n10d",
     "destination": "Amsterdam & Brussels & Paris + More",
     "destinationSlug": "europe",
-    "state": "Netherlands & Belgium & France + More",
-    "stateSlug": "europe",
+    "state": "Netherlands & Belgium & France + 1 More",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "Belgium",
@@ -513497,7 +513505,7 @@
       "engelberg",
       "zurich"
     ],
-    "country": "Netherlands & Belgium & France + More",
+    "country": "Netherlands & Belgium & France + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 10,
@@ -513737,7 +513745,7 @@
     "destination": "London & Paris & Engelberg + More",
     "destinationSlug": "europe",
     "state": "United Kingdom & France & Switzerland",
-    "stateSlug": "europe",
+    "stateSlug": "united-kingdom",
     "coveredStates": [
       "United Kingdom",
       "France",
@@ -513993,45 +514001,49 @@
     "slug": "europe-grand-europe-explorer-group-tour-winter-2026-11n12d",
     "destination": "Paris1N Mannheim1N Innsbruck1N Padova1N Rome & Paris & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & France & Switzerland + More",
-    "stateSlug": "europe",
+    "state": "France & Switzerland & Austria + 2 More",
+    "stateSlug": "france",
     "coveredStates": [
-      "Europe",
       "France",
       "Switzerland",
       "Austria",
-      "Italy"
+      "Italy",
+      "Germany"
     ],
     "coveredStateSlugs": [
-      "europe",
       "france",
       "switzerland",
       "austria",
-      "italy"
+      "italy",
+      "germany"
     ],
     "coveredCities": [
-      "Paris1N Mannheim1N Innsbruck1N Padova1N Rome",
       "Paris",
+      "Mannheim",
+      "Innsbruck",
+      "Padova",
+      "Rome",
       "Lucerne",
       "Zurich",
       "Interlaken",
       "Geneva",
-      "Innsbruck",
       "Venice",
       "Florence"
     ],
     "citySlugs": [
-      "paris1n-mannheim1n-innsbruck1n-padova1n-rome",
       "paris",
+      "mannheim",
+      "innsbruck",
+      "padova",
+      "rome",
       "lucerne",
       "zurich",
       "interlaken",
       "geneva",
-      "innsbruck",
       "venice",
       "florence"
     ],
-    "country": "Europe & France & Switzerland + More",
+    "country": "France & Switzerland & Austria + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 12,
@@ -514324,57 +514336,57 @@
     "slug": "europe-european-bonanza-group-tour-winter-2026-14n15d",
     "destination": "Amsterdam1N Brussels3N Paris1N Mannheim1N Innsbruck & Lucerne & Zurich + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Netherlands + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Netherlands & Belgium + 4 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Netherlands",
       "Belgium",
       "Austria",
       "Italy",
-      "France"
+      "France",
+      "Germany"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "netherlands",
       "belgium",
       "austria",
       "italy",
-      "france"
+      "france",
+      "germany"
     ],
     "coveredCities": [
-      "Amsterdam1N Brussels3N Paris1N Mannheim1N Innsbruck",
+      "Amsterdam",
+      "Brussels",
+      "Paris",
+      "Mannheim",
+      "Innsbruck",
       "Lucerne",
       "Zurich",
       "Interlaken",
       "Geneva",
-      "Amsterdam",
-      "Brussels",
-      "Innsbruck",
       "Venice",
       "Florence",
       "Rome",
-      "Milan",
-      "Paris"
+      "Milan"
     ],
     "citySlugs": [
-      "amsterdam1n-brussels3n-paris1n-mannheim1n-innsbruck",
+      "amsterdam",
+      "brussels",
+      "paris",
+      "mannheim",
+      "innsbruck",
       "lucerne",
       "zurich",
       "interlaken",
       "geneva",
-      "amsterdam",
-      "brussels",
-      "innsbruck",
       "venice",
       "florence",
       "rome",
-      "milan",
-      "paris"
+      "milan"
     ],
-    "country": "Europe & Switzerland & Netherlands + More",
+    "country": "Switzerland & Netherlands & Belgium + 4 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 15,
@@ -514736,45 +514748,49 @@
     "slug": "europe-grand-european-explorer-group-tour-2027-11n12d",
     "destination": "Paris1N Mannheim1N Innsbruck1N Padova1N Rome & Paris & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & France & Switzerland + More",
-    "stateSlug": "europe",
+    "state": "France & Switzerland & Austria + 2 More",
+    "stateSlug": "france",
     "coveredStates": [
-      "Europe",
       "France",
       "Switzerland",
       "Austria",
-      "Italy"
+      "Italy",
+      "Germany"
     ],
     "coveredStateSlugs": [
-      "europe",
       "france",
       "switzerland",
       "austria",
-      "italy"
+      "italy",
+      "germany"
     ],
     "coveredCities": [
-      "Paris1N Mannheim1N Innsbruck1N Padova1N Rome",
       "Paris",
+      "Mannheim",
+      "Innsbruck",
+      "Padova",
+      "Rome",
       "Lucerne",
       "Zurich",
       "Interlaken",
       "Geneva",
-      "Innsbruck",
       "Venice",
       "Florence"
     ],
     "citySlugs": [
-      "paris1n-mannheim1n-innsbruck1n-padova1n-rome",
       "paris",
+      "mannheim",
+      "innsbruck",
+      "padova",
+      "rome",
       "lucerne",
       "zurich",
       "interlaken",
       "geneva",
-      "innsbruck",
       "venice",
       "florence"
     ],
-    "country": "Europe & France & Switzerland + More",
+    "country": "France & Switzerland & Austria + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 12,
@@ -515067,57 +515083,57 @@
     "slug": "europe-european-bonanza-group-tour-summer-2027-14n15d",
     "destination": "Amsterdam1N Brussels3N Paris1N Mannheim1N Innsbruck & Lucerne & Zurich + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Netherlands + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Netherlands & Belgium + 4 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Netherlands",
       "Belgium",
       "Austria",
       "Italy",
-      "France"
+      "France",
+      "Germany"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "netherlands",
       "belgium",
       "austria",
       "italy",
-      "france"
+      "france",
+      "germany"
     ],
     "coveredCities": [
-      "Amsterdam1N Brussels3N Paris1N Mannheim1N Innsbruck",
+      "Amsterdam",
+      "Brussels",
+      "Paris",
+      "Mannheim",
+      "Innsbruck",
       "Lucerne",
       "Zurich",
       "Interlaken",
       "Geneva",
-      "Amsterdam",
-      "Brussels",
-      "Innsbruck",
       "Venice",
       "Florence",
       "Rome",
-      "Milan",
-      "Paris"
+      "Milan"
     ],
     "citySlugs": [
-      "amsterdam1n-brussels3n-paris1n-mannheim1n-innsbruck",
+      "amsterdam",
+      "brussels",
+      "paris",
+      "mannheim",
+      "innsbruck",
       "lucerne",
       "zurich",
       "interlaken",
       "geneva",
-      "amsterdam",
-      "brussels",
-      "innsbruck",
       "venice",
       "florence",
       "rome",
-      "milan",
-      "paris"
+      "milan"
     ],
-    "country": "Europe & Switzerland & Netherlands + More",
+    "country": "Switzerland & Netherlands & Belgium + 4 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 15,
@@ -515479,55 +515495,57 @@
     "slug": "europe-best-of-europe-group-tour-winter-2026-14n15d",
     "destination": "London3N Paris1N Mannheim1N Innsbruck1N Padova & London & Zurich + More",
     "destinationSlug": "europe",
-    "state": "Europe & United Kingdom & Switzerland + More",
-    "stateSlug": "europe",
+    "state": "United Kingdom & Switzerland & Austria + 4 More",
+    "stateSlug": "united-kingdom",
     "coveredStates": [
-      "Europe",
       "United Kingdom",
       "Switzerland",
       "Austria",
       "Italy",
       "France",
-      "Netherlands"
+      "Netherlands",
+      "Germany"
     ],
     "coveredStateSlugs": [
-      "europe",
       "united-kingdom",
       "switzerland",
       "austria",
       "italy",
       "france",
-      "netherlands"
+      "netherlands",
+      "germany"
     ],
     "coveredCities": [
-      "London3N Paris1N Mannheim1N Innsbruck1N Padova",
       "London",
+      "Paris",
+      "Mannheim",
+      "Innsbruck",
+      "Padova",
       "Zurich",
       "Lucerne",
-      "Innsbruck",
       "Venice",
       "Florence",
       "Rome",
       "Milan",
-      "Paris",
       "Amsterdam",
       "Vienna"
     ],
     "citySlugs": [
-      "london3n-paris1n-mannheim1n-innsbruck1n-padova",
       "london",
+      "paris",
+      "mannheim",
+      "innsbruck",
+      "padova",
       "zurich",
       "lucerne",
-      "innsbruck",
       "venice",
       "florence",
       "rome",
       "milan",
-      "paris",
       "amsterdam",
       "vienna"
     ],
-    "country": "Europe & United Kingdom & Switzerland + More",
+    "country": "United Kingdom & Switzerland & Austria + 4 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 15,
@@ -515884,7 +515902,7 @@
     "destination": "London & Paris & Engelberg + More",
     "destinationSlug": "europe",
     "state": "United Kingdom & France & Switzerland",
-    "stateSlug": "europe",
+    "stateSlug": "united-kingdom",
     "coveredStates": [
       "United Kingdom",
       "France",
@@ -516140,8 +516158,8 @@
     "slug": "europe-amsterdam-swiss-paris-delight-group-tour-winter-2026-9n10d",
     "destination": "Amsterdam & Brussels & Paris + More",
     "destinationSlug": "europe",
-    "state": "Netherlands & Belgium & France + More",
-    "stateSlug": "europe",
+    "state": "Netherlands & Belgium & France + 1 More",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "Belgium",
@@ -516168,7 +516186,7 @@
       "engelberg",
       "zurich"
     ],
-    "country": "Netherlands & Belgium & France + More",
+    "country": "Netherlands & Belgium & France + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 10,
@@ -516407,8 +516425,8 @@
     "slug": "europe-european-explorer-group-tour-summer-2026-8n9d",
     "destination": "Paris & Amsterdam & Mannheim + More",
     "destinationSlug": "europe",
-    "state": "France & Netherlands & Germany + More",
-    "stateSlug": "europe",
+    "state": "France & Netherlands & Germany + 2 More",
+    "stateSlug": "france",
     "coveredStates": [
       "France",
       "Netherlands",
@@ -516437,7 +516455,7 @@
       "zurich",
       "milan"
     ],
-    "country": "France & Netherlands & Germany + More",
+    "country": "France & Netherlands & Germany + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 9,
@@ -517068,49 +517086,49 @@
     "slug": "europe-taste-of-paris-swiss-italy-group-tour-2027-13n14d",
     "destination": "Paris2N Engelberg1N Zurich1N Milan1N Padova & Paris & Venice + More",
     "destinationSlug": "europe",
-    "state": "Europe & France & Italy + More",
-    "stateSlug": "europe",
+    "state": "France & Italy & Switzerland + 1 More",
+    "stateSlug": "france",
     "coveredStates": [
-      "Europe",
       "France",
       "Italy",
       "Switzerland",
       "Austria"
     ],
     "coveredStateSlugs": [
-      "europe",
       "france",
       "italy",
       "switzerland",
       "austria"
     ],
     "coveredCities": [
-      "Paris2N Engelberg1N Zurich1N Milan1N Padova",
       "Paris",
+      "Engelberg",
+      "Zurich",
+      "Milan",
+      "Padova",
       "Venice",
       "Florence",
       "Rome",
-      "Milan",
       "Lucerne",
-      "Zurich",
       "Interlaken",
       "Geneva",
       "Innsbruck"
     ],
     "citySlugs": [
-      "paris2n-engelberg1n-zurich1n-milan1n-padova",
       "paris",
+      "engelberg",
+      "zurich",
+      "milan",
+      "padova",
       "venice",
       "florence",
       "rome",
-      "milan",
       "lucerne",
-      "zurich",
       "interlaken",
       "geneva",
       "innsbruck"
     ],
-    "country": "Europe & France & Italy + More",
+    "country": "France & Italy & Switzerland + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 14,
@@ -517445,49 +517463,49 @@
     "slug": "europe-taste-of-paris-swiss-italy-group-departure-2026-13n14d",
     "destination": "Paris2N Engelberg1N Zurich1N Milan1N Padova & Paris & Venice + More",
     "destinationSlug": "europe",
-    "state": "Europe & France & Italy + More",
-    "stateSlug": "europe",
+    "state": "France & Italy & Switzerland + 1 More",
+    "stateSlug": "france",
     "coveredStates": [
-      "Europe",
       "France",
       "Italy",
       "Switzerland",
       "Austria"
     ],
     "coveredStateSlugs": [
-      "europe",
       "france",
       "italy",
       "switzerland",
       "austria"
     ],
     "coveredCities": [
-      "Paris2N Engelberg1N Zurich1N Milan1N Padova",
       "Paris",
+      "Engelberg",
+      "Zurich",
+      "Milan",
+      "Padova",
       "Venice",
       "Florence",
       "Rome",
-      "Milan",
       "Lucerne",
-      "Zurich",
       "Interlaken",
       "Geneva",
       "Innsbruck"
     ],
     "citySlugs": [
-      "paris2n-engelberg1n-zurich1n-milan1n-padova",
       "paris",
+      "engelberg",
+      "zurich",
+      "milan",
+      "padova",
       "venice",
       "florence",
       "rome",
-      "milan",
       "lucerne",
-      "zurich",
       "interlaken",
       "geneva",
       "innsbruck"
     ],
-    "country": "Europe & France & Italy + More",
+    "country": "France & Italy & Switzerland + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 14,
@@ -518430,45 +518448,45 @@
     "slug": "europe-four-seasons-escape-2027-guided-tour-10n11d",
     "destination": "Prague1N Innsbruck2N Zurich1N Milan2N Rome & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 2 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
-      "France"
+      "France",
+      "Czech Republic"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
-      "france"
+      "france",
+      "czech-republic"
     ],
     "coveredCities": [
-      "Prague1N Innsbruck2N Zurich1N Milan2N Rome",
-      "Zurich",
-      "Lucerne",
+      "Prague",
       "Innsbruck",
+      "Zurich",
+      "Milan",
+      "Rome",
+      "Lucerne",
       "Venice",
       "Florence",
-      "Rome",
-      "Milan",
       "Paris"
     ],
     "citySlugs": [
-      "prague1n-innsbruck2n-zurich1n-milan2n-rome",
-      "zurich",
-      "lucerne",
+      "prague",
       "innsbruck",
+      "zurich",
+      "milan",
+      "rome",
+      "lucerne",
       "venice",
       "florence",
-      "rome",
-      "milan",
       "paris"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 11,
@@ -518744,53 +518762,57 @@
     "slug": "europe-from-amsterdam-to-paris-2027-guided-tour-12n13d",
     "destination": "Amsterdam2N Berlin2N Prague1N Innsbruck2N Zurich & Paris & Amsterdam + More",
     "destinationSlug": "europe",
-    "state": "Europe & France & Netherlands + More",
-    "stateSlug": "europe",
+    "state": "France & Netherlands & Belgium + 5 More",
+    "stateSlug": "france",
     "coveredStates": [
-      "Europe",
       "France",
       "Netherlands",
       "Belgium",
       "Switzerland",
       "Austria",
-      "Italy"
+      "Italy",
+      "Germany",
+      "Czech Republic"
     ],
     "coveredStateSlugs": [
-      "europe",
       "france",
       "netherlands",
       "belgium",
       "switzerland",
       "austria",
-      "italy"
+      "italy",
+      "germany",
+      "czech-republic"
     ],
     "coveredCities": [
-      "Amsterdam2N Berlin2N Prague1N Innsbruck2N Zurich",
-      "Paris",
       "Amsterdam",
-      "Brussels",
-      "Zurich",
-      "Lucerne",
+      "Berlin",
+      "Prague",
       "Innsbruck",
+      "Zurich",
+      "Paris",
+      "Brussels",
+      "Lucerne",
       "Venice",
       "Florence",
       "Rome",
       "Milan"
     ],
     "citySlugs": [
-      "amsterdam2n-berlin2n-prague1n-innsbruck2n-zurich",
-      "paris",
       "amsterdam",
-      "brussels",
-      "zurich",
-      "lucerne",
+      "berlin",
+      "prague",
       "innsbruck",
+      "zurich",
+      "paris",
+      "brussels",
+      "lucerne",
       "venice",
       "florence",
       "rome",
       "milan"
     ],
-    "country": "Europe & France & Netherlands + More",
+    "country": "France & Netherlands & Belgium + 5 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 13,
@@ -519108,53 +519130,57 @@
     "slug": "europe-from-amsterdam-to-rome-2027-gioded-tour-12n13d",
     "destination": "Amsterdam2N Berlin2N Prague1N Innsbruck2N Zurich & Venice & Florence + More",
     "destinationSlug": "europe",
-    "state": "Europe & Italy & Netherlands + More",
-    "stateSlug": "europe",
+    "state": "Italy & Netherlands & Belgium + 5 More",
+    "stateSlug": "italy",
     "coveredStates": [
-      "Europe",
       "Italy",
       "Netherlands",
       "Belgium",
       "Switzerland",
       "Austria",
-      "France"
+      "France",
+      "Germany",
+      "Czech Republic"
     ],
     "coveredStateSlugs": [
-      "europe",
       "italy",
       "netherlands",
       "belgium",
       "switzerland",
       "austria",
-      "france"
+      "france",
+      "germany",
+      "czech-republic"
     ],
     "coveredCities": [
-      "Amsterdam2N Berlin2N Prague1N Innsbruck2N Zurich",
+      "Amsterdam",
+      "Berlin",
+      "Prague",
+      "Innsbruck",
+      "Zurich",
       "Venice",
       "Florence",
       "Rome",
       "Milan",
-      "Amsterdam",
       "Brussels",
-      "Zurich",
       "Lucerne",
-      "Innsbruck",
       "Paris"
     ],
     "citySlugs": [
-      "amsterdam2n-berlin2n-prague1n-innsbruck2n-zurich",
+      "amsterdam",
+      "berlin",
+      "prague",
+      "innsbruck",
+      "zurich",
       "venice",
       "florence",
       "rome",
       "milan",
-      "amsterdam",
       "brussels",
-      "zurich",
       "lucerne",
-      "innsbruck",
       "paris"
     ],
-    "country": "Europe & Italy & Netherlands + More",
+    "country": "Italy & Netherlands & Belgium + 5 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 13,
@@ -519472,45 +519498,49 @@
     "slug": "europe-berlin-to-rome-2027-guided-tour-10n11d",
     "destination": "Berlin2N Prague1N Innsbruck2N Zurich1N Milan & Venice & Florence + More",
     "destinationSlug": "europe",
-    "state": "Europe & Italy & Switzerland + More",
-    "stateSlug": "europe",
+    "state": "Italy & Switzerland & Austria + 3 More",
+    "stateSlug": "italy",
     "coveredStates": [
-      "Europe",
       "Italy",
       "Switzerland",
       "Austria",
-      "France"
+      "France",
+      "Germany",
+      "Czech Republic"
     ],
     "coveredStateSlugs": [
-      "europe",
       "italy",
       "switzerland",
       "austria",
-      "france"
+      "france",
+      "germany",
+      "czech-republic"
     ],
     "coveredCities": [
-      "Berlin2N Prague1N Innsbruck2N Zurich1N Milan",
+      "Berlin",
+      "Prague",
+      "Innsbruck",
+      "Zurich",
+      "Milan",
       "Venice",
       "Florence",
       "Rome",
-      "Milan",
-      "Zurich",
       "Lucerne",
-      "Innsbruck",
       "Paris"
     ],
     "citySlugs": [
-      "berlin2n-prague1n-innsbruck2n-zurich1n-milan",
+      "berlin",
+      "prague",
+      "innsbruck",
+      "zurich",
+      "milan",
       "venice",
       "florence",
       "rome",
-      "milan",
-      "zurich",
       "lucerne",
-      "innsbruck",
       "paris"
     ],
-    "country": "Europe & Italy & Switzerland + More",
+    "country": "Italy & Switzerland & Austria + 3 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 11,
@@ -519786,10 +519816,9 @@
     "slug": "europe-crossing-europe-2027-guided-tour-16n17d",
     "destination": "Dublin1N Liverpool3N London3N Paris1N Lyon & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 7 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -519797,10 +519826,11 @@
       "Netherlands",
       "Czech Republic",
       "Germany",
-      "Spain"
+      "Spain",
+      "Ireland",
+      "United Kingdom"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -519808,10 +519838,16 @@
       "netherlands",
       "czech-republic",
       "germany",
-      "spain"
+      "spain",
+      "ireland",
+      "united-kingdom"
     ],
     "coveredCities": [
-      "Dublin1N Liverpool3N London3N Paris1N Lyon",
+      "Dublin",
+      "Liverpool",
+      "London",
+      "Paris",
+      "Lyon",
       "Zurich",
       "Lucerne",
       "Innsbruck",
@@ -519819,7 +519855,6 @@
       "Florence",
       "Rome",
       "Milan",
-      "Paris",
       "Amsterdam",
       "Vienna",
       "Prague",
@@ -519827,7 +519862,11 @@
       "Madrid"
     ],
     "citySlugs": [
-      "dublin1n-liverpool3n-london3n-paris1n-lyon",
+      "dublin",
+      "liverpool",
+      "london",
+      "paris",
+      "lyon",
       "zurich",
       "lucerne",
       "innsbruck",
@@ -519835,14 +519874,13 @@
       "florence",
       "rome",
       "milan",
-      "paris",
       "amsterdam",
       "vienna",
       "prague",
       "frankfurt",
       "madrid"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 7 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 17,
@@ -520238,39 +520276,35 @@
     "slug": "europe-charming-italy-switzerland-2026-guided-tour-9n10d",
     "destination": "Rome1N Florence1N Venice1N Zurich1N Lucerne & Venice & Florence + More",
     "destinationSlug": "europe",
-    "state": "Europe & Italy & Switzerland",
-    "stateSlug": "europe",
+    "state": "Italy & Switzerland",
+    "stateSlug": "italy",
     "coveredStates": [
-      "Europe",
       "Italy",
       "Switzerland"
     ],
     "coveredStateSlugs": [
-      "europe",
       "italy",
       "switzerland"
     ],
     "coveredCities": [
-      "Rome1N Florence1N Venice1N Zurich1N Lucerne",
-      "Venice",
-      "Florence",
       "Rome",
-      "Milan",
-      "Lucerne",
+      "Florence",
+      "Venice",
       "Zurich",
+      "Lucerne",
+      "Milan",
       "Interlaken"
     ],
     "citySlugs": [
-      "rome1n-florence1n-venice1n-zurich1n-lucerne",
-      "venice",
-      "florence",
       "rome",
-      "milan",
-      "lucerne",
+      "florence",
+      "venice",
       "zurich",
+      "lucerne",
+      "milan",
       "interlaken"
     ],
-    "country": "Europe & Italy & Switzerland",
+    "country": "Italy & Switzerland",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 10,
@@ -520526,7 +520560,7 @@
     "destination": "Zurich & Geneva & Freiburg + More",
     "destinationSlug": "europe",
     "state": "Switzerland & Germany & Italy",
-    "stateSlug": "europe",
+    "stateSlug": "switzerland",
     "coveredStates": [
       "Switzerland",
       "Germany",
@@ -520721,7 +520755,7 @@
     "destination": "Zurich & Geneva & Freiburg + More",
     "destinationSlug": "europe",
     "state": "Switzerland & Germany & Italy",
-    "stateSlug": "europe",
+    "stateSlug": "switzerland",
     "coveredStates": [
       "Switzerland",
       "Germany",
@@ -520930,41 +520964,43 @@
     "slug": "europe-essence-of-switzerland-2026-guided-tour-8n9d",
     "destination": "Zurich1N Geneva1N Freiburg1N Chiasso1N Lucerne & Lucerne & Zurich + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 1 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
-      "Italy"
+      "Italy",
+      "Germany"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
-      "italy"
+      "italy",
+      "germany"
     ],
     "coveredCities": [
-      "Zurich1N Geneva1N Freiburg1N Chiasso1N Lucerne",
-      "Lucerne",
       "Zurich",
-      "Interlaken",
       "Geneva",
+      "Freiburg",
+      "Chiasso",
+      "Lucerne",
+      "Interlaken",
       "Innsbruck",
       "Venice",
       "Florence"
     ],
     "citySlugs": [
-      "zurich1n-geneva1n-freiburg1n-chiasso1n-lucerne",
-      "lucerne",
       "zurich",
-      "interlaken",
       "geneva",
+      "freiburg",
+      "chiasso",
+      "lucerne",
+      "interlaken",
       "innsbruck",
       "venice",
       "florence"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 9,
@@ -521204,45 +521240,41 @@
     "slug": "europe-european-odyssey-2027-guided-tour-11n12d",
     "destination": "Zurich1N Milan2N Rome1N Florence1N Venice & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 1 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
       "France"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
       "france"
     ],
     "coveredCities": [
-      "Zurich1N Milan2N Rome1N Florence1N Venice",
       "Zurich",
+      "Milan",
+      "Rome",
+      "Florence",
+      "Venice",
       "Lucerne",
       "Innsbruck",
-      "Venice",
-      "Florence",
-      "Rome",
-      "Milan",
       "Paris"
     ],
     "citySlugs": [
-      "zurich1n-milan2n-rome1n-florence1n-venice",
       "zurich",
+      "milan",
+      "rome",
+      "florence",
+      "venice",
       "lucerne",
       "innsbruck",
-      "venice",
-      "florence",
-      "rome",
-      "milan",
       "paris"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 12,
@@ -521534,7 +521566,7 @@
     "destination": "Rome & Florence & Venice + More",
     "destinationSlug": "europe",
     "state": "Italy & Switzerland",
-    "stateSlug": "europe",
+    "stateSlug": "italy",
     "coveredStates": [
       "Italy",
       "Switzerland"
@@ -521742,7 +521774,7 @@
     "destination": "Madrid & Barcelona & Paris + More",
     "destinationSlug": "europe",
     "state": "Spain & France & Switzerland",
-    "stateSlug": "europe",
+    "stateSlug": "spain",
     "coveredStates": [
       "Spain",
       "France",
@@ -522887,45 +522919,41 @@
     "slug": "europe-european-odyssey-2026-guided-tour-11n12d",
     "destination": "Zurich1N Milan2N Rome1N Florence1N Venice & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 1 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
       "France"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
       "france"
     ],
     "coveredCities": [
-      "Zurich1N Milan2N Rome1N Florence1N Venice",
       "Zurich",
+      "Milan",
+      "Rome",
+      "Florence",
+      "Venice",
       "Lucerne",
       "Innsbruck",
-      "Venice",
-      "Florence",
-      "Rome",
-      "Milan",
       "Paris"
     ],
     "citySlugs": [
-      "zurich1n-milan2n-rome1n-florence1n-venice",
       "zurich",
+      "milan",
+      "rome",
+      "florence",
+      "venice",
       "lucerne",
       "innsbruck",
-      "venice",
-      "florence",
-      "rome",
-      "milan",
       "paris"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 12,
@@ -523217,7 +523245,7 @@
     "destination": "Amsterdam & Paris & Lyon + More",
     "destinationSlug": "europe",
     "state": "Netherlands & France & Switzerland",
-    "stateSlug": "europe",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "France",
@@ -523486,10 +523514,9 @@
     "slug": "europe-romantic-cities-2026-guided-tour-12n13d",
     "destination": "Amsterdam3N Paris1N Lyon3N Zurich1N Milan & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 2 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -523497,7 +523524,6 @@
       "Netherlands"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -523505,32 +523531,32 @@
       "netherlands"
     ],
     "coveredCities": [
-      "Amsterdam3N Paris1N Lyon3N Zurich1N Milan",
+      "Amsterdam",
+      "Paris",
+      "Lyon",
       "Zurich",
+      "Milan",
       "Lucerne",
       "Innsbruck",
       "Venice",
       "Florence",
       "Rome",
-      "Milan",
-      "Paris",
-      "Amsterdam",
       "Vienna"
     ],
     "citySlugs": [
-      "amsterdam3n-paris1n-lyon3n-zurich1n-milan",
+      "amsterdam",
+      "paris",
+      "lyon",
       "zurich",
+      "milan",
       "lucerne",
       "innsbruck",
       "venice",
       "florence",
       "rome",
-      "milan",
-      "paris",
-      "amsterdam",
       "vienna"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 13,
@@ -523849,7 +523875,7 @@
     "destination": "Amsterdam & Paris & Lyon + More",
     "destinationSlug": "europe",
     "state": "Netherlands & France & Switzerland",
-    "stateSlug": "europe",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "France",
@@ -524103,10 +524129,9 @@
     "slug": "europe-europe-uncovered-2027-guided-tour-25n26d",
     "destination": "Lisbon2N Madrid1N Barcelona1N Girona-Costa Brava & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 6 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -524114,10 +524139,10 @@
       "Netherlands",
       "Czech Republic",
       "Germany",
-      "Spain"
+      "Spain",
+      "Portugal"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -524125,10 +524150,14 @@
       "netherlands",
       "czech-republic",
       "germany",
-      "spain"
+      "spain",
+      "portugal"
     ],
     "coveredCities": [
-      "Lisbon2N Madrid1N Barcelona1N Girona-Costa Brava",
+      "Lisbon",
+      "Madrid",
+      "Barcelona",
+      "Girona-Costa Brava",
       "Zurich",
       "Lucerne",
       "Innsbruck",
@@ -524140,11 +524169,13 @@
       "Amsterdam",
       "Vienna",
       "Prague",
-      "Frankfurt",
-      "Madrid"
+      "Frankfurt"
     ],
     "citySlugs": [
-      "lisbon2n-madrid1n-barcelona1n-girona-costa-brava",
+      "lisbon",
+      "madrid",
+      "barcelona",
+      "girona-costa-brava",
       "zurich",
       "lucerne",
       "innsbruck",
@@ -524156,10 +524187,9 @@
       "amsterdam",
       "vienna",
       "prague",
-      "frankfurt",
-      "madrid"
+      "frankfurt"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 6 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 26,
@@ -524690,31 +524720,39 @@
     "slug": "europe-barcelona-to-zurich-alpine-route-2027-guided-tour-5n6d",
     "destination": "Barcelona1N Girona-Costa Brava1N Chambery1N Leysin & Lucerne & Zurich + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland",
-    "stateSlug": "europe",
+    "state": "Switzerland & Spain & France",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
-      "Switzerland"
+      "Switzerland",
+      "Spain",
+      "France"
     ],
     "coveredStateSlugs": [
-      "europe",
-      "switzerland"
+      "switzerland",
+      "spain",
+      "france"
     ],
     "coveredCities": [
-      "Barcelona1N Girona-Costa Brava1N Chambery1N Leysin",
+      "Barcelona",
+      "Girona-Costa Brava",
+      "Chambery",
+      "Leysin",
       "Lucerne",
       "Zurich",
       "Interlaken",
       "Geneva"
     ],
     "citySlugs": [
-      "barcelona1n-girona-costa-brava1n-chambery1n-leysin",
+      "barcelona",
+      "girona-costa-brava",
+      "chambery",
+      "leysin",
       "lucerne",
       "zurich",
       "interlaken",
       "geneva"
     ],
-    "country": "Europe & Switzerland",
+    "country": "Switzerland & Spain & France",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 6,
@@ -524891,22 +524929,25 @@
     "slug": "europe-barcelona-to-zurich-via-paris-2027-guided-tour-7n8d",
     "destination": "Barcelona1N Girona-Costa Brava1N Chambery1N Leysin & Paris & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & France & Switzerland + More",
-    "stateSlug": "europe",
+    "state": "France & Switzerland & Italy + 1 More",
+    "stateSlug": "france",
     "coveredStates": [
-      "Europe",
       "France",
       "Switzerland",
-      "Italy"
+      "Italy",
+      "Spain"
     ],
     "coveredStateSlugs": [
-      "europe",
       "france",
       "switzerland",
-      "italy"
+      "italy",
+      "spain"
     ],
     "coveredCities": [
-      "Barcelona1N Girona-Costa Brava1N Chambery1N Leysin",
+      "Barcelona",
+      "Girona-Costa Brava",
+      "Chambery",
+      "Leysin",
       "Paris",
       "Lucerne",
       "Zurich",
@@ -524915,7 +524956,10 @@
       "Milan"
     ],
     "citySlugs": [
-      "barcelona1n-girona-costa-brava1n-chambery1n-leysin",
+      "barcelona",
+      "girona-costa-brava",
+      "chambery",
+      "leysin",
       "paris",
       "lucerne",
       "zurich",
@@ -524923,7 +524967,7 @@
       "geneva",
       "milan"
     ],
-    "country": "Europe & France & Switzerland + More",
+    "country": "France & Switzerland & Italy + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 8,
@@ -525142,10 +525186,9 @@
     "slug": "europe-majestic-europe-2027-guided-tour-16n17d",
     "destination": "Madrid1N Barcelona1N Girona-Costa Brava1N Chambery & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 5 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -525156,7 +525199,6 @@
       "Spain"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -525167,7 +525209,10 @@
       "spain"
     ],
     "coveredCities": [
-      "Madrid1N Barcelona1N Girona-Costa Brava1N Chambery",
+      "Madrid",
+      "Barcelona",
+      "Girona-Costa Brava",
+      "Chambery",
       "Zurich",
       "Lucerne",
       "Innsbruck",
@@ -525179,11 +525224,13 @@
       "Amsterdam",
       "Vienna",
       "Prague",
-      "Frankfurt",
-      "Madrid"
+      "Frankfurt"
     ],
     "citySlugs": [
-      "madrid1n-barcelona1n-girona-costa-brava1n-chambery",
+      "madrid",
+      "barcelona",
+      "girona-costa-brava",
+      "chambery",
       "zurich",
       "lucerne",
       "innsbruck",
@@ -525195,10 +525242,9 @@
       "amsterdam",
       "vienna",
       "prague",
-      "frankfurt",
-      "madrid"
+      "frankfurt"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 5 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 17,
@@ -525594,24 +525640,27 @@
     "slug": "europe-madrid-to-rome-explorer-2027-guided-tour-10n11d",
     "destination": "Madrid1N Barcelona1N Girona-Costa Brava1N Chambery & Venice & Florence + More",
     "destinationSlug": "europe",
-    "state": "Europe & Italy & Switzerland + More",
-    "stateSlug": "europe",
+    "state": "Italy & Switzerland & France + 2 More",
+    "stateSlug": "italy",
     "coveredStates": [
-      "Europe",
       "Italy",
       "Switzerland",
       "France",
-      "Austria"
+      "Austria",
+      "Spain"
     ],
     "coveredStateSlugs": [
-      "europe",
       "italy",
       "switzerland",
       "france",
-      "austria"
+      "austria",
+      "spain"
     ],
     "coveredCities": [
-      "Madrid1N Barcelona1N Girona-Costa Brava1N Chambery",
+      "Madrid",
+      "Barcelona",
+      "Girona-Costa Brava",
+      "Chambery",
       "Venice",
       "Florence",
       "Rome",
@@ -525622,7 +525671,10 @@
       "Innsbruck"
     ],
     "citySlugs": [
-      "madrid1n-barcelona1n-girona-costa-brava1n-chambery",
+      "madrid",
+      "barcelona",
+      "girona-costa-brava",
+      "chambery",
       "venice",
       "florence",
       "rome",
@@ -525632,7 +525684,7 @@
       "lucerne",
       "innsbruck"
     ],
-    "country": "Europe & Italy & Switzerland + More",
+    "country": "Italy & Switzerland & France + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 11,
@@ -525908,26 +525960,31 @@
     "slug": "europe-lisbon-to-rome-2027-guided-tour-12n13d",
     "destination": "Lisbon2N Madrid1N Barcelona1N Girona-Costa Brava & Venice & Florence + More",
     "destinationSlug": "europe",
-    "state": "Europe & Italy & Switzerland + More",
-    "stateSlug": "europe",
+    "state": "Italy & Switzerland & Austria + 4 More",
+    "stateSlug": "italy",
     "coveredStates": [
-      "Europe",
       "Italy",
       "Switzerland",
       "Austria",
       "France",
-      "Netherlands"
+      "Netherlands",
+      "Portugal",
+      "Spain"
     ],
     "coveredStateSlugs": [
-      "europe",
       "italy",
       "switzerland",
       "austria",
       "france",
-      "netherlands"
+      "netherlands",
+      "portugal",
+      "spain"
     ],
     "coveredCities": [
-      "Lisbon2N Madrid1N Barcelona1N Girona-Costa Brava",
+      "Lisbon",
+      "Madrid",
+      "Barcelona",
+      "Girona-Costa Brava",
       "Venice",
       "Florence",
       "Rome",
@@ -525940,7 +525997,10 @@
       "Vienna"
     ],
     "citySlugs": [
-      "lisbon2n-madrid1n-barcelona1n-girona-costa-brava",
+      "lisbon",
+      "madrid",
+      "barcelona",
+      "girona-costa-brava",
       "venice",
       "florence",
       "rome",
@@ -525952,7 +526012,7 @@
       "amsterdam",
       "vienna"
     ],
-    "country": "Europe & Italy & Switzerland + More",
+    "country": "Italy & Switzerland & Austria + 4 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 13,
@@ -526270,10 +526330,9 @@
     "slug": "europe-journey-through-europe-2027-guided-tour-17n18d",
     "destination": "Lisbon2N Madrid1N Barcelona1N Girona-Costa Brava & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 6 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -526281,10 +526340,10 @@
       "Netherlands",
       "Czech Republic",
       "Germany",
-      "Spain"
+      "Spain",
+      "Portugal"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -526292,10 +526351,14 @@
       "netherlands",
       "czech-republic",
       "germany",
-      "spain"
+      "spain",
+      "portugal"
     ],
     "coveredCities": [
-      "Lisbon2N Madrid1N Barcelona1N Girona-Costa Brava",
+      "Lisbon",
+      "Madrid",
+      "Barcelona",
+      "Girona-Costa Brava",
       "Zurich",
       "Lucerne",
       "Innsbruck",
@@ -526307,11 +526370,13 @@
       "Amsterdam",
       "Vienna",
       "Prague",
-      "Frankfurt",
-      "Madrid"
+      "Frankfurt"
     ],
     "citySlugs": [
-      "lisbon2n-madrid1n-barcelona1n-girona-costa-brava",
+      "lisbon",
+      "madrid",
+      "barcelona",
+      "girona-costa-brava",
       "zurich",
       "lucerne",
       "innsbruck",
@@ -526323,10 +526388,9 @@
       "amsterdam",
       "vienna",
       "prague",
-      "frankfurt",
-      "madrid"
+      "frankfurt"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 6 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 18,
@@ -526737,10 +526801,9 @@
     "slug": "europe-golden-route-escape-2026-guided-tour-15n16d",
     "destination": "Madrid1N Barcelona1N Girona-Costa Brava1N Chambery & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 5 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -526751,7 +526814,6 @@
       "Spain"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -526762,7 +526824,10 @@
       "spain"
     ],
     "coveredCities": [
-      "Madrid1N Barcelona1N Girona-Costa Brava1N Chambery",
+      "Madrid",
+      "Barcelona",
+      "Girona-Costa Brava",
+      "Chambery",
       "Zurich",
       "Lucerne",
       "Innsbruck",
@@ -526774,11 +526839,13 @@
       "Amsterdam",
       "Vienna",
       "Prague",
-      "Frankfurt",
-      "Madrid"
+      "Frankfurt"
     ],
     "citySlugs": [
-      "madrid1n-barcelona1n-girona-costa-brava1n-chambery",
+      "madrid",
+      "barcelona",
+      "girona-costa-brava",
+      "chambery",
       "zurich",
       "lucerne",
       "innsbruck",
@@ -526790,10 +526857,9 @@
       "amsterdam",
       "vienna",
       "prague",
-      "frankfurt",
-      "madrid"
+      "frankfurt"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 5 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 16,
@@ -527174,10 +527240,9 @@
     "slug": "europe-europe-uncovered-2026-guided-tour-25n26d",
     "destination": "Lisbon2N Madrid1N Barcelona1N Girona-Costa Brava & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 6 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -527185,10 +527250,10 @@
       "Netherlands",
       "Czech Republic",
       "Germany",
-      "Spain"
+      "Spain",
+      "Portugal"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -527196,10 +527261,14 @@
       "netherlands",
       "czech-republic",
       "germany",
-      "spain"
+      "spain",
+      "portugal"
     ],
     "coveredCities": [
-      "Lisbon2N Madrid1N Barcelona1N Girona-Costa Brava",
+      "Lisbon",
+      "Madrid",
+      "Barcelona",
+      "Girona-Costa Brava",
       "Zurich",
       "Lucerne",
       "Innsbruck",
@@ -527211,11 +527280,13 @@
       "Amsterdam",
       "Vienna",
       "Prague",
-      "Frankfurt",
-      "Madrid"
+      "Frankfurt"
     ],
     "citySlugs": [
-      "lisbon2n-madrid1n-barcelona1n-girona-costa-brava",
+      "lisbon",
+      "madrid",
+      "barcelona",
+      "girona-costa-brava",
       "zurich",
       "lucerne",
       "innsbruck",
@@ -527227,10 +527298,9 @@
       "amsterdam",
       "vienna",
       "prague",
-      "frankfurt",
-      "madrid"
+      "frankfurt"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 6 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 26,
@@ -527761,10 +527831,9 @@
     "slug": "europe-european-contrasts-end-paris-2026-guided-tour-25n26d",
     "destination": "Lisbon2N Madrid1N Barcelona1N Girona-Costa Brava & Paris & Zurich + More",
     "destinationSlug": "europe",
-    "state": "Europe & France & Switzerland + More",
-    "stateSlug": "europe",
+    "state": "France & Switzerland & Austria + 6 More",
+    "stateSlug": "france",
     "coveredStates": [
-      "Europe",
       "France",
       "Switzerland",
       "Austria",
@@ -527772,10 +527841,10 @@
       "Netherlands",
       "Czech Republic",
       "Germany",
-      "Spain"
+      "Spain",
+      "Portugal"
     ],
     "coveredStateSlugs": [
-      "europe",
       "france",
       "switzerland",
       "austria",
@@ -527783,10 +527852,14 @@
       "netherlands",
       "czech-republic",
       "germany",
-      "spain"
+      "spain",
+      "portugal"
     ],
     "coveredCities": [
-      "Lisbon2N Madrid1N Barcelona1N Girona-Costa Brava",
+      "Lisbon",
+      "Madrid",
+      "Barcelona",
+      "Girona-Costa Brava",
       "Paris",
       "Zurich",
       "Lucerne",
@@ -527798,11 +527871,13 @@
       "Amsterdam",
       "Vienna",
       "Prague",
-      "Frankfurt",
-      "Madrid"
+      "Frankfurt"
     ],
     "citySlugs": [
-      "lisbon2n-madrid1n-barcelona1n-girona-costa-brava",
+      "lisbon",
+      "madrid",
+      "barcelona",
+      "girona-costa-brava",
       "paris",
       "zurich",
       "lucerne",
@@ -527814,10 +527889,9 @@
       "amsterdam",
       "vienna",
       "prague",
-      "frankfurt",
-      "madrid"
+      "frankfurt"
     ],
-    "country": "Europe & France & Switzerland + More",
+    "country": "France & Switzerland & Austria + 6 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 26,
@@ -528348,10 +528422,9 @@
     "slug": "europe-the-five-trail-2026-guided-tour-15n16d",
     "destination": "Lisbon2N Madrid1N Barcelona1N Girona-Costa Brava & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 6 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -528359,10 +528432,10 @@
       "Netherlands",
       "Czech Republic",
       "Germany",
-      "Spain"
+      "Spain",
+      "Portugal"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -528370,10 +528443,14 @@
       "netherlands",
       "czech-republic",
       "germany",
-      "spain"
+      "spain",
+      "portugal"
     ],
     "coveredCities": [
-      "Lisbon2N Madrid1N Barcelona1N Girona-Costa Brava",
+      "Lisbon",
+      "Madrid",
+      "Barcelona",
+      "Girona-Costa Brava",
       "Zurich",
       "Lucerne",
       "Innsbruck",
@@ -528385,11 +528462,13 @@
       "Amsterdam",
       "Vienna",
       "Prague",
-      "Frankfurt",
-      "Madrid"
+      "Frankfurt"
     ],
     "citySlugs": [
-      "lisbon2n-madrid1n-barcelona1n-girona-costa-brava",
+      "lisbon",
+      "madrid",
+      "barcelona",
+      "girona-costa-brava",
       "zurich",
       "lucerne",
       "innsbruck",
@@ -528401,10 +528480,9 @@
       "amsterdam",
       "vienna",
       "prague",
-      "frankfurt",
-      "madrid"
+      "frankfurt"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 6 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 16,
@@ -528785,10 +528863,9 @@
     "slug": "europe-beautiful-europe-2027-guided-tour-14n15d",
     "destination": "Prague1N Innsbruck2N Zurich1N Milan2N Rome & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 4 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -528798,7 +528875,6 @@
       "Germany"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -528808,36 +528884,34 @@
       "germany"
     ],
     "coveredCities": [
-      "Prague1N Innsbruck2N Zurich1N Milan2N Rome",
-      "Zurich",
-      "Lucerne",
+      "Prague",
       "Innsbruck",
+      "Zurich",
+      "Milan",
+      "Rome",
+      "Lucerne",
       "Venice",
       "Florence",
-      "Rome",
-      "Milan",
       "Paris",
       "Amsterdam",
       "Vienna",
-      "Prague",
       "Frankfurt"
     ],
     "citySlugs": [
-      "prague1n-innsbruck2n-zurich1n-milan2n-rome",
-      "zurich",
-      "lucerne",
+      "prague",
       "innsbruck",
+      "zurich",
+      "milan",
+      "rome",
+      "lucerne",
       "venice",
       "florence",
-      "rome",
-      "milan",
       "paris",
       "amsterdam",
       "vienna",
-      "prague",
       "frankfurt"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 4 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 15,
@@ -529197,45 +529271,47 @@
     "slug": "europe-the-great-european-cities-2026-guided-tours-10n11d",
     "destination": "Prague1N Innsbruck2N Zurich2N Paris1N Rouen & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 2 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
-      "France"
+      "France",
+      "Czech Republic"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
-      "france"
+      "france",
+      "czech-republic"
     ],
     "coveredCities": [
-      "Prague1N Innsbruck2N Zurich2N Paris1N Rouen",
-      "Zurich",
-      "Lucerne",
+      "Prague",
       "Innsbruck",
+      "Zurich",
+      "Paris",
+      "Rouen",
+      "Lucerne",
       "Venice",
       "Florence",
       "Rome",
-      "Milan",
-      "Paris"
+      "Milan"
     ],
     "citySlugs": [
-      "prague1n-innsbruck2n-zurich2n-paris1n-rouen",
-      "zurich",
-      "lucerne",
+      "prague",
       "innsbruck",
+      "zurich",
+      "paris",
+      "rouen",
+      "lucerne",
       "venice",
       "florence",
       "rome",
-      "milan",
-      "paris"
+      "milan"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 11,
@@ -529511,45 +529587,45 @@
     "slug": "europe-four-seasons-escape-2026-guided-tour-10n11d",
     "destination": "Prague1N Innsbruck2N Zurich1N Milan2N Rome & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 2 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
-      "France"
+      "France",
+      "Czech Republic"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
-      "france"
+      "france",
+      "czech-republic"
     ],
     "coveredCities": [
-      "Prague1N Innsbruck2N Zurich1N Milan2N Rome",
-      "Zurich",
-      "Lucerne",
+      "Prague",
       "Innsbruck",
+      "Zurich",
+      "Milan",
+      "Rome",
+      "Lucerne",
       "Venice",
       "Florence",
-      "Rome",
-      "Milan",
       "Paris"
     ],
     "citySlugs": [
-      "prague1n-innsbruck2n-zurich1n-milan2n-rome",
-      "zurich",
-      "lucerne",
+      "prague",
       "innsbruck",
+      "zurich",
+      "milan",
+      "rome",
+      "lucerne",
       "venice",
       "florence",
-      "rome",
-      "milan",
       "paris"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 11,
@@ -529825,10 +529901,9 @@
     "slug": "europe-fabulous-tales-of-europe-2026-guided-tour-15n16d",
     "destination": "Prague1N Frankfurt2N Amsterdam3N Paris1N Lyon & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 5 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -529839,7 +529914,6 @@
       "Spain"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -529850,7 +529924,11 @@
       "spain"
     ],
     "coveredCities": [
-      "Prague1N Frankfurt2N Amsterdam3N Paris1N Lyon",
+      "Prague",
+      "Frankfurt",
+      "Amsterdam",
+      "Paris",
+      "Lyon",
       "Zurich",
       "Lucerne",
       "Innsbruck",
@@ -529858,15 +529936,15 @@
       "Florence",
       "Rome",
       "Milan",
-      "Paris",
-      "Amsterdam",
       "Vienna",
-      "Prague",
-      "Frankfurt",
       "Madrid"
     ],
     "citySlugs": [
-      "prague1n-frankfurt2n-amsterdam3n-paris1n-lyon",
+      "prague",
+      "frankfurt",
+      "amsterdam",
+      "paris",
+      "lyon",
       "zurich",
       "lucerne",
       "innsbruck",
@@ -529874,14 +529952,10 @@
       "florence",
       "rome",
       "milan",
-      "paris",
-      "amsterdam",
       "vienna",
-      "prague",
-      "frankfurt",
       "madrid"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 5 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 16,
@@ -530262,10 +530336,9 @@
     "slug": "europe-mainland-europe-2027-guided-tour-21n22d",
     "destination": "Berlin2N Prague1N Innsbruck2N Zurich1N Milan & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 5 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -530276,7 +530349,6 @@
       "Spain"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -530287,38 +530359,38 @@
       "spain"
     ],
     "coveredCities": [
-      "Berlin2N Prague1N Innsbruck2N Zurich1N Milan",
-      "Zurich",
-      "Lucerne",
+      "Berlin",
+      "Prague",
       "Innsbruck",
+      "Zurich",
+      "Milan",
+      "Lucerne",
       "Venice",
       "Florence",
       "Rome",
-      "Milan",
       "Paris",
       "Amsterdam",
       "Vienna",
-      "Prague",
       "Frankfurt",
       "Madrid"
     ],
     "citySlugs": [
-      "berlin2n-prague1n-innsbruck2n-zurich1n-milan",
-      "zurich",
-      "lucerne",
+      "berlin",
+      "prague",
       "innsbruck",
+      "zurich",
+      "milan",
+      "lucerne",
       "venice",
       "florence",
       "rome",
-      "milan",
       "paris",
       "amsterdam",
       "vienna",
-      "prague",
       "frankfurt",
       "madrid"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 5 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 22,
@@ -530790,7 +530862,7 @@
     "destination": "Paris & Lyon & Zurich + More",
     "destinationSlug": "europe",
     "state": "France & Switzerland & Italy",
-    "stateSlug": "europe",
+    "stateSlug": "france",
     "coveredStates": [
       "France",
       "Switzerland",
@@ -531067,10 +531139,9 @@
     "slug": "europe-serene-europe-holiday-2027-guided-tour-12n13d",
     "destination": "Paris1N Lyon3N Zurich1N Milan2N Rome1N Florence & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 2 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -531078,7 +531149,6 @@
       "Netherlands"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -531086,30 +531156,30 @@
       "netherlands"
     ],
     "coveredCities": [
-      "Paris1N Lyon3N Zurich1N Milan2N Rome1N Florence",
+      "Paris",
+      "Lyon",
       "Zurich",
+      "Milan",
+      "Rome",
+      "Florence",
       "Lucerne",
       "Innsbruck",
       "Venice",
-      "Florence",
-      "Rome",
-      "Milan",
-      "Paris",
       "Amsterdam"
     ],
     "citySlugs": [
-      "paris1n-lyon3n-zurich1n-milan2n-rome1n-florence",
+      "paris",
+      "lyon",
       "zurich",
+      "milan",
+      "rome",
+      "florence",
       "lucerne",
       "innsbruck",
       "venice",
-      "florence",
-      "rome",
-      "milan",
-      "paris",
       "amsterdam"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 13,
@@ -531421,20 +531491,25 @@
     "slug": "europe-from-madrid-to-zurich-2026-guided-tour-7n8d",
     "destination": "Madrid1N Barcelona1N Girona-Costa Brava1N Chambery & Lucerne & Zurich + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Italy",
-    "stateSlug": "europe",
+    "state": "Switzerland & Italy & Spain + 1 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
-      "Italy"
+      "Italy",
+      "Spain",
+      "France"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
-      "italy"
+      "italy",
+      "spain",
+      "france"
     ],
     "coveredCities": [
-      "Madrid1N Barcelona1N Girona-Costa Brava1N Chambery",
+      "Madrid",
+      "Barcelona",
+      "Girona-Costa Brava",
+      "Chambery",
       "Lucerne",
       "Zurich",
       "Interlaken",
@@ -531442,14 +531517,17 @@
       "Milan"
     ],
     "citySlugs": [
-      "madrid1n-barcelona1n-girona-costa-brava1n-chambery",
+      "madrid",
+      "barcelona",
+      "girona-costa-brava",
+      "chambery",
       "lucerne",
       "zurich",
       "interlaken",
       "geneva",
       "milan"
     ],
-    "country": "Europe & Switzerland & Italy",
+    "country": "Switzerland & Italy & Spain + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 8,
@@ -531663,7 +531741,7 @@
     "destination": "Prague & Innsbruck & Zurich",
     "destinationSlug": "europe",
     "state": "Czech Republic & Austria & Switzerland",
-    "stateSlug": "europe",
+    "stateSlug": "czech-republic",
     "coveredStates": [
       "Czech Republic",
       "Austria",
@@ -531849,8 +531927,8 @@
     "slug": "europe-iconic-europe-holiday-2026-guided-tour-8n9d",
     "destination": "Prague & Innsbruck & Zurich + More",
     "destinationSlug": "europe",
-    "state": "Czech Republic & Austria & Switzerland + More",
-    "stateSlug": "europe",
+    "state": "Czech Republic & Austria & Switzerland + 1 More",
+    "stateSlug": "czech-republic",
     "coveredStates": [
       "Czech Republic",
       "Austria",
@@ -531875,7 +531953,7 @@
       "zurich",
       "paris"
     ],
-    "country": "Czech Republic & Austria & Switzerland + More",
+    "country": "Czech Republic & Austria & Switzerland + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 9,
@@ -532091,10 +532169,9 @@
     "slug": "europe-golden-route-escape-2027-guided-tour-15n16d",
     "destination": "Madrid1N Barcelona1N Girona-Costa Brava1N Chambery & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 5 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -532105,7 +532182,6 @@
       "Spain"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -532116,7 +532192,10 @@
       "spain"
     ],
     "coveredCities": [
-      "Madrid1N Barcelona1N Girona-Costa Brava1N Chambery",
+      "Madrid",
+      "Barcelona",
+      "Girona-Costa Brava",
+      "Chambery",
       "Zurich",
       "Lucerne",
       "Innsbruck",
@@ -532128,11 +532207,13 @@
       "Amsterdam",
       "Vienna",
       "Prague",
-      "Frankfurt",
-      "Madrid"
+      "Frankfurt"
     ],
     "citySlugs": [
-      "madrid1n-barcelona1n-girona-costa-brava1n-chambery",
+      "madrid",
+      "barcelona",
+      "girona-costa-brava",
+      "chambery",
       "zurich",
       "lucerne",
       "innsbruck",
@@ -532144,10 +532225,9 @@
       "amsterdam",
       "vienna",
       "prague",
-      "frankfurt",
-      "madrid"
+      "frankfurt"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 5 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 16,
@@ -532529,7 +532609,7 @@
     "destination": "Paris & Lyon & Zurich + More",
     "destinationSlug": "europe",
     "state": "France & Switzerland & Italy",
-    "stateSlug": "europe",
+    "stateSlug": "france",
     "coveredStates": [
       "France",
       "Switzerland",
@@ -533006,39 +533086,35 @@
     "slug": "europe-charming-italy-switzerland-2027-guided-tour-9n10d",
     "destination": "Rome1N Florence1N Venice1N Zurich1N Lucerne & Venice & Florence + More",
     "destinationSlug": "europe",
-    "state": "Europe & Italy & Switzerland",
-    "stateSlug": "europe",
+    "state": "Italy & Switzerland",
+    "stateSlug": "italy",
     "coveredStates": [
-      "Europe",
       "Italy",
       "Switzerland"
     ],
     "coveredStateSlugs": [
-      "europe",
       "italy",
       "switzerland"
     ],
     "coveredCities": [
-      "Rome1N Florence1N Venice1N Zurich1N Lucerne",
-      "Venice",
-      "Florence",
       "Rome",
-      "Milan",
-      "Lucerne",
+      "Florence",
+      "Venice",
       "Zurich",
+      "Lucerne",
+      "Milan",
       "Interlaken"
     ],
     "citySlugs": [
-      "rome1n-florence1n-venice1n-zurich1n-lucerne",
-      "venice",
-      "florence",
       "rome",
-      "milan",
-      "lucerne",
+      "florence",
+      "venice",
       "zurich",
+      "lucerne",
+      "milan",
       "interlaken"
     ],
-    "country": "Europe & Italy & Switzerland",
+    "country": "Italy & Switzerland",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 10,
@@ -533293,10 +533369,9 @@
     "slug": "europe-fabulous-tales-of-europe-2027-guided-tour-15n16d",
     "destination": "Prague1N Frankfurt2N Amsterdam3N Paris1N Lyon & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 5 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -533307,7 +533382,6 @@
       "Spain"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -533318,7 +533392,11 @@
       "spain"
     ],
     "coveredCities": [
-      "Prague1N Frankfurt2N Amsterdam3N Paris1N Lyon",
+      "Prague",
+      "Frankfurt",
+      "Amsterdam",
+      "Paris",
+      "Lyon",
       "Zurich",
       "Lucerne",
       "Innsbruck",
@@ -533326,15 +533404,15 @@
       "Florence",
       "Rome",
       "Milan",
-      "Paris",
-      "Amsterdam",
       "Vienna",
-      "Prague",
-      "Frankfurt",
       "Madrid"
     ],
     "citySlugs": [
-      "prague1n-frankfurt2n-amsterdam3n-paris1n-lyon",
+      "prague",
+      "frankfurt",
+      "amsterdam",
+      "paris",
+      "lyon",
       "zurich",
       "lucerne",
       "innsbruck",
@@ -533342,14 +533420,10 @@
       "florence",
       "rome",
       "milan",
-      "paris",
-      "amsterdam",
       "vienna",
-      "prague",
-      "frankfurt",
       "madrid"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 5 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 16,
@@ -533731,7 +533805,7 @@
     "destination": "Paris & Engelberg & Zurich",
     "destinationSlug": "europe",
     "state": "France & Switzerland",
-    "stateSlug": "europe",
+    "stateSlug": "france",
     "coveredStates": [
       "France",
       "Switzerland"
@@ -534172,43 +534246,41 @@
     "slug": "europe-the-grand-swiss-austrian-journey-10n11d",
     "destination": "Lucerne2N Interlaken1N Zurich1N Innsbruck2N Salzburg & Lucerne & Zurich + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy"
     ],
     "coveredCities": [
-      "Lucerne2N Interlaken1N Zurich1N Innsbruck2N Salzburg",
       "Lucerne",
-      "Zurich",
       "Interlaken",
-      "Geneva",
+      "Zurich",
       "Innsbruck",
+      "Salzburg",
+      "Geneva",
       "Venice",
       "Florence",
       "Rome"
     ],
     "citySlugs": [
-      "lucerne2n-interlaken1n-zurich1n-innsbruck2n-salzburg",
       "lucerne",
-      "zurich",
       "interlaken",
-      "geneva",
+      "zurich",
       "innsbruck",
+      "salzburg",
+      "geneva",
       "venice",
       "florence",
       "rome"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 11,
@@ -534486,45 +534558,45 @@
     "slug": "europe-swiss-french-italian-sojourn-12n13d",
     "destination": "Paris3N Interlaken1N Zurich2N Venice1N Florence & Venice & Florence + More",
     "destinationSlug": "europe",
-    "state": "Europe & Italy & Switzerland + More",
-    "stateSlug": "europe",
+    "state": "Italy & Switzerland & Austria + 1 More",
+    "stateSlug": "italy",
     "coveredStates": [
-      "Europe",
       "Italy",
       "Switzerland",
-      "Austria"
+      "Austria",
+      "France"
     ],
     "coveredStateSlugs": [
-      "europe",
       "italy",
       "switzerland",
-      "austria"
+      "austria",
+      "france"
     ],
     "coveredCities": [
-      "Paris3N Interlaken1N Zurich2N Venice1N Florence",
+      "Paris",
+      "Interlaken",
+      "Zurich",
       "Venice",
       "Florence",
       "Rome",
       "Milan",
       "Lucerne",
-      "Zurich",
-      "Interlaken",
       "Geneva",
       "Innsbruck"
     ],
     "citySlugs": [
-      "paris3n-interlaken1n-zurich2n-venice1n-florence",
+      "paris",
+      "interlaken",
+      "zurich",
       "venice",
       "florence",
       "rome",
       "milan",
       "lucerne",
-      "zurich",
-      "interlaken",
       "geneva",
       "innsbruck"
     ],
-    "country": "Europe & Italy & Switzerland + More",
+    "country": "Italy & Switzerland & Austria + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 13,
@@ -535007,7 +535079,7 @@
     "destination": "Paris & Lyon & Zurich",
     "destinationSlug": "europe",
     "state": "France & Switzerland",
-    "stateSlug": "europe",
+    "stateSlug": "france",
     "coveredStates": [
       "France",
       "Switzerland"
@@ -535468,7 +535540,7 @@
     "destination": "Amsterdam & Paris & Lyon + More",
     "destinationSlug": "europe",
     "state": "Netherlands & France & Switzerland",
-    "stateSlug": "europe",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "France",
@@ -535723,7 +535795,7 @@
     "destination": "Paris & Interlaken & Zurich + More",
     "destinationSlug": "europe",
     "state": "France & Switzerland & Austria",
-    "stateSlug": "europe",
+    "stateSlug": "france",
     "coveredStates": [
       "France",
       "Switzerland",
@@ -536663,8 +536735,8 @@
     "slug": "europe-european-charm-with-eurail-pass-9n10d",
     "destination": "Amsterdam & Brussels & Paris + More",
     "destinationSlug": "europe",
-    "state": "Netherlands & Belgium & France + More",
-    "stateSlug": "europe",
+    "state": "Netherlands & Belgium & France + 1 More",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "Belgium",
@@ -536691,7 +536763,7 @@
       "interlaken",
       "lucerne"
     ],
-    "country": "Netherlands & Belgium & France + More",
+    "country": "Netherlands & Belgium & France + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 10,
@@ -536929,55 +537001,59 @@
     "slug": "europe-best-of-uk-europe-15n16d",
     "destination": "London2N Brussels2N Amsterdam3N Paris2N Interlaken & Lucerne & Zurich + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 4 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
       "France",
-      "Netherlands"
+      "Netherlands",
+      "United Kingdom",
+      "Belgium"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
       "france",
-      "netherlands"
+      "netherlands",
+      "united-kingdom",
+      "belgium"
     ],
     "coveredCities": [
-      "London2N Brussels2N Amsterdam3N Paris2N Interlaken",
+      "London",
+      "Brussels",
+      "Amsterdam",
+      "Paris",
+      "Interlaken",
       "Lucerne",
       "Zurich",
-      "Interlaken",
       "Geneva",
       "Innsbruck",
       "Venice",
       "Florence",
       "Rome",
       "Milan",
-      "Paris",
-      "Amsterdam",
       "Vienna"
     ],
     "citySlugs": [
-      "london2n-brussels2n-amsterdam3n-paris2n-interlaken",
+      "london",
+      "brussels",
+      "amsterdam",
+      "paris",
+      "interlaken",
       "lucerne",
       "zurich",
-      "interlaken",
       "geneva",
       "innsbruck",
       "venice",
       "florence",
       "rome",
       "milan",
-      "paris",
-      "amsterdam",
       "vienna"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 4 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 16,
@@ -537736,8 +537812,8 @@
     "slug": "europe-european-explorer-group-tour-2027-8n9d",
     "destination": "Paris & Amsterdam & Mannheim + More",
     "destinationSlug": "europe",
-    "state": "France & Netherlands & Germany + More",
-    "stateSlug": "europe",
+    "state": "France & Netherlands & Germany + 2 More",
+    "stateSlug": "france",
     "coveredStates": [
       "France",
       "Netherlands",
@@ -537766,7 +537842,7 @@
       "zurich",
       "milan"
     ],
-    "country": "France & Netherlands & Germany + More",
+    "country": "France & Netherlands & Germany + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 9,
@@ -538924,10 +539000,9 @@
     "slug": "europe-golden-italy-and-beautiful-campania-2026-guided-tour-13n14d",
     "destination": "Rome1N Siena2N Florence1N Genoa1N Milan & Venice & Florence + More",
     "destinationSlug": "europe",
-    "state": "Europe & Italy & Switzerland + More",
-    "stateSlug": "europe",
+    "state": "Italy & Switzerland & Austria + 2 More",
+    "stateSlug": "italy",
     "coveredStates": [
-      "Europe",
       "Italy",
       "Switzerland",
       "Austria",
@@ -538935,7 +539010,6 @@
       "Netherlands"
     ],
     "coveredStateSlugs": [
-      "europe",
       "italy",
       "switzerland",
       "austria",
@@ -538943,11 +539017,12 @@
       "netherlands"
     ],
     "coveredCities": [
-      "Rome1N Siena2N Florence1N Genoa1N Milan",
-      "Venice",
-      "Florence",
       "Rome",
+      "Siena",
+      "Florence",
+      "Genoa",
       "Milan",
+      "Venice",
       "Zurich",
       "Lucerne",
       "Innsbruck",
@@ -538956,11 +539031,12 @@
       "Vienna"
     ],
     "citySlugs": [
-      "rome1n-siena2n-florence1n-genoa1n-milan",
-      "venice",
-      "florence",
       "rome",
+      "siena",
+      "florence",
+      "genoa",
       "milan",
+      "venice",
       "zurich",
       "lucerne",
       "innsbruck",
@@ -538968,7 +539044,7 @@
       "amsterdam",
       "vienna"
     ],
-    "country": "Europe & Italy & Switzerland + More",
+    "country": "Italy & Switzerland & Austria + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 14,
@@ -539302,7 +539378,7 @@
     "destination": "Rome & Florence & Venice + More",
     "destinationSlug": "europe",
     "state": "Italy & Switzerland & France",
-    "stateSlug": "europe",
+    "stateSlug": "italy",
     "coveredStates": [
       "Italy",
       "Switzerland",
@@ -539564,10 +539640,9 @@
     "slug": "europe-explore-central-europe-2027-guided-tour-13n14d",
     "destination": "Prague1N Innsbruck2N Zurich1N Milan2N Rome & Prague & Vienna + More",
     "destinationSlug": "europe",
-    "state": "Europe & Czech Republic & Austria + More",
-    "stateSlug": "europe",
+    "state": "Czech Republic & Austria & Switzerland + 2 More",
+    "stateSlug": "czech-republic",
     "coveredStates": [
-      "Europe",
       "Czech Republic",
       "Austria",
       "Switzerland",
@@ -539575,7 +539650,6 @@
       "France"
     ],
     "coveredStateSlugs": [
-      "europe",
       "czech-republic",
       "austria",
       "switzerland",
@@ -539583,34 +539657,32 @@
       "france"
     ],
     "coveredCities": [
-      "Prague1N Innsbruck2N Zurich1N Milan2N Rome",
       "Prague",
+      "Innsbruck",
+      "Zurich",
+      "Milan",
+      "Rome",
       "Vienna",
       "Salzburg",
-      "Zurich",
       "Lucerne",
-      "Innsbruck",
       "Venice",
       "Florence",
-      "Rome",
-      "Milan",
       "Paris"
     ],
     "citySlugs": [
-      "prague1n-innsbruck2n-zurich1n-milan2n-rome",
       "prague",
+      "innsbruck",
+      "zurich",
+      "milan",
+      "rome",
       "vienna",
       "salzburg",
-      "zurich",
       "lucerne",
-      "innsbruck",
       "venice",
       "florence",
-      "rome",
-      "milan",
       "paris"
     ],
-    "country": "Europe & Czech Republic & Austria + More",
+    "country": "Czech Republic & Austria & Switzerland + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 14,
@@ -540117,41 +540189,41 @@
     "slug": "europe-essentially-italy-2026-guided-tour-10n11d",
     "destination": "Rome1N Siena2N Florence1N Genoa1N Milan & Venice & Florence + More",
     "destinationSlug": "europe",
-    "state": "Europe & Italy & Switzerland + More",
-    "stateSlug": "europe",
+    "state": "Italy & Switzerland & Austria",
+    "stateSlug": "italy",
     "coveredStates": [
-      "Europe",
       "Italy",
       "Switzerland",
       "Austria"
     ],
     "coveredStateSlugs": [
-      "europe",
       "italy",
       "switzerland",
       "austria"
     ],
     "coveredCities": [
-      "Rome1N Siena2N Florence1N Genoa1N Milan",
-      "Venice",
-      "Florence",
       "Rome",
+      "Siena",
+      "Florence",
+      "Genoa",
       "Milan",
+      "Venice",
       "Zurich",
       "Lucerne",
       "Innsbruck"
     ],
     "citySlugs": [
-      "rome1n-siena2n-florence1n-genoa1n-milan",
-      "venice",
-      "florence",
       "rome",
+      "siena",
+      "florence",
+      "genoa",
       "milan",
+      "venice",
       "zurich",
       "lucerne",
       "innsbruck"
     ],
-    "country": "Europe & Italy & Switzerland + More",
+    "country": "Italy & Switzerland & Austria",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 11,
@@ -540665,37 +540737,39 @@
     "slug": "europe-all-about-italy-2027-guided-tour-7n8d",
     "destination": "Milan1N Verona1N Venice1N Perugia1N Naples & Venice & Florence + More",
     "destinationSlug": "europe",
-    "state": "Europe & Italy & Switzerland",
-    "stateSlug": "europe",
+    "state": "Italy & Switzerland",
+    "stateSlug": "italy",
     "coveredStates": [
-      "Europe",
       "Italy",
       "Switzerland"
     ],
     "coveredStateSlugs": [
-      "europe",
       "italy",
       "switzerland"
     ],
     "coveredCities": [
-      "Milan1N Verona1N Venice1N Perugia1N Naples",
+      "Milan",
+      "Verona",
       "Venice",
+      "Perugia",
+      "Naples",
       "Florence",
       "Rome",
-      "Milan",
       "Zurich",
       "Lucerne"
     ],
     "citySlugs": [
-      "milan1n-verona1n-venice1n-perugia1n-naples",
+      "milan",
+      "verona",
       "venice",
+      "perugia",
+      "naples",
       "florence",
       "rome",
-      "milan",
       "zurich",
       "lucerne"
     ],
-    "country": "Europe & Italy & Switzerland",
+    "country": "Italy & Switzerland",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 8,
@@ -540914,10 +540988,9 @@
     "slug": "europe-explore-europe-2026-guided-tour-19n20d",
     "destination": "Paris1N Lyon3N Zurich1N Milan2N Rome1N Florence & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 5 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -540928,7 +541001,6 @@
       "Spain"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -540939,15 +541011,15 @@
       "spain"
     ],
     "coveredCities": [
-      "Paris1N Lyon3N Zurich1N Milan2N Rome1N Florence",
+      "Paris",
+      "Lyon",
       "Zurich",
+      "Milan",
+      "Rome",
+      "Florence",
       "Lucerne",
       "Innsbruck",
       "Venice",
-      "Florence",
-      "Rome",
-      "Milan",
-      "Paris",
       "Amsterdam",
       "Vienna",
       "Prague",
@@ -540955,22 +541027,22 @@
       "Madrid"
     ],
     "citySlugs": [
-      "paris1n-lyon3n-zurich1n-milan2n-rome1n-florence",
+      "paris",
+      "lyon",
       "zurich",
+      "milan",
+      "rome",
+      "florence",
       "lucerne",
       "innsbruck",
       "venice",
-      "florence",
-      "rome",
-      "milan",
-      "paris",
       "amsterdam",
       "vienna",
       "prague",
       "frankfurt",
       "madrid"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 5 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 20,
@@ -541412,7 +541484,7 @@
     "destination": "Paris & Lyon & Zurich + More",
     "destinationSlug": "europe",
     "state": "France & Switzerland & Italy",
-    "stateSlug": "europe",
+    "stateSlug": "france",
     "coveredStates": [
       "France",
       "Switzerland",
@@ -541704,10 +541776,9 @@
     "slug": "europe-across-europe-in-17-days-2026-guided-tour-16n17d",
     "destination": "Paris1N Lyon3N Zurich1N Milan2N Rome1N Florence & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 5 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -541718,7 +541789,6 @@
       "Spain"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -541729,15 +541799,15 @@
       "spain"
     ],
     "coveredCities": [
-      "Paris1N Lyon3N Zurich1N Milan2N Rome1N Florence",
+      "Paris",
+      "Lyon",
       "Zurich",
+      "Milan",
+      "Rome",
+      "Florence",
       "Lucerne",
       "Innsbruck",
       "Venice",
-      "Florence",
-      "Rome",
-      "Milan",
-      "Paris",
       "Amsterdam",
       "Vienna",
       "Prague",
@@ -541745,22 +541815,22 @@
       "Madrid"
     ],
     "citySlugs": [
-      "paris1n-lyon3n-zurich1n-milan2n-rome1n-florence",
+      "paris",
+      "lyon",
       "zurich",
+      "milan",
+      "rome",
+      "florence",
       "lucerne",
       "innsbruck",
       "venice",
-      "florence",
-      "rome",
-      "milan",
-      "paris",
       "amsterdam",
       "vienna",
       "prague",
       "frankfurt",
       "madrid"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 5 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 17,
@@ -542156,55 +542226,57 @@
     "slug": "europe-magical-terrains-2026-guided-tour-14n15d",
     "destination": "Paris1N Lyon3N Zurich1N Milan2N Rome2N Madrid & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 4 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
       "France",
       "Netherlands",
-      "Czech Republic"
+      "Czech Republic",
+      "Spain"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
       "france",
       "netherlands",
-      "czech-republic"
+      "czech-republic",
+      "spain"
     ],
     "coveredCities": [
-      "Paris1N Lyon3N Zurich1N Milan2N Rome2N Madrid",
+      "Paris",
+      "Lyon",
       "Zurich",
+      "Milan",
+      "Rome",
+      "Madrid",
       "Lucerne",
       "Innsbruck",
       "Venice",
       "Florence",
-      "Rome",
-      "Milan",
-      "Paris",
       "Amsterdam",
       "Vienna",
       "Prague"
     ],
     "citySlugs": [
-      "paris1n-lyon3n-zurich1n-milan2n-rome2n-madrid",
+      "paris",
+      "lyon",
       "zurich",
+      "milan",
+      "rome",
+      "madrid",
       "lucerne",
       "innsbruck",
       "venice",
       "florence",
-      "rome",
-      "milan",
-      "paris",
       "amsterdam",
       "vienna",
       "prague"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 4 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 15,
@@ -542558,10 +542630,9 @@
     "slug": "europe-serene-europe-holiday-reloaded-2026-guided-tour-13n14d",
     "destination": "Paris1N Lyon3N Zurich1N Milan2N Rome1N Florence & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 2 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -542569,7 +542640,6 @@
       "Netherlands"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -542577,32 +542647,32 @@
       "netherlands"
     ],
     "coveredCities": [
-      "Paris1N Lyon3N Zurich1N Milan2N Rome1N Florence",
+      "Paris",
+      "Lyon",
       "Zurich",
+      "Milan",
+      "Rome",
+      "Florence",
       "Lucerne",
       "Innsbruck",
       "Venice",
-      "Florence",
-      "Rome",
-      "Milan",
-      "Paris",
       "Amsterdam",
       "Vienna"
     ],
     "citySlugs": [
-      "paris1n-lyon3n-zurich1n-milan2n-rome1n-florence",
+      "paris",
+      "lyon",
       "zurich",
+      "milan",
+      "rome",
+      "florence",
       "lucerne",
       "innsbruck",
       "venice",
-      "florence",
-      "rome",
-      "milan",
-      "paris",
       "amsterdam",
       "vienna"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 14,
@@ -542935,10 +543005,9 @@
     "slug": "europe-serene-europe-holiday-2026-guided-tour-12n13d",
     "destination": "Paris1N Lyon3N Zurich1N Milan2N Rome1N Florence & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 2 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -542946,7 +543015,6 @@
       "Netherlands"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -542954,30 +543022,30 @@
       "netherlands"
     ],
     "coveredCities": [
-      "Paris1N Lyon3N Zurich1N Milan2N Rome1N Florence",
+      "Paris",
+      "Lyon",
       "Zurich",
+      "Milan",
+      "Rome",
+      "Florence",
       "Lucerne",
       "Innsbruck",
       "Venice",
-      "Florence",
-      "Rome",
-      "Milan",
-      "Paris",
       "Amsterdam"
     ],
     "citySlugs": [
-      "paris1n-lyon3n-zurich1n-milan2n-rome1n-florence",
+      "paris",
+      "lyon",
       "zurich",
+      "milan",
+      "rome",
+      "florence",
       "lucerne",
       "innsbruck",
       "venice",
-      "florence",
-      "rome",
-      "milan",
-      "paris",
       "amsterdam"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 13,
@@ -543289,45 +543357,41 @@
     "slug": "europe-amazing-italy-with-eastern-europe-2026-guided-tour-10n11d",
     "destination": "Rome1N Florence1N Venice1N Salzburg2N Vienna & Venice & Florence + More",
     "destinationSlug": "europe",
-    "state": "Europe & Italy & Czech Republic + More",
-    "stateSlug": "europe",
+    "state": "Italy & Czech Republic & Austria + 1 More",
+    "stateSlug": "italy",
     "coveredStates": [
-      "Europe",
       "Italy",
       "Czech Republic",
       "Austria",
       "Switzerland"
     ],
     "coveredStateSlugs": [
-      "europe",
       "italy",
       "czech-republic",
       "austria",
       "switzerland"
     ],
     "coveredCities": [
-      "Rome1N Florence1N Venice1N Salzburg2N Vienna",
-      "Venice",
-      "Florence",
       "Rome",
+      "Florence",
+      "Venice",
+      "Salzburg",
+      "Vienna",
       "Milan",
       "Prague",
-      "Vienna",
-      "Salzburg",
       "Zurich"
     ],
     "citySlugs": [
-      "rome1n-florence1n-venice1n-salzburg2n-vienna",
-      "venice",
-      "florence",
       "rome",
+      "florence",
+      "venice",
+      "salzburg",
+      "vienna",
       "milan",
       "prague",
-      "vienna",
-      "salzburg",
       "zurich"
     ],
-    "country": "Europe & Italy & Czech Republic + More",
+    "country": "Italy & Czech Republic & Austria + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 11,
@@ -543849,39 +543913,41 @@
     "slug": "europe-perfect-italy-austria-with-budapest-2026-guided-tour-8n9d",
     "destination": "Rome1N Florence1N Venice1N Salzburg2N Vienna & Budapest & Venice + More",
     "destinationSlug": "europe",
-    "state": "Europe & Hungary & Italy + More",
-    "stateSlug": "europe",
+    "state": "Hungary & Italy & Switzerland + 1 More",
+    "stateSlug": "hungary",
     "coveredStates": [
-      "Europe",
       "Hungary",
       "Italy",
-      "Switzerland"
+      "Switzerland",
+      "Austria"
     ],
     "coveredStateSlugs": [
-      "europe",
       "hungary",
       "italy",
-      "switzerland"
+      "switzerland",
+      "austria"
     ],
     "coveredCities": [
-      "Rome1N Florence1N Venice1N Salzburg2N Vienna",
-      "Budapest",
-      "Venice",
-      "Florence",
       "Rome",
+      "Florence",
+      "Venice",
+      "Salzburg",
+      "Vienna",
+      "Budapest",
       "Milan",
       "Zurich"
     ],
     "citySlugs": [
-      "rome1n-florence1n-venice1n-salzburg2n-vienna",
-      "budapest",
-      "venice",
-      "florence",
       "rome",
+      "florence",
+      "venice",
+      "salzburg",
+      "vienna",
+      "budapest",
       "milan",
       "zurich"
     ],
-    "country": "Europe & Hungary & Italy + More",
+    "country": "Hungary & Italy & Switzerland + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 9,
@@ -544115,10 +544181,9 @@
     "slug": "europe-the-italian-affair-2026-guided-tour-13n14d",
     "destination": "Rome1N Florence1N Venice1N Salzburg2N Vienna & Venice & Florence + More",
     "destinationSlug": "europe",
-    "state": "Europe & Italy & Switzerland + More",
-    "stateSlug": "europe",
+    "state": "Italy & Switzerland & Austria + 3 More",
+    "stateSlug": "italy",
     "coveredStates": [
-      "Europe",
       "Italy",
       "Switzerland",
       "Austria",
@@ -544127,7 +544192,6 @@
       "Czech Republic"
     ],
     "coveredStateSlugs": [
-      "europe",
       "italy",
       "switzerland",
       "austria",
@@ -544136,34 +544200,34 @@
       "czech-republic"
     ],
     "coveredCities": [
-      "Rome1N Florence1N Venice1N Salzburg2N Vienna",
-      "Venice",
-      "Florence",
       "Rome",
+      "Florence",
+      "Venice",
+      "Salzburg",
+      "Vienna",
       "Milan",
       "Zurich",
       "Lucerne",
       "Innsbruck",
       "Paris",
       "Amsterdam",
-      "Vienna",
       "Prague"
     ],
     "citySlugs": [
-      "rome1n-florence1n-venice1n-salzburg2n-vienna",
-      "venice",
-      "florence",
       "rome",
+      "florence",
+      "venice",
+      "salzburg",
+      "vienna",
       "milan",
       "zurich",
       "lucerne",
       "innsbruck",
       "paris",
       "amsterdam",
-      "vienna",
       "prague"
     ],
-    "country": "Europe & Italy & Switzerland + More",
+    "country": "Italy & Switzerland & Austria + 3 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 14,
@@ -544502,10 +544566,9 @@
     "slug": "europe-europe-explorer-2026-guided-tour-15n16d",
     "destination": "Paris1N Lyon3N Zurich1N Milan2N Rome1N Florence & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy + 4 More",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy",
@@ -544515,7 +544578,6 @@
       "Germany"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy",
@@ -544525,36 +544587,36 @@
       "germany"
     ],
     "coveredCities": [
-      "Paris1N Lyon3N Zurich1N Milan2N Rome1N Florence",
+      "Paris",
+      "Lyon",
       "Zurich",
+      "Milan",
+      "Rome",
+      "Florence",
       "Lucerne",
       "Innsbruck",
       "Venice",
-      "Florence",
-      "Rome",
-      "Milan",
-      "Paris",
       "Amsterdam",
       "Vienna",
       "Prague",
       "Frankfurt"
     ],
     "citySlugs": [
-      "paris1n-lyon3n-zurich1n-milan2n-rome1n-florence",
+      "paris",
+      "lyon",
       "zurich",
+      "milan",
+      "rome",
+      "florence",
       "lucerne",
       "innsbruck",
       "venice",
-      "florence",
-      "rome",
-      "milan",
-      "paris",
       "amsterdam",
       "vienna",
       "prague",
       "frankfurt"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy + 4 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 16,
@@ -544929,24 +544991,27 @@
     "slug": "europe-madrid-to-rome-explorer-2026-guided-tour-10n11d",
     "destination": "Madrid1N Barcelona1N Girona-Costa Brava1N Chambery & Venice & Florence + More",
     "destinationSlug": "europe",
-    "state": "Europe & Italy & Switzerland + More",
-    "stateSlug": "europe",
+    "state": "Italy & Switzerland & France + 2 More",
+    "stateSlug": "italy",
     "coveredStates": [
-      "Europe",
       "Italy",
       "Switzerland",
       "France",
-      "Austria"
+      "Austria",
+      "Spain"
     ],
     "coveredStateSlugs": [
-      "europe",
       "italy",
       "switzerland",
       "france",
-      "austria"
+      "austria",
+      "spain"
     ],
     "coveredCities": [
-      "Madrid1N Barcelona1N Girona-Costa Brava1N Chambery",
+      "Madrid",
+      "Barcelona",
+      "Girona-Costa Brava",
+      "Chambery",
       "Venice",
       "Florence",
       "Rome",
@@ -544957,7 +545022,10 @@
       "Innsbruck"
     ],
     "citySlugs": [
-      "madrid1n-barcelona1n-girona-costa-brava1n-chambery",
+      "madrid",
+      "barcelona",
+      "girona-costa-brava",
+      "chambery",
       "venice",
       "florence",
       "rome",
@@ -544967,7 +545035,7 @@
       "lucerne",
       "innsbruck"
     ],
-    "country": "Europe & Italy & Switzerland + More",
+    "country": "Italy & Switzerland & France + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 11,
@@ -545244,7 +545312,7 @@
     "destination": "Rome & Florence & Venice + More",
     "destinationSlug": "europe",
     "state": "Italy & Switzerland",
-    "stateSlug": "europe",
+    "stateSlug": "italy",
     "coveredStates": [
       "Italy",
       "Switzerland"
@@ -545451,41 +545519,41 @@
     "slug": "europe-passion-for-love-in-italy-and-compania-2026-guided-tour-10n11d",
     "destination": "Rome1N Florence2N Venice1N Perugia1N Naples & Venice & Florence + More",
     "destinationSlug": "europe",
-    "state": "Europe & Italy & Switzerland + More",
-    "stateSlug": "europe",
+    "state": "Italy & Switzerland & Austria",
+    "stateSlug": "italy",
     "coveredStates": [
-      "Europe",
       "Italy",
       "Switzerland",
       "Austria"
     ],
     "coveredStateSlugs": [
-      "europe",
       "italy",
       "switzerland",
       "austria"
     ],
     "coveredCities": [
-      "Rome1N Florence2N Venice1N Perugia1N Naples",
-      "Venice",
-      "Florence",
       "Rome",
+      "Florence",
+      "Venice",
+      "Perugia",
+      "Naples",
       "Milan",
       "Zurich",
       "Lucerne",
       "Innsbruck"
     ],
     "citySlugs": [
-      "rome1n-florence2n-venice1n-perugia1n-naples",
-      "venice",
-      "florence",
       "rome",
+      "florence",
+      "venice",
+      "perugia",
+      "naples",
       "milan",
       "zurich",
       "lucerne",
       "innsbruck"
     ],
-    "country": "Europe & Italy & Switzerland + More",
+    "country": "Italy & Switzerland & Austria",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 11,
@@ -545756,7 +545824,7 @@
     "destination": "Rome & Florence & Venice + More",
     "destinationSlug": "europe",
     "state": "Italy & Switzerland & France",
-    "stateSlug": "europe",
+    "stateSlug": "italy",
     "coveredStates": [
       "Italy",
       "Switzerland",
@@ -546018,41 +546086,41 @@
     "slug": "europe-treasures-of-itali-treasures-2026-guided-tout-10n11d",
     "destination": "Rome1N Florence1N Genoa1N Milan1N Verona & Zurich & Lucerne + More",
     "destinationSlug": "europe",
-    "state": "Europe & Switzerland & Austria + More",
-    "stateSlug": "europe",
+    "state": "Switzerland & Austria & Italy",
+    "stateSlug": "switzerland",
     "coveredStates": [
-      "Europe",
       "Switzerland",
       "Austria",
       "Italy"
     ],
     "coveredStateSlugs": [
-      "europe",
       "switzerland",
       "austria",
       "italy"
     ],
     "coveredCities": [
-      "Rome1N Florence1N Genoa1N Milan1N Verona",
+      "Rome",
+      "Florence",
+      "Genoa",
+      "Milan",
+      "Verona",
       "Zurich",
       "Lucerne",
       "Innsbruck",
-      "Venice",
-      "Florence",
-      "Rome",
-      "Milan"
+      "Venice"
     ],
     "citySlugs": [
-      "rome1n-florence1n-genoa1n-milan1n-verona",
+      "rome",
+      "florence",
+      "genoa",
+      "milan",
+      "verona",
       "zurich",
       "lucerne",
       "innsbruck",
-      "venice",
-      "florence",
-      "rome",
-      "milan"
+      "venice"
     ],
-    "country": "Europe & Switzerland & Austria + More",
+    "country": "Switzerland & Austria & Italy",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 11,
@@ -546322,35 +546390,35 @@
     "slug": "europe-dreamy-italy-2026-guided-tour-8n9d",
     "destination": "Rome1N Florence1N Genoa1N Milan1N Verona & Venice & Florence + More",
     "destinationSlug": "europe",
-    "state": "Europe & Italy & Switzerland",
-    "stateSlug": "europe",
+    "state": "Italy & Switzerland",
+    "stateSlug": "italy",
     "coveredStates": [
-      "Europe",
       "Italy",
       "Switzerland"
     ],
     "coveredStateSlugs": [
-      "europe",
       "italy",
       "switzerland"
     ],
     "coveredCities": [
-      "Rome1N Florence1N Genoa1N Milan1N Verona",
-      "Venice",
-      "Florence",
       "Rome",
+      "Florence",
+      "Genoa",
       "Milan",
+      "Verona",
+      "Venice",
       "Zurich"
     ],
     "citySlugs": [
-      "rome1n-florence1n-genoa1n-milan1n-verona",
-      "venice",
-      "florence",
       "rome",
+      "florence",
+      "genoa",
       "milan",
+      "verona",
+      "venice",
       "zurich"
     ],
-    "country": "Europe & Italy & Switzerland",
+    "country": "Italy & Switzerland",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 9,
@@ -547551,7 +547619,7 @@
     "destination": "Amsterdam & Brussels & Paris",
     "destinationSlug": "europe",
     "state": "Netherlands & Belgium & France",
-    "stateSlug": "europe",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "Belgium",
@@ -547753,7 +547821,7 @@
     "destination": "Paris & Brussels & Amsterdam",
     "destinationSlug": "europe",
     "state": "France & Belgium & Netherlands",
-    "stateSlug": "europe",
+    "stateSlug": "france",
     "coveredStates": [
       "France",
       "Belgium",
@@ -549101,7 +549169,7 @@
     "destination": "Amsterdam & Brussels & Paris",
     "destinationSlug": "europe",
     "state": "Netherlands & Belgium & France",
-    "stateSlug": "europe",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "Belgium",
@@ -549305,7 +549373,7 @@
     "destination": "Amsterdam & Brussels & Paris",
     "destinationSlug": "europe",
     "state": "Netherlands & Belgium & France",
-    "stateSlug": "europe",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "Belgium",
@@ -549508,8 +549576,8 @@
     "slug": "europe-europe-explorer-2027-guided-tour-15n16d",
     "destination": "Paris & Lyon & Zurich + More",
     "destinationSlug": "europe",
-    "state": "France & Switzerland & Italy + More",
-    "stateSlug": "europe",
+    "state": "France & Switzerland & Italy + 2 More",
+    "stateSlug": "france",
     "coveredStates": [
       "France",
       "Switzerland",
@@ -549548,7 +549616,7 @@
       "venice",
       "amsterdam"
     ],
-    "country": "France & Switzerland & Italy + More",
+    "country": "France & Switzerland & Italy + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 16,
@@ -549905,8 +549973,8 @@
     "slug": "europe-eastern-capita-swiss-wonders-2026-guided-tour-11n12d",
     "destination": "Vienna & Budapest & Prague + More",
     "destinationSlug": "europe",
-    "state": "Austria & Hungary & Czech Republic + More",
-    "stateSlug": "europe",
+    "state": "Austria & Hungary & Czech Republic + 3 More",
+    "stateSlug": "austria",
     "coveredStates": [
       "Austria",
       "Hungary",
@@ -549943,7 +550011,7 @@
       "frankfurt",
       "amsterdam"
     ],
-    "country": "Austria & Hungary & Czech Republic + More",
+    "country": "Austria & Hungary & Czech Republic + 3 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 12,
@@ -550228,8 +550296,8 @@
     "slug": "europe-best-of-eastern-western-europe-2026-guided-tour-10n11d",
     "destination": "Vienna & Budapest & Prague + More",
     "destinationSlug": "europe",
-    "state": "Austria & Hungary & Czech Republic + More",
-    "stateSlug": "europe",
+    "state": "Austria & Hungary & Czech Republic + 3 More",
+    "stateSlug": "austria",
     "coveredStates": [
       "Austria",
       "Hungary",
@@ -550264,7 +550332,7 @@
       "salzburg",
       "zurich"
     ],
-    "country": "Austria & Hungary & Czech Republic + More",
+    "country": "Austria & Hungary & Czech Republic + 3 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 11,
@@ -550744,7 +550812,7 @@
     "destination": "Amsterdam & Paris",
     "destinationSlug": "europe",
     "state": "Netherlands & France",
-    "stateSlug": "europe",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "France"
@@ -550936,7 +551004,7 @@
     "destination": "Amsterdam & Paris",
     "destinationSlug": "europe",
     "state": "Netherlands & France",
-    "stateSlug": "europe",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "France"
@@ -551112,8 +551180,8 @@
     "slug": "europe-london-madrid-2026-guided-tour-12n13d",
     "destination": "London & Paris & Tours + More",
     "destinationSlug": "europe",
-    "state": "United Kingdom & France & Andorra",
-    "stateSlug": "europe",
+    "state": "United Kingdom & France & Andorra + 3 More",
+    "stateSlug": "united-kingdom",
     "coveredStates": [
       "United Kingdom",
       "France",
@@ -551152,7 +551220,7 @@
       "lisbon",
       "dublin"
     ],
-    "country": "United Kingdom & France & Andorra",
+    "country": "United Kingdom & France & Andorra + 3 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 13,
@@ -551659,7 +551727,7 @@
     "destination": "Rome & Florence & Venice + More",
     "destinationSlug": "europe",
     "state": "Italy & Switzerland & France",
-    "stateSlug": "europe",
+    "stateSlug": "italy",
     "coveredStates": [
       "Italy",
       "Switzerland",
@@ -551937,7 +552005,7 @@
     "destination": "Zurich & Paris",
     "destinationSlug": "europe",
     "state": "Switzerland & France",
-    "stateSlug": "europe",
+    "stateSlug": "switzerland",
     "coveredStates": [
       "Switzerland",
       "France"
@@ -552128,8 +552196,8 @@
     "slug": "europe-exciting-europe-holiday-reloaded-2026-guided-tour-8n9d",
     "destination": "Prague & Frankfurt & Amsterdam + More",
     "destinationSlug": "europe",
-    "state": "Czech Republic & Germany & Netherlands + More",
-    "stateSlug": "europe",
+    "state": "Czech Republic & Germany & Netherlands + 1 More",
+    "stateSlug": "czech-republic",
     "coveredStates": [
       "Czech Republic",
       "Germany",
@@ -552154,7 +552222,7 @@
       "amsterdam",
       "paris"
     ],
-    "country": "Czech Republic & Germany & Netherlands + More",
+    "country": "Czech Republic & Germany & Netherlands + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 9,
@@ -552370,8 +552438,8 @@
     "slug": "europe-exciting-europe-holiday-2026-guided-tour-7n8d",
     "destination": "Prague & Frankfurt & Amsterdam + More",
     "destinationSlug": "europe",
-    "state": "Czech Republic & Germany & Netherlands + More",
-    "stateSlug": "europe",
+    "state": "Czech Republic & Germany & Netherlands + 1 More",
+    "stateSlug": "czech-republic",
     "coveredStates": [
       "Czech Republic",
       "Germany",
@@ -552396,7 +552464,7 @@
       "amsterdam",
       "paris"
     ],
-    "country": "Czech Republic & Germany & Netherlands + More",
+    "country": "Czech Republic & Germany & Netherlands + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 8,
@@ -552984,8 +553052,8 @@
     "slug": "europe-exciting-europe-holiday-2027-guided-tour-7n8d",
     "destination": "Prague & Frankfurt & Amsterdam + More",
     "destinationSlug": "europe",
-    "state": "Czech Republic & Germany & Netherlands + More",
-    "stateSlug": "europe",
+    "state": "Czech Republic & Germany & Netherlands + 1 More",
+    "stateSlug": "czech-republic",
     "coveredStates": [
       "Czech Republic",
       "Germany",
@@ -553010,7 +553078,7 @@
       "amsterdam",
       "paris"
     ],
-    "country": "Czech Republic & Germany & Netherlands + More",
+    "country": "Czech Republic & Germany & Netherlands + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 8,
@@ -553212,7 +553280,7 @@
     "destination": "Amsterdam & Paris",
     "destinationSlug": "europe",
     "state": "Netherlands & France",
-    "stateSlug": "europe",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "France"
@@ -553405,7 +553473,7 @@
     "destination": "Amsterdam & Brussels & Paris",
     "destinationSlug": "europe",
     "state": "Netherlands & Belgium & France",
-    "stateSlug": "europe",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "Belgium",
@@ -556242,8 +556310,8 @@
     "slug": "united-kingdom-discover-the-united-kingdom-and-ireland-2027-guided-tour-10n11d",
     "destination": "Dublin & Cork & Limerick + More",
     "destinationSlug": "united-kingdom",
-    "state": "Ireland & United Kingdom & France & Portugal",
-    "stateSlug": "united-kingdom",
+    "state": "Ireland & United Kingdom & France + 1 More",
+    "stateSlug": "ireland",
     "coveredStates": [
       "Ireland",
       "United Kingdom",
@@ -556276,7 +556344,7 @@
       "paris",
       "lisbon"
     ],
-    "country": "Ireland & United Kingdom & France & Portugal",
+    "country": "Ireland & United Kingdom & France + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 11,
@@ -558822,7 +558890,7 @@
     "destination": "Dublin & Belfast",
     "destinationSlug": "united-kingdom",
     "state": "Ireland & United Kingdom",
-    "stateSlug": "united-kingdom",
+    "stateSlug": "ireland",
     "coveredStates": [
       "Ireland",
       "United Kingdom"
@@ -560005,7 +560073,7 @@
     "slug": "portugal-grand-spain-portugal-journey-2026-guided-tour-14n15d",
     "destination": "Lisbon & Albufeira & Evora + More",
     "destinationSlug": "portugal",
-    "state": "Portugal & Spain & France",
+    "state": "Portugal & Spain & France + 3 More",
     "stateSlug": "portugal",
     "coveredStates": [
       "Portugal",
@@ -560053,7 +560121,7 @@
       "dublin",
       "zurich"
     ],
-    "country": "Portugal & Spain & France",
+    "country": "Portugal & Spain & France + 3 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 15,
@@ -560574,7 +560642,7 @@
     "destination": "Barcelona & Valencia & Granada + More",
     "destinationSlug": "portugal",
     "state": "Spain & Portugal & France",
-    "stateSlug": "portugal",
+    "stateSlug": "spain",
     "coveredStates": [
       "Spain",
       "Portugal",
@@ -562639,8 +562707,8 @@
     "slug": "europe-epic-iberian-trail-2026-guided-tour-12n13d",
     "destination": "Madrid & Barcelona & Valencia + More",
     "destinationSlug": "europe",
-    "state": "Spain & Portugal & Czech Republic + More",
-    "stateSlug": "europe",
+    "state": "Spain & Portugal & Czech Republic + 1 More",
+    "stateSlug": "spain",
     "coveredStates": [
       "Spain",
       "Portugal",
@@ -562673,7 +562741,7 @@
       "prague",
       "vienna"
     ],
-    "country": "Spain & Portugal & Czech Republic + More",
+    "country": "Spain & Portugal & Czech Republic + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 13,
@@ -563592,7 +563660,7 @@
     "destination": "Madrid & Barcelona & Valencia + More",
     "destinationSlug": "europe",
     "state": "Spain & Czech Republic & Austria",
-    "stateSlug": "europe",
+    "stateSlug": "spain",
     "coveredStates": [
       "Spain",
       "Czech Republic",
@@ -565895,11 +565963,11 @@
     "slug": "balkans-classic-balkans-tour-2026-guided-tour-9n10d",
     "destination": "Zagreb & Sarajevo & Dubrovnik + More",
     "destinationSlug": "balkans",
-    "state": "Balkans & Croatia",
-    "stateSlug": "balkans",
+    "state": "Croatia & Bosnia and Herzegovina & Albania + 4 More",
+    "stateSlug": "croatia",
     "coveredStates": [
       "Croatia",
-      "Bosnia",
+      "Bosnia and Herzegovina",
       "Albania",
       "North Macedonia",
       "Hungary",
@@ -565908,9 +565976,9 @@
     ],
     "coveredStateSlugs": [
       "croatia",
-      "balkans",
-      "balkans",
-      "balkans",
+      "bosnia",
+      "albania",
+      "north-macedonia",
       "hungary",
       "czech-republic",
       "austria"
@@ -565935,7 +566003,7 @@
       "prague",
       "vienna"
     ],
-    "country": "Balkans & Croatia",
+    "country": "Croatia & Bosnia and Herzegovina & Albania + 4 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 10,
@@ -566654,7 +566722,7 @@
     "destination": "Istanbul & Athens",
     "destinationSlug": "greece",
     "state": "Turkey & Greece",
-    "stateSlug": "greece",
+    "stateSlug": "turkey",
     "coveredStates": [
       "Turkey",
       "Greece"
@@ -566846,7 +566914,7 @@
     "destination": "Istanbul & Santorini & Athens",
     "destinationSlug": "greece",
     "state": "Turkey & Greece",
-    "stateSlug": "greece",
+    "stateSlug": "turkey",
     "coveredStates": [
       "Turkey",
       "Greece"
@@ -567350,7 +567418,7 @@
     "destination": "Vienna & Munich & Prague",
     "destinationSlug": "europe",
     "state": "Austria & Germany & Czech Republic",
-    "stateSlug": "europe",
+    "stateSlug": "austria",
     "coveredStates": [
       "Austria",
       "Germany",
@@ -567551,8 +567619,8 @@
     "slug": "europe-european-grandeur-2027-guided-tour-11n12d",
     "destination": "Rome & Florence & Venice + More",
     "destinationSlug": "europe",
-    "state": "Italy & Austria & Hungary + More",
-    "stateSlug": "europe",
+    "state": "Italy & Austria & Hungary + 2 More",
+    "stateSlug": "italy",
     "coveredStates": [
       "Italy",
       "Austria",
@@ -567589,7 +567657,7 @@
       "innsbruck",
       "munich"
     ],
-    "country": "Italy & Austria & Hungary + More",
+    "country": "Italy & Austria & Hungary + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 12,
@@ -567881,7 +567949,7 @@
     "destination": "Prague & Frankfurt & Amsterdam",
     "destinationSlug": "europe",
     "state": "Czech Republic & Germany & Netherlands",
-    "stateSlug": "europe",
+    "stateSlug": "czech-republic",
     "coveredStates": [
       "Czech Republic",
       "Germany",
@@ -568067,8 +568135,8 @@
     "slug": "europe-piece-of-europe-2027-guided-tour-6n7d",
     "destination": "Vienna & Budapest & Prague + More",
     "destinationSlug": "europe",
-    "state": "Austria & Hungary & Czech Republic + More",
-    "stateSlug": "europe",
+    "state": "Austria & Hungary & Czech Republic + 1 More",
+    "stateSlug": "austria",
     "coveredStates": [
       "Austria",
       "Hungary",
@@ -568093,7 +568161,7 @@
       "prague",
       "frankfurt"
     ],
-    "country": "Austria & Hungary & Czech Republic + More",
+    "country": "Austria & Hungary & Czech Republic + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 7,
@@ -568279,15 +568347,17 @@
     "slug": "germany-explore-amsterdam-berlin-prague-2027-guided-tour-4n5d",
     "destination": "Berlin & Prague",
     "destinationSlug": "germany",
-    "state": "Germany & Czech Republic",
+    "state": "Germany & Czech Republic & Netherlands",
     "stateSlug": "germany",
     "coveredStates": [
       "Germany",
-      "Czech Republic"
+      "Czech Republic",
+      "Netherlands"
     ],
     "coveredStateSlugs": [
       "germany",
-      "czech-republic"
+      "czech-republic",
+      "netherlands"
     ],
     "coveredCities": [
       "Berlin",
@@ -568297,7 +568367,7 @@
       "berlin",
       "prague"
     ],
-    "country": "Germany & Czech Republic",
+    "country": "Germany & Czech Republic & Netherlands",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 5,
@@ -568603,8 +568673,8 @@
     "slug": "europe-from-amsterdam-to-budapest-2027-guided-tour-11n12d",
     "destination": "Amsterdam & Berlin & Prague + More",
     "destinationSlug": "europe",
-    "state": "Netherlands & Germany & Czech Republic + More",
-    "stateSlug": "europe",
+    "state": "Netherlands & Germany & Czech Republic + 2 More",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "Germany",
@@ -568639,7 +568709,7 @@
       "budapest",
       "munich"
     ],
-    "country": "Netherlands & Germany & Czech Republic + More",
+    "country": "Netherlands & Germany & Czech Republic + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 12,
@@ -568924,8 +568994,8 @@
     "slug": "europe-european-symphony-2026-guided-tour-8n9d",
     "destination": "Vienna & Budapest & Prague + More",
     "destinationSlug": "europe",
-    "state": "Austria & Hungary & Czech Republic + More",
-    "stateSlug": "europe",
+    "state": "Austria & Hungary & Czech Republic + 2 More",
+    "stateSlug": "austria",
     "coveredStates": [
       "Austria",
       "Hungary",
@@ -568954,7 +569024,7 @@
       "frankfurt",
       "amsterdam"
     ],
-    "country": "Austria & Hungary & Czech Republic + More",
+    "country": "Austria & Hungary & Czech Republic + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 9,
@@ -569176,8 +569246,8 @@
     "slug": "europe-piece-of-europe-reloaded-2026-guided-tour-7n8d",
     "destination": "Vienna & Budapest & Prague + More",
     "destinationSlug": "europe",
-    "state": "Austria & Hungary & Czech Republic + More",
-    "stateSlug": "europe",
+    "state": "Austria & Hungary & Czech Republic + 1 More",
+    "stateSlug": "austria",
     "coveredStates": [
       "Austria",
       "Hungary",
@@ -569202,7 +569272,7 @@
       "prague",
       "frankfurt"
     ],
-    "country": "Austria & Hungary & Czech Republic + More",
+    "country": "Austria & Hungary & Czech Republic + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 8,
@@ -569403,8 +569473,8 @@
     "slug": "europe-european-symphony-reloaded-2026-guided-tour-9n10d",
     "destination": "Vienna & Budapest & Prague + More",
     "destinationSlug": "europe",
-    "state": "Austria & Hungary & Czech Republic + More",
-    "stateSlug": "europe",
+    "state": "Austria & Hungary & Czech Republic + 2 More",
+    "stateSlug": "austria",
     "coveredStates": [
       "Austria",
       "Hungary",
@@ -569433,7 +569503,7 @@
       "frankfurt",
       "amsterdam"
     ],
-    "country": "Austria & Hungary & Czech Republic + More",
+    "country": "Austria & Hungary & Czech Republic + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 10,
@@ -569832,8 +569902,8 @@
     "slug": "europe-european-grandeur-2026-guided-tour-11n12d",
     "destination": "Rome & Florence & Venice + More",
     "destinationSlug": "europe",
-    "state": "Italy & Austria & Hungary + More",
-    "stateSlug": "europe",
+    "state": "Italy & Austria & Hungary + 2 More",
+    "stateSlug": "italy",
     "coveredStates": [
       "Italy",
       "Austria",
@@ -569870,7 +569940,7 @@
       "innsbruck",
       "munich"
     ],
-    "country": "Italy & Austria & Hungary + More",
+    "country": "Italy & Austria & Hungary + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 12,
@@ -570161,8 +570231,8 @@
     "slug": "europe-piece-of-europe-2026-guided-tour-6n7d",
     "destination": "Vienna & Budapest & Prague + More",
     "destinationSlug": "europe",
-    "state": "Austria & Hungary & Czech Republic + More",
-    "stateSlug": "europe",
+    "state": "Austria & Hungary & Czech Republic + 1 More",
+    "stateSlug": "austria",
     "coveredStates": [
       "Austria",
       "Hungary",
@@ -570187,7 +570257,7 @@
       "prague",
       "frankfurt"
     ],
-    "country": "Austria & Hungary & Czech Republic + More",
+    "country": "Austria & Hungary & Czech Republic + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 7,
@@ -570373,8 +570443,8 @@
     "slug": "europe-capital-cities-of-europe-2026-guided-tour-9n10d",
     "destination": "Berlin & Prague & Innsbruck + More",
     "destinationSlug": "europe",
-    "state": "Germany & Czech Republic & Austria + More",
-    "stateSlug": "europe",
+    "state": "Germany & Czech Republic & Austria + 1 More",
+    "stateSlug": "germany",
     "coveredStates": [
       "Germany",
       "Czech Republic",
@@ -570403,7 +570473,7 @@
       "vienna",
       "budapest"
     ],
-    "country": "Germany & Czech Republic & Austria + More",
+    "country": "Germany & Czech Republic & Austria + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 10,
@@ -570647,7 +570717,7 @@
     "destination": "Amsterdam & Berlin & Prague",
     "destinationSlug": "europe",
     "state": "Netherlands & Germany & Czech Republic",
-    "stateSlug": "europe",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "Germany",
@@ -570849,7 +570919,7 @@
     "destination": "Berlin & Prague & Innsbruck + More",
     "destinationSlug": "europe",
     "state": "Germany & Czech Republic & Austria",
-    "stateSlug": "europe",
+    "stateSlug": "germany",
     "coveredStates": [
       "Germany",
       "Czech Republic",
@@ -572327,8 +572397,8 @@
     "slug": "europe-european-symphony-2027-guided-tour-8n9d",
     "destination": "Vienna & Budapest & Prague + More",
     "destinationSlug": "europe",
-    "state": "Austria & Hungary & Czech Republic + More",
-    "stateSlug": "europe",
+    "state": "Austria & Hungary & Czech Republic + 2 More",
+    "stateSlug": "austria",
     "coveredStates": [
       "Austria",
       "Hungary",
@@ -572357,7 +572427,7 @@
       "frankfurt",
       "amsterdam"
     ],
-    "country": "Austria & Hungary & Czech Republic + More",
+    "country": "Austria & Hungary & Czech Republic + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 9,
@@ -572579,8 +572649,8 @@
     "slug": "europe-frankfurt-to-budapest-2026-guided-tour-12n13d",
     "destination": "Frankfurt & Amsterdam & Berlin + More",
     "destinationSlug": "europe",
-    "state": "Germany & Netherlands & Czech Republic + More",
-    "stateSlug": "europe",
+    "state": "Germany & Netherlands & Czech Republic + 2 More",
+    "stateSlug": "germany",
     "coveredStates": [
       "Germany",
       "Netherlands",
@@ -572617,7 +572687,7 @@
       "salzburg",
       "munich"
     ],
-    "country": "Germany & Netherlands & Czech Republic + More",
+    "country": "Germany & Netherlands & Czech Republic + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 13,
@@ -572924,7 +572994,7 @@
     "destination": "Amsterdam & Berlin & Prague",
     "destinationSlug": "europe",
     "state": "Netherlands & Germany & Czech Republic",
-    "stateSlug": "europe",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "Germany",
@@ -573141,7 +573211,7 @@
     "destination": "Amsterdam & Berlin & Prague",
     "destinationSlug": "europe",
     "state": "Netherlands & Germany & Czech Republic",
-    "stateSlug": "europe",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "Germany",
@@ -573342,8 +573412,8 @@
     "slug": "europe-from-amsterdam-to-vienna-2027-guided-tour-10n11d",
     "destination": "Amsterdam & Berlin & Prague + More",
     "destinationSlug": "europe",
-    "state": "Netherlands & Germany & Czech Republic + More",
-    "stateSlug": "europe",
+    "state": "Netherlands & Germany & Czech Republic + 2 More",
+    "stateSlug": "netherlands",
     "coveredStates": [
       "Netherlands",
       "Germany",
@@ -573376,7 +573446,7 @@
       "vienna",
       "budapest"
     ],
-    "country": "Netherlands & Germany & Czech Republic + More",
+    "country": "Netherlands & Germany & Czech Republic + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 11,
@@ -573641,7 +573711,7 @@
     "destination": "Prague & Frankfurt & Amsterdam",
     "destinationSlug": "europe",
     "state": "Czech Republic & Germany & Netherlands",
-    "stateSlug": "europe",
+    "stateSlug": "czech-republic",
     "coveredStates": [
       "Czech Republic",
       "Germany",
@@ -573843,7 +573913,7 @@
     "destination": "Prague & Frankfurt & Amsterdam",
     "destinationSlug": "europe",
     "state": "Czech Republic & Germany & Netherlands",
-    "stateSlug": "europe",
+    "stateSlug": "czech-republic",
     "coveredStates": [
       "Czech Republic",
       "Germany",
@@ -574182,7 +574252,7 @@
     "destination": "Oslo & Tromso & Kiruna + More",
     "destinationSlug": "scandinavia",
     "state": "Norway & Sweden & Finland",
-    "stateSlug": "scandinavia",
+    "stateSlug": "norway",
     "coveredStates": [
       "Norway",
       "Sweden",
@@ -574501,7 +574571,7 @@
     "destination": "Helsinki & Rovaniemi & Kiruna + More",
     "destinationSlug": "scandinavia",
     "state": "Finland & Sweden & Norway",
-    "stateSlug": "scandinavia",
+    "stateSlug": "finland",
     "coveredStates": [
       "Finland",
       "Sweden",
@@ -574743,8 +574813,8 @@
     "slug": "scandinavia-scandinavian-summers-group-tour-summer-2027-11n12d",
     "destination": "Copenhagen & Voss & Bergen + More",
     "destinationSlug": "scandinavia",
-    "state": "Denmark & Norway & Finland + More",
-    "stateSlug": "scandinavia",
+    "state": "Denmark & Norway & Finland + 2 More",
+    "stateSlug": "denmark",
     "coveredStates": [
       "Denmark",
       "Norway",
@@ -574781,7 +574851,7 @@
       "rovaniemi",
       "reykjavik"
     ],
-    "country": "Denmark & Norway & Finland + More",
+    "country": "Denmark & Norway & Finland + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 12,
@@ -575074,8 +575144,8 @@
     "slug": "scandinavia-scandinavian-serenity-2026-guided-tour-11n12d",
     "destination": "Copenhagen & Aarhus & Stavanger + More",
     "destinationSlug": "scandinavia",
-    "state": "Denmark & Norway & Sweden + More",
-    "stateSlug": "scandinavia",
+    "state": "Denmark & Norway & Sweden + 2 More",
+    "stateSlug": "denmark",
     "coveredStates": [
       "Denmark",
       "Norway",
@@ -575112,7 +575182,7 @@
       "rovaniemi",
       "reykjavik"
     ],
-    "country": "Denmark & Norway & Sweden + More",
+    "country": "Denmark & Norway & Sweden + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 12,
@@ -575403,8 +575473,8 @@
     "slug": "scandinavia-nordic-wanderer-2026-guided-tour-9n10d",
     "destination": "Copenhagen & Aarhus & Stavanger + More",
     "destinationSlug": "scandinavia",
-    "state": "Denmark & Norway & Sweden + More",
-    "stateSlug": "scandinavia",
+    "state": "Denmark & Norway & Sweden + 2 More",
+    "stateSlug": "denmark",
     "coveredStates": [
       "Denmark",
       "Norway",
@@ -575441,7 +575511,7 @@
       "rovaniemi",
       "reykjavik"
     ],
-    "country": "Denmark & Norway & Sweden + More",
+    "country": "Denmark & Norway & Sweden + 2 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 10,
@@ -575703,7 +575773,7 @@
     "destination": "Stockholm & Turku & Helsinki + More",
     "destinationSlug": "scandinavia",
     "state": "Sweden & Finland & Estonia",
-    "stateSlug": "scandinavia",
+    "stateSlug": "sweden",
     "coveredStates": [
       "Sweden",
       "Finland",
@@ -576065,7 +576135,7 @@
     "destination": "Copenhagen & Stockholm & Oslo + More",
     "destinationSlug": "scandinavia",
     "state": "Denmark & Sweden & Norway",
-    "stateSlug": "scandinavia",
+    "stateSlug": "denmark",
     "coveredStates": [
       "Denmark",
       "Sweden",
@@ -576305,7 +576375,7 @@
     "destination": "Oslo & Stockholm & Copenhagen",
     "destinationSlug": "scandinavia",
     "state": "Norway & Sweden & Denmark",
-    "stateSlug": "scandinavia",
+    "stateSlug": "norway",
     "coveredStates": [
       "Norway",
       "Sweden",
@@ -576521,8 +576591,8 @@
     "slug": "scandinavia-scenic-scandinavia-helsinki-vacay-8n9d",
     "destination": "Copenhagen & Stockholm & Oslo + More",
     "destinationSlug": "scandinavia",
-    "state": "Denmark & Sweden & Norway + More",
-    "stateSlug": "scandinavia",
+    "state": "Denmark & Sweden & Norway + 1 More",
+    "stateSlug": "denmark",
     "coveredStates": [
       "Denmark",
       "Sweden",
@@ -576547,7 +576617,7 @@
       "oslo",
       "helsinki"
     ],
-    "country": "Denmark & Sweden & Norway + More",
+    "country": "Denmark & Sweden & Norway + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 9,
@@ -576764,7 +576834,7 @@
     "destination": "Oslo & Bergen & Tromso + More",
     "destinationSlug": "scandinavia",
     "state": "Norway & Finland",
-    "stateSlug": "scandinavia",
+    "stateSlug": "norway",
     "coveredStates": [
       "Norway",
       "Finland"
@@ -578244,7 +578314,7 @@
     "destination": "Reykjavik & Akureyri & Myvatn + More",
     "destinationSlug": "scandinavia",
     "state": "Iceland & Sweden",
-    "stateSlug": "scandinavia",
+    "stateSlug": "iceland",
     "coveredStates": [
       "Iceland",
       "Sweden"
@@ -578857,7 +578927,7 @@
     "destination": "Reykjavik & Rovaniemi",
     "destinationSlug": "scandinavia",
     "state": "Iceland & Finland",
-    "stateSlug": "scandinavia",
+    "stateSlug": "iceland",
     "coveredStates": [
       "Iceland",
       "Finland"
@@ -579467,7 +579537,7 @@
     "destination": "Rovaniemi & Tromso & Bergen + More",
     "destinationSlug": "scandinavia",
     "state": "Finland & Norway & Iceland",
-    "stateSlug": "scandinavia",
+    "stateSlug": "finland",
     "coveredStates": [
       "Finland",
       "Norway",
@@ -597251,7 +597321,7 @@
     "destination": "Macau & Hong Kong",
     "destinationSlug": "hong-kong",
     "state": "Macau & Hong Kong",
-    "stateSlug": "hong-kong",
+    "stateSlug": "macau",
     "coveredStates": [
       "Macau",
       "Hong Kong"
@@ -600177,7 +600247,7 @@
     "slug": "south-korea-discovery-japan-with-south-korea-indian-group-tour-11n12d",
     "destination": "Seoul & Osaka & Nagoya + More",
     "destinationSlug": "south-korea",
-    "state": "Japan & South Korea",
+    "state": "South Korea & Japan",
     "stateSlug": "south-korea",
     "coveredStates": [
       "South Korea",
@@ -600199,7 +600269,7 @@
       "nagoya",
       "tokyo"
     ],
-    "country": "Japan & South Korea",
+    "country": "South Korea & Japan",
     "region": "East Asia",
     "isInternational": true,
     "durationDays": 12,
@@ -601156,7 +601226,7 @@
     "slug": "south-korea-delightful-korea-japan-holiday-10n11d",
     "destination": "Seoul & Busan & Osaka + More",
     "destinationSlug": "south-korea",
-    "state": "Japan & South Korea",
+    "state": "South Korea & Japan",
     "stateSlug": "south-korea",
     "coveredStates": [
       "South Korea",
@@ -601180,7 +601250,7 @@
       "hiroshima",
       "tokyo"
     ],
-    "country": "Japan & South Korea",
+    "country": "South Korea & Japan",
     "region": "East Asia",
     "isInternational": true,
     "durationDays": 11,
@@ -605239,7 +605309,7 @@
     "slug": "south-korea-korea-and-japan-with-hiroshima-2027-guided-tour-11n12d",
     "destination": "Seoul & Busan & Daegu + More",
     "destinationSlug": "south-korea",
-    "state": "Japan & South Korea",
+    "state": "South Korea & Japan",
     "stateSlug": "south-korea",
     "coveredStates": [
       "South Korea",
@@ -605267,7 +605337,7 @@
       "osaka",
       "hiroshima"
     ],
-    "country": "Japan & South Korea",
+    "country": "South Korea & Japan",
     "region": "East Asia",
     "isInternational": true,
     "durationDays": 12,
@@ -611936,7 +612006,7 @@
     "slug": "south-korea-wonders-of-korea-japan-2027-guided-tour-9n10d",
     "destination": "Seoul & Busan & Daegu + More",
     "destinationSlug": "south-korea",
-    "state": "Japan & South Korea",
+    "state": "South Korea & Japan",
     "stateSlug": "south-korea",
     "coveredStates": [
       "South Korea",
@@ -611962,7 +612032,7 @@
       "kyoto",
       "osaka"
     ],
-    "country": "Japan & South Korea",
+    "country": "South Korea & Japan",
     "region": "East Asia",
     "isInternational": true,
     "durationDays": 10,
@@ -632766,13 +632836,15 @@
     "slug": "antarctica-falklands-south-georgia-antarctica-grand-odyssey-19n20d",
     "destination": "Ushuaia, Falkland Islands, South Georgia + 1 More",
     "destinationSlug": "antarctica",
-    "state": "Antarctica",
+    "state": "Antarctica & Georgia",
     "stateSlug": "antarctica",
     "coveredStates": [
-      "Antarctica"
+      "Antarctica",
+      "Georgia"
     ],
     "coveredStateSlugs": [
-      "antarctica"
+      "antarctica",
+      "georgia"
     ],
     "coveredCities": [
       "Ushuaia",
@@ -632786,7 +632858,7 @@
       "south-georgia",
       "antarctic-peninsula"
     ],
-    "country": "Antarctica",
+    "country": "Antarctica & Georgia",
     "region": "Antarctica",
     "isInternational": true,
     "durationDays": 20,
@@ -638404,7 +638476,7 @@
     "slug": "brazil-grand-south-america-brazil-argentina-peru-12n13d",
     "destination": "Rio de Janeiro, Iguazu Falls, Buenos Aires + 2 More",
     "destinationSlug": "brazil",
-    "state": "Brazil, Argentina & Peru",
+    "state": "Brazil & Argentina & Peru",
     "stateSlug": "brazil",
     "coveredStates": [
       "Brazil",
@@ -638430,7 +638502,7 @@
       "cusco",
       "machu-picchu"
     ],
-    "country": "Brazil, Argentina & Peru",
+    "country": "Brazil & Argentina & Peru",
     "region": "South America",
     "isInternational": true,
     "durationDays": 13,
@@ -640688,17 +640760,19 @@
     "slug": "poland-central-eastern-europe-prague-krakow-budapest-9n10d",
     "destination": "Krakow, Bratislava, Budapest + 1 More",
     "destinationSlug": "poland",
-    "state": "Poland, Slovakia & Hungary",
+    "state": "Poland & Slovakia & Hungary + 1 More",
     "stateSlug": "poland",
     "coveredStates": [
       "Poland",
       "Slovakia",
-      "Hungary"
+      "Hungary",
+      "Czech Republic"
     ],
     "coveredStateSlugs": [
       "poland",
       "slovakia",
-      "hungary"
+      "hungary",
+      "czech-republic"
     ],
     "coveredCities": [
       "Krakow",
@@ -640712,7 +640786,7 @@
       "budapest",
       "warsaw"
     ],
-    "country": "Poland, Slovakia & Hungary",
+    "country": "Poland & Slovakia & Hungary + 1 More",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 10,
@@ -641320,7 +641394,7 @@
     "slug": "poland-grand-eastern-europe-poland-romania-bulgaria-10n11d",
     "destination": "Warsaw, Krakow, Bucharest + 1 More",
     "destinationSlug": "poland",
-    "state": "Poland, Romania & Bulgaria",
+    "state": "Poland & Romania & Bulgaria",
     "stateSlug": "poland",
     "coveredStates": [
       "Poland",
@@ -641344,7 +641418,7 @@
       "bucharest",
       "sofia"
     ],
-    "country": "Poland, Romania & Bulgaria",
+    "country": "Poland & Romania & Bulgaria",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 11,
@@ -653498,16 +653572,14 @@
     "slug": "croatia-best-of-balkans-croatia-montenegro-bosnia-8n9d",
     "destination": "Zagreb, Split, Dubrovnik + 1 More",
     "destinationSlug": "croatia",
-    "state": "Croatia & Balkans",
+    "state": "Croatia & Montenegro",
     "stateSlug": "croatia",
     "coveredStates": [
       "Croatia",
-      "Balkans",
       "Montenegro"
     ],
     "coveredStateSlugs": [
       "croatia",
-      "balkans",
       "montenegro"
     ],
     "coveredCities": [
@@ -653522,7 +653594,7 @@
       "dubrovnik",
       "kotor"
     ],
-    "country": "Croatia & Balkans",
+    "country": "Croatia & Montenegro",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 9,
@@ -653972,12 +654044,10 @@
     "state": "Montenegro",
     "stateSlug": "montenegro",
     "coveredStates": [
-      "Montenegro",
-      "Balkans"
+      "Montenegro"
     ],
     "coveredStateSlugs": [
-      "montenegro",
-      "balkans"
+      "montenegro"
     ],
     "coveredCities": [
       "Kotor",
@@ -656110,13 +656180,15 @@
     "slug": "ireland-emerald-isle-complete-dublin-cork-belfast-7n8d",
     "destination": "Dublin, Cork, Galway + 1 More",
     "destinationSlug": "ireland",
-    "state": "Ireland",
+    "state": "Ireland & United Kingdom",
     "stateSlug": "ireland",
     "coveredStates": [
-      "Ireland"
+      "Ireland",
+      "United Kingdom"
     ],
     "coveredStateSlugs": [
-      "ireland"
+      "ireland",
+      "united-kingdom"
     ],
     "coveredCities": [
       "Dublin",
@@ -656130,7 +656202,7 @@
       "galway",
       "belfast"
     ],
-    "country": "Ireland",
+    "country": "Ireland & United Kingdom",
     "region": "Europe",
     "isInternational": true,
     "durationDays": 8,

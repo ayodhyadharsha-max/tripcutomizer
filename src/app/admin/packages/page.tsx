@@ -41,15 +41,20 @@ import {
   Loader2,
   Cloud,
   Pencil,
+  Globe,
+  MapPin,
 } from 'lucide-react';
 
 export default function AdminPackagesPage() {
   const [packages, setPackages] = useState<HolidayPackage[]>([]);
   const [isLegacyDeleted, setIsLegacyDeleted] = useState(false);
   const [activeBatchFilter, setActiveBatchFilter] = useState<'all' | 'legacy' | 'mmt_sync'>('all');
+  const [scopeFilter, setScopeFilter] = useState<'all' | 'world' | 'india'>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedDestination, setSelectedDestination] = useState<string>('all');
   const [selectedState, setSelectedState] = useState<string>('all');
+  const [selectedCity, setSelectedCity] = useState<string>('all');
+  const [showLocationDirectory, setShowLocationDirectory] = useState<boolean>(true);
   const [sortField, setSortField] = useState<'name' | 'price' | 'duration'>('name');
   const [sortDirection, setSortDirection] = useState<'asc' | 'desc'>('asc');
 
@@ -175,10 +180,14 @@ export default function AdminPackagesPage() {
     setTimeout(() => setNotification(null), 4000);
   };
 
-  // Counts summary
+  // Counts summary (All, World Countries, India States)
   const counts = useMemo(() => {
+    const worldCount = packages.filter((p) => p.isInternational).length;
+    const indiaCount = packages.length - worldCount;
     return {
       total: packages.length,
+      world: worldCount,
+      india: indiaCount,
       mmtSync: packages.length,
       legacy: 0,
     };
@@ -199,21 +208,60 @@ export default function AdminPackagesPage() {
     return Object.keys(destinationCounts).sort();
   }, [destinationCounts]);
 
-  // Unique states/UTs list across coveredStates for State filter dropdown
-  const stateCounts = useMemo(() => {
-    const counts: Record<string, number> = {};
+  // Separate World Countries vs Indian States/UTs (each multi-country/multi-state trip appears under EVERY covered region)
+  const { worldCountryCounts, indiaStateCounts, stateCounts, cityCountsForSelection } = useMemo(() => {
+    const wCounts: Record<string, number> = {};
+    const iCounts: Record<string, number> = {};
+    const allCounts: Record<string, number> = {};
+    const cCounts: Record<string, number> = {};
+
     packages.forEach((p) => {
       const info = getPackageStatesInfo(p);
       info.states.forEach((st) => {
-        counts[st.name] = (counts[st.name] || 0) + 1;
+        allCounts[st.name] = (allCounts[st.name] || 0) + 1;
+        if (p.isInternational) {
+          wCounts[st.name] = (wCounts[st.name] || 0) + 1;
+        } else {
+          iCounts[st.name] = (iCounts[st.name] || 0) + 1;
+        }
       });
-    });
-    return counts;
-  }, [packages]);
 
-  const statesList = useMemo(() => {
-    return Object.keys(stateCounts).sort();
-  }, [stateCounts]);
+      const matchesScope =
+        scopeFilter === 'all' ||
+        (scopeFilter === 'world' && Boolean(p.isInternational)) ||
+        (scopeFilter === 'india' && !p.isInternational);
+      const matchesSelectedState =
+        selectedState === 'all' || info.states.some((st) => st.name === selectedState);
+
+      if (matchesScope && matchesSelectedState) {
+        info.cities.forEach((ct) => {
+          cCounts[ct.name] = (cCounts[ct.name] || 0) + 1;
+        });
+      }
+    });
+
+    return {
+      worldCountryCounts: wCounts,
+      indiaStateCounts: iCounts,
+      stateCounts: allCounts,
+      cityCountsForSelection: cCounts,
+    };
+  }, [packages, scopeFilter, selectedState]);
+
+  const worldCountriesList = useMemo(
+    () => Object.keys(worldCountryCounts).sort((a, b) => (worldCountryCounts[b] || 0) - (worldCountryCounts[a] || 0) || a.localeCompare(b)),
+    [worldCountryCounts]
+  );
+
+  const indiaStatesList = useMemo(
+    () => Object.keys(indiaStateCounts).sort((a, b) => (indiaStateCounts[b] || 0) - (indiaStateCounts[a] || 0) || a.localeCompare(b)),
+    [indiaStateCounts]
+  );
+
+  const citiesList = useMemo(
+    () => Object.keys(cityCountsForSelection).sort((a, b) => (cityCountsForSelection[b] || 0) - (cityCountsForSelection[a] || 0) || a.localeCompare(b)),
+    [cityCountsForSelection]
+  );
 
   // Filtered & Sorted packages
   const filteredPackages = useMemo(() => {
@@ -223,13 +271,27 @@ export default function AdminPackagesPage() {
         if (activeBatchFilter === 'legacy' && (pkg.batch_source || 'legacy') !== 'legacy') return false;
         if (activeBatchFilter === 'mmt_sync' && pkg.batch_source !== 'mmt_sync') return false;
 
+        // 1B. Scope filter: World vs India
+        if (scopeFilter === 'world' && !pkg.isInternational) return false;
+        if (scopeFilter === 'india' && pkg.isInternational) return false;
+
         // 2. Destination filter
         if (selectedDestination !== 'all' && pkg.destination !== selectedDestination) return false;
 
-        // 2B. State / Union Territory filter (includes multi-state packages)
+        const info = getPackageStatesInfo(pkg);
+
+        // 2B. Country / Indian State filter (includes multi-country & multi-state trips under ALL covered destinations)
         if (selectedState !== 'all') {
-          const info = getPackageStatesInfo(pkg);
           if (!info.states.some((st) => st.name === selectedState)) return false;
+        }
+
+        // 2C. City filter (nested inside Country or State)
+        if (selectedCity !== 'all') {
+          const cleanCity = selectedCity.toLowerCase();
+          const matchCity =
+            info.cities.some((c) => c.name.toLowerCase() === cleanCity) ||
+            pkg.destination?.toLowerCase().includes(cleanCity);
+          if (!matchCity) return false;
         }
 
         // 3. Search query
@@ -238,10 +300,12 @@ export default function AdminPackagesPage() {
           const matchName = pkg.name?.toLowerCase().includes(q);
           const matchDest = pkg.destination?.toLowerCase().includes(q);
           const matchState = pkg.state?.toLowerCase().includes(q) || pkg.coveredStates?.some((s) => s.toLowerCase().includes(q));
+          const matchCity = pkg.coveredCities?.some((c) => c.toLowerCase().includes(q));
+          const matchCountry = pkg.country?.toLowerCase().includes(q);
           const matchSlug = pkg.slug?.toLowerCase().includes(q);
           const matchId = pkg.id?.toLowerCase().includes(q);
           const matchTheme = pkg.theme?.toLowerCase().includes(q);
-          if (!matchName && !matchDest && !matchState && !matchSlug && !matchId && !matchTheme) return false;
+          if (!matchName && !matchDest && !matchState && !matchCity && !matchCountry && !matchSlug && !matchId && !matchTheme) return false;
         }
 
         return true;
@@ -255,7 +319,7 @@ export default function AdminPackagesPage() {
         }
         return sortDirection === 'asc' ? a.name.localeCompare(b.name) : b.name.localeCompare(a.name);
       });
-      }, [packages, activeBatchFilter, selectedDestination, selectedState, searchQuery, sortField, sortDirection]);
+      }, [packages, activeBatchFilter, scopeFilter, selectedDestination, selectedState, selectedCity, searchQuery, sortField, sortDirection]);
 
   // Pagination calculation
   const totalPages = Math.max(1, Math.ceil(filteredPackages.length / pageSize));
@@ -677,30 +741,74 @@ export default function AdminPackagesPage() {
 
       {/* Filter Toolbar Card */}
       <Card className="p-4 bg-white border-slate-200 space-y-4">
-        <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
-          {/* Segmented Filter Toggle: All vs Legacy vs MMT Sync */}
-          <div className="flex items-center p-1 bg-slate-100 rounded-2xl text-xs font-bold self-start lg:self-auto">
+        <div className="flex flex-col xl:flex-row items-stretch xl:items-center justify-between gap-3">
+          {/* Segmented Scope Toggle: All vs World Countries vs India States */}
+          <div className="flex flex-wrap items-center gap-2 self-start xl:self-auto">
+            <div className="flex items-center p-1 bg-slate-100 rounded-2xl text-xs font-bold">
+              <button
+                onClick={() => {
+                  setScopeFilter('all');
+                  setSelectedState('all');
+                  setSelectedCity('all');
+                  setCurrentPage(1);
+                }}
+                className={`px-3.5 py-2 rounded-xl transition-all cursor-pointer ${
+                  scopeFilter === 'all' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600 hover:text-slate-900'
+                }`}
+              >
+                All ({counts.total})
+              </button>
+              <button
+                onClick={() => {
+                  setScopeFilter('world');
+                  setSelectedState('all');
+                  setSelectedCity('all');
+                  setCurrentPage(1);
+                }}
+                className={`px-3.5 py-2 rounded-xl transition-all cursor-pointer flex items-center gap-1.5 ${
+                  scopeFilter === 'world' ? 'bg-indigo-600 text-white shadow-xs' : 'text-slate-600 hover:text-slate-900'
+                }`}
+              >
+                <Globe className="w-3.5 h-3.5" />
+                <span>World Countries ({counts.world})</span>
+              </button>
+              <button
+                onClick={() => {
+                  setScopeFilter('india');
+                  setSelectedState('all');
+                  setSelectedCity('all');
+                  setCurrentPage(1);
+                }}
+                className={`px-3.5 py-2 rounded-xl transition-all cursor-pointer flex items-center gap-1.5 ${
+                  scopeFilter === 'india' ? 'bg-brand-600 text-white shadow-xs' : 'text-slate-600 hover:text-slate-900'
+                }`}
+              >
+                <MapPin className="w-3.5 h-3.5" />
+                <span>India States ({counts.india})</span>
+              </button>
+            </div>
+
             <button
-              onClick={() => {
-                setActiveBatchFilter('all');
-                setCurrentPage(1);
-              }}
-              className={`px-4 py-2 rounded-xl transition-all cursor-pointer ${
-                activeBatchFilter === 'all' ? 'bg-white text-slate-900 shadow-xs' : 'text-slate-600 hover:text-slate-900'
+              onClick={() => setShowLocationDirectory((v) => !v)}
+              className={`px-3 py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer flex items-center gap-1.5 ${
+                showLocationDirectory
+                  ? 'bg-indigo-50 text-indigo-700 border-indigo-200'
+                  : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
               }`}
             >
-              All Packages ({packages.length})
+              <Globe className="w-3.5 h-3.5" />
+              <span>{showLocationDirectory ? 'Hide' : 'Show'} Country &amp; City Explorer</span>
             </button>
           </div>
 
-          {/* Search & Destination Filters */}
-          <div className="flex flex-wrap items-center gap-2 flex-1 lg:justify-end">
+          {/* Search & Location Dropdowns */}
+          <div className="flex flex-wrap items-center gap-2 flex-1 xl:justify-end">
             {/* Search Input */}
-            <div className="relative flex-1 sm:max-w-xs">
+            <div className="relative flex-1 min-w-[190px] sm:max-w-xs">
               <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
               <input
                 type="text"
-                placeholder="Search packages, city, ID..."
+                placeholder="Search package, country, city, ID..."
                 value={searchQuery}
                 onChange={(e) => {
                   setSearchQuery(e.target.value);
@@ -718,36 +826,73 @@ export default function AdminPackagesPage() {
               )}
             </div>
 
-            {/* Destination Dropdown */}
-            <select
-              value={selectedDestination}
-              onChange={(e) => {
-                setSelectedDestination(e.target.value);
-                setCurrentPage(1);
-              }}
-              className="text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-700 font-bold focus:outline-none focus:ring-1 focus:ring-brand-500"
-            >
-              <option value="all">All Destinations ({packages.length})</option>
-              {destinationsList.map((dest) => (
-                <option key={dest} value={dest}>
-                  {dest} ({destinationCounts[dest] || 0})
-                </option>
-              ))}
-            </select>
+            {/* World Country Dropdown */}
+            {scopeFilter !== 'india' && (
+              <select
+                value={scopeFilter === 'world' || worldCountryCounts[selectedState] ? selectedState : 'all'}
+                onChange={(e) => {
+                  const val = e.target.value;
+                  if (val === 'all') {
+                    setSelectedState('all');
+                  } else {
+                    setScopeFilter('world');
+                    setSelectedState(val);
+                  }
+                  setSelectedCity('all');
+                  setCurrentPage(1);
+                }}
+                className="text-xs bg-indigo-50/70 border border-indigo-200 rounded-xl px-3 py-2 text-indigo-900 font-bold focus:outline-none focus:ring-1 focus:ring-indigo-500"
+              >
+                <option value="all">All World Countries ({worldCountriesList.length})</option>
+                {worldCountriesList.map((c) => (
+                  <option key={c} value={c}>
+                    {c} ({worldCountryCounts[c] || 0})
+                  </option>
+                ))}
+              </select>
+            )}
 
-            {/* State / UT Dropdown */}
+            {/* India State / UT Dropdown */}
+            {scopeFilter !== 'world' && (
+              <select
+                value={scopeFilter === 'india' || indiaStateCounts[selectedState] ? selectedState : 'all'}
+                onChange={(e) => {
+                  const val = e.target.value;
+                  if (val === 'all') {
+                    setSelectedState('all');
+                  } else {
+                    setScopeFilter('india');
+                    setSelectedState(val);
+                  }
+                  setSelectedCity('all');
+                  setCurrentPage(1);
+                }}
+                className="text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-700 font-bold focus:outline-none focus:ring-1 focus:ring-brand-500"
+              >
+                <option value="all">All India States &amp; UTs ({indiaStatesList.length})</option>
+                {indiaStatesList.map((st) => (
+                  <option key={st} value={st}>
+                    {st} ({indiaStateCounts[st] || 0})
+                  </option>
+                ))}
+              </select>
+            )}
+
+            {/* Nested City Dropdown (shows cities inside active Country/State) */}
             <select
-              value={selectedState}
+              value={selectedCity}
               onChange={(e) => {
-                setSelectedState(e.target.value);
+                setSelectedCity(e.target.value);
                 setCurrentPage(1);
               }}
-              className="text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-700 font-bold focus:outline-none focus:ring-1 focus:ring-brand-500"
+              className="text-xs bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-slate-700 font-bold focus:outline-none focus:ring-1 focus:ring-brand-500 max-w-[190px]"
             >
-              <option value="all">All States &amp; UTs ({statesList.length})</option>
-              {statesList.map((st) => (
-                <option key={st} value={st}>
-                  {st} ({stateCounts[st] || 0})
+              <option value="all">
+                {selectedState !== 'all' ? `All Cities in ${selectedState} (${citiesList.length})` : `All Cities (${citiesList.length})`}
+              </option>
+              {citiesList.map((ct) => (
+                <option key={ct} value={ct}>
+                  {ct} ({cityCountsForSelection[ct] || 0})
                 </option>
               ))}
             </select>
@@ -768,13 +913,147 @@ export default function AdminPackagesPage() {
           </div>
         </div>
 
+        {/* Interactive World Country & Indian State Directory Explorer */}
+        {showLocationDirectory && (
+          <div className="bg-slate-50/80 border border-slate-200/80 rounded-2xl p-3.5 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2 text-xs font-extrabold text-slate-800">
+                <Globe className="w-4 h-4 text-indigo-600" />
+                <span>
+                  {scopeFilter === 'india'
+                    ? `India States & UTs Directory (${indiaStatesList.length})`
+                    : `World Countries Directory (${worldCountriesList.length} Countries — Multi-country trips appear under every covered country)`}
+                </span>
+              </div>
+              {(selectedState !== 'all' || selectedCity !== 'all' || selectedDestination !== 'all') && (
+                <button
+                  onClick={() => {
+                    setSelectedState('all');
+                    setSelectedCity('all');
+                    setSelectedDestination('all');
+                    setCurrentPage(1);
+                  }}
+                  className="text-[11px] font-bold text-indigo-700 hover:underline cursor-pointer"
+                >
+                  Reset Country / City Filter
+                </button>
+              )}
+            </div>
+
+            {/* World Countries Clickable Grid */}
+            {scopeFilter !== 'india' && (
+              <div className="flex flex-wrap gap-1.5 max-h-36 overflow-y-auto pr-1">
+                {worldCountriesList.map((countryName) => {
+                  const isActive = selectedState === countryName;
+                  return (
+                    <button
+                      key={countryName}
+                      onClick={() => {
+                        setScopeFilter('world');
+                        setSelectedState(isActive ? 'all' : countryName);
+                        setSelectedCity('all');
+                        setCurrentPage(1);
+                      }}
+                      className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border transition-all cursor-pointer flex items-center gap-1 ${
+                        isActive
+                          ? 'bg-indigo-600 text-white border-indigo-600 shadow-xs'
+                          : 'bg-white text-slate-700 border-slate-200 hover:border-indigo-300 hover:bg-indigo-50/60'
+                      }`}
+                    >
+                      <span>{countryName}</span>
+                      <span className={`text-[10px] px-1 rounded ${isActive ? 'bg-indigo-500 text-white' : 'bg-slate-100 text-slate-500'}`}>
+                        {worldCountryCounts[countryName]}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            )}
+
+            {/* India States Clickable Grid */}
+            {scopeFilter === 'india' && (
+              <div className="flex flex-wrap gap-1.5 max-h-36 overflow-y-auto pr-1">
+                {indiaStatesList.map((stName) => {
+                  const isActive = selectedState === stName;
+                  return (
+                    <button
+                      key={stName}
+                      onClick={() => {
+                        setSelectedState(isActive ? 'all' : stName);
+                        setSelectedCity('all');
+                        setCurrentPage(1);
+                      }}
+                      className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border transition-all cursor-pointer flex items-center gap-1 ${
+                        isActive
+                          ? 'bg-brand-600 text-white border-brand-600 shadow-xs'
+                          : 'bg-white text-slate-700 border-slate-200 hover:border-brand-300 hover:bg-brand-50/60'
+                      }`}
+                    >
+                      <span>{stName}</span>
+                      <span className={`text-[10px] px-1 rounded ${isActive ? 'bg-brand-500 text-white' : 'bg-slate-100 text-slate-500'}`}>
+                        {indiaStateCounts[stName]}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            )}
+
+            {/* Nested Cities Inside Selected Country / State (e.g., UAE -> Dubai, Abu Dhabi, Sharjah...) */}
+            {selectedState !== 'all' && citiesList.length > 0 && (
+              <div className="pt-2 border-t border-slate-200/80 space-y-1.5">
+                <div className="text-[11px] font-extrabold text-indigo-800 flex items-center gap-1.5">
+                  <MapPin className="w-3.5 h-3.5" />
+                  <span>
+                    Cities under {selectedState} ({citiesList.length}):
+                  </span>
+                </div>
+                <div className="flex flex-wrap gap-1.5 max-h-28 overflow-y-auto pr-1">
+                  <button
+                    onClick={() => {
+                      setSelectedCity('all');
+                      setCurrentPage(1);
+                    }}
+                    className={`px-2 py-0.5 rounded-md text-[10px] font-bold border cursor-pointer ${
+                      selectedCity === 'all'
+                        ? 'bg-slate-800 text-white border-slate-800'
+                        : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-100'
+                    }`}
+                  >
+                    All {selectedState} ({filteredPackages.length})
+                  </button>
+                  {citiesList.map((cityName) => {
+                    const isCityActive = selectedCity === cityName;
+                    return (
+                      <button
+                        key={cityName}
+                        onClick={() => {
+                          setSelectedCity(isCityActive ? 'all' : cityName);
+                          setCurrentPage(1);
+                        }}
+                        className={`px-2 py-0.5 rounded-md text-[10px] font-bold border cursor-pointer transition-colors ${
+                          isCityActive
+                            ? 'bg-emerald-600 text-white border-emerald-600'
+                            : 'bg-white text-slate-700 border-slate-200 hover:border-emerald-300 hover:bg-emerald-50'
+                        }`}
+                      >
+                        {cityName} ({cityCountsForSelection[cityName]})
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            )}
+          </div>
+        )}
+
         {/* Packages Table View */}
         <div className="overflow-x-auto border border-slate-100 rounded-2xl">
           <table className="w-full text-left text-xs">
             <thead>
               <tr className="bg-slate-50 border-b border-slate-200 text-slate-400 font-black uppercase text-[10px] tracking-wider">
                 <th className="p-3">Package Details</th>
-                <th className="p-3">Destination &amp; State(s)</th>
+                <th className="p-3">Destination, Country / State &amp; Cities</th>
                 <th className="p-3">Duration</th>
                 <th className="p-3">Starting Price</th>
                 <th className="p-3">Category / Theme</th>
@@ -798,28 +1077,73 @@ export default function AdminPackagesPage() {
                       <div className="text-[10px] text-slate-400 font-mono mt-0.5">ID: {pkg.id}</div>
                     </td>
 
-                    {/* Destination & Covered State(s) */}
-                    <td className="p-3">
+                    {/* Destination, Covered Country / State(s) & Clickable Cities */}
+                    <td className="p-3 max-w-xs">
                       <span className="font-bold text-slate-800 block">{pkg.destination}</span>
                       {(() => {
                         const info = getPackageStatesInfo(pkg);
-                        return info.states.length > 0 ? (
-                          <div className="flex flex-wrap gap-1 mt-1">
-                            {info.states.map((st) => (
-                              <span
-                                key={st.slug}
-                                className={`text-[9px] font-bold px-1.5 py-0.5 rounded border ${
-                                  info.isMultiState
-                                    ? 'bg-indigo-50 text-indigo-700 border-indigo-200'
-                                    : 'bg-brand-50 text-brand-700 border-brand-200/60'
-                                }`}
-                              >
-                                {st.name}
-                              </span>
-                            ))}
+                        return (
+                          <div className="space-y-1 mt-1">
+                            {info.states.length > 0 ? (
+                              <div className="flex flex-wrap items-center gap-1">
+                                {info.states.map((st) => (
+                                  <button
+                                    key={st.slug}
+                                    type="button"
+                                    onClick={() => {
+                                      setScopeFilter(pkg.isInternational ? 'world' : 'india');
+                                      setSelectedState(st.name);
+                                      setSelectedCity('all');
+                                      setCurrentPage(1);
+                                    }}
+                                    title={`Filter all ${st.name} packages`}
+                                    className={`text-[9px] font-bold px-1.5 py-0.5 rounded border cursor-pointer transition-colors ${
+                                      info.isMultiState
+                                        ? 'bg-indigo-50 text-indigo-700 border-indigo-200 hover:bg-indigo-100'
+                                        : pkg.isInternational
+                                          ? 'bg-emerald-50 text-emerald-700 border-emerald-200 hover:bg-emerald-100'
+                                          : 'bg-brand-50 text-brand-700 border-brand-200/60 hover:bg-brand-100'
+                                    }`}
+                                  >
+                                    {st.name}
+                                  </button>
+                                ))}
+                                {info.isMultiState && (
+                                  <span className="text-[8px] font-black uppercase tracking-wider text-indigo-500">
+                                    {pkg.isInternational ? 'Multi-Country' : 'Multi-State'}
+                                  </span>
+                                )}
+                              </div>
+                            ) : (
+                              <span className="block text-[10px] text-slate-400">{pkg.country}</span>
+                            )}
+                            {info.cities.length > 0 && (
+                              <div className="flex flex-wrap gap-1">
+                                {info.cities.slice(0, 4).map((ct) => (
+                                  <button
+                                    key={ct.slug}
+                                    type="button"
+                                    onClick={() => {
+                                      setScopeFilter(pkg.isInternational ? 'world' : 'india');
+                                      if (info.states.length === 1) {
+                                        setSelectedState(info.states[0].name);
+                                      }
+                                      setSelectedCity(ct.name);
+                                      setCurrentPage(1);
+                                    }}
+                                    className="text-[9px] font-medium text-slate-500 bg-slate-100 hover:bg-slate-200 px-1.5 py-0.5 rounded cursor-pointer"
+                                  >
+                                    {ct.name}
+                                  </button>
+                                ))}
+                                {info.cities.length > 4 && (
+                                  <span className="text-[9px] text-slate-400 font-medium">
+                                    +{info.cities.length - 4} cities
+                                  </span>
+                                )}
+                              </div>
+                            )}
                           </div>
-                        ) : (
-                          <span className="block text-[10px] text-slate-400">{pkg.country}</span>
                         );
                       })()}
                     </td>
