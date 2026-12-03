@@ -1518,9 +1518,11 @@ export async function generateMetadata({ params }: { params: { destination: stri
     ? Math.min(...matched.map((p) => Math.min(p.startingPrice || 14999, p.discountPrice || p.startingPrice || 14999)))
     : 14999;
 
-  const heroImg = matched[0]?.heroImage || 'https://www.tripcustomizer.com/destinations/hero-holidays.jpg';
+  const rawHero = matched[0]?.heroImage || '/destinations/hero-holidays.jpg';
+  const heroImg = rawHero.startsWith('http') ? rawHero : `https://www.tripcustomizer.com${rawHero}`;
+  const packageCount = matched.length > 0 ? `${matched.length}+ Verified Itineraries` : 'Custom Itineraries';
   const title = `${destName} Tour Packages 2026: Starting @ ₹${minPrice.toLocaleString('en-IN')} | Trip Customizer`;
-  const description = `Book customized ${destName} holiday packages with 4-star hotels, flights, private transfers, visa assistance, and 24x7 expert desk support. Best verified deals starting @ ₹${minPrice.toLocaleString('en-IN')}.`;
+  const description = `Explore ${packageCount} for ${destName} holidays starting @ ₹${minPrice.toLocaleString('en-IN')}. Includes 4-star hotels, flights, private transfers, visa assistance & 24x7 support.`;
   const canonicalUrl = `https://www.tripcustomizer.com/holidays/${rawSlug}`;
 
   return {
@@ -1625,7 +1627,7 @@ export default function DestinationListingPage({ params }: { params: { destinati
     '@type': 'ItemList',
     name: `${destName} Holiday Tour Packages 2026`,
     numberOfItems: displayPackages.length,
-    itemListElement: displayPackages.map((p, idx) => ({
+    itemListElement: displayPackages.slice(0, 24).map((p, idx) => ({
       '@type': 'ListItem',
       position: idx + 1,
       name: p.name,
@@ -1797,7 +1799,7 @@ export default function DestinationListingPage({ params }: { params: { destinati
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-100 font-medium">
-                {displayPackages.map((p) => (
+                {displayPackages.slice(0, 25).map((p) => (
                   <tr key={p.id} className="hover:bg-slate-50/80 transition-colors">
                     <td className="p-3 font-bold text-slate-900">{p.name}</td>
                     <td className="p-3 whitespace-nowrap">{p.durationDays}D / {p.durationNights}N</td>

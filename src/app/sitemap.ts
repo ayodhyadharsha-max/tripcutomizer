@@ -323,21 +323,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  // 2. Destination Landing Pages (Holidays) - 100% Verified Valid Routes
+  // 2. Destination Landing Pages (Holidays) - Full 91 World Countries + Top Global Cities + India States & Pilgrimages
   const targetIntlKeywords = [
-    'singapore', 'malaysia', 'bali', 'dubai', 'mauritius',
-    'maldives', 'vietnam', 'cambodia', 'seychelles', 'australia', 'europe',
-    'egypt', 'usa', 'japan', 'thailand',
-    'azerbaijan', 'baku', 'bhutan', 'nepal', 'sri-lanka'
+    'singapore', 'malaysia', 'bali', 'indonesia', 'dubai', 'abu-dhabi', 'uae', 'oman', 'qatar', 'saudi-arabia', 'jordan',
+    'mauritius', 'maldives', 'seychelles', 'vietnam', 'cambodia', 'laos', 'philippines',
+    'thailand', 'phuket', 'krabi', 'bangkok', 'europe', 'switzerland', 'france', 'paris', 'italy', 'rome', 'venice',
+    'united-kingdom', 'london', 'scotland', 'ireland', 'spain', 'portugal', 'germany', 'austria', 'netherlands', 'amsterdam', 'belgium',
+    'czech-republic', 'prague', 'hungary', 'poland', 'romania', 'bulgaria', 'croatia', 'slovenia', 'montenegro', 'greece', 'turkey',
+    'norway', 'sweden', 'finland', 'denmark', 'iceland', 'russia', 'moscow',
+    'australia', 'sydney', 'melbourne', 'new-zealand', 'auckland', 'queenstown', 'fiji', 'antarctica',
+    'usa', 'new-york', 'canada', 'toronto', 'banff', 'mexico', 'costa-rica', 'cuba', 'bahamas',
+    'brazil', 'peru', 'argentina', 'chile',
+    'japan', 'tokyo', 'south-korea', 'seoul', 'china', 'hong-kong', 'macau', 'taiwan',
+    'egypt', 'south-africa', 'kenya', 'tanzania', 'morocco', 'namibia', 'botswana', 'madagascar', 'tunisia', 'ethiopia',
+    'azerbaijan', 'baku', 'georgia', 'armenia', 'kazakhstan', 'uzbekistan', 'kyrgyzstan', 'mongolia', 'tajikistan',
+    'bhutan', 'nepal', 'sri-lanka',
   ];
 
   const targetSpiritualKeywords = [
     'ayodhya', 'varanasi', 'kedarnath', 'char-dham', 'badrinath',
     'puri', 'rameshwaram', 'tirupati', 'shirdi',
     'haridwar', 'rishikesh', 'prayagraj', 'ujjain', 'pushkar',
-    'somnath', 'dwarka',
-    'kerala', 'kashmir', 'himachal', 'rajasthan', 'andaman', 'ladakh', 'goa', 'uttarakhand', 'sikkim',
-    'manali', 'shimla', 'auli', 'nainital', 'mussoorie', 'udaipur', 'jaipur', 'jaisalmer', 'munnar', 'coorg', 'kutch'
+    'somnath', 'dwarka', 'mathura-vrindavan', 'dwarka-somnath', 'vaishno-devi', 'amritsar', 'amarnath',
+    'kerala', 'kashmir', 'jammu-and-kashmir', 'himachal', 'himachal-pradesh', 'rajasthan', 'andaman', 'ladakh', 'goa', 'uttarakhand', 'sikkim',
+    'gujarat', 'maharashtra', 'karnataka', 'tamil-nadu', 'meghalaya', 'assam', 'madhya-pradesh', 'odisha', 'west-bengal', 'uttar-pradesh', 'punjab',
+    'manali', 'shimla', 'auli', 'nainital', 'mussoorie', 'udaipur', 'jaipur', 'jaisalmer', 'munnar', 'coorg', 'kutch', 'darjeeling', 'leh',
   ];
 
   const serverCustom = getServerCustomPackages();
@@ -348,7 +358,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       !deletedIds.has((p.slug || '').toLowerCase().trim())
   );
   const catalogDestSlugs = allCatalog.map((p) => p.destinationSlug);
-  const destinationSlugs = Array.from(new Set([...targetIntlKeywords, ...targetSpiritualKeywords, ...catalogDestSlugs]));
+  const catalogStateSlugs = allCatalog.flatMap((p) => p.coveredStateSlugs || []).filter((s) => !['europe', 'balkans', 'bosnia'].includes(s));
+  const destinationSlugs = Array.from(new Set([...targetIntlKeywords, ...targetSpiritualKeywords, ...catalogDestSlugs, ...catalogStateSlugs]));
 
   const holidayDestinationPages: MetadataRoute.Sitemap = destinationSlugs.map((slug) => ({
     url: `${baseUrl}/holidays/${slug}`,
@@ -359,9 +370,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // 3. Honeymoon Destination Landing Pages - Verified 200 OK
   const honeymoonSlugs = [
-    'maldives', 'bali', 'paris', 'mauritius', 'seychelles',
-    'dubai', 'thailand', 'kerala', 'kashmir', 'andaman', 'manali',
-    'goa', 'udaipur', 'coorg', 'sri-lanka', 'europe'
+    'maldives', 'bali', 'paris', 'switzerland', 'france', 'turkey',
+    'mauritius', 'seychelles', 'fiji', 'dubai', 'thailand', 'vietnam',
+    'australia', 'new-zealand', 'japan', 'costa-rica', 'croatia', 'morocco',
+    'kerala', 'kashmir', 'andaman', 'manali', 'goa', 'udaipur', 'coorg', 'munnar',
+    'himachal', 'uttarakhand', 'rajasthan', 'ladakh', 'sikkim', 'sri-lanka', 'europe',
   ];
 
   const honeymoonDestinationPages: MetadataRoute.Sitemap = honeymoonSlugs.map((slug) => ({
@@ -369,6 +382,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: currentDate,
     changeFrequency: 'daily',
     priority: 0.88,
+  }));
+
+  // 4. Visa Assistance Country Pages (/visa/[country])
+  const visaCountrySlugs = [
+    'dubai', 'uae', 'singapore', 'thailand', 'vietnam', 'indonesia', 'malaysia',
+    'schengen', 'switzerland', 'france', 'italy', 'germany', 'spain', 'united-kingdom',
+    'usa', 'canada', 'australia', 'new-zealand', 'japan', 'south-korea', 'china', 'taiwan',
+    'russia', 'turkey', 'egypt', 'jordan', 'oman', 'qatar', 'saudi-arabia',
+    'south-africa', 'kenya', 'tanzania', 'morocco', 'azerbaijan', 'georgia', 'armenia',
+    'sri-lanka', 'mauritius', 'maldives', 'seychelles', 'brazil', 'peru', 'mexico',
+  ];
+
+  const visaPages: MetadataRoute.Sitemap = visaCountrySlugs.map((slug) => ({
+    url: `${baseUrl}/visa/${slug}`,
+    lastModified: currentDate,
+    changeFrequency: 'weekly',
+    priority: 0.78,
   }));
 
   // 5. Package Detail Pages (All Verified Packages in Catalog with Strict Deduplication & Non-Deleted)
@@ -400,6 +430,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...staticPages,
     ...holidayDestinationPages,
     ...honeymoonDestinationPages,
+    ...visaPages,
     ...packagePages,
     ...programmaticPackagePages,
   ];

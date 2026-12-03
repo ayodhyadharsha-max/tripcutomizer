@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     absolute: 'Trip Customizer™ | Book Customized Holiday Packages, Flights & 4-Star Hotels',
   },
   description:
-    'Book customized international & domestic tour packages across 40+ countries. 4-Star hotels, flights, visa assistance, 5% GST tax compliance, and 24x7 travel desk support.',
+    'Book customized international & domestic tour packages across 90+ countries & all India states (3,700+ packages). 4-Star hotels, flights, visa assistance, 5% GST compliance, and 24x7 travel desk support.',
   keywords: [
     'Trip Customizer',
     'customized tour packages',
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Trip Customizer™ | Book Customized Holiday Packages, Flights & 4-Star Hotels',
     description:
-      'Book customized international & domestic tour packages across 40+ countries. 4-Star hotels, flights, visa assistance, 5% GST tax compliance, and 24x7 travel desk support.',
+      'Book customized international & domestic tour packages across 90+ countries & all India states. 4-Star hotels, flights, visa assistance, 5% GST compliance, and 24x7 travel desk support.',
     url: 'https://www.tripcustomizer.com',
     siteName: 'Trip Customizer',
     images: [
@@ -74,28 +74,12 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Trip Customizer™ | Book Customized Holiday Packages, Flights & 4-Star Hotels',
     description:
-      'Book customized international & domestic tour packages across 40+ countries. 4-Star hotels, flights, visa assistance, 5% GST tax compliance, and 24x7 travel desk support.',
+      'Book customized international & domestic tour packages across 90+ countries & all India states. 4-Star hotels, flights, visa assistance, 5% GST tax compliance, and 24x7 travel desk support.',
     images: ['https://www.tripcustomizer.com/destinations/hero-holidays.jpg'],
   },
 };
 
 export default function Home() {
-  const websiteSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'WebSite',
-    name: 'Trip Customizer',
-    alternateName: ['TripCustomizer', 'Trip Customizer India', 'TripCustomizer.com', 'ट्रिप कस्टमाइज़र'],
-    url: 'https://www.tripcustomizer.com',
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: {
-        '@type': 'EntryPoint',
-        urlTemplate: 'https://www.tripcustomizer.com/holidays?q={search_term_string}',
-      },
-      'query-input': 'required name=search_term_string',
-    },
-  };
-
   const siteNavigationSchema = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
@@ -107,7 +91,7 @@ export default function Home() {
         '@type': 'SiteNavigationElement',
         position: 1,
         name: 'Holiday Packages 2026',
-        description: 'Explore 500+ customized holiday packages with flights, 4-star hotels, and transfers.',
+        description: 'Explore 3,700+ customized holiday packages across India & 90+ world countries with flights, 4-star hotels, and transfers.',
         url: 'https://www.tripcustomizer.com/holidays',
       },
       {
@@ -170,15 +154,15 @@ export default function Home() {
     logo: 'https://www.tripcustomizer.com/logo-square.png',
     image: 'https://www.tripcustomizer.com/destinations/hero-holidays.jpg',
     description:
-      'Book customized international & domestic tour packages across 40+ countries. 4-Star hotels, flights, visa assistance, 5% GST tax compliance, and 24x7 expert travel desk support.',
+      'Book customized international & domestic tour packages across 90+ countries & all India states. 4-Star hotels, flights, visa assistance, 5% GST tax compliance, and 24x7 expert travel desk support.',
     telephone: '+91-7408763401',
-    priceRange: '$$',
+    priceRange: '₹₹',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Trip Customizer Plaza, Ayodhya Road',
+      streetAddress: 'Ram Path, Near Ram Janmabhoomi Complex',
       addressLocality: 'Ayodhya',
       addressRegion: 'Uttar Pradesh',
-      postalCode: '224001',
+      postalCode: '224123',
       addressCountry: 'IN',
     },
     geo: {
@@ -186,16 +170,28 @@ export default function Home() {
       latitude: 26.7922,
       longitude: 82.1998,
     },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.9',
-      reviewCount: '12850',
+    openingHoursSpecification: {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      opens: '00:00',
+      closes: '23:59',
     },
     sameAs: [
-      'https://facebook.com/tripcustomizer',
-      'https://instagram.com/tripcustomizer',
+      'https://www.facebook.com/tripcustomizer',
+      'https://www.instagram.com/tripcustomizer',
       'https://twitter.com/tripcustomizer',
     ],
+  };
+
+  const webPageSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: 'Trip Customizer Official Travel Portal',
+    url: 'https://www.tripcustomizer.com',
+    speakable: {
+      '@type': 'SpeakableSpecification',
+      cssSelector: ['h1', 'h2', 'h2.aeo-question', 'h3.aeo-question', '.speakable-content', '.aeo-answer', 'p.hero-subtitle'],
+    },
   };
 
   const faqSchema = {
@@ -207,7 +203,7 @@ export default function Home() {
         name: 'Why book tour packages with Trip Customizer?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Trip Customizer offers 100% customized holiday itineraries with flights, 4-star handpicked hotels, private cabs, 5% GST tax compliance, and 24x7 dedicated travel desk support across 40+ global destinations.',
+          text: 'Trip Customizer offers 100% customized holiday itineraries with flights, 4-star handpicked hotels, private cabs, 5% GST tax compliance, and 24x7 dedicated travel desk support across 90+ global destinations.',
         },
       },
       {
@@ -239,9 +235,9 @@ export default function Home() {
 
   return (
     <div className="bg-slate-50 min-h-screen">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteNavigationSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(agencySchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
       {/* Hero & Search Tabs */}

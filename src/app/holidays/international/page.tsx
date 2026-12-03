@@ -7,9 +7,9 @@ import { toPackageListingSummary } from '@/lib/packageUtils';
 export const revalidate = 300;
 
 export const metadata: Metadata = {
-  title: 'International Tour Packages 2026: 2,080+ Curated Worldwide Trips',
+  title: 'International Tour Packages 2026: 1,180+ Curated Worldwide Trips across 90+ Countries',
   description:
-    'Book from 2,080+ curated international holiday packages across Europe, Dubai, Bali, Singapore, Maldives, Thailand & Japan. Includes flights, visa assistance, 4-star hotels & 24x7 expert support.',
+    'Book from 1,180+ curated international holiday packages across 90+ countries including Europe, Dubai, Bali, Singapore, Maldives, Australia, New Zealand, Japan & USA. Flights, visa assistance & 4-star hotels included.',
   keywords: [
     'International tour packages',
     'international holiday packages from india',
@@ -20,22 +20,23 @@ export const metadata: Metadata = {
     'maldives tour packages',
     'thailand holiday package',
     'japan tour package',
+    'australia new zealand packages',
     'Trip Customizer',
   ],
   alternates: {
     canonical: 'https://www.tripcustomizer.com/holidays/international',
   },
   openGraph: {
-    title: 'International Tour Packages 2026: 2,080+ Curated Worldwide Trips | Trip Customizer',
+    title: 'International Tour Packages 2026: 90+ Countries | Trip Customizer',
     description:
-      'Book customized international tour packages across Europe, Dubai, Bali, Singapore, Maldives & Thailand with flights, visas, and 4-star hotels.',
+      'Book customized international tour packages across 90+ countries including Europe, Dubai, Bali, Singapore, Maldives & Australia with flights, visas, and 4-star hotels.',
     url: 'https://www.tripcustomizer.com/holidays/international',
     images: ['https://www.tripcustomizer.com/destinations/hero-holidays.jpg'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'International Tour Packages 2026 | Trip Customizer',
-    description: 'Book worldwide holiday packages with flights, visas, and 4-star hotels.',
+    description: 'Book worldwide holiday packages across 90+ countries with flights, visas, and 4-star hotels.',
     images: ['https://www.tripcustomizer.com/destinations/hero-holidays.jpg'],
   },
 };
@@ -47,7 +48,7 @@ export default async function InternationalHolidaysPage() {
     '@type': 'OfferCatalog',
     name: 'International Worldwide Tour Packages Catalog 2026',
     url: 'https://www.tripcustomizer.com/holidays/international',
-    numberOfItems: 2080,
+    numberOfItems: initialPackages.length,
     provider: {
       '@type': 'TravelAgency',
       name: 'Trip Customizer',

@@ -67,7 +67,8 @@ export async function generateMetadata({
   const overviewText = pkg.highlights && pkg.highlights.length > 0 ? pkg.highlights.join('. ') : pkg.name;
   const description = `${overviewText.slice(0, 155)}. Book customized ${pkg.destination} tour packages (${duration}) starting at ₹${price.toLocaleString('en-IN')} with 4-star hotels, flights, breakfast, private cabs & 24x7 support.`;
   const canonicalUrl = `https://www.tripcustomizer.com/holidays/${pkg.destinationSlug}/${pkg.slug}`;
-  const imageUrl = pkg.heroImage || 'https://www.tripcustomizer.com/destinations/hero-holidays.jpg';
+  const rawHero = pkg.heroImage || '/destinations/hero-holidays.jpg';
+  const imageUrl = rawHero.startsWith('http') ? rawHero : `https://www.tripcustomizer.com${rawHero}`;
 
   return {
     title,
@@ -120,13 +121,15 @@ export default async function ServerPackageDetailPage({
 
   const price = Number(pkg.startingPrice) || Math.min(pkg.startingPrice || 0, pkg.discountPrice || pkg.startingPrice || 0) || 14999;
   const overviewText = pkg.highlights && pkg.highlights.length > 0 ? pkg.highlights.join('. ') : pkg.name;
+  const rawSchemaHero = pkg.heroImage || '/destinations/hero-holidays.jpg';
+  const schemaImageUrl = rawSchemaHero.startsWith('http') ? rawSchemaHero : `https://www.tripcustomizer.com${rawSchemaHero}`;
 
   // 1. Product & Offer Schema (Google Rich Snippets Compliant)
   const productJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: pkg.name,
-    image: [pkg.heroImage || 'https://www.tripcustomizer.com/destinations/hero-holidays.jpg'],
+    image: [schemaImageUrl],
     description: overviewText,
     sku: pkg.id,
     brand: {
@@ -142,7 +145,8 @@ export default async function ServerPackageDetailPage({
       itemCondition: 'https://schema.org/NewCondition',
       availability: 'https://schema.org/InStock',
       seller: {
-        '@type': 'TravelAgency',
+        '@type': 'Organization',
+        '@id': 'https://www.tripcustomizer.com/#organization',
         name: 'Trip Customizer',
       },
     },

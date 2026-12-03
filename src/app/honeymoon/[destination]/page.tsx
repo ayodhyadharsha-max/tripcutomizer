@@ -52,10 +52,10 @@ export default function HoneymoonDestinationPage({ params }: HoneymoonPageProps)
   const isIntl = rawSlug === 'international';
   const allCatalog = getAllCatalogPackages();
 
-  // Filter packages matching destination or category with strict Honeymoon theme
+  // Filter packages matching destination or category with strict Honeymoon/Romantic theme
   const matchedPackages = allCatalog.filter((p) => {
-    // Strict honeymoon theme classification
-    if (!(p.theme || '').toLowerCase().includes('honeymoon')) return false;
+    const theme = (p.theme || '').toLowerCase();
+    if (!theme.includes('honeymoon') && !theme.includes('romantic')) return false;
 
     // Category match
     if (isIndia && !p.isInternational) return true;
@@ -66,15 +66,20 @@ export default function HoneymoonDestinationPage({ params }: HoneymoonPageProps)
     const name = (p.name || '').toLowerCase();
     const region = (p.region || '').toLowerCase();
     const country = (p.country || '').toLowerCase();
+    const cleanKw = rawSlug.replace(/-/g, ' ');
 
-    // Direct match
+    // Direct & multi-country/city match
     if (
       dSlug === rawSlug ||
       dSlug.includes(rawSlug) ||
       dest.includes(rawSlug) ||
+      dest.includes(cleanKw) ||
       name.includes(rawSlug) ||
-      region.includes(rawSlug) ||
-      country.includes(rawSlug)
+      name.includes(cleanKw) ||
+      region.includes(cleanKw) ||
+      country.includes(cleanKw) ||
+      (p.coveredStateSlugs && p.coveredStateSlugs.includes(rawSlug)) ||
+      (p.citySlugs && p.citySlugs.includes(rawSlug))
     ) {
       return true;
     }

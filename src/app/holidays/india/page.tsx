@@ -7,9 +7,9 @@ import { toPackageListingSummary } from '@/lib/packageUtils';
 export const revalidate = 300;
 
 export const metadata: Metadata = {
-  title: 'India Tour Packages 2026: 3,500+ Curated Domestic Holiday Trips',
+  title: 'India Tour Packages 2026: 2,500+ Curated Domestic Holiday Trips',
   description:
-    'Explore 3,500+ curated India tour packages. Handcrafted holiday trips across Kerala, Kashmir, Himachal, Rajasthan, Uttarakhand, Andaman & Char Dham with 4-star hotels, cabs & 24x7 desk support.',
+    'Explore 2,500+ curated India tour packages across all Indian states & UTs. Handcrafted holiday trips across Kerala, Kashmir, Himachal, Rajasthan, Uttarakhand, Andaman & Char Dham with 4-star hotels & cabs.',
   keywords: [
     'India tour packages',
     'domestic holiday packages india',
@@ -26,9 +26,9 @@ export const metadata: Metadata = {
     canonical: 'https://www.tripcustomizer.com/holidays/india',
   },
   openGraph: {
-    title: 'India Tour Packages 2026: 3,500+ Curated Domestic Holiday Trips | Trip Customizer',
+    title: 'India Tour Packages 2026: 2,500+ Curated Domestic Holiday Trips | Trip Customizer',
     description:
-      'Explore 3,500+ curated India holiday packages with 4-star hotels, private cabs, breakfasts & 24x7 expert support.',
+      'Explore 2,500+ curated India holiday packages with 4-star hotels, private cabs, breakfasts & 24x7 expert support.',
     url: 'https://www.tripcustomizer.com/holidays/india',
     images: ['https://www.tripcustomizer.com/destinations/hero-holidays.jpg'],
   },
@@ -47,7 +47,7 @@ export default async function IndiaHolidaysPage() {
     '@type': 'OfferCatalog',
     name: 'India Domestic Tour Packages Catalog 2026',
     url: 'https://www.tripcustomizer.com/holidays/india',
-    numberOfItems: 3500,
+    numberOfItems: initialPackages.length,
     provider: {
       '@type': 'TravelAgency',
       name: 'Trip Customizer',

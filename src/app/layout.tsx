@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: '%s',
   },
   description:
-    'Book customized international & domestic tour packages across 40+ countries. 4-Star hotels, flights, visa assistance, 5% GST tax compliance, and 24x7 expert travel desk support.',
+    'Book customized international & domestic tour packages across 90+ countries & all India states (3,700+ itineraries). 4-Star hotels, flights, visa assistance, 5% GST invoice & 24x7 support.',
   keywords: [
     'Trip Customizer',
     'trip customizer',
@@ -138,6 +138,14 @@ export const metadata: Metadata = {
     'Baku tour packages',
     'Georgia tour packages',
     'Kazakhstan tour packages',
+    'New Zealand tour packages',
+    'Canada tour packages',
+    'Antarctica cruise expedition',
+    'Russia Moscow tour packages',
+    'Brazil Peru South America tours',
+    'Croatia Balkans tour packages',
+    'Morocco Sahara tour packages',
+    'Poland Eastern Europe packages',
     // 6. Trending Travel Themes
     'Luxury Cruise packages',
     'Escorted Group Tours',
@@ -197,7 +205,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Trip Customizer™ — Tailor-Made Holidays, Flights & 4-Star Hotels',
     description:
-      'Book customized international & domestic holiday packages with flights, 4-star hotels, visas & 24x7 expert travel assistance.',
+      'Book customized international & domestic holiday packages across 90+ countries with flights, 4-star hotels, visas & 24x7 expert travel assistance.',
     url: 'https://www.tripcustomizer.com',
     siteName: 'Trip Customizer',
     images: [
@@ -215,7 +223,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Trip Customizer™ — Tailor-Made Holidays, Flights & 4-Star Hotels',
     description:
-      'Book customized international & domestic holiday packages with flights, 4-star hotels, visas & 24x7 expert travel assistance.',
+      'Book customized international & domestic holiday packages across 90+ countries with flights, 4-star hotels, visas & 24x7 expert travel assistance.',
     images: ['https://www.tripcustomizer.com/destinations/hero-holidays.jpg'],
   },
   manifest: '/manifest.json',
@@ -229,9 +237,6 @@ export const metadata: Metadata = {
       'max-image-preview': 'large',
       'max-snippet': -1,
     },
-  },
-  alternates: {
-    canonical: 'https://www.tripcustomizer.com',
   },
   ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
     ? {
@@ -252,189 +257,8 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  // Sitewide Global Entities only (page-specific FAQ, Breadcrumb & Product schemas live in their respective pages to prevent duplicate/conflicting markup)
   const jsonLdSchemas = [
-    {
-      '@context': 'https://schema.org',
-      '@type': 'TravelAgency',
-      name: 'Trip Customizer',
-      image: 'https://www.tripcustomizer.com/logo-square.png',
-      logo: 'https://www.tripcustomizer.com/logo-square.png',
-      '@id': 'https://www.tripcustomizer.com/#travelagency',
-      url: 'https://www.tripcustomizer.com',
-      telephone: '+91 7408763401',
-      priceRange: '₹₹',
-      currenciesAccepted: 'INR, USD, AED, EUR, GBP',
-      paymentAccepted: 'Credit Card, Debit Card, Net Banking, UPI, Razorpay',
-      knowsAbout: [
-        'Customized Holiday Packages',
-        'Char Dham Yatra & Kedarnath Badrinath',
-        'Ayodhya Ram Mandir VIP Darshan',
-        'Dubai Luxury Tours & Desert Safari',
-        'Bali Honeymoon Packages',
-        'Europe Multi-Country Escorted Tours',
-        'Flight Ticketing & Visa Assistance',
-      ],
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: 'Ram Path, Near Ram Janmabhoomi Complex',
-        addressLocality: 'Ayodhya',
-        addressRegion: 'Uttar Pradesh',
-        postalCode: '224123',
-        addressCountry: 'IN',
-      },
-      geo: {
-        '@type': 'GeoCoordinates',
-        latitude: 26.7922,
-        longitude: 82.1998,
-      },
-      openingHoursSpecification: {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-        opens: '00:00',
-        closes: '23:59',
-      },
-      sameAs: [
-        'https://www.facebook.com/tripcustomizer',
-        'https://www.instagram.com/tripcustomizer',
-        'https://twitter.com/tripcustomizer',
-      ],
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        reviewCount: '12480',
-      },
-      hasOfferCatalog: [
-        {
-          '@type': 'OfferCatalog',
-          name: 'Trending International Tour Packages',
-          itemListElement: [
-            { '@type': 'Offer', name: 'Turkey tour packages', url: 'https://www.tripcustomizer.com/holidays/turkey' },
-            { '@type': 'Offer', name: 'Singapore tour packages', url: 'https://www.tripcustomizer.com/holidays/singapore' },
-            { '@type': 'Offer', name: 'Malaysia tour packages', url: 'https://www.tripcustomizer.com/holidays/malaysia' },
-            { '@type': 'Offer', name: 'Bali tour packages', url: 'https://www.tripcustomizer.com/holidays/bali' },
-            { '@type': 'Offer', name: 'Dubai tour packages', url: 'https://www.tripcustomizer.com/holidays/dubai' },
-            { '@type': 'Offer', name: 'Mauritius tour packages', url: 'https://www.tripcustomizer.com/holidays/mauritius' },
-            { '@type': 'Offer', name: 'Maldives tour packages', url: 'https://www.tripcustomizer.com/holidays/maldives' },
-            { '@type': 'Offer', name: 'Vietnam tour packages', url: 'https://www.tripcustomizer.com/holidays/vietnam' },
-            { '@type': 'Offer', name: 'Cambodia tour packages', url: 'https://www.tripcustomizer.com/holidays/cambodia' },
-            { '@type': 'Offer', name: 'Seychelles tour packages', url: 'https://www.tripcustomizer.com/holidays/seychelles' },
-            { '@type': 'Offer', name: 'Australia tour packages', url: 'https://www.tripcustomizer.com/holidays/australia' },
-            { '@type': 'Offer', name: 'Europe tour packages', url: 'https://www.tripcustomizer.com/holidays/europe' },
-            { '@type': 'Offer', name: 'South Africa tour packages', url: 'https://www.tripcustomizer.com/holidays/south-africa' },
-            { '@type': 'Offer', name: 'Egypt tour packages', url: 'https://www.tripcustomizer.com/holidays/egypt' },
-            { '@type': 'Offer', name: 'Spain tour packages', url: 'https://www.tripcustomizer.com/holidays/spain' },
-            { '@type': 'Offer', name: 'USA tour packages', url: 'https://www.tripcustomizer.com/holidays/usa' },
-            { '@type': 'Offer', name: 'Japan tour packages', url: 'https://www.tripcustomizer.com/holidays/japan' },
-            { '@type': 'Offer', name: 'Thailand tour packages', url: 'https://www.tripcustomizer.com/holidays/thailand' },
-            { '@type': 'Offer', name: 'Azerbaijan tour packages', url: 'https://www.tripcustomizer.com/holidays/azerbaijan' },
-            { '@type': 'Offer', name: 'Baku tour packages', url: 'https://www.tripcustomizer.com/holidays/baku' },
-            { '@type': 'Offer', name: 'Georgia tour packages', url: 'https://www.tripcustomizer.com/holidays/georgia' },
-            { '@type': 'Offer', name: 'Kazakhstan tour packages', url: 'https://www.tripcustomizer.com/holidays/kazakhstan' },
-          ],
-        },
-        {
-          '@type': 'OfferCatalog',
-          name: 'Spiritual & Pilgrimage Tour Packages India',
-          itemListElement: [
-            { '@type': 'Offer', name: 'Ayodhya Tour Packages', url: 'https://www.tripcustomizer.com/holidays/ayodhya' },
-            { '@type': 'Offer', name: 'Varanasi Tour Packages', url: 'https://www.tripcustomizer.com/holidays/varanasi' },
-            { '@type': 'Offer', name: 'Char Dham Tour Packages', url: 'https://www.tripcustomizer.com/holidays/char-dham' },
-            { '@type': 'Offer', name: 'Kedarnath Tour Packages', url: 'https://www.tripcustomizer.com/holidays/kedarnath' },
-            { '@type': 'Offer', name: 'Badrinath Tour Packages', url: 'https://www.tripcustomizer.com/holidays/badrinath' },
-            { '@type': 'Offer', name: 'Amarnath Tour Packages', url: 'https://www.tripcustomizer.com/holidays/amarnath' },
-            { '@type': 'Offer', name: 'Dwarka Somnath tour package', url: 'https://www.tripcustomizer.com/holidays/dwarka-somnath' },
-            { '@type': 'Offer', name: 'Mathura Vrindavan tour package', url: 'https://www.tripcustomizer.com/holidays/mathura-vrindavan' },
-            { '@type': 'Offer', name: 'Amritsar Tour Packages', url: 'https://www.tripcustomizer.com/holidays/amritsar' },
-            { '@type': 'Offer', name: 'Puri Tour Packages', url: 'https://www.tripcustomizer.com/holidays/puri' },
-            { '@type': 'Offer', name: 'Rameshwaram Tour Packages', url: 'https://www.tripcustomizer.com/holidays/rameshwaram' },
-            { '@type': 'Offer', name: 'Tirupati Tour Packages', url: 'https://www.tripcustomizer.com/holidays/tirupati' },
-            { '@type': 'Offer', name: 'Shirdi Tour Packages', url: 'https://www.tripcustomizer.com/holidays/shirdi' },
-            { '@type': 'Offer', name: 'Vaishno Devi Tour Packages', url: 'https://www.tripcustomizer.com/holidays/vaishno-devi' },
-            { '@type': 'Offer', name: 'Kailash Mansarovar Yatra package', url: 'https://www.tripcustomizer.com/holidays/kailash-mansarovar' },
-          ],
-        },
-      ],
-    },
-    {
-      '@context': 'https://schema.org',
-      '@type': 'WebSite',
-      name: 'Trip Customizer',
-      alternateName: ['TripCustomizer', 'Trip Customizer India', 'TripCustomizer.com', 'ट्रिप कस्टमाइज़र'],
-      url: 'https://www.tripcustomizer.com',
-      potentialAction: {
-        '@type': 'SearchAction',
-        target: {
-          '@type': 'EntryPoint',
-          urlTemplate: 'https://www.tripcustomizer.com/holidays?q={search_term_string}',
-        },
-        'query-input': 'required name=search_term_string',
-      },
-    },
-    {
-      '@context': 'https://schema.org',
-      '@type': 'ItemList',
-      name: 'Trip Customizer Primary Sitelinks Navigation',
-      description: 'Official corporate sitelinks for holiday packages, honeymoon specials, spiritual yatras, and custom trip planning.',
-      numberOfItems: 8,
-      itemListElement: [
-        {
-          '@type': 'SiteNavigationElement',
-          position: 1,
-          name: 'Holiday Packages 2026',
-          description: 'Explore 500+ customized holiday packages with flights, 4-star hotels, and transfers.',
-          url: 'https://www.tripcustomizer.com/holidays',
-        },
-        {
-          '@type': 'SiteNavigationElement',
-          position: 2,
-          name: 'Honeymoon Tour Packages',
-          description: 'Romantic couple getaways with luxury resort stays, candlelight dinners, and private cabs.',
-          url: 'https://www.tripcustomizer.com/honeymoon',
-        },
-        {
-          '@type': 'SiteNavigationElement',
-          position: 3,
-          name: 'Char Dham & Spiritual Yatras',
-          description: 'Sacred pilgrimages to Kedarnath, Badrinath, Ayodhya Ram Mandir VIP Darshan & Varanasi.',
-          url: 'https://www.tripcustomizer.com/char-dham',
-        },
-        {
-          '@type': 'SiteNavigationElement',
-          position: 4,
-          name: 'City Departure Tour Packages',
-          description: 'Browse city-to-destination holiday packages with direct flights from Mumbai, Delhi, Ahmedabad, and Bangalore.',
-          url: 'https://www.tripcustomizer.com/packages',
-        },
-        {
-          '@type': 'SiteNavigationElement',
-          position: 5,
-          name: '1-Minute Custom Trip Wizard',
-          description: 'Plan and customize your dream holiday itinerary in 60 seconds with 24x7 expert travel desk support.',
-          url: 'https://www.tripcustomizer.com/customize-trip',
-        },
-        {
-          '@type': 'SiteNavigationElement',
-          position: 6,
-          name: 'Exclusive Travel Offers & Deals',
-          description: 'Unlock seasonal discounts up to ₹15,000, early-bird holiday deals, and festive vacation packages.',
-          url: 'https://www.tripcustomizer.com/offers',
-        },
-        {
-          '@type': 'SiteNavigationElement',
-          position: 7,
-          name: 'Luxury Ocean Cruises',
-          description: 'Book luxury cruise vacations across Goa, Lakshadweep, Dubai Marina, Singapore, and European ports.',
-          url: 'https://www.tripcustomizer.com/cruises',
-        },
-        {
-          '@type': 'SiteNavigationElement',
-          position: 8,
-          name: 'Travel Blog & 2026 Guides',
-          description: 'Expert travel guides, itineraries, tips, and destination recommendations for 2026.',
-          url: 'https://www.tripcustomizer.com/blog',
-        },
-      ],
-    },
     {
       '@context': 'https://schema.org',
       '@type': 'Organization',
@@ -442,7 +266,10 @@ export default function RootLayout({
       name: 'Trip Customizer',
       legalName: 'Trip Customizer Private Limited',
       url: 'https://www.tripcustomizer.com',
-      logo: 'https://www.tripcustomizer.com/logo-square.png',
+      logo: {
+        '@type': 'ImageObject',
+        url: 'https://www.tripcustomizer.com/logo-square.png',
+      },
       slogan: 'Handcrafted Holidays, Guaranteed Stays, 24x7 Support',
       knowsAbout: [
         'Customized Tour Packages',
@@ -451,12 +278,13 @@ export default function RootLayout({
         'Honeymoon Packages',
         '4-Star & 5-Star Hotels',
         'Flight Bookings',
+        'Tourist Visa Assistance',
       ],
       contactPoint: {
         '@type': 'ContactPoint',
-        telephone: '+91 7408763401',
+        telephone: '+91-7408763401',
         contactType: 'customer service',
-        areaServed: ['IN', 'US', 'AE', 'GB', 'CA', 'AU', 'SG'],
+        areaServed: ['IN', 'US', 'AE', 'GB', 'CA', 'AU', 'SG', 'NZ', 'EU'],
         availableLanguage: ['English', 'Hindi'],
       },
       email: 'help@tripcustomizer.com',
@@ -468,91 +296,23 @@ export default function RootLayout({
     },
     {
       '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'What services does Trip Customizer offer?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Trip Customizer is a premier travel agency offering tailor-made international and domestic holiday packages, 4-star & 5-star hotel bookings, flights, visa assistance, and 24/7 expert travel support.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How to book customized holiday packages on Trip Customizer?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Visit TripCustomizer.com, select your target destination or fill out the 1-Minute Custom Trip Wizard with your budget and travel dates. Our senior travel specialists will send a complete day-by-day itinerary and quote within 2 hours.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'What are the top spiritual and pilgrimage tour packages available on Trip Customizer?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Trip Customizer offers specialized pilgrimage tours including Char Dham Yatra, Kedarnath, Badrinath, Ayodhya Ram Mandir VIP Darshan, Varanasi Heritage Ghats, Kailash Mansarovar, Dwarka Somnath, and Mathura Vrindavan.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'How to contact Trip Customizer customer support directly?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'You can contact Trip Customizer 24x7 via WhatsApp or Phone at +91 7408763401, email at help@tripcustomizer.com, or visit our head office on Ram Path, Ayodhya.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Is Trip Customizer a verified and trusted tour operator?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, Trip Customizer is a 100% verified Indian travel platform with 12,480+ happy travelers, official GST tax compliance, transparent pricing with no hidden charges, and 4.9/5 verified customer satisfaction rating.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Does Trip Customizer provide flight tickets, hotel vouchers, and visa assistance?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, all international and domestic tour packages can be customized with confirmed flights, 4-star/5-star verified hotel stays, airport transfers, travel insurance, and step-by-step visa assistance.',
-          },
-        },
-      ],
-    },
-    {
-      '@context': 'https://schema.org',
-      '@type': 'WebPage',
-      name: 'Trip Customizer Official Travel Portal',
+      '@type': 'WebSite',
+      '@id': 'https://www.tripcustomizer.com/#website',
+      name: 'Trip Customizer',
+      alternateName: ['TripCustomizer', 'Trip Customizer India', 'TripCustomizer.com', 'ट्रिप कस्टमाइज़र'],
       url: 'https://www.tripcustomizer.com',
-      speakable: {
-        '@type': 'SpeakableSpecification',
-        cssSelector: ['h1', 'h2', 'h2.aeo-question', 'h3.aeo-question', '.speakable-content', '.aeo-answer', 'p.hero-subtitle'],
+      publisher: {
+        '@id': 'https://www.tripcustomizer.com/#organization',
       },
-    },
-    {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        {
-          '@type': 'ListItem',
-          position: 1,
-          name: 'Home',
-          item: 'https://www.tripcustomizer.com',
+      inLanguage: 'en-IN',
+      potentialAction: {
+        '@type': 'SearchAction',
+        target: {
+          '@type': 'EntryPoint',
+          urlTemplate: 'https://www.tripcustomizer.com/holidays?q={search_term_string}',
         },
-        {
-          '@type': 'ListItem',
-          position: 2,
-          name: 'Holidays',
-          item: 'https://www.tripcustomizer.com/holidays',
-        },
-        {
-          '@type': 'ListItem',
-          position: 3,
-          name: 'Customize Trip',
-          item: 'https://www.tripcustomizer.com/customize-trip',
-        },
-      ],
+        'query-input': 'required name=search_term_string',
+      },
     },
   ];
 
