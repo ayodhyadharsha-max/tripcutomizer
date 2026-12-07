@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { Container } from '../ui/Container';
-import { ChevronDown, HelpCircle, Sparkles, MessageCircle, PhoneCall } from 'lucide-react';
+import { ChevronDown, HelpCircle } from 'lucide-react';
 
 interface FAQItem {
   question: string;
@@ -125,40 +125,6 @@ export const HomepageFAQ: React.FC = () => {
                 </div>
               );
             })}
-          </div>
-
-          {/* Direct Support CTA Card */}
-          <div className="mt-10 bg-gradient-to-r from-brand-900 to-slate-900 text-white rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-xl border border-brand-800">
-            <div className="space-y-2 text-center sm:text-left">
-              <div className="inline-flex items-center space-x-1.5 text-amber-400 text-xs font-bold">
-                <Sparkles className="w-4 h-4" />
-                <span>Need Personalized Help?</span>
-              </div>
-              <h4 className="text-lg sm:text-xl font-black">
-                Talk to a Senior Travel Specialist Today
-              </h4>
-              <p className="text-xs text-slate-300 max-w-md">
-                Get a custom quote within 2 hours with flights, hotels, and day-by-day sightseeing.
-              </p>
-            </div>
-            <div className="flex flex-wrap items-center gap-3 shrink-0">
-              <a
-                href="https://wa.me/917408763401?text=Hi%20TripCustomizer%20Team,%20I%20need%20help%20customizing%20my%20holiday%20package."
-                target="_blank"
-                rel="noreferrer"
-                className="bg-emerald-500 hover:bg-emerald-600 text-white px-5 py-3 rounded-2xl font-bold text-xs flex items-center space-x-2 shadow-lg transition-transform hover:scale-105"
-              >
-                <MessageCircle className="w-4 h-4" />
-                <span>WhatsApp Desk</span>
-              </a>
-              <a
-                href="tel:+917408763401"
-                className="bg-white/10 hover:bg-white/20 text-white border border-white/20 px-5 py-3 rounded-2xl font-bold text-xs flex items-center space-x-2 transition-colors"
-              >
-                <PhoneCall className="w-4 h-4" />
-                <span>Call +91 7408763401</span>
-              </a>
-            </div>
           </div>
         </div>
       </Container>
