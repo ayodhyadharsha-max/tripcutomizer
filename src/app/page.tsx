@@ -252,9 +252,6 @@ export default function Home() {
       {/* Offers For You */}
       <OffersSection />
 
-      {/* Download App Banner with Scanner & APK Download Buttons */}
-      <AppDownloadBanner />
-
       {/* Below-the-fold sections deferred via CSS content-visibility for instant initial render */}
       <div className="defer-render-section">
         {/* Tourism Board Recommends */}
@@ -271,6 +268,9 @@ export default function Home() {
 
         {/* Why Choose Us */}
         <WhyChooseUs />
+
+        {/* Download App Banner with Scanner & APK Download Buttons */}
+        <AppDownloadBanner />
       </div>
 
       <div className="defer-render-section">
