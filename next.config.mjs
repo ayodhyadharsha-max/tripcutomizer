@@ -149,6 +149,16 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: '/sitemap_index.xml',
+        destination: '/sitemap.xml',
+        permanent: true,
+      },
+      {
+        source: '/wp-sitemap.xml',
+        destination: '/sitemap.xml',
+        permanent: true,
+      },
+      {
         source: '/destinations/:slug*-tour-package',
         destination: '/holidays/:slug*',
         permanent: true,
