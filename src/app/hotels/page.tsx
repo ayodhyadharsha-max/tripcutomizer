@@ -20,6 +20,15 @@ export default function HotelSearchPage() {
   const [selectedHotel, setSelectedHotel] = useState<HotelResult | null>(null);
 
   useEffect(() => {
+    if (typeof window !== 'undefined') {
+      const qLoc = new URLSearchParams(window.location.search).get('location');
+      if (qLoc && qLoc.trim()) {
+        setLocation(qLoc.trim());
+      }
+    }
+  }, []);
+
+  useEffect(() => {
     hotelService.searchHotels({ location, checkIn, checkOut, rooms: 1, adults: 2, children: 0 }).then(setHotels);
   }, [location, checkIn, checkOut]);
 
