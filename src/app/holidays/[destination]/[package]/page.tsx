@@ -58,6 +58,10 @@ export async function generateMetadata({
     return {
       title: `${cleanTitle} | Trip Customizer`,
       description: `Book customized ${params.destination} holiday package with 4-star hotels, private transfers, and 24x7 support.`,
+      robots: {
+        index: false,
+        follow: true,
+      },
     };
   }
 

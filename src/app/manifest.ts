@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: 'Trip Customizer — Tailor-Made Holidays, Flights & 4-Star Hotels',
     short_name: 'Trip Customizer',
     description:
-      'Book customized international & domestic holiday packages across 40+ countries. 4-Star hotels, flights, visa assistance, 5% GST tax compliance, and 24x7 expert travel desk support.',
+      'Book customized international & domestic holiday packages across 90+ countries. 4-Star hotels, flights, visa assistance, 5% GST tax compliance, and 24x7 expert travel desk support.',
     start_url: '/',
     display: 'standalone',
     background_color: '#ffffff',

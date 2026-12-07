@@ -45,6 +45,10 @@ export default function VisaCountryPage({ params }: { params: { country: string 
           <span className="font-semibold text-slate-800">{countryName} Visa Application</span>
         </div>
 
+        <h1 className="text-2xl sm:text-3xl font-black text-slate-900 mb-5 tracking-tight">
+          {countryName} Tourist Visa Application &amp; Express Desk
+        </h1>
+
         {/* Stepper Header */}
         <div className="bg-white p-4 rounded-2xl border border-slate-200 shadow-xs mb-8 flex items-center justify-around text-xs font-bold text-slate-700">
           <div className={`flex items-center space-x-1.5 ${step >= 1 ? 'text-brand-600 font-black' : 'text-slate-400'}`}>

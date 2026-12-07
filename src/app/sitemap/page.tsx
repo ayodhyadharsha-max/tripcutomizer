@@ -117,6 +117,23 @@ export default function SitemapPage() {
         { label: 'Privacy & Refund Policy', href: '/privacy' },
       ],
     },
+    {
+      title: 'Master Destination Travel Guides',
+      links: [
+        { label: 'Dubai Travel Guide 2026', href: '/destinations/dubai' },
+        { label: 'Switzerland Travel Guide 2026', href: '/destinations/switzerland' },
+        { label: 'Bali Travel Guide 2026', href: '/destinations/bali' },
+        { label: 'Thailand Travel Guide 2026', href: '/destinations/thailand' },
+        { label: 'Singapore Travel Guide 2026', href: '/destinations/singapore' },
+        { label: 'Australia Travel Guide 2026', href: '/destinations/australia' },
+        { label: 'New Zealand Travel Guide 2026', href: '/destinations/new-zealand' },
+        { label: 'Kashmir Travel Guide 2026', href: '/destinations/kashmir' },
+        { label: 'Kerala Travel Guide 2026', href: '/destinations/kerala' },
+        { label: 'Ayodhya Travel Guide 2026', href: '/destinations/ayodhya' },
+        { label: 'Kedarnath Travel Guide 2026', href: '/destinations/kedarnath' },
+        { label: 'Rajasthan Travel Guide 2026', href: '/destinations/rajasthan' },
+      ],
+    },
   ];
 
   return (

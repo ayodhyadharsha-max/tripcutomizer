@@ -211,13 +211,13 @@ export const Footer: React.FC = () => {
 
             {/* Column 4: Sitemaps */}
             <div>
-              <h4 className="font-extrabold text-white text-xs mb-3.5 uppercase tracking-wider">Sitemaps</h4>
+              <h4 className="font-extrabold text-white text-xs mb-3.5 uppercase tracking-wider">Sitemaps &amp; Guides</h4>
               <ul className="space-y-2">
-                <li><Link href="/sitemap" className="hover:text-white transition-colors">Sitemap</Link></li>
-                <li><Link href="/holidays/india" className="hover:text-white transition-colors">Domestic Packages from City</Link></li>
-                <li><Link href="/holidays/international" className="hover:text-white transition-colors">International Packages from City</Link></li>
-                <li><Link href="/flights" className="hover:text-white transition-colors">Domestic Flights Sitemap</Link></li>
-                <li><Link href="/flights" className="hover:text-white transition-colors">International Flights Sitemap</Link></li>
+                <li><Link href="/sitemap" className="hover:text-white transition-colors">HTML Sitemap</Link></li>
+                <li><Link href="/destinations/dubai" className="hover:text-white transition-colors">Dubai Travel Guide</Link></li>
+                <li><Link href="/destinations/kashmir" className="hover:text-white transition-colors">Kashmir Travel Guide</Link></li>
+                <li><Link href="/holidays/india" className="hover:text-white transition-colors">Domestic Tour Packages</Link></li>
+                <li><Link href="/holidays/international" className="hover:text-white transition-colors">International Tour Packages</Link></li>
               </ul>
             </div>
 
@@ -246,15 +246,20 @@ export const Footer: React.FC = () => {
           {/* Popular Keywords Index Footer Cloud */}
           <PopularKeywordsFooter />
 
-          {/* Bottom Copyright Bar */}
+          {/* Bottom Copyright & GMB Local NAP Bar */}
           <div className="pt-8 border-t border-brand-800/80 text-center text-[11px] text-slate-400 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="flex items-center space-x-3">
               <img src="/logo-dark.png" alt="Trip Customizer" className="h-8 w-auto object-contain" />
-              <div className="flex flex-col text-left">
+              <div className="flex flex-col text-left space-y-0.5">
                 <span className="font-black text-sm block tracking-tight text-white">
                   Trip <span className="text-amber-400 font-black">Customizer</span>
                 </span>
-                <span className="text-[10px] text-slate-400 font-medium">© 2026 Trip Customizer. All rights reserved. Enterprise Travel Commerce Platform.</span>
+                <span className="text-[10px] text-slate-300 font-medium">
+                  Ram Path, Near Ram Janmabhoomi Complex, Ayodhya, UP 224123 •{' '}
+                  <a href="tel:+917408763401" className="hover:text-white">+91 7408763401</a> •{' '}
+                  <a href="mailto:help@tripcustomizer.com" className="hover:text-white">help@tripcustomizer.com</a>
+                </span>
+                <span className="text-[10px] text-slate-400 font-medium">© 2026 Trip Customizer Private Limited. All rights reserved.</span>
               </div>
             </div>
             <div className="flex flex-wrap justify-center space-x-4 font-semibold text-slate-400">

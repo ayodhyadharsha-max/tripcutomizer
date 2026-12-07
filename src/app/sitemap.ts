@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next';
-import { getAllCatalogPackages } from '@/data/packageCatalog';
+import { getAllCatalogPackages, getCatalogPackagesByDestination } from '@/data/packageCatalog';
 import { getServerCustomPackages, getServerDeletedPackageIds } from '@/lib/serverPackageStore';
 import { getAllProgrammaticSlugs } from '@/data/programmaticPackages';
 
@@ -232,6 +232,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.95,
     },
     {
+      url: `${baseUrl}/blog/top-10-things-to-do-in-dubai-2026`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly',
+      priority: 0.88,
+    },
+    {
+      url: `${baseUrl}/blog/how-to-choose-the-right-forex-card`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly',
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/blog/ultimate-guide-to-switzerland-by-train`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly',
+      priority: 0.88,
+    },
+    {
       url: `${baseUrl}/char-dham`,
       lastModified: currentDate,
       changeFrequency: 'daily',
@@ -426,9 +444,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
+  // 7. Master Destination Travel Guides (/destinations/[slug]) - Verified 200 OK guides only
+  const guideSlugs = Array.from(new Set(catalogDestSlugs)).filter(
+    (slug) => getCatalogPackagesByDestination(slug).length > 0
+  );
+  const destinationGuidePages: MetadataRoute.Sitemap = guideSlugs.map((slug) => ({
+    url: `${baseUrl}/destinations/${slug}`,
+    lastModified: currentDate,
+    changeFrequency: 'weekly',
+    priority: 0.85,
+  }));
+
   return [
     ...staticPages,
     ...holidayDestinationPages,
+    ...destinationGuidePages,
     ...honeymoonDestinationPages,
     ...visaPages,
     ...packagePages,
