@@ -52,6 +52,7 @@ export async function generateMetadata({
   }
 
   const canonicalUrl = `https://www.tripcustomizer.com/packages/${pkg.slug}`;
+  const ogHeroUrl = pkg.heroImage.startsWith('http') ? pkg.heroImage : `https://www.tripcustomizer.com${pkg.heroImage}`;
 
   return {
     title: `${pkg.metaTitle} | Trip Customizer`,
@@ -67,7 +68,7 @@ export async function generateMetadata({
       siteName: 'Trip Customizer',
       images: [
         {
-          url: pkg.heroImage,
+          url: ogHeroUrl,
           width: 1200,
           height: 630,
           alt: pkg.h1,
@@ -78,7 +79,7 @@ export async function generateMetadata({
       card: 'summary_large_image',
       title: pkg.metaTitle,
       description: pkg.metaDescription,
-      images: [pkg.heroImage],
+      images: [ogHeroUrl],
     },
   };
 }
@@ -107,13 +108,14 @@ export default function ProgrammaticPackagePage({
 
   // Structured Data (JSON-LD)
   const canonicalUrl = `https://www.tripcustomizer.com/packages/${pkg.slug}`;
+  const absHeroImage = pkg.heroImage.startsWith('http') ? pkg.heroImage : `https://www.tripcustomizer.com${pkg.heroImage}`;
 
   const touristTripSchema = {
     '@context': 'https://schema.org',
     '@type': 'TouristTrip',
     name: pkg.h1,
     description: pkg.metaDescription,
-    image: pkg.heroImage,
+    image: absHeroImage,
     url: canonicalUrl,
     touristType: pkg.theme,
     itinerary: {
@@ -135,11 +137,11 @@ export default function ProgrammaticPackagePage({
       url: canonicalUrl,
     },
     provider: {
-      '@type': 'TravelAgency',
+      '@type': 'Organization',
+      '@id': 'https://www.tripcustomizer.com/#organization',
       name: 'Trip Customizer',
       url: 'https://www.tripcustomizer.com',
       telephone: '+91-7408763401',
-      priceRange: '₹₹',
     },
   };
 
@@ -147,7 +149,7 @@ export default function ProgrammaticPackagePage({
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: pkg.h1,
-    image: pkg.heroImage,
+    image: absHeroImage,
     description: pkg.metaDescription,
     brand: {
       '@type': 'Brand',
@@ -164,9 +166,14 @@ export default function ProgrammaticPackagePage({
       '@type': 'Offer',
       price: dealPrice,
       priceCurrency: 'INR',
-      priceValidUntil: '2026-12-31',
+      priceValidUntil: '2027-12-31',
       availability: 'https://schema.org/InStock',
       url: canonicalUrl,
+      seller: {
+        '@type': 'Organization',
+        '@id': 'https://www.tripcustomizer.com/#organization',
+        name: 'Trip Customizer',
+      },
     },
   };
 

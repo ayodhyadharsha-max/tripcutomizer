@@ -5,32 +5,32 @@ import { HolidayListingView } from '@/components/holidays/HolidayListingView';
 import { toPackageListingSummary } from '@/lib/packageUtils';
 
 export const metadata: Metadata = {
-  title: 'Europe Tour Packages 10 Days Customized 2026 | Trip Customizer',
+  title: 'Europe Tour Packages 2026: 280+ Swiss, Paris, Italy & UK Customized Tours | Trip Customizer',
   description:
-    'Book 9N/10D customized Europe tour package covering Paris, Swiss Alps, Mt Titlis, Venice & Rome with 4-star hotel stay, Schengen visa & flight options.',
+    'Book from 280+ curated Europe tour packages covering Switzerland, Paris, Italy, UK, Spain, Greece, Scandinavia & Eastern Europe with 4-star hotels, Schengen visa & flight options.',
   keywords: [
-    'europe tour packages 10 days customized',
-    'europe holiday package',
-    'paris switzerland tour package',
+    'europe tour packages 2026',
+    'europe holiday package from india',
+    'paris switzerland italy tour package',
     'schengen visa assistance india',
-    'europe grand tour india',
+    'europe group tour packages',
     'Trip Customizer Europe',
   ],
   alternates: {
     canonical: 'https://www.tripcustomizer.com/holidays/europe',
   },
   openGraph: {
-    title: 'Europe Tour Packages 10 Days Customized | Trip Customizer',
+    title: 'Europe Tour Packages 2026: 280+ Multi-Country Tours | Trip Customizer',
     description:
-      'Book 9N/10D customized Europe tour package covering Paris, Swiss Alps, Mt Titlis, Venice & Rome with 4-star hotel stay, Schengen visa & flight options.',
+      'Explore 280+ customized Europe holiday packages across Switzerland, France, Italy, UK, Spain & Scandinavia with Schengen visa guidance and flights.',
     url: 'https://www.tripcustomizer.com/holidays/europe',
     siteName: 'Trip Customizer',
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=1200&q=80',
+        url: 'https://www.tripcustomizer.com/destinations/europe.jpg',
         width: 1200,
         height: 630,
-        alt: 'Europe Tour Packages 10 Days Customized',
+        alt: 'Europe Tour Packages 2026',
       },
     ],
     locale: 'en_IN',
@@ -38,10 +38,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Europe Tour Packages 10 Days Customized | Trip Customizer',
+    title: 'Europe Tour Packages 2026 | Trip Customizer',
     description:
-      'Book 9N/10D customized Europe tour package covering Paris, Swiss Alps, Mt Titlis, Venice & Rome with 4-star hotel stay, Schengen visa & flight options.',
-    images: ['https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=1200&q=80'],
+      'Explore 280+ customized Europe holiday packages across Switzerland, Paris, Italy & UK with 4-star hotels & Schengen visa support.',
+    images: ['https://www.tripcustomizer.com/destinations/europe.jpg'],
   },
 };
 

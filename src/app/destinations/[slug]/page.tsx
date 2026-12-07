@@ -8,6 +8,20 @@ import { getCatalogPackagesByDestination } from '@/data/packageCatalog';
 import { formatCurrency } from '@/lib/utils';
 import { MapPin, Sun, DollarSign, FileCheck, Compass, ArrowRight, ChevronRight } from 'lucide-react';
 
+function formatDestinationTitle(slug: string): string {
+  const UPPER_TOKENS = new Set(['uae', 'usa', 'uk', 'nz']);
+  return slug
+    .split('-')
+    .filter(Boolean)
+    .map((w) => (UPPER_TOKENS.has(w.toLowerCase()) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1)))
+    .join(' ');
+}
+
+function toAbsImage(img?: string): string {
+  const raw = img || '/destinations/hero-holidays.jpg';
+  return raw.startsWith('http') ? raw : `https://www.tripcustomizer.com${raw}`;
+}
+
 export async function generateMetadata({ params }: { params: { slug: string } }) {
   const destSlug = params.slug.toLowerCase().trim();
   const packages = getCatalogPackagesByDestination(destSlug);
@@ -16,7 +30,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       .replace(/-tour-packages?$/, '')
       .replace(/-packages?$/, '')
       .replace(/-tour$/, '');
-    const cleanName = cleanSlug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+    const cleanName = formatDestinationTitle(cleanSlug);
     return {
       title: `${cleanName} Tour Packages 2026 | Trip Customizer`,
       description: `Book customized ${cleanName} holiday packages with 4-star hotels, flights, and 24x7 expert desk support.`,
@@ -25,14 +39,17 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       },
     };
   }
-  const name = destSlug.charAt(0).toUpperCase() + destSlug.slice(1);
+  const name = formatDestinationTitle(destSlug);
+  const heroUrl = toAbsImage(packages[0]?.heroImage);
+  const minPrice = Math.min(...packages.map((p) => p.startingPrice || 14999));
   const title = `${name} Travel Guide 2026 — Places to Visit, Best Time, Visa & Packages`;
-  const description = `Complete travel guide for ${name}. Explore top attractions, best time to visit, visa guidelines, currency exchange rates and holiday packages.`;
+  const description = `Complete 2026 travel guide for ${name}. Explore top places, best time to visit, visa rules, and ${packages.length}+ tour packages starting @ ₹${minPrice.toLocaleString('en-IN')}.`;
   const canonicalUrl = `https://www.tripcustomizer.com/destinations/${destSlug}`;
 
   return {
     title,
     description,
+    keywords: [`${name} travel guide`, `${name} best time to visit`, `places to visit in ${name}`, `${name} tour packages`, 'Trip Customizer'],
     alternates: {
       canonical: canonicalUrl,
     },
@@ -40,13 +57,15 @@ export async function generateMetadata({ params }: { params: { slug: string } })
       title,
       description,
       url: canonicalUrl,
-      images: ['https://www.tripcustomizer.com/destinations/hero-holidays.jpg'],
+      siteName: 'Trip Customizer',
+      type: 'website',
+      images: [{ url: heroUrl, width: 1200, height: 630, alt: `${name} Travel Guide` }],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
-      images: ['https://www.tripcustomizer.com/destinations/hero-holidays.jpg'],
+      images: [heroUrl],
     },
   };
 }
@@ -61,21 +80,36 @@ export default function DestinationMasterSeoPage({ params }: { params: { slug: s
       .replace(/-tour$/, '');
     permanentRedirect(`/holidays/${cleanSlug}`);
   }
-  const name = destSlug.charAt(0).toUpperCase() + destSlug.slice(1);
+  const name = formatDestinationTitle(destSlug);
+  const topCities = Array.from(new Set(packages.flatMap((p) => p.coveredCities || []).filter(Boolean))).slice(0, 10);
+  const topHighlights = Array.from(new Set(packages.flatMap((p) => p.highlights || []).filter(Boolean))).slice(0, 8);
+  const isIntl = packages.some((p) => p.isInternational);
 
-  // JSON-LD TouristTrip & TravelAgency Structured Data
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'TouristTrip',
-    name: `${name} Travel Guide & Tour Packages`,
-    description: `Handcrafted tour itineraries, hotels, visa assistance and forex currency exchange for ${name}.`,
-    touristType: ['Family', 'Couples', 'Solo'],
-    provider: {
-      '@type': 'TravelAgency',
-      name: 'Trip Customizer',
-      url: 'https://www.tripcustomizer.com',
+  const jsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'TouristTrip',
+      name: `${name} Travel Guide & Tour Packages`,
+      description: `Handcrafted tour itineraries, hotels, visa assistance and holiday planning for ${name}.`,
+      image: toAbsImage(packages[0]?.heroImage),
+      touristType: ['Family', 'Couples', 'Solo'],
+      provider: {
+        '@type': 'Organization',
+        '@id': 'https://www.tripcustomizer.com/#organization',
+        name: 'Trip Customizer',
+        url: 'https://www.tripcustomizer.com',
+      },
     },
-  };
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.tripcustomizer.com' },
+        { '@type': 'ListItem', position: 2, name: 'Holidays', item: 'https://www.tripcustomizer.com/holidays' },
+        { '@type': 'ListItem', position: 3, name: `${name} Travel Guide`, item: `https://www.tripcustomizer.com/destinations/${destSlug}` },
+      ],
+    },
+  ];
 
   return (
     <div className="bg-slate-50 min-h-screen py-8">
@@ -140,11 +174,64 @@ export default function DestinationMasterSeoPage({ params }: { params: { slug: s
               </div>
             </Card>
 
+            {/* Structured Guide Sections matching Anchor Tabs */}
+            <Card id="places-to-visit" className="p-6 bg-white border-slate-200 text-xs space-y-3">
+              <h2 className="text-base font-bold text-slate-900">Top Places &amp; Highlights in {name}</h2>
+              {topCities.length > 0 && (
+                <div className="flex flex-wrap gap-1.5">
+                  {topCities.map((city) => (
+                    <Link
+                      key={city}
+                      href={`/holidays/${city.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`}
+                      className="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-brand-50 text-slate-700 hover:text-brand-700 font-bold"
+                    >
+                      {city}
+                    </Link>
+                  ))}
+                </div>
+              )}
+              {topHighlights.length > 0 && (
+                <ul className="list-disc pl-5 space-y-1 text-slate-600 font-medium">
+                  {topHighlights.map((hl) => (
+                    <li key={hl}>{hl}</li>
+                  ))}
+                </ul>
+              )}
+            </Card>
+
+            <Card id="best-time-to-visit" className="p-6 bg-white border-slate-200 text-xs space-y-2">
+              <h2 className="text-base font-bold text-slate-900 flex items-center gap-2">
+                <Sun className="w-4 h-4 text-amber-500" />
+                <span>Best Time to Visit {name}</span>
+              </h2>
+              <p className="text-slate-600 leading-relaxed">
+                {isIntl
+                  ? `${name} offers distinct seasonal highlights throughout the year—book 45–60 days ahead during spring, summer holidays, and festive winter departures for optimal hotel and flight availability.`
+                  : `Most travellers visit ${name} between October and April for pleasant sightseeing weather, while summer hill retreats stay crisp from March to June.`}
+              </p>
+            </Card>
+
+            <Card id="how-to-reach" className="p-6 bg-white border-slate-200 text-xs space-y-2">
+              <h2 className="text-base font-bold text-slate-900 flex items-center gap-2">
+                <Compass className="w-4 h-4 text-brand-600" />
+                <span>How to Reach {name}</span>
+              </h2>
+              <p className="text-slate-600 leading-relaxed">
+                Direct and one-stop flight connections operate daily from Delhi, Mumbai, Bengaluru, Hyderabad, Ahmedabad, and Kolkata. Our packages include airport meet-and-greet plus private or seat-in-coach transfers.
+              </p>
+            </Card>
+
             {/* Related Packages */}
             <div>
-              <h3 className="text-lg font-black text-slate-900 mb-4">Top Recommended {name} Tour Packages</h3>
+              <div className="flex items-center justify-between mb-4">
+                <h3 className="text-lg font-black text-slate-900">Top Recommended {name} Tour Packages</h3>
+                <Link href={`/holidays/${destSlug}`} className="text-xs font-bold text-brand-600 hover:underline flex items-center gap-1">
+                  <span>View All {packages.length} Packages</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {packages.map((pkg) => (
+                {packages.slice(0, 12).map((pkg) => (
                   <Card key={pkg.id} hoverable className="p-5 bg-white border-slate-200">
                     <h4 className="font-bold text-slate-900 text-sm mb-1">{pkg.name}</h4>
                     <p className="text-xs text-slate-500 mb-3">{pkg.durationDays}D / {pkg.durationNights}N • {pkg.hotelCategory}</p>
