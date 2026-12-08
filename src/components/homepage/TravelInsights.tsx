@@ -181,9 +181,9 @@ export const TravelInsights: React.FC = () => {
           <div className="space-y-3 sm:space-y-4">
             <div className="flex items-center justify-between lg:block">
               <a
-                href="https://instagram.com"
+                href="https://www.instagram.com/tripcustomizer/"
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="inline-flex items-center space-x-2 border border-rose-400/60 text-rose-600 bg-rose-50 px-4 py-1.5 rounded-full text-xs font-bold hover:bg-rose-100 transition-colors"
               >
                 <Instagram className="w-4 h-4" />
