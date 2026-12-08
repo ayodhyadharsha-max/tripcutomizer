@@ -4,13 +4,15 @@ import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Card } from '@/components/ui/Card';
 import { formatCurrency } from '@/lib/utils';
-import { TrendingUp, ShoppingBag, Users, DollarSign, ArrowUpRight, RefreshCw } from 'lucide-react';
+import { TrendingUp, ShoppingBag, Users, DollarSign, ArrowUpRight, RefreshCw, Zap } from 'lucide-react';
 import { cloudStore, CustomerBooking, CustomerLead } from '@/lib/cloudStore';
 
 export default function AdminDashboardPage() {
   const [bookings, setBookings] = useState<CustomerBooking[]>([]);
   const [leads, setLeads] = useState<CustomerLead[]>([]);
   const [isRefreshing, setIsRefreshing] = useState(false);
+  const [indexNowState, setIndexNowState] = useState<'idle' | 'submitting' | 'done' | 'error'>('idle');
+  const [indexNowMessage, setIndexNowMessage] = useState('');
 
   const fetchDirectFromApi = async () => {
     try {
@@ -49,6 +51,25 @@ export default function AdminDashboardPage() {
     if (freshBookings.length > 0) setBookings(freshBookings);
     if (freshLeads.length > 0) setLeads(freshLeads);
     setTimeout(() => setIsRefreshing(false), 600);
+  };
+
+  const handleIndexNowPing = async () => {
+    setIndexNowState('submitting');
+    setIndexNowMessage('');
+    try {
+      const res = await fetch('/api/admin/indexnow', { method: 'POST' });
+      const data = await res.json();
+      if (res.ok && data.success) {
+        setIndexNowState('done');
+        setIndexNowMessage(`Submitted ${data.submittedCount} URLs to IndexNow (Bing & AI Search).`);
+      } else {
+        setIndexNowState('error');
+        setIndexNowMessage(data?.error || 'Could not submit to IndexNow.');
+      }
+    } catch {
+      setIndexNowState('error');
+      setIndexNowMessage('Network error submitting to IndexNow.');
+    }
   };
 
   useEffect(() => {
@@ -181,6 +202,28 @@ export default function AdminDashboardPage() {
                   MANAGE CRM LEADS →
                 </button>
               </Link>
+              <button
+                type="button"
+                onClick={handleIndexNowPing}
+                disabled={indexNowState === 'submitting'}
+                className="w-full bg-emerald-500 hover:bg-emerald-400 disabled:opacity-60 text-slate-950 font-black text-xs py-2.5 rounded-xl cursor-pointer shadow-md flex items-center justify-center gap-1.5 transition-colors"
+              >
+                <Zap className="w-3.5 h-3.5" />
+                <span>
+                  {indexNowState === 'submitting'
+                    ? 'PINGING INDEXNOW...'
+                    : 'PING INDEXNOW (BING & AI SEO)'}
+                </span>
+              </button>
+              {indexNowMessage && (
+                <p
+                  className={`text-[11px] font-semibold px-2 pt-1 ${
+                    indexNowState === 'done' ? 'text-emerald-300' : 'text-rose-300'
+                  }`}
+                >
+                  {indexNowMessage}
+                </p>
+              )}
             </div>
           </Card>
         </div>
