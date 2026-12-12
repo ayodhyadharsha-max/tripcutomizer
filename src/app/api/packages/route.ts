@@ -1,16 +1,27 @@
 import { NextResponse } from 'next/server';
-import { HolidayPackage } from '@/data/packagesData';
+import { revalidatePath } from 'next/cache';
 import { findCatalogPackage } from '@/data/packageCatalog';
 import { toPackageListingSummary } from '@/lib/packageUtils';
+import { getAdminSessionFromRequest, verifyAdminRequest } from '@/lib/security/adminAuth';
+import { getRequestIp, recordAuditLog } from '@/lib/security/auditLog';
 import {
-  saveServerCustomPackages,
-  getServerCustomPackages,
-  deleteServerCustomPackage,
-  setServerLegacyDeleted,
+  fetchAllPackagesFromSupabase,
+  fetchPackageBySlugOrIdFromSupabase,
+  softDeletePackageInSupabase,
+  upsertPackagesToSupabase,
 } from '@/lib/serverPackageStore';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
+
+function revalidateCatalogRoutes() {
+  try {
+    revalidatePath('/holidays', 'layout');
+    revalidatePath('/packages', 'layout');
+    revalidatePath('/honeymoon', 'layout');
+    revalidatePath('/sitemap.xml');
+  } catch {}
+}
 
 export async function GET(req: Request) {
   try {
@@ -18,39 +29,40 @@ export async function GET(req: Request) {
     const slug = searchParams.get('slug')?.toLowerCase().trim();
     const id = searchParams.get('id')?.toLowerCase().trim();
     const isSummary = searchParams.get('summary') === '1' || searchParams.get('summary') === 'true';
+    const isFresh = searchParams.get('fresh') === '1' || verifyAdminRequest(req);
     const queryParam = slug || id || '';
 
     // 1. Single package lookup by slug or id
     if (queryParam) {
-      // Check local server JSON store (0ms from GitHub repo master file)
-      const localPackages = getServerCustomPackages();
-      const strippedParam = queryParam.replace(/^pkg-/, '');
-      const localMatch = localPackages.find(
-        (p) =>
-          p.slug.toLowerCase() === queryParam ||
-          p.id.toLowerCase() === queryParam ||
-          p.slug.toLowerCase().replace(/^pkg-/, '') === strippedParam ||
-          p.id.toLowerCase().replace(/^pkg-/, '') === strippedParam ||
-          (queryParam.includes('vizag') && (p.slug.toLowerCase().includes('vizag') || p.name.toLowerCase().includes('vizag'))) ||
-          (queryParam.includes('tirupati') && (p.slug.toLowerCase().includes('tirupati') || p.name.toLowerCase().includes('tirupati')))
-      );
-
-      if (localMatch) {
-        return NextResponse.json({ success: true, package: localMatch, source: 'local_store' });
+      const dbOrServerPkg = await fetchPackageBySlugOrIdFromSupabase(queryParam);
+      if (dbOrServerPkg) {
+        return NextResponse.json(
+          { success: true, package: dbOrServerPkg, source: 'supabase' },
+          { headers: { 'Cache-Control': 'no-store' } }
+        );
       }
 
-      // Check static catalog fallback
       const catalogMatch = findCatalogPackage('', queryParam);
       if (catalogMatch) {
-        return NextResponse.json({ success: true, package: catalogMatch, source: 'catalog' });
+        return NextResponse.json(
+          { success: true, package: catalogMatch, source: 'catalog_fallback' },
+          { headers: { 'Cache-Control': 'no-store' } }
+        );
       }
 
       return NextResponse.json({ success: false, error: 'Package not found' }, { status: 404 });
     }
 
-    // 2. Query all packages (optionally trimmed to lightweight card summaries)
-    const masterList = getServerCustomPackages();
+    // 2. Query all packages
+    const { packages: masterList, source, dbRowCount } = await fetchAllPackagesFromSupabase();
     const responsePackages = isSummary ? masterList.map(toPackageListingSummary) : masterList;
+
+    const headers: Record<string, string> = isFresh
+      ? { 'Cache-Control': 'no-store, no-cache, must-revalidate' }
+      : {
+          'Cache-Control': 'public, s-maxage=60, stale-while-revalidate=300',
+          'Vercel-CDN-Cache-Control': 'public, s-maxage=60',
+        };
 
     return NextResponse.json(
       {
@@ -58,15 +70,10 @@ export async function GET(req: Request) {
         packages: responsePackages,
         isLegacyDeleted: true,
         total: responsePackages.length,
-        source: 'server_store',
+        dbRowCount,
+        source,
       },
-      {
-        headers: {
-          'Cache-Control': 'public, s-maxage=3600, stale-while-revalidate=86400',
-          'CDN-Cache-Control': 'public, s-maxage=3600',
-          'Vercel-CDN-Cache-Control': 'public, s-maxage=3600',
-        },
-      }
+      { headers }
     );
   } catch (error: any) {
     return NextResponse.json(
@@ -77,6 +84,13 @@ export async function GET(req: Request) {
 }
 
 export async function POST(req: Request) {
+  if (!verifyAdminRequest(req)) {
+    return NextResponse.json(
+      { success: false, error: 'Unauthorized: Admin authentication required to modify packages' },
+      { status: 401 }
+    );
+  }
+
   try {
     const body = await req.json().catch(() => ({}));
     const rawPackages = body.packages || (body.name ? [body] : []);
@@ -88,15 +102,34 @@ export async function POST(req: Request) {
       );
     }
 
-    // Always save directly to local server storage
-    await saveServerCustomPackages(rawPackages).catch(() => {});
+    const result = await upsertPackagesToSupabase(rawPackages, { userEdited: true });
+    if (!result.ok) {
+      return NextResponse.json(
+        { success: false, error: result.error || 'Failed to save packages to Supabase' },
+        { status: 500 }
+      );
+    }
 
-    return NextResponse.json({
-      success: true,
-      count: rawPackages.length,
-      message: `Successfully saved ${rawPackages.length} packages to server catalog.`,
-      source: 'server_store',
+    const admin = getAdminSessionFromRequest(req);
+    await recordAuditLog({
+      actorEmail: admin?.email || 'admin',
+      action: `Upserted ${result.count} package(s)`,
+      entity: 'packages',
+      entityId: rawPackages.length === 1 ? rawPackages[0]?.id : undefined,
+      ipAddress: getRequestIp(req),
     });
+
+    revalidateCatalogRoutes();
+
+    return NextResponse.json(
+      {
+        success: true,
+        count: result.count,
+        message: `Successfully saved ${result.count} package(s) to Supabase.`,
+        source: 'supabase',
+      },
+      { headers: { 'Cache-Control': 'no-store' } }
+    );
   } catch (error: any) {
     return NextResponse.json(
       { success: false, error: error?.message || 'Server error while saving packages' },
@@ -106,6 +139,13 @@ export async function POST(req: Request) {
 }
 
 export async function DELETE(req: Request) {
+  if (!verifyAdminRequest(req)) {
+    return NextResponse.json(
+      { success: false, error: 'Unauthorized: Admin authentication required to delete packages' },
+      { status: 401 }
+    );
+  }
+
   try {
     const { searchParams } = new URL(req.url);
     const queryId = searchParams.get('id')?.trim();
@@ -118,27 +158,36 @@ export async function DELETE(req: Request) {
 
     const id = (body.id || queryId || '').trim();
     const slug = (body.slug || querySlug || '').trim();
-    const action = body.action;
 
-    if (action === 'delete_legacy') {
-      await setServerLegacyDeleted(true);
-      return NextResponse.json({ success: true, message: 'Legacy packages deleted successfully' });
+    if (!id && !slug) {
+      return NextResponse.json(
+        { success: false, error: 'Package ID or slug is required.' },
+        { status: 400 }
+      );
     }
 
-    if (action === 'restore_legacy') {
-      await setServerLegacyDeleted(false);
-      return NextResponse.json({ success: true, message: 'Legacy packages restored successfully' });
+    const result = await softDeletePackageInSupabase(id || undefined, slug || undefined);
+    if (!result.ok) {
+      return NextResponse.json(
+        { success: false, error: result.error || 'Failed to delete package from Supabase' },
+        { status: 500 }
+      );
     }
 
-    if (id || slug) {
-      const target = id || slug;
-      await deleteServerCustomPackage(target, slug || undefined).catch(() => {});
-      return NextResponse.json({ success: true, message: `Package ${target} deleted successfully` });
-    }
+    const admin = getAdminSessionFromRequest(req);
+    await recordAuditLog({
+      actorEmail: admin?.email || 'admin',
+      action: `Deleted package ${id || slug}`,
+      entity: 'packages',
+      entityId: id || slug,
+      ipAddress: getRequestIp(req),
+    });
+
+    revalidateCatalogRoutes();
 
     return NextResponse.json(
-      { success: false, error: 'Package ID or valid action required.' },
-      { status: 400 }
+      { success: true, message: `Package ${id || slug} deleted successfully` },
+      { headers: { 'Cache-Control': 'no-store' } }
     );
   } catch (error: any) {
     return NextResponse.json(

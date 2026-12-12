@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getAllCatalogPackages } from '@/data/packageCatalog';
-import { getServerCustomPackages } from '@/lib/serverPackageStore';
+import { fetchAllPackagesFromSupabase, getServerCustomPackages } from '@/lib/serverPackageStore';
 import { getAllProgrammaticPackages } from '@/data/programmaticPackages';
 import { HolidayListingView } from '@/components/holidays/HolidayListingView';
 import { AEODirectAnswerBox } from '@/components/holidays/AEODirectAnswerBox';
@@ -1510,8 +1510,10 @@ export async function generateMetadata({ params }: { params: { destination: stri
     .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
     .join(' ');
 
-  const serverCustom = getServerCustomPackages();
-  const allCatalog = [...serverCustom, ...getAllCatalogPackages()];
+  const { packages: dbPackages } = await fetchAllPackagesFromSupabase().catch(() => ({
+    packages: getServerCustomPackages(),
+  }));
+  const allCatalog = dbPackages.length > 0 ? dbPackages : getAllCatalogPackages();
   const matched = matchPackagesForDestination(rawSlug, allCatalog);
 
   const minPrice = matched.length > 0
@@ -1563,10 +1565,12 @@ export async function generateMetadata({ params }: { params: { destination: stri
   };
 }
 
-export default function DestinationListingPage({ params }: { params: { destination: string } }) {
+export default async function DestinationListingPage({ params }: { params: { destination: string } }) {
   const rawSlug = params.destination.toLowerCase().trim();
-  const serverCustom = getServerCustomPackages();
-  const allCatalog = [...serverCustom, ...getAllCatalogPackages()];
+  const { packages: dbPackages } = await fetchAllPackagesFromSupabase().catch(() => ({
+    packages: getServerCustomPackages(),
+  }));
+  const allCatalog = dbPackages.length > 0 ? dbPackages : getAllCatalogPackages();
   const matchedPackages = matchPackagesForDestination(rawSlug, allCatalog);
 
   if (matchedPackages.length === 0) {

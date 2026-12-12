@@ -11,51 +11,66 @@ export default function AdminBookingsPage() {
   const [bookings, setBookings] = useState<CustomerBooking[]>([]);
   const [selectedBooking, setSelectedBooking] = useState<CustomerBooking | null>(null);
   const [isRefreshing, setIsRefreshing] = useState(false);
+  const [apiError, setApiError] = useState<string | null>(null);
 
   const fetchDirectFromApi = async () => {
     try {
-      const res = await fetch('/api/bookings');
-      if (res.ok) {
-        const data = await res.json();
-        if (data.success && Array.isArray(data.bookings) && data.bookings.length > 0) {
-          setBookings(data.bookings);
-        }
+      const res = await fetch('/api/bookings', { cache: 'no-store' });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.success && Array.isArray(data.bookings)) {
+        setBookings(data.bookings);
+        setApiError(null);
+      } else if (!res.ok) {
+        setApiError(data.error || 'Failed to load bookings from database.');
       }
-    } catch (e) {}
+    } catch {
+      setApiError('Network error fetching bookings.');
+    }
   };
 
   const loadBookings = () => {
-    const fresh = cloudStore.getBookings();
-    if (fresh.length > 0) setBookings(fresh);
     fetchDirectFromApi();
   };
 
   const handleRefresh = () => {
     setIsRefreshing(true);
-    fetchDirectFromApi();
-    const fresh = cloudStore.getBookings();
-    if (fresh.length > 0) setBookings(fresh);
-    setTimeout(() => setIsRefreshing(false), 600);
+    fetchDirectFromApi().finally(() => setTimeout(() => setIsRefreshing(false), 400));
   };
 
   useEffect(() => {
     loadBookings();
     const handleStorageChange = () => loadBookings();
+    window.addEventListener('admin_refresh', handleStorageChange);
     window.addEventListener('storage', handleStorageChange);
     window.addEventListener('cloudstore_update', handleStorageChange);
-    const pollTimer = setInterval(loadBookings, 3000);
+    const pollTimer = setInterval(loadBookings, 15000);
     return () => {
+      window.removeEventListener('admin_refresh', handleStorageChange);
       window.removeEventListener('storage', handleStorageChange);
       window.removeEventListener('cloudstore_update', handleStorageChange);
       clearInterval(pollTimer);
     };
   }, []);
 
-  const handleUpdateStatus = (id: string, status: CustomerBooking['status']) => {
-    cloudStore.updateBookingStatus(id, status);
-    loadBookings();
+  const handleUpdateStatus = async (id: string, status: CustomerBooking['status']) => {
+    setBookings((prev) => prev.map((b) => (b.id === id ? { ...b, status } : b)));
     if (selectedBooking && selectedBooking.id === id) {
       setSelectedBooking({ ...selectedBooking, status });
+    }
+    try {
+      const res = await fetch('/api/bookings', {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ id, status }),
+      });
+      if (!res.ok) {
+        const d = await res.json().catch(() => ({}));
+        setApiError(d.error || 'Failed to update booking status');
+        fetchDirectFromApi();
+      }
+    } catch {
+      setApiError('Network error updating booking status');
+      fetchDirectFromApi();
     }
   };
 
@@ -104,6 +119,13 @@ export default function AdminBookingsPage() {
           </div>
         </div>
       </div>
+
+      {/* Error Banner */}
+      {apiError && (
+        <div className="bg-rose-50 border border-rose-200 text-rose-800 px-4 py-3 rounded-2xl text-xs font-bold">
+          ⚠️ {apiError}
+        </div>
+      )}
 
       {/* Filters Bar */}
       <div className="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm flex flex-col md:flex-row gap-4 items-center justify-between">

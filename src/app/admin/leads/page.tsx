@@ -10,48 +10,63 @@ export default function AdminLeadsPage() {
   const [leads, setLeads] = useState<CustomerLead[]>([]);
   const [searchTerm, setSearchTerm] = useState('');
   const [isRefreshing, setIsRefreshing] = useState(false);
+  const [apiError, setApiError] = useState<string | null>(null);
 
   const fetchDirectFromApi = async () => {
     try {
-      const res = await fetch('/api/leads');
-      if (res.ok) {
-        const data = await res.json();
-        if (data.success && Array.isArray(data.leads) && data.leads.length > 0) {
-          setLeads(data.leads);
-        }
+      const res = await fetch('/api/leads', { cache: 'no-store' });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.success && Array.isArray(data.leads)) {
+        setLeads(data.leads);
+        setApiError(null);
+      } else if (!res.ok) {
+        setApiError(data.error || 'Failed to load leads from database.');
       }
-    } catch (e) {}
+    } catch {
+      setApiError('Network error fetching leads.');
+    }
   };
 
   const loadLeads = () => {
-    const fresh = cloudStore.getLeads();
-    if (fresh.length > 0) setLeads(fresh);
     fetchDirectFromApi();
   };
 
   const handleRefresh = () => {
     setIsRefreshing(true);
-    fetchDirectFromApi();
-    const fresh = cloudStore.getLeads();
-    if (fresh.length > 0) setLeads(fresh);
-    setTimeout(() => setIsRefreshing(false), 600);
+    fetchDirectFromApi().finally(() => setTimeout(() => setIsRefreshing(false), 400));
   };
 
   useEffect(() => {
     loadLeads();
+    window.addEventListener('admin_refresh', loadLeads);
     window.addEventListener('storage', loadLeads);
     window.addEventListener('cloudstore_update', loadLeads);
-    const pollTimer = setInterval(loadLeads, 3000);
+    const pollTimer = setInterval(loadLeads, 15000);
     return () => {
+      window.removeEventListener('admin_refresh', loadLeads);
       window.removeEventListener('storage', loadLeads);
       window.removeEventListener('cloudstore_update', loadLeads);
       clearInterval(pollTimer);
     };
   }, []);
 
-  const updateStatus = (id: string, newStatus: CustomerLead['status']) => {
-    cloudStore.updateLeadStatus(id, newStatus);
-    loadLeads();
+  const updateStatus = async (id: string, newStatus: CustomerLead['status']) => {
+    setLeads((prev) => prev.map((l) => (l.id === id ? { ...l, status: newStatus } : l)));
+    try {
+      const res = await fetch('/api/leads', {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ id, status: newStatus }),
+      });
+      if (!res.ok) {
+        const d = await res.json().catch(() => ({}));
+        setApiError(d.error || 'Failed to update lead status');
+        fetchDirectFromApi();
+      }
+    } catch {
+      setApiError('Network error updating lead status');
+      fetchDirectFromApi();
+    }
   };
 
   const filteredLeads = leads.filter((l) => {
@@ -89,6 +104,12 @@ export default function AdminLeadsPage() {
           <span>Refresh Leads</span>
         </button>
       </div>
+
+      {apiError && (
+        <div className="bg-rose-50 border border-rose-200 text-rose-800 px-4 py-3 rounded-2xl text-xs font-bold">
+          ⚠️ {apiError}
+        </div>
+      )}
 
       {/* Search Bar */}
       <div className="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm flex items-center justify-between">

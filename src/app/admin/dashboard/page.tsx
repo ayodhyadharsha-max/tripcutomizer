@@ -17,18 +17,18 @@ export default function AdminDashboardPage() {
   const fetchDirectFromApi = async () => {
     try {
       const [resB, resL] = await Promise.all([
-        fetch('/api/bookings'),
-        fetch('/api/leads')
+        fetch('/api/bookings', { cache: 'no-store' }),
+        fetch('/api/leads', { cache: 'no-store' })
       ]);
       if (resB.ok) {
         const dB = await resB.json();
-        if (dB.success && Array.isArray(dB.bookings) && dB.bookings.length > 0) {
+        if (dB.success && Array.isArray(dB.bookings)) {
           setBookings(dB.bookings);
         }
       }
       if (resL.ok) {
         const dL = await resL.json();
-        if (dL.success && Array.isArray(dL.leads) && dL.leads.length > 0) {
+        if (dL.success && Array.isArray(dL.leads)) {
           setLeads(dL.leads);
         }
       }
@@ -36,21 +36,12 @@ export default function AdminDashboardPage() {
   };
 
   const loadData = () => {
-    const freshBookings = cloudStore.getBookings();
-    const freshLeads = cloudStore.getLeads();
-    if (freshBookings.length > 0) setBookings(freshBookings);
-    if (freshLeads.length > 0) setLeads(freshLeads);
     fetchDirectFromApi();
   };
 
   const handleRefresh = () => {
     setIsRefreshing(true);
-    fetchDirectFromApi();
-    const freshBookings = cloudStore.getBookings();
-    const freshLeads = cloudStore.getLeads();
-    if (freshBookings.length > 0) setBookings(freshBookings);
-    if (freshLeads.length > 0) setLeads(freshLeads);
-    setTimeout(() => setIsRefreshing(false), 600);
+    fetchDirectFromApi().finally(() => setTimeout(() => setIsRefreshing(false), 400));
   };
 
   const handleIndexNowPing = async () => {
@@ -74,10 +65,12 @@ export default function AdminDashboardPage() {
 
   useEffect(() => {
     loadData();
+    window.addEventListener('admin_refresh', loadData);
     window.addEventListener('storage', loadData);
     window.addEventListener('cloudstore_update', loadData);
-    const pollTimer = setInterval(loadData, 3000);
+    const pollTimer = setInterval(loadData, 15000);
     return () => {
+      window.removeEventListener('admin_refresh', loadData);
       window.removeEventListener('storage', loadData);
       window.removeEventListener('cloudstore_update', loadData);
       clearInterval(pollTimer);

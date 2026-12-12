@@ -1,7 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
-import { Tag, Plus, CheckCircle2, Clock, Trash2, Edit, Copy } from 'lucide-react';
+import React, { useState, useEffect } from 'react';
+import { Tag, Plus, Trash2, RefreshCw } from 'lucide-react';
 
 interface PromoCoupon {
   id: string;
@@ -15,73 +15,126 @@ interface PromoCoupon {
   usageCount: number;
 }
 
-const mockCoupons: PromoCoupon[] = [
-  { id: 'COP-101', code: 'EUROPE20000', discountType: 'FLAT', discountValue: 20000, minBookingValue: 150000, productScope: 'International Holidays', validUntil: '2026-10-31', status: 'ACTIVE', usageCount: 142 },
-  { id: 'COP-102', code: 'FXFREE500', discountType: 'FLAT', discountValue: 500, minBookingValue: 50000, productScope: 'Forex Orders', validUntil: '2026-12-31', status: 'ACTIVE', usageCount: 890 },
-  { id: 'COP-103', code: 'FLYGLOBAL10', discountType: 'PERCENTAGE', discountValue: 10, minBookingValue: 25000, productScope: 'Flights', validUntil: '2026-09-30', status: 'ACTIVE', usageCount: 412 },
-  { id: 'COP-104', code: 'MONSOON15', discountType: 'PERCENTAGE', discountValue: 15, minBookingValue: 30000, productScope: 'Domestic Holidays', validUntil: '2026-08-31', status: 'EXPIRED', usageCount: 620 }
-];
-
 export default function AdminOffersPage() {
-  const [coupons, setCoupons] = useState<PromoCoupon[]>(mockCoupons);
+  const [coupons, setCoupons] = useState<PromoCoupon[]>([]);
   const [showCreateModal, setShowCreateModal] = useState(false);
   const [newCode, setNewCode] = useState('');
   const [newDiscountType, setNewDiscountType] = useState<'PERCENTAGE' | 'FLAT'>('FLAT');
   const [newValue, setNewValue] = useState(1000);
   const [newMin, setNewMin] = useState(10000);
   const [newScope, setNewScope] = useState('All Products');
+  const [newValidUntil, setNewValidUntil] = useState('2027-12-31');
+  const [isLoading, setIsLoading] = useState(true);
+  const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
-  const handleCreate = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!newCode) return;
-    const created: PromoCoupon = {
-      id: `COP-${Date.now().toString().slice(-3)}`,
-      code: newCode.toUpperCase(),
-      discountType: newDiscountType,
-      discountValue: newValue,
-      minBookingValue: newMin,
-      productScope: newScope,
-      validUntil: '2026-12-31',
-      status: 'ACTIVE',
-      usageCount: 0
-    };
-    setCoupons([created, ...coupons]);
-    setShowCreateModal(false);
-    setNewCode('');
+  const loadCoupons = async () => {
+    setIsLoading(true);
+    try {
+      const res = await fetch('/api/admin/coupons', { cache: 'no-store' });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.success && Array.isArray(data.coupons)) {
+        setCoupons(data.coupons);
+        setErrorMsg(null);
+      } else {
+        setErrorMsg(data.error || 'Failed to load coupons');
+      }
+    } catch {
+      setErrorMsg('Network error loading coupons');
+    } finally {
+      setIsLoading(false);
+    }
   };
 
-  const toggleCouponStatus = (id: string) => {
+  useEffect(() => {
+    loadCoupons();
+    const handler = () => loadCoupons();
+    window.addEventListener('admin_refresh', handler);
+    return () => window.removeEventListener('admin_refresh', handler);
+  }, []);
+
+  const handleCreate = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!newCode.trim()) return;
+    const res = await fetch('/api/admin/coupons', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        code: newCode.toUpperCase(),
+        discountType: newDiscountType,
+        discountValue: newValue,
+        minBookingValue: newMin,
+        productScope: newScope,
+        validUntil: newValidUntil,
+      }),
+    });
+    const data = await res.json().catch(() => ({}));
+    if (res.ok && data.success) {
+      setShowCreateModal(false);
+      setNewCode('');
+      await loadCoupons();
+    } else {
+      setErrorMsg(data.error || 'Failed to create coupon');
+    }
+  };
+
+  const toggleCouponStatus = async (coupon: PromoCoupon) => {
+    const nextStatus = coupon.status === 'ACTIVE' ? 'DISABLED' : 'ACTIVE';
     setCoupons((prev) =>
-      prev.map((c) =>
-        c.id === id
-          ? { ...c, status: c.status === 'ACTIVE' ? 'DISABLED' : 'ACTIVE' }
-          : c
-      )
+      prev.map((c) => (c.id === coupon.id ? { ...c, status: nextStatus } : c))
     );
+    const res = await fetch('/api/admin/coupons', {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ id: coupon.id, status: nextStatus }),
+    });
+    if (!res.ok) loadCoupons();
+  };
+
+  const deleteCoupon = async (id: string) => {
+    if (!confirm('Delete this promo coupon?')) return;
+    const res = await fetch(`/api/admin/coupons?id=${encodeURIComponent(id)}`, {
+      method: 'DELETE',
+    });
+    if (res.ok) {
+      setCoupons((prev) => prev.filter((c) => c.id !== id));
+    }
   };
 
   return (
     <div className="p-6 max-w-7xl mx-auto space-y-6">
-      {/* Header */}
       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <div>
           <h1 className="text-2xl font-black text-slate-900 tracking-tight flex items-center gap-2">
             <Tag className="w-6 h-6 text-brand-600" />
-            Promotions & Coupon Management Engine
+            Promotions &amp; Coupon Management Engine
           </h1>
           <p className="text-xs text-slate-500 mt-1">
-            Configure promotional voucher codes, minimum spend thresholds, instant discounts, and usage limits.
+            Configure live promotional voucher codes validated directly on checkout via Supabase.
           </p>
         </div>
-        <button
-          onClick={() => setShowCreateModal(true)}
-          className="px-4 py-2 bg-brand-600 text-white rounded-xl text-xs font-bold flex items-center gap-2 hover:bg-brand-700 shadow-md shadow-brand-500/20"
-        >
-          <Plus className="w-4 h-4" /> Create New Promo Code
-        </button>
+        <div className="flex items-center gap-2">
+          <button
+            onClick={loadCoupons}
+            className="px-3 py-2 bg-white border border-slate-300 text-slate-700 rounded-xl text-xs font-bold flex items-center gap-1.5 hover:bg-slate-50"
+          >
+            <RefreshCw className={`w-3.5 h-3.5 ${isLoading ? 'animate-spin' : ''}`} />
+            Refresh
+          </button>
+          <button
+            onClick={() => setShowCreateModal(true)}
+            className="px-4 py-2 bg-brand-600 text-white rounded-xl text-xs font-bold flex items-center gap-2 hover:bg-brand-700 shadow-md shadow-brand-500/20"
+          >
+            <Plus className="w-4 h-4" /> Create New Promo Code
+          </button>
+        </div>
       </div>
 
-      {/* Grid of Coupons */}
+      {errorMsg && (
+        <div className="bg-rose-50 border border-rose-200 text-rose-800 px-4 py-3 rounded-xl text-xs font-bold">
+          ⚠️ {errorMsg}
+        </div>
+      )}
+
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {coupons.map((c) => (
           <div key={c.id} className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-4 relative">
@@ -113,22 +166,30 @@ export default function AdminOffersPage() {
 
             <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
               <span className="text-slate-500 font-medium">Redeemed: <span className="font-black text-slate-900">{c.usageCount} times</span></span>
-              <button
-                onClick={() => toggleCouponStatus(c.id)}
-                className={`text-[11px] font-bold px-2.5 py-1 rounded-lg transition-colors ${
-                  c.status === 'ACTIVE'
-                    ? 'bg-rose-50 text-rose-700 hover:bg-rose-100'
-                    : 'bg-emerald-50 text-emerald-700 hover:bg-emerald-100'
-                }`}
-              >
-                {c.status === 'ACTIVE' ? 'Disable Code' : 'Enable Code'}
-              </button>
+              <div className="flex items-center gap-1.5">
+                <button
+                  onClick={() => toggleCouponStatus(c)}
+                  className={`text-[11px] font-bold px-2.5 py-1 rounded-lg transition-colors ${
+                    c.status === 'ACTIVE'
+                      ? 'bg-rose-50 text-rose-700 hover:bg-rose-100'
+                      : 'bg-emerald-50 text-emerald-700 hover:bg-emerald-100'
+                  }`}
+                >
+                  {c.status === 'ACTIVE' ? 'Disable' : 'Enable'}
+                </button>
+                <button
+                  onClick={() => deleteCoupon(c.id)}
+                  className="p-1.5 text-slate-400 hover:text-rose-600 rounded-lg hover:bg-rose-50"
+                  title="Delete Coupon"
+                >
+                  <Trash2 className="w-3.5 h-3.5" />
+                </button>
+              </div>
             </div>
           </div>
         ))}
       </div>
 
-      {/* Create Coupon Modal */}
       {showCreateModal && (
         <div className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
           <form onSubmit={handleCreate} className="bg-white rounded-2xl max-w-md w-full p-6 space-y-4 shadow-2xl border border-slate-200">
@@ -184,19 +245,28 @@ export default function AdminOffersPage() {
                   />
                 </div>
                 <div>
-                  <label className="block font-bold text-slate-700 mb-1">Product Scope</label>
-                  <select
-                    value={newScope}
-                    onChange={(e) => setNewScope(e.target.value)}
+                  <label className="block font-bold text-slate-700 mb-1">Valid Until</label>
+                  <input
+                    type="date"
+                    value={newValidUntil}
+                    onChange={(e) => setNewValidUntil(e.target.value)}
                     className="w-full p-2 border border-slate-300 rounded-lg font-medium"
-                  >
-                    <option value="All Products">All Products</option>
-                    <option value="International Holidays">International Holidays</option>
-                    <option value="Domestic Holidays">Domestic Holidays</option>
-                    <option value="Flights">Flights</option>
-                    <option value="Forex Orders">Forex Orders</option>
-                  </select>
+                  />
                 </div>
+              </div>
+
+              <div>
+                <label className="block font-bold text-slate-700 mb-1">Product Scope</label>
+                <select
+                  value={newScope}
+                  onChange={(e) => setNewScope(e.target.value)}
+                  className="w-full p-2 border border-slate-300 rounded-lg font-medium"
+                >
+                  <option value="All Products">All Products</option>
+                  <option value="International Holidays">International Holidays</option>
+                  <option value="Domestic Holidays">Domestic Holidays</option>
+                  <option value="Flights">Flights</option>
+                </select>
               </div>
             </div>
 

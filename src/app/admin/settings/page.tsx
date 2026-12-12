@@ -1,140 +1,98 @@
 'use client';
 
-import React, { useState } from 'react';
-import { Settings, Shield, Key, UserCheck, Activity, Lock, Plus } from 'lucide-react';
+import React, { useState, useEffect } from 'react';
+import { Settings, Shield, Activity, RefreshCw, CheckCircle2 } from 'lucide-react';
 
-interface SystemUser {
-  id: string;
-  name: string;
-  email: string;
-  role: 'SUPER_ADMIN' | 'FOREX_COMPLIANCE_OFFICER' | 'HOLIDAY_PRODUCT_MANAGER' | 'CRM_LEAD_AGENT';
-  lastActive: string;
-  status: 'ACTIVE' | 'SUSPENDED';
-}
-
-interface AuditLog {
+interface AuditLogItem {
   id: string;
   timestamp: string;
   user: string;
   action: string;
+  entity: string;
+  entityId: string;
   ipAddress: string;
   status: 'SUCCESS' | 'DENIED' | 'FLAGGED';
 }
 
-const mockUsers: SystemUser[] = [
-  { id: 'USR-01', name: 'Super Admin HQ', email: 'admin@wanderlustindia.com', role: 'SUPER_ADMIN', lastActive: 'Just now', status: 'ACTIVE' },
-  { id: 'USR-02', name: 'Rajesh Kumar (RBI Officer)', email: 'forex-rbi@wanderlustindia.com', role: 'FOREX_COMPLIANCE_OFFICER', lastActive: '10 mins ago', status: 'ACTIVE' },
-  { id: 'USR-03', name: 'Neha Sharma (Product Lead)', email: 'holidays@wanderlustindia.com', role: 'HOLIDAY_PRODUCT_MANAGER', lastActive: '2 hours ago', status: 'ACTIVE' },
-  { id: 'USR-04', name: 'Amit Singh (Travel Agent)', email: 'agent.amit@wanderlustindia.com', role: 'CRM_LEAD_AGENT', lastActive: '1 day ago', status: 'ACTIVE' }
-];
-
-const mockLogs: AuditLog[] = [
-  { id: 'LOG-9910', timestamp: '2026-09-12 12:44:02', user: 'admin@wanderlustindia.com', action: 'Approved Forex Order FX-88201 KYC', ipAddress: '103.22.14.92', status: 'SUCCESS' },
-  { id: 'LOG-9909', timestamp: '2026-09-12 11:20:15', user: 'forex-rbi@wanderlustindia.com', action: 'Updated Tax Invoice Ref BK-98421', ipAddress: '103.22.14.95', status: 'SUCCESS' },
-  { id: 'LOG-9908', timestamp: '2026-09-12 09:15:30', user: 'agent.amit@wanderlustindia.com', action: 'Created Custom Tour Quote QT-4421', ipAddress: '49.207.12.11', status: 'SUCCESS' },
-  { id: 'LOG-9907', timestamp: '2026-09-11 18:02:11', user: 'unknown@external-ip.net', action: 'Failed Auth Attempt on /admin/settings', ipAddress: '185.220.101.5', status: 'FLAGGED' }
-];
-
 export default function AdminSettingsPage() {
-  const [activeTab, setActiveTab] = useState<'USERS' | 'LOGS' | 'SECURITY'>('USERS');
-  const [users, setUsers] = useState<SystemUser[]>(mockUsers);
+  const [activeTab, setActiveTab] = useState<'LOGS' | 'SECURITY'>('LOGS');
+  const [logs, setLogs] = useState<AuditLogItem[]>([]);
+  const [currentAdmin, setCurrentAdmin] = useState<{ email: string; role: string } | null>(null);
+  const [isLoading, setIsLoading] = useState(true);
+  const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
-  const toggleUserStatus = (id: string) => {
-    setUsers((prev) =>
-      prev.map((u) =>
-        u.id === id ? { ...u, status: u.status === 'ACTIVE' ? 'SUSPENDED' : 'ACTIVE' } : u
-      )
-    );
+  const loadAuditLogs = async () => {
+    setIsLoading(true);
+    try {
+      const res = await fetch('/api/admin/audit-logs', { cache: 'no-store' });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.success) {
+        setLogs(Array.isArray(data.logs) ? data.logs : []);
+        setCurrentAdmin(data.currentAdmin || null);
+        setErrorMsg(null);
+      } else {
+        setErrorMsg(data.error || 'Failed to load audit logs');
+      }
+    } catch {
+      setErrorMsg('Network error loading audit logs');
+    } finally {
+      setIsLoading(false);
+    }
   };
+
+  useEffect(() => {
+    loadAuditLogs();
+    const handler = () => loadAuditLogs();
+    window.addEventListener('admin_refresh', handler);
+    return () => window.removeEventListener('admin_refresh', handler);
+  }, []);
 
   return (
     <div className="p-6 max-w-7xl mx-auto space-y-6">
-      {/* Header */}
       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
         <div>
           <h1 className="text-2xl font-black text-slate-900 tracking-tight flex items-center gap-2">
             <Settings className="w-6 h-6 text-brand-600" />
-            RBAC Access Control & Audit Security Logs
+            Security Status &amp; Real-Time Audit Logs
           </h1>
           <p className="text-xs text-slate-500 mt-1">
-            Configure Role-Based Access Control, system operator permissions, and inspect immutable audit trail logs.
+            Inspect live Supabase audit trail logs for logins, bookings, leads, and CMS edits.
           </p>
         </div>
+        <button
+          onClick={loadAuditLogs}
+          className="px-3.5 py-2 bg-white border border-slate-300 text-slate-700 rounded-xl text-xs font-bold flex items-center gap-1.5 hover:bg-slate-50"
+        >
+          <RefreshCw className={`w-3.5 h-3.5 ${isLoading ? 'animate-spin' : ''}`} />
+          Refresh Audit Logs
+        </button>
       </div>
 
-      {/* Tabs */}
+      {errorMsg && (
+        <div className="bg-rose-50 border border-rose-200 text-rose-800 px-4 py-3 rounded-xl text-xs font-bold">
+          ⚠️ {errorMsg}
+        </div>
+      )}
+
       <div className="flex border-b border-slate-200 gap-6 text-xs font-bold">
-        <button
-          onClick={() => setActiveTab('USERS')}
-          className={`pb-3 flex items-center gap-2 border-b-2 transition-colors ${
-            activeTab === 'USERS' ? 'border-brand-600 text-brand-600' : 'border-transparent text-slate-500 hover:text-slate-900'
-          }`}
-        >
-          <UserCheck className="w-4 h-4" /> System Users & RBAC Roles ({users.length})
-        </button>
         <button
           onClick={() => setActiveTab('LOGS')}
           className={`pb-3 flex items-center gap-2 border-b-2 transition-colors ${
             activeTab === 'LOGS' ? 'border-brand-600 text-brand-600' : 'border-transparent text-slate-500 hover:text-slate-900'
           }`}
         >
-          <Activity className="w-4 h-4" /> Real-time Audit Trail Logs
+          <Activity className="w-4 h-4" /> Real-time Audit Trail Logs ({logs.length})
+        </button>
+        <button
+          onClick={() => setActiveTab('SECURITY')}
+          className={`pb-3 flex items-center gap-2 border-b-2 transition-colors ${
+            activeTab === 'SECURITY' ? 'border-brand-600 text-brand-600' : 'border-transparent text-slate-500 hover:text-slate-900'
+          }`}
+        >
+          <Shield className="w-4 h-4" /> Active Session &amp; Guardrails
         </button>
       </div>
 
-      {/* Tab 1: Users */}
-      {activeTab === 'USERS' && (
-        <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden space-y-4">
-          <div className="overflow-x-auto">
-            <table className="w-full text-left text-xs text-slate-700">
-              <thead className="bg-slate-50 text-slate-600 font-bold border-b border-slate-200 uppercase tracking-wider">
-                <tr>
-                  <th className="py-3.5 px-4">Operator Name & Email</th>
-                  <th className="py-3.5 px-4">Assigned RBAC Role</th>
-                  <th className="py-3.5 px-4">Last Activity</th>
-                  <th className="py-3.5 px-4">Status</th>
-                  <th className="py-3.5 px-4 text-right">Actions</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-100">
-                {users.map((u) => (
-                  <tr key={u.id} className="hover:bg-slate-50 transition-colors">
-                    <td className="py-3.5 px-4">
-                      <span className="font-extrabold text-slate-900 block">{u.name}</span>
-                      <span className="text-[10px] text-slate-500">{u.email}</span>
-                    </td>
-                    <td className="py-3.5 px-4">
-                      <span className="bg-slate-100 border border-slate-200 rounded px-2.5 py-1 text-[10px] font-bold text-slate-800">
-                        {u.role}
-                      </span>
-                    </td>
-                    <td className="py-3.5 px-4 text-slate-500">{u.lastActive}</td>
-                    <td className="py-3.5 px-4">
-                      <span
-                        className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
-                          u.status === 'ACTIVE' ? 'bg-emerald-100 text-emerald-800' : 'bg-rose-100 text-rose-800'
-                        }`}
-                      >
-                        {u.status}
-                      </span>
-                    </td>
-                    <td className="py-3.5 px-4 text-right">
-                      <button
-                        onClick={() => toggleUserStatus(u.id)}
-                        className="text-[11px] font-bold text-slate-600 hover:text-slate-900 bg-slate-100 hover:bg-slate-200 px-3 py-1 rounded-lg"
-                      >
-                        {u.status === 'ACTIVE' ? 'Suspend Access' : 'Reactivate Access'}
-                      </button>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      )}
-
-      {/* Tab 2: Logs */}
       {activeTab === 'LOGS' && (
         <div className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
           <div className="overflow-x-auto">
@@ -142,34 +100,72 @@ export default function AdminSettingsPage() {
               <thead className="bg-slate-50 text-slate-600 font-bold border-b border-slate-200 uppercase tracking-wider">
                 <tr>
                   <th className="py-3.5 px-4">Timestamp</th>
-                  <th className="py-3.5 px-4">User Account</th>
+                  <th className="py-3.5 px-4">Admin Account</th>
                   <th className="py-3.5 px-4">Action Performed</th>
+                  <th className="py-3.5 px-4">Entity</th>
                   <th className="py-3.5 px-4">IP Address</th>
-                  <th className="py-3.5 px-4">Security Flag</th>
+                  <th className="py-3.5 px-4">Status</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-100">
-                {mockLogs.map((l) => (
-                  <tr key={l.id} className="hover:bg-slate-50 transition-colors">
-                    <td className="py-3.5 px-4 text-slate-500 font-mono">{l.timestamp}</td>
-                    <td className="py-3.5 px-4 font-bold text-slate-900">{l.user}</td>
-                    <td className="py-3.5 px-4 font-medium text-slate-800">{l.action}</td>
-                    <td className="py-3.5 px-4 text-slate-500 font-mono text-[11px]">{l.ipAddress}</td>
-                    <td className="py-3.5 px-4">
-                      <span
-                        className={`text-[10px] font-extrabold px-2 py-0.5 rounded-full ${
-                          l.status === 'SUCCESS'
-                            ? 'bg-emerald-100 text-emerald-800'
-                            : 'bg-rose-100 text-rose-800 border border-rose-300 animate-pulse'
-                        }`}
-                      >
-                        {l.status}
-                      </span>
+                {logs.length === 0 ? (
+                  <tr>
+                    <td colSpan={6} className="py-8 text-center text-slate-400 font-semibold">
+                      {isLoading ? 'Loading live audit logs from Supabase...' : 'No audit events recorded yet.'}
                     </td>
                   </tr>
-                ))}
+                ) : (
+                  logs.map((l) => (
+                    <tr key={l.id} className="hover:bg-slate-50 transition-colors">
+                      <td className="py-3.5 px-4 text-slate-500 font-mono">
+                        {new Date(l.timestamp).toLocaleString('en-IN')}
+                      </td>
+                      <td className="py-3.5 px-4 font-bold text-slate-900">{l.user}</td>
+                      <td className="py-3.5 px-4 font-medium text-slate-800">{l.action}</td>
+                      <td className="py-3.5 px-4">
+                        <span className="bg-slate-100 border border-slate-200 rounded px-2 py-0.5 text-[10px] font-bold">
+                          {l.entity}
+                        </span>
+                      </td>
+                      <td className="py-3.5 px-4 text-slate-500 font-mono text-[11px]">{l.ipAddress}</td>
+                      <td className="py-3.5 px-4">
+                        <span
+                          className={`text-[10px] font-extrabold px-2 py-0.5 rounded-full ${
+                            l.status === 'SUCCESS'
+                              ? 'bg-emerald-100 text-emerald-800'
+                              : 'bg-rose-100 text-rose-800 border border-rose-300'
+                          }`}
+                        >
+                          {l.status}
+                        </span>
+                      </td>
+                    </tr>
+                  ))
+                )}
               </tbody>
             </table>
+          </div>
+        </div>
+      )}
+
+      {activeTab === 'SECURITY' && (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-3">
+            <h3 className="font-black text-slate-900 text-sm">Current Admin Session</h3>
+            <div className="text-xs space-y-1.5 text-slate-700">
+              <p>Email: <strong className="text-slate-900">{currentAdmin?.email || 'Authenticated Admin'}</strong></p>
+              <p>Role: <strong className="text-brand-700">{currentAdmin?.role || 'SUPER_ADMIN'}</strong></p>
+              <p>Token Storage: <strong className="text-emerald-700">HttpOnly HMAC-SHA256 Cookie</strong></p>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-3">
+            <h3 className="font-black text-slate-900 text-sm">Active Security Guardrails</h3>
+            <ul className="text-xs space-y-2 text-slate-700">
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600" /> Supabase RLS locked on PII tables (server-side service role only)</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600" /> Admin auth required on Packages POST/DELETE, Bookings, Leads, CMS</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-emerald-600" /> Razorpay HMAC-SHA256 verification persists bookings directly to DB</li>
+            </ul>
           </div>
         </div>
       )}

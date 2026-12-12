@@ -281,20 +281,27 @@ export const cloudStore = {
     return getStoredData<CustomerBooking[]>(STORAGE_KEYS.BOOKINGS, DEFAULT_BOOKINGS);
   },
 
-  saveBooking: (booking: Omit<CustomerBooking, 'id' | 'referenceNo' | 'createdAt'>): CustomerBooking => {
+  saveBooking: (
+    booking: Omit<CustomerBooking, 'id' | 'referenceNo' | 'createdAt'> & {
+      id?: string;
+      referenceNo?: string;
+      skipServerSync?: boolean;
+    }
+  ): CustomerBooking => {
     const existing = cloudStore.getBookings();
 
     const total = booking.totalAmount || 0;
     const computedBase = booking.basePrice || Math.round(total / 1.05);
     const computedGst = booking.gstAmount || Math.round(total - computedBase);
     const hotelCat = booking.hotelCategory || '4-Star Premium Deluxe Hotel & Resort';
-    const payMethod = booking.paymentMethod || 'Online PG (Cashfree / UPI)';
-    const txnId = booking.transactionId || `CF_TXN_${Date.now()}`;
+    const payMethod = booking.paymentMethod || 'Online PG (Razorpay / UPI)';
+    const txnId = booking.transactionId || `TC_TXN_${Date.now()}`;
 
-    const refNum = `TC-BK-${Math.floor(10000 + Math.random() * 90000)}`;
+    const refNum = booking.referenceNo || `TC-BK-${Math.floor(10000 + Math.random() * 90000)}`;
+    const { skipServerSync, ...cleanBooking } = booking;
     const newBooking: CustomerBooking = {
-      ...booking,
-      id: `bk-${Date.now()}_${Math.random().toString(36).substring(2, 6)}`,
+      ...cleanBooking,
+      id: booking.id || `bk-${Date.now()}_${Math.random().toString(36).substring(2, 6)}`,
       referenceNo: refNum,
       createdAt: new Date().toISOString(),
       hotelCategory: hotelCat,
@@ -304,9 +311,11 @@ export const cloudStore = {
       transactionId: txnId,
     };
 
-    const updated = [newBooking, ...existing];
+    const updated = [newBooking, ...existing.filter((b) => b.id !== newBooking.id)];
     setStoredData(STORAGE_KEYS.BOOKINGS, updated);
-    syncBookingToCloud(newBooking);
+    if (!skipServerSync) {
+      syncBookingToCloud(newBooking);
+    }
 
     // Instant Email Notification to tripcustomizer@gmail.com
     try {
@@ -355,8 +364,6 @@ export const cloudStore = {
     const existing = cloudStore.getBookings();
     const updated = existing.map((b) => (b.id === id ? { ...b, status } : b));
     setStoredData(STORAGE_KEYS.BOOKINGS, updated);
-    const matched = updated.find((b) => b.id === id);
-    if (matched) syncBookingToCloud(matched);
 
     try {
       fetch('/api/bookings', {
@@ -406,8 +413,6 @@ export const cloudStore = {
     const existing = cloudStore.getLeads();
     const updated = existing.map((l) => (l.id === id ? { ...l, status } : l));
     setStoredData(STORAGE_KEYS.LEADS, updated);
-    const matched = updated.find((l) => l.id === id);
-    if (matched) syncLeadToCloud(matched);
 
     try {
       fetch('/api/leads', {
@@ -480,13 +485,9 @@ export const cloudStore = {
     setStoredData(STORAGE_KEYS.CURRENT_USER, user);
     if (typeof document !== 'undefined') {
       if (user) {
-        document.cookie = 'admin_token=active; path=/; max-age=864000; SameSite=Lax';
         document.cookie = 'tc_auth_token=active; path=/; max-age=864000; SameSite=Lax';
-        document.cookie = 'tc_admin_session=active; path=/; max-age=864000; SameSite=Lax';
       } else {
-        document.cookie = 'admin_token=; path=/; max-age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT';
         document.cookie = 'tc_auth_token=; path=/; max-age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT';
-        document.cookie = 'tc_admin_session=; path=/; max-age=0; expires=Thu, 01 Jan 1970 00:00:00 GMT';
       }
     }
   },
@@ -675,7 +676,7 @@ export const cloudStore = {
         inMemoryCustomPackages = idbList;
       }
 
-      const res = await fetch('/api/packages?t=' + Date.now(), { cache: 'no-store' });
+      const res = await fetch('/api/packages?fresh=1&t=' + Date.now(), { cache: 'no-store' });
       if (res.ok) {
         const data = await res.json();
         if (data.success && Array.isArray(data.packages)) {

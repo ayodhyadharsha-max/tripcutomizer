@@ -2,16 +2,15 @@
 
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { Shield, Lock, User, ArrowRight, AlertCircle } from 'lucide-react';
+import { Shield, Lock, User, AlertCircle } from 'lucide-react';
 import { Card } from '@/components/ui/Card';
 import { Button } from '@/components/ui/Button';
 
 export default function AdminLoginPage() {
   const router = useRouter();
-  const [adminEmail, setAdminEmail] = useState('admin@tripcustomizer.com');
-  const [adminPassword, setAdminPassword] = useState('admin123');
+  const [adminEmail, setAdminEmail] = useState('');
+  const [adminPassword, setAdminPassword] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
-
   const [isLoading, setIsLoading] = useState(false);
 
   const handleAdminLogin = async (e: React.FormEvent) => {
@@ -24,7 +23,7 @@ export default function AdminLoginPage() {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          email: adminEmail,
+          email: adminEmail.trim(),
           password: adminPassword,
         }),
       });
@@ -66,13 +65,14 @@ export default function AdminLoginPage() {
 
         <form onSubmit={handleAdminLogin} className="space-y-4 text-xs">
           <div>
-            <label className="font-bold text-slate-300 block mb-1">Admin Email / Username</label>
+            <label className="font-bold text-slate-300 block mb-1">Admin Email</label>
             <div className="relative">
               <User className="w-4 h-4 text-slate-500 absolute left-3.5 top-3" />
               <input
                 required
-                type="text"
-                placeholder="admin@tripcustomizer.com or admin"
+                type="email"
+                autoComplete="username"
+                placeholder="admin@tripcustomizer.com"
                 value={adminEmail}
                 onChange={(e) => setAdminEmail(e.target.value)}
                 className="w-full bg-slate-950 border border-slate-800 rounded-xl pl-10 pr-4 py-2.5 font-semibold text-white focus:outline-none focus:border-brand-500"
@@ -81,13 +81,14 @@ export default function AdminLoginPage() {
           </div>
 
           <div>
-            <label className="font-bold text-slate-300 block mb-1">Admin Passcode</label>
+            <label className="font-bold text-slate-300 block mb-1">Admin Password</label>
             <div className="relative">
               <Lock className="w-4 h-4 text-slate-500 absolute left-3.5 top-3" />
               <input
                 required
                 type="password"
-                placeholder="admin123"
+                autoComplete="current-password"
+                placeholder="Enter admin password"
                 value={adminPassword}
                 onChange={(e) => setAdminPassword(e.target.value)}
                 className="w-full bg-slate-950 border border-slate-800 rounded-xl pl-10 pr-4 py-2.5 font-semibold text-white focus:outline-none focus:border-brand-500"
@@ -106,21 +107,8 @@ export default function AdminLoginPage() {
           </Button>
         </form>
 
-        <div className="p-3 bg-slate-950/80 rounded-2xl text-[11px] text-slate-400 border border-slate-800 space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-mono text-slate-300">Default: <strong>admin@tripcustomizer.com</strong> / <strong>admin123</strong></span>
-          </div>
-          <button
-            type="button"
-            onClick={() => {
-              setAdminEmail('admin@tripcustomizer.com');
-              setAdminPassword('admin123');
-              setErrorMsg('');
-            }}
-            className="w-full py-2 bg-brand-600/20 hover:bg-brand-600/40 border border-brand-500/40 text-brand-300 rounded-xl font-bold text-xs transition-colors cursor-pointer flex items-center justify-center gap-1.5"
-          >
-            <span>✨ 1-Click Auto-Fill Admin Credentials</span>
-          </button>
+        <div className="p-3 bg-slate-950/80 rounded-2xl text-[11px] text-slate-400 border border-slate-800 text-center">
+          <span>Protected by HMAC-SHA256 Session &amp; Supabase Audit Trail</span>
         </div>
       </Card>
     </div>

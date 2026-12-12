@@ -1,8 +1,10 @@
 import { NextResponse } from 'next/server';
-import fs from 'fs';
-import path from 'path';
-import { verifyAdminRequest } from '@/lib/security/adminAuth';
+import { getAdminSessionFromRequest, verifyAdminRequest } from '@/lib/security/adminAuth';
 import { checkRateLimit, sanitizeInput } from '@/lib/security/sanitizer';
+import { getSupabaseAdminClient, withTimeout } from '@/lib/supabaseServer';
+import { getRequestIp, recordAuditLog } from '@/lib/security/auditLog';
+
+export const dynamic = 'force-dynamic';
 
 export interface ServerLead {
   id: string;
@@ -16,49 +18,25 @@ export interface ServerLead {
   status: 'New' | 'Contacted' | 'Converted' | 'Closed';
   createdAt: string;
   source?: string;
+  notes?: string;
 }
 
-// In-memory cache for runtime (initialized empty, NO hardcoded customer PII)
-let memoryLeads: ServerLead[] = [];
-
-const getDataFilePath = () => {
-  const dataDir = path.join(process.cwd(), 'data');
-  if (!fs.existsSync(dataDir)) {
-    try {
-      fs.mkdirSync(dataDir, { recursive: true });
-    } catch (e) {}
-  }
-  return path.join(dataDir, 'leads.json');
-};
-
-const loadLeadsFromFile = (): ServerLead[] => {
-  try {
-    const filePath = getDataFilePath();
-    if (fs.existsSync(filePath)) {
-      const content = fs.readFileSync(filePath, 'utf-8');
-      if (content.trim()) {
-        const parsed = JSON.parse(content);
-        if (Array.isArray(parsed) && parsed.length > 0) {
-          memoryLeads = parsed;
-          return parsed;
-        }
-      }
-    }
-  } catch (e) {
-    console.warn('[API Leads] File read info:', e);
-  }
-  return memoryLeads;
-};
-
-const saveLeadsToFile = (leads: ServerLead[]) => {
-  memoryLeads = leads;
-  try {
-    const filePath = getDataFilePath();
-    fs.writeFileSync(filePath, JSON.stringify(leads, null, 2), 'utf-8');
-  } catch (e) {
-    console.warn('[API Leads] File write info:', e);
-  }
-};
+function mapLeadRow(row: any): ServerLead {
+  return {
+    id: row.id,
+    name: row.name || 'Valued Client',
+    phone: row.phone || '',
+    email: row.email || '',
+    destination: row.destination || 'Selected Destination',
+    budget: row.budget || '',
+    travelDates: row.travel_dates || '',
+    travelersCount: Number(row.travelers_count) || 1,
+    status: row.status || 'New',
+    createdAt: row.created_at || new Date().toISOString(),
+    source: row.source || 'Website',
+    notes: row.notes || '',
+  };
+}
 
 /**
  * GET /api/leads
@@ -73,12 +51,31 @@ export async function GET(req: Request) {
     );
   }
 
-  const fileLeads = loadLeadsFromFile();
-  const merged = fileLeads.sort(
-    (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
+  const supabase = getSupabaseAdminClient();
+  if (!supabase) {
+    return NextResponse.json(
+      { success: false, error: 'Database configuration missing (SUPABASE_SERVICE_ROLE_KEY).' },
+      { status: 500 }
+    );
+  }
+
+  const { data, error } = await withTimeout(
+    supabase
+      .from('leads')
+      .select('*')
+      .order('created_at', { ascending: false })
+      .limit(500),
+    10000
   );
 
-  return NextResponse.json({ success: true, leads: merged });
+  if (error) {
+    return NextResponse.json({ success: false, error: error.message }, { status: 500 });
+  }
+
+  return NextResponse.json(
+    { success: true, leads: (data || []).map(mapLeadRow) },
+    { headers: { 'Cache-Control': 'no-store' } }
+  );
 }
 
 /**
@@ -87,9 +84,7 @@ export async function GET(req: Request) {
  */
 export async function POST(req: Request) {
   try {
-    // 1. IP Rate Limiting (Prevent spam lead flooding)
-    const forwardedFor = req.headers.get('x-forwarded-for') || '127.0.0.1';
-    const clientIp = forwardedFor.split(',')[0].trim();
+    const clientIp = getRequestIp(req);
     const rateCheck = checkRateLimit(`lead_submit_${clientIp}`, 10, 60000);
     if (!rateCheck.allowed) {
       return NextResponse.json(
@@ -99,8 +94,6 @@ export async function POST(req: Request) {
     }
 
     const body = await req.json().catch(() => ({}));
-    const existing = loadLeadsFromFile();
-
     const safeName = sanitizeInput(String(body.name || 'Valued Client')).slice(0, 100);
     const safePhone = sanitizeInput(String(body.phone || '')).replace(/[^0-9+\s-]/g, '').slice(0, 20);
     const safeEmail = sanitizeInput(String(body.email || '')).slice(0, 100);
@@ -117,24 +110,50 @@ export async function POST(req: Request) {
       );
     }
 
-    const newLead: ServerLead = {
-      id: body.id ? sanitizeInput(String(body.id)).slice(0, 50) : `lead-${Date.now()}_${Math.random().toString(36).substring(2, 6)}`,
-      name: safeName,
-      phone: safePhone,
-      email: safeEmail,
-      destination: safeDestination,
-      budget: safeBudget,
-      travelDates: safeTravelDates,
-      travelersCount,
-      status: 'New',
-      createdAt: new Date().toISOString(),
-      source: safeSource
-    };
+    const supabase = getSupabaseAdminClient();
+    if (!supabase) {
+      return NextResponse.json(
+        { success: false, error: 'Database service unavailable on server.' },
+        { status: 503 }
+      );
+    }
 
-    const updated = [newLead, ...existing.filter(l => l.id !== newLead.id)];
-    saveLeadsToFile(updated);
+    const leadId = body.id
+      ? sanitizeInput(String(body.id)).slice(0, 50)
+      : `lead-${Date.now()}_${Math.random().toString(36).substring(2, 6)}`;
 
-    // Email Notification to tripcustomizer@gmail.com via Web3Forms if configured
+    const validStatuses = ['New', 'Contacted', 'Converted', 'Closed'];
+    const leadStatus = validStatuses.includes(body.status) ? body.status : 'New';
+
+    const { data: savedRow, error } = await withTimeout(
+      supabase
+        .from('leads')
+        .upsert(
+          {
+            id: leadId,
+            name: safeName,
+            phone: safePhone || 'Not Provided',
+            email: safeEmail || null,
+            destination: safeDestination,
+            budget: safeBudget || null,
+            travel_dates: safeTravelDates || null,
+            travelers_count: travelersCount,
+            status: leadStatus,
+            source: safeSource,
+          },
+          { onConflict: 'id' }
+        )
+        .select()
+        .single(),
+      10000
+    );
+
+    if (error) {
+      return NextResponse.json({ success: false, error: error.message }, { status: 500 });
+    }
+
+    const newLead = mapLeadRow(savedRow);
+
     try {
       const apiKey =
         process.env.WEB3FORMS_ACCESS_KEY ||
@@ -164,9 +183,7 @@ export async function POST(req: Request) {
           }),
         });
       }
-    } catch (emailErr) {
-      console.warn('[API Leads POST] Email alert info:', emailErr);
-    }
+    } catch {}
 
     return NextResponse.json({ success: true, lead: newLead });
   } catch (e: any) {
@@ -187,9 +204,17 @@ export async function PATCH(req: Request) {
     );
   }
 
+  const supabase = getSupabaseAdminClient();
+  if (!supabase) {
+    return NextResponse.json(
+      { success: false, error: 'Database service unavailable on server.' },
+      { status: 500 }
+    );
+  }
+
   try {
     const body = await req.json();
-    const { id, status } = body;
+    const { id, status, notes } = body;
     if (!id || !status) {
       return NextResponse.json({ success: false, error: 'id and status are required' }, { status: 400 });
     }
@@ -199,11 +224,33 @@ export async function PATCH(req: Request) {
       return NextResponse.json({ success: false, error: 'Invalid status' }, { status: 400 });
     }
 
-    const existing = loadLeadsFromFile();
-    const updated = existing.map(l => (l.id === id ? { ...l, status } : l));
-    saveLeadsToFile(updated);
+    const patchData: Record<string, unknown> = { status };
+    if (typeof notes === 'string') {
+      patchData.notes = sanitizeInput(notes).slice(0, 500);
+    }
 
-    return NextResponse.json({ success: true, leads: updated });
+    const { data: updatedRow, error } = await withTimeout(
+      supabase.from('leads').update(patchData).eq('id', id).select().single(),
+      10000
+    );
+
+    if (error) {
+      return NextResponse.json({ success: false, error: error.message }, { status: 500 });
+    }
+
+    const admin = getAdminSessionFromRequest(req);
+    await recordAuditLog({
+      actorEmail: admin?.email || 'admin',
+      action: `Updated lead ${updatedRow?.name || id} to ${status}`,
+      entity: 'leads',
+      entityId: id,
+      ipAddress: getRequestIp(req),
+    });
+
+    return NextResponse.json(
+      { success: true, lead: mapLeadRow(updatedRow) },
+      { headers: { 'Cache-Control': 'no-store' } }
+    );
   } catch (e: any) {
     return NextResponse.json({ success: false, error: e.message }, { status: 500 });
   }

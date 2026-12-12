@@ -2,7 +2,7 @@ import React, { cache } from 'react';
 import type { Metadata } from 'next';
 import { HolidayPackage } from '@/data/packagesData';
 import { findCatalogPackage } from '@/data/packageCatalog';
-import { findServerPackage } from '@/lib/serverPackageStore';
+import { findServerPackage, fetchPackageBySlugOrIdFromSupabase } from '@/lib/serverPackageStore';
 import { PackageDetailClientView } from '@/components/holidays/PackageDetailClientView';
 
 export const revalidate = 300;
@@ -25,7 +25,13 @@ const getMatchedPackage = cache(async (destinationParam: string, packageParam: s
     );
   };
 
-  // 1. Look in persistent local server JSON store (0ms, 100% reliable from GitHub repo)
+  // 1. Look in Supabase / server package store (authoritative live catalog)
+  try {
+    const dbPkg = await fetchPackageBySlugOrIdFromSupabase(decodedPkgParam, decodedDestParam);
+    if (dbPkg && isExactMatch(dbPkg)) return dbPkg;
+  } catch (err) {}
+
+  // 2. Fallback to synchronous local server JSON store
   try {
     const serverPkg = findServerPackage(decodedDestParam, decodedPkgParam);
     if (serverPkg && isExactMatch(serverPkg)) return serverPkg;

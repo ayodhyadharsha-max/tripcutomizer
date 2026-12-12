@@ -958,14 +958,21 @@ Morning breakfast, check out from hotel and transfer smoothly to airport/railway
         user_edited: true,
       };
 
-      // 5. Submit to Server API (/api/packages) & persistent client CloudStore
-      cloudStore.saveCustomPackages([newPackage]);
-
+      // 5. Submit to Server API (/api/packages) -> Supabase DB
       const res = await fetch('/api/packages', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ packages: [newPackage] }),
-      }).catch(() => null);
+      });
+
+      const resData = await res.json().catch(() => ({}));
+      if (!res.ok || !resData.success) {
+        setSubmitError(resData?.error || 'Failed to save package to Supabase database.');
+        setIsSubmitting(false);
+        return;
+      }
+
+      cloudStore.saveCustomPackages([newPackage]);
 
       if (onPackageCreated) {
         onPackageCreated(newPackage);

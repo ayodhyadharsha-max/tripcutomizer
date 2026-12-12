@@ -89,50 +89,62 @@ export default function AdminPackagesPage() {
   const [isProcessingFile, setIsProcessingFile] = useState(false);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
-  // Load packages and legacy status on mount
-  const refreshCatalogData = (overrideList?: HolidayPackage[]) => {
-    const legacyDeleted = cloudStore.isLegacyPackagesDeleted();
-    setIsLegacyDeleted(legacyDeleted);
+  const [isLoadingCatalog, setIsLoadingCatalog] = useState(true);
+  const [catalogSource, setCatalogSource] = useState<string>('loading');
+  const [dbRowCount, setDbRowCount] = useState<number>(0);
 
-    const deletedIds = new Set(cloudStore.getDeletedPackageIds().map((s) => s.toLowerCase().trim()));
-
-    if (overrideList && Array.isArray(overrideList) && overrideList.length > 0) {
-      const activeMap = new Map<string, HolidayPackage>();
-      overrideList.forEach((p) => {
-        const cleanId = (p.id || '').toLowerCase().trim();
-        const cleanSlug = (p.slug || '').toLowerCase().trim();
-        if (!deletedIds.has(cleanId) && !deletedIds.has(cleanSlug)) {
-          activeMap.set(cleanId || cleanSlug, { ...p, batch_source: 'mmt_sync' });
-        }
-      });
-      setPackages(Array.from(activeMap.values()));
-      return;
-    }
-
-    const baseCatalog = getAllCatalogPackages();
-
-    const activeMap = new Map<string, HolidayPackage>();
-    baseCatalog.forEach((p) => {
-      const cleanId = (p.id || '').toLowerCase().trim();
-      const cleanSlug = (p.slug || '').toLowerCase().trim();
-      if (!deletedIds.has(cleanId) && !deletedIds.has(cleanSlug)) {
-        activeMap.set(cleanId || cleanSlug, p);
+  // Load authoritative packages directly from Server / Supabase
+  const refreshCatalogData = async () => {
+    setIsLegacyDeleted(true);
+    try {
+      const res = await fetch(`/api/packages?fresh=1&t=${Date.now()}`, { cache: 'no-store' });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.success && Array.isArray(data.packages)) {
+        setPackages(data.packages);
+        setCatalogSource(data.source || 'supabase');
+        setDbRowCount(Number(data.dbRowCount) || 0);
+        setIsLoadingCatalog(false);
+        return;
       }
-    });
+    } catch {}
 
-    const activeList = Array.from(activeMap.values());
-    setPackages(activeList);
+    // Fallback only if server endpoint fails
+    const baseCatalog = getAllCatalogPackages();
+    setPackages(baseCatalog);
+    setCatalogSource('static_fallback');
+    setIsLoadingCatalog(false);
   };
 
   const [isSyncingToCloud, setIsSyncingToCloud] = useState(false);
 
-  // Sync all local packages and bookings to Firebase Firestore so other devices get them immediately
+  // Sync full master catalog into Supabase public.packages in chunked batches
   const handleCloudPush = async () => {
     setIsSyncingToCloud(true);
     try {
-      const res = await cloudStore.syncAllLocalToCloud(packages);
+      let offset = 0;
+      const limit = 150;
+      let totalSeeded = 0;
+      let totalCatalog = 0;
+
+      while (true) {
+        const res = await fetch('/api/admin/seed-packages', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ offset, limit }),
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.success) {
+          throw new Error(data.error || 'Failed to sync catalog batch to Supabase');
+        }
+        totalSeeded += Number(data.seeded) || 0;
+        totalCatalog = Number(data.total) || totalCatalog;
+        if (data.done) break;
+        offset = Number(data.nextOffset) || offset + limit;
+      }
+
+      await refreshCatalogData();
       triggerNotification(
-        `✅ Cloud Sync Complete: ${res.packagesCount} packages & ${res.bookingsCount} bookings synced to live cloud! All other systems will now show them.`,
+        `✅ Supabase Sync Complete: ${totalCatalog} catalog packages active in PostgreSQL (${totalSeeded} newly synced)!`,
         'success'
       );
     } catch (err: any) {
@@ -156,21 +168,12 @@ export default function AdminPackagesPage() {
   };
 
   useEffect(() => {
-    // Purge obsolete localstorage custom packages so the admin panel ALWAYS stays strictly locked to the 523 codebase packages
-    if (typeof window !== 'undefined') {
-      try {
-        localStorage.removeItem('tc_cloud_custom_packages_v1');
-      } catch (e) {}
-    }
     refreshCatalogData();
 
-    // Listen to storage events across tabs
-    const handleStorageUpdate = () => refreshCatalogData();
-    window.addEventListener('storage', handleStorageUpdate);
-    window.addEventListener('cloudstore_update', handleStorageUpdate);
+    const handleRefreshEvent = () => refreshCatalogData();
+    window.addEventListener('admin_refresh', handleRefreshEvent);
     return () => {
-      window.removeEventListener('storage', handleStorageUpdate);
-      window.removeEventListener('cloudstore_update', handleStorageUpdate);
+      window.removeEventListener('admin_refresh', handleRefreshEvent);
     };
   }, []);
 
@@ -422,12 +425,8 @@ export default function AdminPackagesPage() {
       totalChunks,
     });
 
-    // 1. Immediately persist to client cloudStore & Firestore so packages are NEVER lost
-    cloudStore.saveCustomPackages(sanitizedToImport);
-    refreshCatalogData();
-
     let successfullyImportedCount = 0;
-    let serverWarning: string | null = null;
+    let serverError: string | null = null;
 
     try {
       for (let chunkIdx = 0; chunkIdx < totalChunks; chunkIdx++) {
@@ -442,20 +441,16 @@ export default function AdminPackagesPage() {
           totalChunks,
         });
 
-        // 2. Direct server persistence per chunk (saves to server store + Supabase)
-        try {
-          const res = await fetch('/api/packages', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ packages: currentBatch }),
-          });
+        const res = await fetch('/api/packages', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ packages: currentBatch }),
+        });
 
-          const data = await res.json().catch(() => ({}));
-          if (data.warning) {
-            serverWarning = data.warning;
-          }
-        } catch (fetchErr: any) {
-          console.warn('Chunk server sync warning:', fetchErr);
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.success) {
+          serverError = data.error || 'Failed to persist batch to Supabase';
+          break;
         }
 
         successfullyImportedCount += currentBatch.length;
@@ -468,60 +463,14 @@ export default function AdminPackagesPage() {
         });
       }
 
-      // 3. Immediately update UI state with newly imported packages
-      setPackages((prev) => {
-        const map = new Map<string, HolidayPackage>();
-        prev.forEach((p) => {
-          const k = (p.id || p.slug || '').toLowerCase().trim();
-          if (k) map.set(k, p);
-        });
-        sanitizedToImport.forEach((p) => {
-          const k = (p.id || p.slug || '').toLowerCase().trim();
-          if (k) map.set(k, { ...p, batch_source: 'mmt_sync' });
-        });
-        return Array.from(map.values());
-      });
-
-      cloudStore.saveCustomPackages(sanitizedToImport);
-      refreshCatalogData(sanitizedToImport);
-      setIsUploadModalOpen(false);
-      setUploadedFile(null);
-      setPastedJsonText('');
-      setRecoveredNote(null);
-      setParsedPreviewPackages([]);
-      setUploadProgress(null);
-      if (fileInputRef.current) fileInputRef.current.value = '';
-      setActiveBatchFilter('all');
-      setSelectedDestination('all');
-      setSearchQuery('');
-      setCurrentPage(1);
-
-      if (serverWarning) {
-        triggerNotification(
-          `✅ Successfully imported ${totalPackages} MMT Sync packages to catalog! (${serverWarning})`,
-          'info'
-        );
-      } else {
-        triggerNotification(
-          `✅ Successfully saved ${totalPackages} MMT Sync packages to live database across ${totalChunks} batch${totalChunks > 1 ? 'es' : ''}!`,
-          'success'
-        );
+      if (serverError) {
+        triggerNotification(`❌ Import stopped: ${serverError}`, 'error');
+        setUploadProgress(null);
+        setIsProcessingFile(false);
+        return;
       }
-    } catch (netErr: any) {
-      setPackages((prev) => {
-        const map = new Map<string, HolidayPackage>();
-        prev.forEach((p) => {
-          const k = (p.id || p.slug || '').toLowerCase().trim();
-          if (k) map.set(k, p);
-        });
-        sanitizedToImport.forEach((p) => {
-          const k = (p.id || p.slug || '').toLowerCase().trim();
-          if (k) map.set(k, { ...p, batch_source: 'mmt_sync' });
-        });
-        return Array.from(map.values());
-      });
-      cloudStore.saveCustomPackages(sanitizedToImport);
-      refreshCatalogData(sanitizedToImport);
+
+      await refreshCatalogData();
       setIsUploadModalOpen(false);
       setUploadedFile(null);
       setPastedJsonText('');
@@ -535,20 +484,34 @@ export default function AdminPackagesPage() {
       setCurrentPage(1);
 
       triggerNotification(
-        `✅ Successfully saved ${totalPackages} packages to active catalog! (Server sync completed with note: ${netErr?.message || 'ready'})`,
-        'info'
+        `✅ Successfully saved ${successfullyImportedCount} packages to Supabase across ${totalChunks} batch${totalChunks > 1 ? 'es' : ''}!`,
+        'success'
       );
+    } catch (netErr: any) {
+      triggerNotification(
+        `❌ Network error during import: ${netErr?.message || 'Please retry'}`,
+        'error'
+      );
+      setUploadProgress(null);
     } finally {
       setIsProcessingFile(false);
     }
   };
 
+  // Delete Single Package via Supabase API
+  const handleDeleteSinglePackage = async (pkg: HolidayPackage) => {
+    if (!confirm(`Are you sure you want to delete "${pkg.name}"?`)) return;
+    try {
+      const res = await fetch(
+        `/api/packages?id=${encodeURIComponent(pkg.id)}&slug=${encodeURIComponent(pkg.slug)}`,
+        { method: 'DELETE' }
+      );
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.success) {
+        triggerNotification(`❌ Failed to delete "${pkg.name}": ${data.error || 'Server error'}`, 'error');
+        return;
+      }
 
-
-  // Delete Single Package (Supports both Custom & Legacy packages)
-  const handleDeleteSinglePackage = (pkg: HolidayPackage) => {
-    if (confirm(`Are you sure you want to delete "${pkg.name}"?`)) {
-      cloudStore.deletePackage(pkg.id, pkg.slug);
       setPackages((prev) =>
         prev.filter(
           (p) =>
@@ -556,8 +519,9 @@ export default function AdminPackagesPage() {
             p.slug.toLowerCase() !== pkg.slug.toLowerCase()
         )
       );
-      refreshCatalogData();
-      triggerNotification(`Deleted package "${pkg.name}".`, 'info');
+      triggerNotification(`Deleted package "${pkg.name}" from Supabase.`, 'info');
+    } catch (err: any) {
+      triggerNotification(`❌ Delete failed: ${err?.message || 'Network error'}`, 'error');
     }
   };
 
@@ -590,7 +554,13 @@ export default function AdminPackagesPage() {
           <div className="flex items-center space-x-2">
             <h1 className="text-2xl font-black text-slate-900 tracking-tight">Package CMS Catalog Manager</h1>
             <Badge variant="blue" className="text-[10px] font-black uppercase">
-              Database V2
+              {isLoadingCatalog
+                ? 'Loading DB...'
+                : catalogSource === 'supabase'
+                ? `Supabase Live (${dbRowCount})`
+                : catalogSource === 'supabase_merged'
+                ? `Hybrid (${dbRowCount} in DB)`
+                : 'Catalog Fallback'}
             </Badge>
           </div>
           <p className="text-xs text-slate-500 mt-1">
@@ -1609,11 +1579,10 @@ export default function AdminPackagesPage() {
             }
             return [newPkg, ...prev];
           });
-          refreshCatalogData();
           setNotification({
             message: editingPackage
-              ? `✅ Package "${newPkg.name}" updated successfully! Price: ${formatCurrency(newPkg.startingPrice)}`
-              : `✨ Package "${newPkg.name}" successfully published and live on website!`,
+              ? `✅ Package "${newPkg.name}" updated in Supabase! Price: ${formatCurrency(newPkg.startingPrice)}`
+              : `✨ Package "${newPkg.name}" published to Supabase and live on website!`,
             type: 'success',
           });
           setEditingPackage(null);

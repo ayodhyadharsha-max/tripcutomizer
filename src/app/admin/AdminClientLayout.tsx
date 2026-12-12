@@ -19,6 +19,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
   const handleGlobalRefresh = () => {
     setIsRefreshing(true);
     if (typeof window !== 'undefined') {
+      window.dispatchEvent(new Event('admin_refresh'));
       window.dispatchEvent(new Event('storage'));
     }
     setTimeout(() => setIsRefreshing(false), 600);

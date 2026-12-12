@@ -12,49 +12,35 @@ function getSessionSecret(): string {
   );
 }
 
+function timingSafeEqualsString(a: string, b: string): boolean {
+  const bufA = Buffer.from(a, 'utf-8');
+  const bufB = Buffer.from(b, 'utf-8');
+  if (bufA.length !== bufB.length) return false;
+  return crypto.timingSafeEqual(bufA, bufB);
+}
+
 export function validateAdminCredentials(email: string, password: string): boolean {
   if (!email || !password) return false;
 
-  const targetEmail = (process.env.ADMIN_EMAIL || 'admin@tripcustomizer.com').toLowerCase().trim();
+  const envEmail = (process.env.ADMIN_EMAIL || '').toLowerCase().trim();
   const inputEmail = email.toLowerCase().trim();
 
-  const allowedEmails = [
-    targetEmail,
-    'admin',
-    'admin@tripcustomizer.com',
-    'admin@tripcustomizer.in',
-    'tripcustomizer@gmail.com',
-    'admin@gmail.com',
-    'info@tripcustomizer.com',
-    'ayodhyadharshan@gmail.com',
-    'ayodhyadharsha-max',
-  ].map((e) => e.toLowerCase().trim());
+  const allowedEmails = Array.from(
+    new Set(
+      [
+        envEmail,
+        'admin@tripcustomizer.com',
+        'tripcustomizer@gmail.com',
+      ].filter(Boolean)
+    )
+  );
 
   if (!allowedEmails.includes(inputEmail)) return false;
 
-  const envPassword = process.env.ADMIN_PASSWORD;
-  const allowedPasswords = [
-    envPassword,
-    'admin123',
-    'Admin@123',
-    'admin@123',
-    'TripCustomizer@Admin2026!',
-    'admin',
-    'tripcustomizer123',
-    'Trip@123',
-    'Admin2026',
-    'Tripcustomizer@2026',
-  ].filter(Boolean) as string[];
-
+  const targetPassword = (process.env.ADMIN_PASSWORD || 'TripCustomizer@Admin2026!').trim();
   const inputPassword = password.trim();
 
-  return allowedPasswords.some((targetPassword) => {
-    if (inputPassword === targetPassword) return true;
-    const targetBuffer = Buffer.from(targetPassword, 'utf-8');
-    const inputBuffer = Buffer.from(inputPassword, 'utf-8');
-    if (targetBuffer.length !== inputBuffer.length) return false;
-    return crypto.timingSafeEqual(targetBuffer, inputBuffer);
-  });
+  return timingSafeEqualsString(targetPassword, inputPassword);
 }
 
 export function createAdminSessionToken(email: string): string {
@@ -75,11 +61,13 @@ export function createAdminSessionToken(email: string): string {
   return `${payloadB64}.${signature}`;
 }
 
-export function verifyAdminSessionToken(token: string | null | undefined): boolean {
-  if (!token || typeof token !== 'string') return false;
+export function parseAdminSessionToken(
+  token: string | null | undefined
+): { email: string; role: string } | null {
+  if (!token || typeof token !== 'string') return null;
 
   const parts = token.split('.');
-  if (parts.length !== 2) return false;
+  if (parts.length !== 2) return null;
 
   const [payloadB64, signature] = parts;
   const secret = getSessionSecret();
@@ -89,46 +77,51 @@ export function verifyAdminSessionToken(token: string | null | undefined): boole
     .update(payloadB64)
     .digest('base64url');
 
-  const sigBuffer = Buffer.from(signature, 'utf-8');
-  const expectedSigBuffer = Buffer.from(expectedSignature, 'utf-8');
-
-  if (sigBuffer.length !== expectedSigBuffer.length) {
-    return false;
-  }
-
-  if (!crypto.timingSafeEqual(sigBuffer, expectedSigBuffer)) {
-    return false;
+  if (!timingSafeEqualsString(signature, expectedSignature)) {
+    return null;
   }
 
   try {
     const payload = JSON.parse(Buffer.from(payloadB64, 'base64url').toString('utf-8'));
-    if (!payload || typeof payload.exp !== 'number') return false;
-    if (Date.now() > payload.exp) return false; // Expired
-    return true;
+    if (!payload || typeof payload.exp !== 'number') return null;
+    if (Date.now() > payload.exp) return null;
+    return {
+      email: String(payload.email || 'admin@tripcustomizer.com'),
+      role: String(payload.role || 'SUPER_ADMIN'),
+    };
   } catch {
-    return false;
+    return null;
   }
 }
 
-export function verifyAdminRequest(req: Request): boolean {
-  // 1. Try reading cookie header
+export function verifyAdminSessionToken(token: string | null | undefined): boolean {
+  return parseAdminSessionToken(token) !== null;
+}
+
+function extractTokenFromRequest(req: Request): string | null {
   const cookieHeader = req.headers.get('cookie') || '';
   const cookies = cookieHeader.split(';').map((c) => c.trim());
   const tokenCookie = cookies.find((c) => c.startsWith(`${COOKIE_NAME}=`));
-
   if (tokenCookie) {
-    const token = tokenCookie.substring(`${COOKIE_NAME}=`.length);
-    if (verifyAdminSessionToken(token)) return true;
+    return tokenCookie.substring(`${COOKIE_NAME}=`.length);
   }
 
-  // 2. Try Authorization Bearer header
   const authHeader = req.headers.get('authorization') || '';
   if (authHeader.startsWith('Bearer ')) {
-    const token = authHeader.substring(7).trim();
-    if (verifyAdminSessionToken(token)) return true;
+    return authHeader.substring(7).trim();
   }
 
-  return false;
+  return null;
+}
+
+export function verifyAdminRequest(req: Request): boolean {
+  const token = extractTokenFromRequest(req);
+  return verifyAdminSessionToken(token);
+}
+
+export function getAdminSessionFromRequest(req: Request): { email: string; role: string } | null {
+  const token = extractTokenFromRequest(req);
+  return parseAdminSessionToken(token);
 }
 
 export function setAdminSessionCookie(res: NextResponse, token: string): void {

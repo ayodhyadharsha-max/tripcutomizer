@@ -154,9 +154,30 @@ export default function BookingCheckoutPage() {
   const gstTax = Math.round(subtotal * 0.05); // 5% Govt. Tour Service Tax
   const grossTotalWithGst = subtotal + gstTax;
 
-  const handleApplyCheckoutCoupon = (e: React.FormEvent) => {
+  const handleApplyCheckoutCoupon = async (e: React.FormEvent) => {
     e.preventDefault();
     const code = couponCode.trim().toUpperCase();
+    if (!code) return;
+
+    try {
+      const res = await fetch('/api/coupons/validate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ code, amount: grossTotalWithGst }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.success) {
+        setCouponDiscount(Number(data.discountAmount) || 0);
+        setAppliedCouponName(data.code || code);
+        setCheckoutCouponError('');
+        return;
+      }
+      if (res.status === 400 || res.status === 404) {
+        setCheckoutCouponError(data.error || 'Invalid coupon code.');
+        return;
+      }
+    } catch {}
+
     if (code === 'TCTAJ10') {
       const disc = Math.round(grossTotalWithGst * 0.10);
       setCouponDiscount(disc);
@@ -172,26 +193,10 @@ export default function BookingCheckoutPage() {
       setCouponDiscount(disc);
       setAppliedCouponName('EUROPE15K');
       setCheckoutCouponError('');
-    } else if (code === 'AZER10K' || code === 'BALI10K') {
-      const disc = Math.min(grossTotalWithGst, 10000);
-      setCouponDiscount(disc);
-      setAppliedCouponName(code);
-      setCheckoutCouponError('');
-    } else if (code === 'THAI5K' || code === 'HOLIDAY5000') {
-      const disc = Math.min(grossTotalWithGst, 5000);
-      setCouponDiscount(disc);
-      setAppliedCouponName(code);
-      setCheckoutCouponError('');
     } else if (code === 'EARLYBIRD') {
       const disc = Math.min(grossTotalWithGst, 2000);
       setCouponDiscount(disc);
       setAppliedCouponName('EARLYBIRD');
-      setCheckoutCouponError('');
-    } else if (code.length >= 3) {
-      // Dynamic fallback for any valid coupon code entered by user
-      const disc = Math.round(grossTotalWithGst * 0.10);
-      setCouponDiscount(disc);
-      setAppliedCouponName(code);
       setCheckoutCouponError('');
     } else {
       setCheckoutCouponError(`Invalid coupon code. Try FESTIVE15, EUROPE15K, or EARLYBIRD.`);
@@ -360,7 +365,19 @@ export default function BookingCheckoutPage() {
       }
 
       const completeBookingAndVerify = async (paymentId: string, signature?: string) => {
-        // Verify payment signature on backend (/api/verify-payment)
+        const searchParams = new URLSearchParams(window.location.search);
+        const tierParam = searchParams.get('tier') || 'deluxe';
+        const selectedHotelCategory =
+          tierParam === 'standard'
+            ? '3-Star Standard Hotel'
+            : tierParam === 'super_deluxe'
+            ? '5-Star Luxury Heritage Resort'
+            : '4-Star Deluxe Hotel & Resort';
+        const finalPassengersList = parsedPassengersList.length > 0
+          ? parsedPassengersList
+          : [{ name: fullName || 'Lead Traveller', type: 'Lead Adult' }];
+
+        // Verify payment signature and persist booking directly on backend (/api/verify-payment)
         const verifyRes = await fetch('/api/verify-payment', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -374,7 +391,15 @@ export default function BookingCheckoutPage() {
               customerPhone: travellerData.phone,
               packageName: pkgInfo.name,
               destination: pkgInfo.destination,
+              travelDates: '15 Oct 2026 - 20 Oct 2026',
+              travelersCount: pkgInfo.travelersCount,
+              hotelCategory: selectedHotelCategory,
+              basePrice: subtotal,
+              gstAmount: gstTax,
+              discountAmount: appliedDiscountAmount,
+              couponApplied: appliedCouponName,
               totalAmount: grandTotal,
+              passengersList: finalPassengersList,
             },
           }),
         });
@@ -387,11 +412,8 @@ export default function BookingCheckoutPage() {
           return;
         }
 
-        // Signature verified successfully -> Save Booking & Login User
+        // Signature verified successfully -> Save local user session & client mirror
         const loggedUser = login(travellerData.email, travellerData.phone, fullName);
-        const finalPassengersList = parsedPassengersList.length > 0
-          ? parsedPassengersList
-          : [{ name: fullName || 'Lead Traveller', type: 'Lead Adult' }];
 
         const passengersToSync = finalPassengersList.map((p) => ({
           fullName: p.name,
@@ -403,16 +425,10 @@ export default function BookingCheckoutPage() {
           cloudStore.syncPassengersToCoTravellers(passengersToSync, loggedUser.uid);
         }
 
-        const searchParams = new URLSearchParams(window.location.search);
-        const tierParam = searchParams.get('tier') || 'deluxe';
-        const selectedHotelCategory =
-          tierParam === 'standard'
-            ? '3-Star Standard Hotel'
-            : tierParam === 'super_deluxe'
-            ? '5-Star Luxury Heritage Resort'
-            : '4-Star Deluxe Hotel & Resort';
-
         const newBooking = cloudStore.saveBooking({
+          id: verifyData.bookingId,
+          referenceNo: verifyData.referenceNo || verifyData.pnrVoucher,
+          skipServerSync: Boolean(verifyData.bookingId),
           customerName: fullName || 'Valued Traveler',
           customerEmail: travellerData.email,
           customerPhone: travellerData.phone,

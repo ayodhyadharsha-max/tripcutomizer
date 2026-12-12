@@ -1,15 +1,12 @@
-import { createClient } from '@supabase/supabase-js';
+import { createClient, SupabaseClient } from '@supabase/supabase-js';
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || '';
-// Use Service Role key on server if available for admin operations, fallback to anon key
-const supabaseKey =
-  process.env.SUPABASE_SERVICE_ROLE_KEY ||
-  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ||
-  '';
+const supabaseServiceKey = process.env.SUPABASE_SERVICE_ROLE_KEY || '';
+const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || '';
 
 let isSupabaseDisabledUntil = 0;
 
-export const markSupabaseOffline = (cooldownMs = 60000) => {
+export const markSupabaseOffline = (cooldownMs = 15000) => {
   isSupabaseDisabledUntil = Date.now() + cooldownMs;
   console.warn(`[Supabase Circuit Breaker] Marked Supabase offline for ${cooldownMs}ms`);
 };
@@ -22,9 +19,13 @@ export const isSupabaseOffline = (): boolean => {
   return Date.now() < isSupabaseDisabledUntil;
 };
 
-export async function withTimeout<T>(
-  promise: Promise<T> | PromiseLike<T> | any,
-  ms = 2500,
+export const hasSupabaseServiceRole = (): boolean => {
+  return Boolean(supabaseUrl && supabaseServiceKey && !supabaseUrl.includes('placeholder'));
+};
+
+export async function withTimeout<T = any>(
+  promise: PromiseLike<T>,
+  ms = 10000,
   errorMsg = 'Supabase operation timed out'
 ): Promise<T> {
   let timer: NodeJS.Timeout;
@@ -40,24 +41,32 @@ export async function withTimeout<T>(
   ]);
 }
 
-export const getSupabaseServer = () => {
+export const getSupabaseServer = (): SupabaseClient | null => {
   if (isSupabaseOffline()) {
     return null;
   }
-  if (!supabaseUrl || !supabaseKey || supabaseUrl.includes('placeholder')) {
+  const key = supabaseServiceKey || supabaseAnonKey;
+  if (!supabaseUrl || !key || supabaseUrl.includes('placeholder')) {
     return null;
   }
-  return createClient(
-    supabaseUrl,
-    supabaseKey,
-    {
-      auth: {
-        persistSession: false,
-        autoRefreshToken: false,
-      },
-    }
-  );
+  return createClient(supabaseUrl, key, {
+    auth: {
+      persistSession: false,
+      autoRefreshToken: false,
+    },
+  });
+};
+
+export const getSupabaseAdminClient = (): SupabaseClient | null => {
+  if (!hasSupabaseServiceRole()) {
+    return null;
+  }
+  return createClient(supabaseUrl, supabaseServiceKey, {
+    auth: {
+      persistSession: false,
+      autoRefreshToken: false,
+    },
+  });
 };
 
 export default getSupabaseServer;
-

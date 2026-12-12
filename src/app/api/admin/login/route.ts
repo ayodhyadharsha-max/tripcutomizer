@@ -4,14 +4,13 @@ import {
   createAdminSessionToken,
   setAdminSessionCookie,
 } from '@/lib/security/adminAuth';
-import { checkRateLimit } from '@/lib/security/sanitizer';
+import { checkRateLimit, sanitizeInput } from '@/lib/security/sanitizer';
+import { getRequestIp, recordAuditLog } from '@/lib/security/auditLog';
 
 export async function POST(req: Request) {
   try {
-    const forwarded = req.headers.get('x-forwarded-for') || '127.0.0.1';
-    const clientIp = forwarded.split(',')[0].trim();
+    const clientIp = getRequestIp(req);
 
-    // Rate limit: 30 login attempts per minute per IP
     const rateLimit = checkRateLimit(`admin_login_${clientIp}`, 30, 60000);
     if (!rateLimit.allowed) {
       return NextResponse.json(
@@ -21,7 +20,8 @@ export async function POST(req: Request) {
     }
 
     const body = await req.json().catch(() => ({}));
-    const { email, password } = body;
+    const email = sanitizeInput(String(body.email || '')).slice(0, 120);
+    const password = String(body.password || '');
 
     if (!email || !password) {
       return NextResponse.json(
@@ -32,7 +32,13 @@ export async function POST(req: Request) {
 
     const isValid = validateAdminCredentials(email, password);
     if (!isValid) {
-      // Artificial delay to prevent timing and fast brute-forcing
+      await recordAuditLog({
+        actorEmail: email,
+        action: 'Failed admin login attempt',
+        entity: 'admin_auth',
+        ipAddress: clientIp,
+        status: 'FLAGGED',
+      });
       await new Promise((r) => setTimeout(r, 600));
       return NextResponse.json(
         { success: false, error: 'Invalid admin credentials.' },
@@ -41,15 +47,23 @@ export async function POST(req: Request) {
     }
 
     const token = createAdminSessionToken(email);
+    await recordAuditLog({
+      actorEmail: email.toLowerCase().trim(),
+      action: 'Admin login succeeded',
+      entity: 'admin_auth',
+      ipAddress: clientIp,
+      status: 'SUCCESS',
+    });
+
     const response = NextResponse.json({
       success: true,
-      user: email,
+      user: email.toLowerCase().trim(),
       role: 'Super Admin',
     });
 
     setAdminSessionCookie(response, token);
     return response;
-  } catch (err: any) {
+  } catch {
     return NextResponse.json(
       { success: false, error: 'Internal server error during authentication.' },
       { status: 500 }
