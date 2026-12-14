@@ -1,0 +1,311 @@
+export interface AirportOption {
+  code: string;
+  city: string;
+  name: string;
+}
+
+export interface FleetModel {
+  name: string;
+  seats: string;
+  speed: string;
+  range: string;
+  crew: string;
+  desc: string;
+}
+
+export interface FleetCategory {
+  id: 'business-jet' | 'turboprop' | 'helicopter' | 'airliner';
+  label: string;
+  heading: string;
+  description: string;
+  exteriorImage: string;
+  cabinImage: string;
+  models: FleetModel[];
+}
+
+export interface EmptyLegSector {
+  id: string;
+  fromCity: string;
+  fromAirport: string;
+  toCity: string;
+  toAirport: string;
+  aircraft: string;
+  seats: string;
+  windowLabel: string;
+  image: string;
+  wasEstimate: string;
+  nowEstimate: string;
+}
+
+export const AIRPORTS: AirportOption[] = [
+  { code: 'VIDP / DEL', city: 'New Delhi', name: 'Indira Gandhi International Airport' },
+  { code: 'VABB / BOM', city: 'Mumbai', name: 'Chhatrapati Shivaji Maharaj Intl Airport' },
+  { code: 'OMDB / DXB', city: 'Dubai', name: 'Dubai International / Al Maktoum FBO' },
+  { code: 'VEAY / AYJ', city: 'Ayodhya', name: 'Maharishi Valmiki International Airport' },
+  { code: 'VIDN / DED', city: 'Dehradun', name: 'Jolly Grant Airport (Char Dham Hub)' },
+  { code: 'VOBL / BLR', city: 'Bengaluru', name: 'Kempegowda International Airport' },
+  { code: 'VIJP / JAI', city: 'Jaipur', name: 'Jaipur International Airport' },
+  { code: 'VAUD / UDR', city: 'Udaipur', name: 'Maharana Pratap Airport' },
+  { code: 'VOGO / GOI', city: 'Goa', name: 'Dabolim / Mopa Private Terminal' },
+  { code: 'VABP / BHO', city: 'Varanasi / Kashi', name: 'Lal Bahadur Shastri Airport (VEBN)' },
+  { code: 'VRMM / MLE', city: 'Male (Maldives)', name: 'Velana International Jet Terminal' },
+  { code: 'EGGW / LTN', city: 'London', name: 'London Luton Private FBO' },
+];
+
+export const REALTIME_HUBS = [
+  {
+    hub: 'New Delhi (VIDP)',
+    aircraft: 'Hawker 850XP • Citation CJ2+ • Bell 407',
+    readiness: 'Typical 2–4 hr positioning notice',
+    routes: 'Mumbai, Ayodhya, Dubai, Dehradun',
+  },
+  {
+    hub: 'Mumbai (VABB)',
+    aircraft: 'Challenger 604 • Legacy 650 • AW109',
+    readiness: 'Private FBO lounge & rapid customs clearance',
+    routes: 'Goa, Udaipur, Dubai, Maldives',
+  },
+  {
+    hub: 'Dehradun / Ayodhya (VIDN / VEAY)',
+    aircraft: 'Airbus H125 / H130 • Twin-Engine Helicopters',
+    readiness: 'VIP Darshan & Char Dham helipad coordination',
+    routes: 'Kedarnath, Badrinath, Varanasi, Lucknow',
+  },
+  {
+    hub: 'Dubai (DWC / DXB)',
+    aircraft: 'Falcon 2000LX • Gulfstream G550 • Phenom 300',
+    readiness: 'Executive Jet Terminal transfers',
+    routes: 'Delhi, Mumbai, London, Zurich',
+  },
+];
+
+export const EXCLUSIVES = [
+  {
+    id: 'wedding',
+    badge: 'TC Wedding',
+    headline: 'Experience Romance at New Heights',
+    desc: 'Bride & groom private arrivals, baraat helicopter showers, and 50–180 pax wedding guest aircraft charters.',
+    image: '/charters/wedding-jet.jpg',
+    prefill: 'Wedding Private Jet / Baraat Helicopter Charter',
+  },
+  {
+    id: 'rescue',
+    badge: 'TC Rescue',
+    headline: 'Because Every Single Life Matters',
+    desc: 'Rapid air ambulance mobilization, ICU-equipped aircraft & medical helicopter evacuations coordinated 24x7.',
+    image: '/charters/rescue-heli.jpg',
+    prefill: 'Emergency Air Ambulance / Medical Helicopter Charter',
+  },
+  {
+    id: 'yatra',
+    badge: 'TC Yatra',
+    headline: 'Journey to the Heart of Devotion',
+    desc: 'VIP Char Dham (Kedarnath, Badrinath, Gangotri, Yamunotri) & Ayodhya / Kashi senior-friendly helicopter tours.',
+    image: '/destinations/char-dham.jpg',
+    prefill: 'VIP Char Dham / Ayodhya Helicopter Yatra Charter',
+  },
+];
+
+export const EMPTY_LEGS: EmptyLegSector[] = [
+  {
+    id: 'del-agra',
+    fromCity: 'New Delhi',
+    fromAirport: 'Indira Gandhi International Airport (VIDP)',
+    toCity: 'Jaipur / Udaipur',
+    toAirport: 'Jaipur (VIJP) / Maharana Pratap (VAUD)',
+    aircraft: 'Dassault Falcon 2000 / Mid-Size Jet',
+    seats: '08 – 09',
+    windowLabel: 'Live Repositioning Window',
+    image: '/charters/jet-exterior.jpg',
+    wasEstimate: 'INR 12,00,000',
+    nowEstimate: 'From INR 2,40,000*',
+  },
+  {
+    id: 'bom-goa',
+    fromCity: 'Mumbai',
+    fromAirport: 'Chhatrapati Shivaji Intl Airport (VABB)',
+    toCity: 'Goa (Mopa / Dabolim)',
+    toAirport: 'Goa Private FBO Terminal (VOGO)',
+    aircraft: 'Cessna Citation XLS / CJ2+',
+    seats: '06 – 08',
+    windowLabel: 'Weekend Empty-Leg Alerts',
+    image: '/charters/jet-cabin.jpg',
+    wasEstimate: 'INR 9,50,000',
+    nowEstimate: 'From INR 2,10,000*',
+  },
+  {
+    id: 'del-dxb',
+    fromCity: 'New Delhi',
+    fromAirport: 'Indira Gandhi International Airport (VIDP)',
+    toCity: 'Dubai (DWC)',
+    toAirport: 'Al Maktoum Jet Terminal (OMDW)',
+    aircraft: 'Bombardier Challenger 604',
+    seats: '10 – 12',
+    windowLabel: 'Priority International Positioning',
+    image: '/charters/hero-jet-bw.jpg',
+    wasEstimate: 'INR 32,00,000',
+    nowEstimate: 'On Request (35–50% Off)',
+  },
+];
+
+export const FLEET_CATEGORIES: FleetCategory[] = [
+  {
+    id: 'business-jet',
+    label: 'Business Jet',
+    heading: 'Business Jets',
+    description:
+      'Engineered for time-critical executives and private families — fly direct into secondary airports with stand-up cabins, Wi-Fi, bespoke catering, and private FBO terminal clearance.',
+    exteriorImage: '/charters/jet-exterior.jpg',
+    cabinImage: '/charters/jet-cabin.jpg',
+    models: [
+      {
+        name: 'Cessna Citation CJ2+ / XLS',
+        seats: '6–8 Seats',
+        speed: '775–815 km/h',
+        range: '3,400 km',
+        crew: '2 Pilots',
+        desc: 'Agile light/mid-size jet ideal for Delhi–Mumbai, Ayodhya, Udaipur & Goa hops.',
+      },
+      {
+        name: 'Hawker 850XP / 900XP',
+        seats: '8–9 Seats',
+        speed: '830 km/h',
+        range: '4,800 km',
+        crew: '2 Pilots + Cabin Host',
+        desc: 'Most popular Indian stand-up mid-size cabin for domestic & non-stop Dubai charters.',
+      },
+      {
+        name: 'Challenger 604 / Falcon 2000',
+        seats: '10–14 Seats',
+        speed: '870 km/h',
+        range: '7,400 km',
+        crew: '2 Pilots + Flight Attendant',
+        desc: 'Widebody heavy jet with divan seating for Dubai, Maldives, Europe & Singapore.',
+      },
+    ],
+  },
+  {
+    id: 'turboprop',
+    label: 'Turboprop',
+    heading: 'Turboprops',
+    description:
+      'Rugged short-runway performance to reach hill towns, pilgrimage airfields, and tier-2 cities where heavy jets cannot land — at unmatched hourly efficiency.',
+    exteriorImage: '/charters/hero-jet-bw.jpg',
+    cabinImage: '/charters/jet-cabin.jpg',
+    models: [
+      {
+        name: 'Beechcraft King Air B200 / C90',
+        seats: '6–8 Seats',
+        speed: '535 km/h',
+        range: '2,800 km',
+        crew: '2 Pilots',
+        desc: 'Reliable pressurized twin-turboprop for Ayodhya, Khajuraho, Shirdi & Dharamshala.',
+      },
+      {
+        name: 'Pilatus PC-12 NG',
+        seats: '8–9 Seats',
+        speed: '528 km/h',
+        range: '3,300 km',
+        crew: '2 Pilots',
+        desc: 'Swiss executive cabin with large aft luggage door for golf, ski & family bags.',
+      },
+      {
+        name: 'Super King Air 350i',
+        seats: '9–10 Seats',
+        speed: '578 km/h',
+        range: '3,345 km',
+        crew: '2 Pilots',
+        desc: 'Quiet double-club cabin suited for multi-city corporate inspections.',
+      },
+    ],
+  },
+  {
+    id: 'helicopter',
+    label: 'Helicopter',
+    heading: 'Helicopters',
+    description:
+      'Point-to-point rooftop, resort, and high-altitude helipad transfers — purpose-built for Char Dham VIP yatras, Ayodhya drops, baraat flower showers, and medical rescues.',
+    exteriorImage: '/charters/rescue-heli.jpg',
+    cabinImage: '/destinations/char-dham.jpg',
+    models: [
+      {
+        name: 'Airbus H125 / Bell 407',
+        seats: '5–6 Pax',
+        speed: '245 km/h',
+        range: '600 km',
+        crew: 'Certified Mountain Pilot',
+        desc: 'Workhorse of Himalayan Char Dham VIP yatras & scenic aerial transfers.',
+      },
+      {
+        name: 'Airbus H130 VIP',
+        seats: '6–7 Pax',
+        speed: '240 km/h',
+        range: '610 km',
+        crew: '1–2 Pilots',
+        desc: 'Extra-wide panoramic cabin with Fenestron quiet tail rotor for luxury resorts.',
+      },
+      {
+        name: 'AgustaWestland AW109 Grand',
+        seats: '6 VIP Pax',
+        speed: '285 km/h',
+        range: '930 km',
+        crew: '2 Pilots (Twin-Engine)',
+        desc: 'Twin-engine executive comfort for night IFR capable routes, Mumbai–Pune & weddings.',
+      },
+    ],
+  },
+  {
+    id: 'airliner',
+    label: 'Airliner',
+    heading: 'Group Airliners',
+    description:
+      'Move an entire destination wedding party, MICE corporate delegation, or pilgrimage sangha together on a single customized aircraft charter schedule.',
+    exteriorImage: '/charters/jet-exterior.jpg',
+    cabinImage: '/charters/wedding-jet.jpg',
+    models: [
+      {
+        name: 'ATR 72 / Bombardier Q400',
+        seats: '68–78 Seats',
+        speed: '510–660 km/h',
+        range: '1,500 km',
+        crew: 'Full Airline Crew',
+        desc: 'Ideal for destination wedding groups flying straight into Udaipur, Jodhpur, Goa or Ayodhya.',
+      },
+      {
+        name: 'Embraer ERJ 145 / 175',
+        seats: '50–76 Seats',
+        speed: '830 km/h',
+        range: '3,000 km',
+        crew: 'Full Airline Crew',
+        desc: 'Fast regional jet charter for corporate annual offsites and incentive delegations.',
+      },
+      {
+        name: 'Airbus A320 / Boeing 737-800',
+        seats: '150–186 Seats',
+        speed: '840 km/h',
+        range: '5,400 km',
+        crew: 'Full Airline Crew',
+        desc: 'Full commercial narrowbody charter with custom headrest branding & curated catering.',
+      },
+    ],
+  },
+];
+
+export const CHARTER_FAQS = [
+  {
+    q: 'How quickly can Trip Customizer arrange a private jet or helicopter charter?',
+    a: 'All on-demand flights are coordinated via DGCA-approved Non-Scheduled Operator Permit (NSOP) aviation partners. Domestic charters can typically be positioned within 3–6 hours subject to slot & crew duty clearances, and quotes are delivered within 30 minutes.',
+  },
+  {
+    q: 'Can we book VIP helicopter charters for Char Dham Yatra or Ayodhya?',
+    a: 'Yes. We arrange private single-engine and twin-engine helicopter charters for Char Dham (Dehradun – Yamunotri – Gangotri – Kedarnath – Badrinath) as well as point-to-point transfers to Ayodhya, Varanasi, Vaishno Devi (Katra), and wedding venues, subject to DGCA and local helipad clearances.',
+  },
+  {
+    q: 'What are Empty-Leg flights and how much do they save?',
+    a: 'An empty leg occurs when a charter jet flies unbooked while returning to base or repositioning between two cities. Travelers with flexible dates can access repositioning rates 30%–50% below standard round-trip charter pricing.',
+  },
+  {
+    q: 'Are GST invoices, VIP lounge access, and NDA confidentiality included?',
+    a: 'Yes. Every formal charter proposal itemizes flying hours, positioning legs (if any), airport handling/landing charges, crew stay, and GST compliance. Private FBO lounge boarding and strict NDAs are available on request.',
+  },
+];
