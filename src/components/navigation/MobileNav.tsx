@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { X, ChevronRight, ChevronDown, Phone, Mail, MessageCircle, MapPin, Compass, Plane, Hotel, Gift, Briefcase, User, Sparkles, Award, Building2, BookOpen, Heart } from 'lucide-react';
+import { X, ChevronRight, ChevronDown, Phone, Mail, MessageCircle, Compass, Plane, Hotel, Gift, Briefcase, User, Sparkles, Award, Building2, BookOpen, Heart } from 'lucide-react';
 import { Button } from '../ui/Button';
 import { INDIA_STATES_MENU, INDIA_UNION_TERRITORIES_MENU } from './MegaMenuHolidays';
 
@@ -74,10 +74,10 @@ export const MobileNav: React.FC<MobileNavProps> = ({ isOpen, onClose }) => {
                 <ChevronRight className="w-4 h-4 text-slate-400" />
               </Link>
 
-              <Link href="/char-dham" prefetch={false} onClick={onClose} className="flex items-center justify-between p-2.5 rounded-lg hover:bg-amber-50 text-slate-800">
-                <div className="flex items-center space-x-3 text-amber-700">
-                  <MapPin className="w-4 h-4" />
-                  <span>Char Dham &amp; Spiritual</span>
+              <Link href="/private-jet-charter" prefetch={false} onClick={onClose} className="flex items-center justify-between p-2.5 rounded-lg hover:bg-rose-50 text-slate-800">
+                <div className="flex items-center space-x-3 text-[#B72447]">
+                  <Plane className="w-4 h-4" />
+                  <span>Private Jets &amp; Charters</span>
                 </div>
                 <ChevronRight className="w-4 h-4 text-slate-400" />
               </Link>
@@ -166,10 +166,10 @@ export const MobileNav: React.FC<MobileNavProps> = ({ isOpen, onClose }) => {
           <div className="border-t border-slate-100 pt-3">
             <span className="text-[10px] uppercase font-bold text-slate-400 tracking-wider block mb-2">More Services</span>
             <div className="space-y-1">
-              <Link href="/private-jet-charter" prefetch={false} onClick={onClose} className="flex items-center justify-between p-2 rounded-lg hover:bg-slate-100">
+              <Link href="/char-dham" prefetch={false} onClick={onClose} className="flex items-center justify-between p-2 rounded-lg hover:bg-slate-100">
                 <div className="flex items-center space-x-2.5">
-                  <Plane className="w-4 h-4 text-amber-600" />
-                  <span className="font-bold">Private Jets &amp; Charters</span>
+                  <Compass className="w-4 h-4 text-amber-600" />
+                  <span>Char Dham &amp; Spiritual</span>
                 </div>
                 <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
               </Link>

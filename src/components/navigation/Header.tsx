@@ -5,7 +5,7 @@ import Link from 'next/link';
 import dynamic from 'next/dynamic';
 import { HeaderTopBar } from './HeaderTopBar';
 import { Container } from '../ui/Container';
-import { Compass, Plane, Hotel, Sparkles, ChevronDown, Menu, Heart, MapPin } from 'lucide-react';
+import { Compass, Plane, Hotel, Sparkles, ChevronDown, Menu, Heart } from 'lucide-react';
 
 const MegaMenuHolidays = dynamic(() => import('./MegaMenuHolidays').then((mod) => mod.MegaMenuHolidays), { ssr: false });
 const MegaMenuMore = dynamic(() => import('./MegaMenuMore').then((mod) => mod.MegaMenuMore), { ssr: false });
@@ -76,14 +76,14 @@ export const Header: React.FC = () => {
             <span>Honeymoon</span>
           </Link>
 
-          {/* Char Dham & Spiritual */}
+          {/* Private Jets & Charters */}
           <Link
-            href="/char-dham"
+            href="/private-jet-charter"
             prefetch={false}
-            className="flex items-center space-x-1 px-2.5 py-1.5 rounded-lg hover:text-amber-700 hover:bg-amber-50 transition-colors text-slate-700"
+            className="flex items-center space-x-1 px-2.5 py-1.5 rounded-lg hover:text-[#B72447] hover:bg-rose-50 transition-colors text-slate-700 whitespace-nowrap"
           >
-            <MapPin className="w-3.5 h-3.5 text-amber-600" />
-            <span>Char Dham</span>
+            <Plane className="w-3.5 h-3.5 text-[#B72447]" />
+            <span>Private Jets</span>
           </Link>
 
           {/* Flights */}
