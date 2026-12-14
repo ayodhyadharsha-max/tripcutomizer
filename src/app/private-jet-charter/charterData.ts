@@ -330,6 +330,41 @@ export const HOURLY_RATES = [
   },
 ];
 
+export interface CharterTestimonial {
+  quote: string;
+  author: string;
+  routeTag: string;
+  image: string;
+  alt: string;
+}
+
+export const CHARTER_TESTIMONIALS: CharterTestimonial[] = [
+  {
+    quote:
+      '"Rishabh ji and the Trip Customizer desk took care of our senior family members as if taking their own parents on yatra — doorstep pickups, VIP darshan assistance, and seamless ground coordination from start to finish."',
+    author: 'Nirmal Mehta & Delhi Family Group',
+    routeTag: 'Ayodhya & VIP Spiritual Concierge',
+    image: '/charters/vip-heli.jpg',
+    alt: 'VIP Himalayan & Pilgrimage Helicopter Charter Concierge',
+  },
+  {
+    quote:
+      '"From Delhi FBO boarding to hotel villa transfers in Dubai, every leg was coordinated on our exact schedule with transparent itemized billing, zero airport wait time, and 24x7 WhatsApp responsiveness."',
+    author: 'Corporate Executive Travel Desk',
+    routeTag: 'Delhi ↔ Dubai Business Aviation Desk',
+    image: '/charters/jet-exterior.jpg',
+    alt: 'Executive Business Jet Climbing After FBO Takeoff',
+  },
+  {
+    quote:
+      '"Coordinating family arrivals and bespoke resort stays across Udaipur and Goa required tight timing. Trip Customizer synced flight schedules, ground fleet, and hospitality smoothly for every guest."',
+    author: 'Destination Wedding & Family Concierge',
+    routeTag: 'Custom Wedding & Luxury Holiday Desk',
+    image: '/charters/jet-cabin.jpg',
+    alt: 'Luxury Executive Private Jet Leather Cabin Interior',
+  },
+];
+
 export const CHARTER_FAQS = [
   {
     q: 'How much does it cost to hire a private jet or helicopter in India?',

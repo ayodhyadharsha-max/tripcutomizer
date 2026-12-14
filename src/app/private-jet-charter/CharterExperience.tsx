@@ -12,12 +12,15 @@ import {
   EMPTY_LEGS,
   FLEET_CATEGORIES,
   HOURLY_RATES,
+  CHARTER_TESTIMONIALS,
   CHARTER_FAQS,
 } from './charterData';
 import {
   Plane,
   Calendar,
   ChevronDown,
+  ChevronLeft,
+  ChevronRight,
   ArrowRight,
   Phone,
   MessageCircle,
@@ -49,6 +52,10 @@ export const CharterExperience: React.FC = () => {
   // Active Fleet Tab (BookMyJet style)
   const [activeFleetId, setActiveFleetId] = useState<string>('business-jet');
   const activeFleet = FLEET_CATEGORIES.find((f) => f.id === activeFleetId) || FLEET_CATEGORIES[0];
+
+  // Customer Testimonials Carousel
+  const [testimonialIdx, setTestimonialIdx] = useState(0);
+  const activeTestimonial = CHARTER_TESTIMONIALS[testimonialIdx];
 
   // Quick Modal Estimate
   const [modalOpen, setModalOpen] = useState(false);
@@ -826,6 +833,73 @@ export const CharterExperience: React.FC = () => {
                   ))}
                 </tbody>
               </table>
+            </div>
+          </div>
+
+          {/* =============================================================== */}
+          {/* WHAT OUR CUSTOMERS ARE SAYING CAROUSEL (BookMyJet Split Style)  */}
+          {/* =============================================================== */}
+          <div className="bg-white border border-slate-200 p-6 sm:p-10 shadow-xs">
+            <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 mb-2">
+              <h2 className="text-2xl sm:text-4xl font-light text-slate-900 tracking-tight shrink-0">
+                What our customers are saying
+              </h2>
+              <div className="hidden sm:block h-px flex-1 bg-slate-300" />
+            </div>
+            <p className="text-xs sm:text-sm text-slate-600 mb-8">
+              Trusted by travelers who value time, comfort, and reliability.
+            </p>
+
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+              {/* Left Aviation Visual */}
+              <div className="lg:col-span-6 relative h-[250px] sm:h-[320px] bg-slate-100 overflow-hidden">
+                <Image
+                  src={activeTestimonial.image}
+                  alt={activeTestimonial.alt}
+                  fill
+                  className="object-cover"
+                />
+              </div>
+
+              {/* Right Quote + Attribution + < PREV | NEXT > */}
+              <div className="lg:col-span-6 flex flex-col justify-between space-y-6">
+                <blockquote className="text-sm sm:text-base text-slate-800 leading-relaxed font-normal">
+                  {activeTestimonial.quote}
+                </blockquote>
+
+                <div className="space-y-1">
+                  <div className="font-bold text-slate-900 text-sm">{activeTestimonial.author}</div>
+                  <div className="inline-block text-[11px] font-bold uppercase tracking-wider text-[#B72447] bg-[#F6F5F3] px-3 py-1">
+                    {activeTestimonial.routeTag}
+                  </div>
+                </div>
+
+                <div className="flex items-center justify-end gap-5 pt-4 border-t border-slate-100 text-xs font-semibold tracking-wider text-slate-700">
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setTestimonialIdx((prev) =>
+                        prev === 0 ? CHARTER_TESTIMONIALS.length - 1 : prev - 1
+                      )
+                    }
+                    className="inline-flex items-center gap-1 hover:text-[#B72447] transition-colors cursor-pointer"
+                  >
+                    <ChevronLeft className="w-3.5 h-3.5" />
+                    <span>PREV</span>
+                  </button>
+                  <span className="text-slate-300">|</span>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setTestimonialIdx((prev) => (prev + 1) % CHARTER_TESTIMONIALS.length)
+                    }
+                    className="inline-flex items-center gap-1 hover:text-[#B72447] transition-colors cursor-pointer"
+                  >
+                    <span>NEXT</span>
+                    <ChevronRight className="w-3.5 h-3.5" />
+                  </button>
+                </div>
+              </div>
             </div>
           </div>
 
