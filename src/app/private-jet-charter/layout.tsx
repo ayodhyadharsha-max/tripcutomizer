@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Book Private Jet, Helicopter Charter & Air Ambulance in India | Trip Customizer',
+  title: 'Book Private Jet & Helicopter Charter Holidays in India | Trip Customizer',
   description:
-    'Hire private jets, luxury helicopters, empty leg flights, air ambulance rescue & Char Dham / wedding charters in India. Transparent hourly charter rates & 24x7 quote desk.',
+    'Hire private jets, luxury helicopters, empty leg flights, destination wedding charters & bespoke jet-set holidays in India. Transparent hourly charter rates & 24x7 quote desk.',
   keywords: [
     'private jet charter India',
     'hire private jet India',
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     'empty leg flights India',
     'wedding private jet India',
     'Char Dham helicopter yatra',
-    'air ambulance India',
+    'luxury private jet holidays',
     'corporate jet hire India',
     'private plane Delhi Mumbai',
     'VIP aircraft charter',

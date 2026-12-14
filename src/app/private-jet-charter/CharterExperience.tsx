@@ -486,7 +486,7 @@ export const CharterExperience: React.FC = () => {
             <div className="h-px flex-1 bg-slate-300" />
           </div>
           <p className="text-sm text-slate-600 mb-8 max-w-3xl">
-            Specialized private charter divisions built around landmark weddings, critical air rescues, and sacred yatra departures.
+            Specialized private charter divisions built around landmark destination weddings, bespoke jet-set vacations, and sacred yatra departures.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">

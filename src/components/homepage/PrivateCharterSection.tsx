@@ -35,7 +35,7 @@ export const PrivateCharterSection: React.FC = () => {
               </h2>
               <p className="text-slate-300 text-xs sm:text-sm leading-relaxed max-w-2xl">
                 Book light jets, heavy executive jets across India, Dubai &amp; Europe, VIP Char Dham &amp;
-                Ayodhya helicopters, air rescue flights, and discounted empty-leg deals — coordinated via
+                Ayodhya helicopters, luxury island jet holidays, and empty-leg deals — coordinated via
                 DGCA-approved NSOP operators.
               </p>
             </div>

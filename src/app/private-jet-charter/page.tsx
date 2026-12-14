@@ -20,7 +20,7 @@ export default function PrivateJetCharterPage() {
         },
         areaServed: ['India', 'United Arab Emirates', 'Europe', 'Maldives'],
         description:
-          'On-demand private business jets, VIP helicopters for Char Dham & Ayodhya, empty-leg deals, air ambulances, and destination wedding charter aircraft arranged via DGCA-approved NSOP operators.',
+          'On-demand private business jets, VIP helicopters for Char Dham & Ayodhya, empty-leg deals, bespoke luxury jet vacations, and destination wedding charter aircraft arranged via DGCA-approved NSOP operators.',
       },
       {
         '@type': 'BreadcrumbList',

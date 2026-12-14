@@ -89,12 +89,12 @@ export const EXCLUSIVES = [
     prefill: 'Wedding Private Jet / Baraat Helicopter Charter',
   },
   {
-    id: 'rescue',
-    badge: 'TC Rescue',
-    headline: 'Because Every Single Life Matters',
-    desc: 'Rapid air ambulance mobilization, ICU-equipped aircraft & medical helicopter evacuations coordinated 24x7.',
-    image: '/charters/rescue-heli.jpg',
-    prefill: 'Emergency Air Ambulance / Medical Helicopter Charter',
+    id: 'vacations',
+    badge: 'TC Vacations',
+    headline: 'Curated Jet-Set Vacations Worldwide',
+    desc: 'Bespoke private jet holidays bundled with 5★ villas in Maldives, Dubai, Switzerland & Goa.',
+    image: '/charters/holidays-jet.jpg',
+    prefill: 'Luxury Private Jet Vacation Package (Jet + 5-Star Stay)',
   },
   {
     id: 'yatra',
@@ -224,8 +224,8 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
     label: 'Helicopter',
     heading: 'Helicopters',
     description:
-      'Point-to-point rooftop, resort, and high-altitude helipad transfers — purpose-built for Char Dham VIP yatras, Ayodhya drops, baraat flower showers, and medical rescues.',
-    exteriorImage: '/charters/rescue-heli.jpg',
+      'Point-to-point rooftop, resort, and high-altitude helipad transfers — purpose-built for Char Dham VIP yatras, Ayodhya drops, luxury resort landings, and baraat flower showers.',
+    exteriorImage: '/charters/vip-heli.jpg',
     cabinImage: '/destinations/char-dham.jpg',
     models: [
       {
@@ -323,10 +323,10 @@ export const HOURLY_RATES = [
     idealFor: 'Char Dham VIP yatras, wedding arrivals & point-to-point drops',
   },
   {
-    category: 'Air Ambulance / Medical Rescue',
-    models: 'ICU Turboprop / Medevac Jet & Helicopter',
-    hourlyRate: '₹3,00,000 – ₹6,00,000+ / hr',
-    idealFor: 'Bed-to-bed emergency medical transfers with ICU doctors',
+    category: 'Group & Wedding Airliners (50–186 Pax)',
+    models: 'ATR 72, Embraer ERJ 145, Airbus A320',
+    hourlyRate: 'Custom Charter Quote',
+    idealFor: 'Destination wedding guests, corporate offsites & MICE delegations',
   },
 ];
 
@@ -356,8 +356,8 @@ export const CHARTER_FAQS = [
     a: 'Single-engine helicopters (Bell 407, Airbus H125) are ideal for daytime high-altitude hill & Char Dham yatras with 5–6 passengers, while twin-engine helicopters (AW109) add redundant power, higher weight margins, and IFR/night-capable routing for VIP corporate transfers.',
   },
   {
-    q: 'Can you arrange emergency Air Ambulance flights and ICU helicopter rescues?',
-    a: 'Yes. Through DGCA-approved NSOP medical aviation partners, our TC Rescue desk coordinates bed-to-bed air ambulance transfers equipped with ICU ventilators, doctors, paramedics, and priority landing clearances 24x7.',
+    q: 'Can Trip Customizer bundle private jet flights with 5★ hotels and chauffeur transfers?',
+    a: 'Yes. Unlike standalone aircraft brokers, Trip Customizer builds end-to-end luxury jet-set holidays — combining private jet or helicopter charters with handpicked 5★ resorts, Udaipur palaces, VIP darshan assistance, visas, and executive ground fleet under one dedicated concierge.',
   },
   {
     q: 'Are GST invoices, VIP FBO terminal access, and NDA confidentiality included?',
