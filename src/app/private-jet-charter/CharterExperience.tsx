@@ -31,11 +31,12 @@ type TripMode = 'One-way' | 'Round-trip' | 'Multi-city';
 
 export const CharterExperience: React.FC = () => {
   const [tripMode, setTripMode] = useState<TripMode>('One-way');
-  const [origin, setOrigin] = useState('New Delhi (VIDP / DEL)');
-  const [destination, setDestination] = useState('Mumbai (VABB / BOM)');
+  const [origin, setOrigin] = useState('');
+  const [destination, setDestination] = useState('');
   const [leg2Destination, setLeg2Destination] = useState('');
   const [travelDate, setTravelDate] = useState('');
-  const [guests, setGuests] = useState('4–6 Passengers');
+  const [dateInputActive, setDateInputActive] = useState(false);
+  const [guests, setGuests] = useState('');
 
   // Interactive step-2 inside Hero Card & Modal
   const [heroStep2, setHeroStep2] = useState(false);
@@ -159,6 +160,14 @@ export const CharterExperience: React.FC = () => {
                     onClick={() => {
                       setHeroSubmitted(false);
                       setHeroStep2(false);
+                      setOrigin('');
+                      setDestination('');
+                      setLeg2Destination('');
+                      setTravelDate('');
+                      setDateInputActive(false);
+                      setGuests('');
+                      setHeroName('');
+                      setHeroPhone('');
                     }}
                     className="text-[11px] text-slate-400 hover:text-white underline cursor-pointer"
                   >
@@ -250,10 +259,15 @@ export const CharterExperience: React.FC = () => {
                         <div className="flex items-center gap-2">
                           <input
                             id="bmj-date"
-                            type="date"
+                            type={dateInputActive || travelDate ? 'date' : 'text'}
                             value={travelDate}
+                            placeholder="Date and Time of travel"
+                            onFocus={() => setDateInputActive(true)}
+                            onBlur={() => {
+                              if (!travelDate) setDateInputActive(false);
+                            }}
                             onChange={(e) => setTravelDate(e.target.value)}
-                            className="w-full bg-transparent text-xs font-medium text-white [color-scheme:dark] focus:outline-none"
+                            className="w-full bg-transparent text-xs font-medium text-white placeholder:text-slate-400 [color-scheme:dark] focus:outline-none"
                           />
                           <Calendar className="w-4 h-4 text-slate-400 shrink-0 pointer-events-none" />
                         </div>
@@ -267,15 +281,21 @@ export const CharterExperience: React.FC = () => {
                         <div className="flex items-center gap-2 relative">
                           <select
                             id="bmj-guests"
+                            required
                             value={guests}
                             onChange={(e) => setGuests(e.target.value)}
                             style={{ WebkitAppearance: 'none', MozAppearance: 'none', appearance: 'none' }}
-                            className="w-full bg-transparent pr-6 text-xs font-medium text-white appearance-none focus:outline-none cursor-pointer"
+                            className={`w-full bg-transparent pr-6 text-xs font-medium appearance-none focus:outline-none cursor-pointer ${
+                              guests ? 'text-white' : 'text-slate-400'
+                            }`}
                           >
-                            <option className="bg-[#121212]" value="1–4 Passengers">1–4 Passengers (Light Jet / Heli)</option>
-                            <option className="bg-[#121212]" value="5–8 Passengers">5–8 Passengers (Mid-Size Jet)</option>
-                            <option className="bg-[#121212]" value="9–16 Passengers">9–16 Passengers (Heavy Jet)</option>
-                            <option className="bg-[#121212]" value="50–180 Guests">50–180 Guests (Wedding Airliner)</option>
+                            <option className="bg-[#121212] text-slate-400" value="" disabled hidden>
+                              How many people you are travelling with
+                            </option>
+                            <option className="bg-[#121212] text-white" value="1–4 Passengers">1–4 Passengers (Light Jet / Heli)</option>
+                            <option className="bg-[#121212] text-white" value="5–8 Passengers">5–8 Passengers (Mid-Size Jet)</option>
+                            <option className="bg-[#121212] text-white" value="9–16 Passengers">9–16 Passengers (Heavy Jet)</option>
+                            <option className="bg-[#121212] text-white" value="50–180 Guests">50–180 Guests (Wedding Airliner)</option>
                           </select>
                           <ChevronDown className="w-4 h-4 text-slate-400 shrink-0 pointer-events-none" />
                         </div>
