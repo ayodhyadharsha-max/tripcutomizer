@@ -124,7 +124,7 @@ export const CharterExperience: React.FC = () => {
           priority
           className="object-cover object-center opacity-85"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/30 to-black/25" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/35 to-black/65" />
 
         <Container className="relative z-10 py-10">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
@@ -269,7 +269,8 @@ export const CharterExperience: React.FC = () => {
                             id="bmj-guests"
                             value={guests}
                             onChange={(e) => setGuests(e.target.value)}
-                            className="w-full bg-transparent text-xs font-medium text-white appearance-none focus:outline-none cursor-pointer"
+                            style={{ WebkitAppearance: 'none', MozAppearance: 'none', appearance: 'none' }}
+                            className="w-full bg-transparent pr-6 text-xs font-medium text-white appearance-none focus:outline-none cursor-pointer"
                           >
                             <option className="bg-[#121212]" value="1–4 Passengers">1–4 Passengers (Light Jet / Heli)</option>
                             <option className="bg-[#121212]" value="5–8 Passengers">5–8 Passengers (Mid-Size Jet)</option>
@@ -361,9 +362,9 @@ export const CharterExperience: React.FC = () => {
             </div>
 
             {/* Right editorial brand tag inside hero */}
-            <div className="hidden lg:block max-w-md text-right text-white/90 space-y-2 pb-4">
-              <p className="text-xs uppercase tracking-[0.25em] text-amber-300 font-semibold">
-                Private Jets • Helicopters • Wedding Charters
+            <div className="hidden lg:block max-w-lg text-right text-white/95 space-y-2 pb-4 drop-shadow">
+              <p className="text-xs uppercase tracking-[0.22em] text-amber-300 font-semibold whitespace-nowrap">
+                Private Jets • Helicopters • Weddings
               </p>
               <p className="text-2xl font-light leading-snug">
                 Direct FBO departures across India, Dubai, Europe &amp; the Maldives — coordinated via

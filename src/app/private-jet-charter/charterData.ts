@@ -100,7 +100,7 @@ export const EXCLUSIVES = [
     id: 'yatra',
     badge: 'TC Yatra',
     headline: 'Journey to the Heart of Devotion',
-    desc: 'VIP Char Dham (Kedarnath, Badrinath, Gangotri, Yamunotri) & Ayodhya / Kashi senior-friendly helicopter tours.',
+    desc: 'VIP Char Dham (Kedarnath, Badrinath) & Ayodhya / Kashi helicopter yatra charters.',
     image: '/destinations/char-dham.jpg',
     prefill: 'VIP Char Dham / Ayodhya Helicopter Yatra Charter',
   },
