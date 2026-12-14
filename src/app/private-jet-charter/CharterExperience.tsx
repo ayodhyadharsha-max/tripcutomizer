@@ -578,20 +578,6 @@ export const CharterExperience: React.FC = () => {
               </div>
             ))}
           </div>
-
-          {EMPTY_LEGS.length > 3 && (
-            <div className="mt-7 flex justify-center">
-              <button
-                type="button"
-                onClick={() => setShowAllEmptyLegs((prev) => !prev)}
-                className="bg-white hover:bg-slate-900 hover:text-white text-slate-900 border border-slate-300 font-semibold text-xs px-7 py-3 rounded-full transition-colors cursor-pointer shadow-xs"
-              >
-                {showAllEmptyLegs
-                  ? 'Show Fewer Empty-Leg Routes'
-                  : `View All ${EMPTY_LEGS.length} Empty-Leg Routes`}
-              </button>
-            </div>
-          )}
         </Container>
       </section>
 
@@ -631,7 +617,7 @@ export const CharterExperience: React.FC = () => {
             </div>
           </div>
           <p className="text-sm text-slate-600 mb-8 max-w-3xl">
-            Take advantage of significant savings on one-way repositioning flights across India. Indicative schedules &amp; rates shown below — confirm live aircraft availability with our charter desk.
+            Take advantage of significant savings on one-way repositioning flights across India. Select any sector below and enquire to check live aircraft availability &amp; custom quote.
           </p>
 
           <div className="space-y-5">
@@ -680,34 +666,34 @@ export const CharterExperience: React.FC = () => {
                   </div>
                 </div>
 
-                {/* Right Pricing & Reserve Now Button */}
-                <div className="lg:col-span-3 p-6 lg:border-l border-stone-400/50 flex flex-col justify-center space-y-2 bg-[#DFD8CE]/50">
+                {/* Right Enquiry & Action Button (No Public Pricing Shown) */}
+                <div className="lg:col-span-3 p-6 lg:border-l border-stone-400/50 flex flex-col justify-center space-y-2.5 bg-[#DFD8CE]/50">
                   <div>
                     <div className="text-[10px] uppercase tracking-wider text-slate-600 font-semibold">
-                      Standard Estimate
+                      Sector Type
                     </div>
-                    <div className="text-xs text-slate-500 line-through">{deal.wasEstimate}</div>
+                    <div className="text-xs font-semibold text-slate-800">{deal.wasEstimate}</div>
                   </div>
                   <div>
                     <div className="text-[10px] uppercase tracking-wider text-slate-700 font-semibold">
-                      Repositioning
+                      Charter Quote
                     </div>
                     <div className="text-base font-extrabold text-slate-950">{deal.nowEstimate}</div>
                     <div className="text-[10px] text-[#B72447] font-medium">
-                      Exclusive of GST &amp; handling • Live slot check
+                      Custom quote shared on request
                     </div>
                   </div>
                   <button
                     type="button"
                     onClick={() =>
                       openQuoteModal(
-                        `Reserve Empty-Leg (${deal.fromCity} -> ${deal.toCity})`,
+                        `Enquire Empty-Leg (${deal.fromCity} -> ${deal.toCity})`,
                         `${deal.fromCity} -> ${deal.toCity} (${deal.aircraft})`
                       )
                     }
                     className="w-full bg-[#121212] hover:bg-[#B72447] text-white font-semibold text-xs py-3 transition-colors cursor-pointer mt-1"
                   >
-                    Reserve Now
+                    Enquire Now
                   </button>
                 </div>
               </div>
@@ -763,20 +749,6 @@ export const CharterExperience: React.FC = () => {
               </a>
             </div>
           </div>
-
-          {EMPTY_LEGS.length > 3 && (
-            <div className="mt-7 flex justify-center">
-              <button
-                type="button"
-                onClick={() => setShowAllEmptyLegs((prev) => !prev)}
-                className="bg-white hover:bg-slate-900 hover:text-white text-slate-900 border border-slate-300 font-semibold text-xs px-7 py-3 rounded-full transition-colors cursor-pointer shadow-xs"
-              >
-                {showAllEmptyLegs
-                  ? 'Show Fewer Empty-Leg Routes'
-                  : `View All ${EMPTY_LEGS.length} Empty-Leg Routes`}
-              </button>
-            </div>
-          )}
         </Container>
       </section>
 
@@ -888,20 +860,6 @@ export const CharterExperience: React.FC = () => {
               </div>
             ))}
           </div>
-
-          {EMPTY_LEGS.length > 3 && (
-            <div className="mt-7 flex justify-center">
-              <button
-                type="button"
-                onClick={() => setShowAllEmptyLegs((prev) => !prev)}
-                className="bg-white hover:bg-slate-900 hover:text-white text-slate-900 border border-slate-300 font-semibold text-xs px-7 py-3 rounded-full transition-colors cursor-pointer shadow-xs"
-              >
-                {showAllEmptyLegs
-                  ? 'Show Fewer Empty-Leg Routes'
-                  : `View All ${EMPTY_LEGS.length} Empty-Leg Routes`}
-              </button>
-            </div>
-          )}
         </Container>
       </section>
 
@@ -910,7 +868,7 @@ export const CharterExperience: React.FC = () => {
       {/* =================================================================== */}
       <section className="py-14 bg-slate-50 border-t border-slate-200">
         <Container className="space-y-12">
-          {/* Indicative Hourly Rate Guide Table (High-Intent AEO Snippet Magnet) */}
+          {/* Aircraft Charter Guide & Direct Enquiry Table */}
           <div className="bg-white border border-slate-200 p-6 sm:p-8 shadow-xs">
             <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 mb-3">
               <h2 className="text-2xl sm:text-3xl font-light text-slate-900 tracking-tight shrink-0">
@@ -919,7 +877,7 @@ export const CharterExperience: React.FC = () => {
               <div className="hidden sm:block h-px flex-1 bg-slate-300" />
             </div>
             <p className="text-xs sm:text-sm text-slate-600 mb-6 max-w-3xl">
-              Indicative flying-hour charter benchmarks in India (excludes airport handling, positioning, crew halt &amp; 18% GST). Request an exact all-inclusive quote for your sector.
+              Charter fares vary by aircraft category, route distance, landing permissions, and live positioning. Select your preferred aircraft category below to request an exact all-inclusive proposal.
             </p>
 
             <div className="overflow-x-auto">
@@ -928,7 +886,7 @@ export const CharterExperience: React.FC = () => {
                   <tr className="bg-[#121212] text-white">
                     <th className="py-3 px-4 font-semibold">Aircraft Category</th>
                     <th className="py-3 px-4 font-semibold">Popular Models</th>
-                    <th className="py-3 px-4 font-semibold">Indicative Rate / Hr</th>
+                    <th className="py-3 px-4 font-semibold">Charter Quote</th>
                     <th className="py-3 px-4 font-semibold">Best Routes &amp; Use Case</th>
                   </tr>
                 </thead>
@@ -937,7 +895,16 @@ export const CharterExperience: React.FC = () => {
                     <tr key={row.category} className="hover:bg-[#F6F5F3] transition-colors">
                       <td className="py-3 px-4 font-bold text-slate-900">{row.category}</td>
                       <td className="py-3 px-4 text-slate-700">{row.models}</td>
-                      <td className="py-3 px-4 font-extrabold text-[#B72447] whitespace-nowrap">{row.hourlyRate}</td>
+                      <td className="py-3 px-4 whitespace-nowrap">
+                        <button
+                          type="button"
+                          onClick={() => openQuoteModal(`Charter Enquiry: ${row.category}`)}
+                          className="inline-flex items-center gap-1.5 bg-[#121212] hover:bg-[#B72447] text-white text-xs font-semibold px-3.5 py-1.5 transition-colors cursor-pointer"
+                        >
+                          <span>{row.hourlyRate}</span>
+                          <ArrowRight className="w-3 h-3" />
+                        </button>
+                      </td>
                       <td className="py-3 px-4 text-slate-600">{row.idealFor}</td>
                     </tr>
                   ))}
@@ -1296,24 +1263,24 @@ export const CharterExperience: React.FC = () => {
               </div>
 
               <div className="sm:text-right shrink-0 space-y-1.5">
-                <div className="font-extrabold text-slate-950 text-base sm:text-lg">
-                  {activePromo.nowEstimate}
+                <div className="font-bold text-[#B72447] text-xs uppercase tracking-wider">
+                  Empty-Leg Repositioning Deal
                 </div>
-                <div className="text-[10px] text-slate-500">
-                  *Indicative excl. GST &amp; handling
+                <div className="text-[11px] text-slate-500">
+                  Priority availability • Custom quote on request
                 </div>
                 <button
                   type="button"
                   onClick={() => {
                     setPromoOpen(false);
                     openQuoteModal(
-                      `Reserve Empty-Leg (${activePromo.fromCity} -> ${activePromo.toCity})`,
+                      `Enquire Empty-Leg (${activePromo.fromCity} -> ${activePromo.toCity})`,
                       `${activePromo.fromCity} -> ${activePromo.toCity} (${activePromo.aircraft} • ${activePromo.windowLabel})`
                     );
                   }}
                   className="w-full sm:w-auto bg-[#121212] hover:bg-[#B72447] text-white font-semibold text-xs px-8 py-3 transition-colors cursor-pointer"
                 >
-                  Reserve Now
+                  Enquire Now
                 </button>
               </div>
             </div>

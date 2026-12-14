@@ -123,8 +123,8 @@ export const EMPTY_LEGS: EmptyLegSector[] = [
     seats: '08 – 10',
     windowLabel: '30 Dec 2026, 09:00:00',
     image: '/charters/jet-exterior.jpg',
-    wasEstimate: 'INR 12,00,000',
-    nowEstimate: 'INR 2,00,000.00*',
+    wasEstimate: 'Empty-Leg Advantage',
+    nowEstimate: 'Price on Enquiry',
   },
   {
     id: 'jai-del-falcon-dec30',
@@ -136,8 +136,8 @@ export const EMPTY_LEGS: EmptyLegSector[] = [
     seats: '08 – 10',
     windowLabel: '30 Dec 2026, 09:30:00',
     image: '/charters/hero-jet-bw.jpg',
-    wasEstimate: 'INR 12,00,000',
-    nowEstimate: 'INR 2,00,000.00*',
+    wasEstimate: 'Empty-Leg Advantage',
+    nowEstimate: 'Price on Enquiry',
   },
   {
     id: 'del-jdh-xls-jan1',
@@ -149,8 +149,8 @@ export const EMPTY_LEGS: EmptyLegSector[] = [
     seats: '07 – 08',
     windowLabel: '1 Jan 2027, 11:00:00',
     image: '/charters/holidays-jet.jpg',
-    wasEstimate: 'INR 9,50,000',
-    nowEstimate: 'INR 1,50,000.00*',
+    wasEstimate: 'Empty-Leg Advantage',
+    nowEstimate: 'Price on Enquiry',
   },
   {
     id: 'nag-cjb-xls-jan1',
@@ -162,8 +162,8 @@ export const EMPTY_LEGS: EmptyLegSector[] = [
     seats: '07 – 08',
     windowLabel: '1 Jan 2027, 11:00:00',
     image: '/charters/holidays-jet.jpg',
-    wasEstimate: 'INR 11,50,000',
-    nowEstimate: 'INR 2,00,000.00*',
+    wasEstimate: 'Empty-Leg Advantage',
+    nowEstimate: 'Price on Enquiry',
   },
   {
     id: 'blr-ixm-xls-jan2',
@@ -175,8 +175,8 @@ export const EMPTY_LEGS: EmptyLegSector[] = [
     seats: '07 – 08',
     windowLabel: '2 Jan 2027, 11:00:00',
     image: '/charters/holidays-jet.jpg',
-    wasEstimate: 'INR 9,80,000',
-    nowEstimate: 'INR 2,00,000.00*',
+    wasEstimate: 'Empty-Leg Advantage',
+    nowEstimate: 'Price on Enquiry',
   },
   {
     id: 'rpr-del-xl-jan2',
@@ -188,8 +188,8 @@ export const EMPTY_LEGS: EmptyLegSector[] = [
     seats: '07 – 08',
     windowLabel: '2 Jan 2027, 10:30:00',
     image: '/charters/jet-exterior.jpg',
-    wasEstimate: 'INR 11,00,000',
-    nowEstimate: 'INR 2,00,000.00*',
+    wasEstimate: 'Empty-Leg Advantage',
+    nowEstimate: 'Price on Enquiry',
   },
   {
     id: 'del-agr-pc12-jan25',
@@ -201,8 +201,8 @@ export const EMPTY_LEGS: EmptyLegSector[] = [
     seats: '06 – 08',
     windowLabel: '25 Jan 2027, 10:00:00',
     image: '/charters/turboprop-pc12.jpg',
-    wasEstimate: 'INR 6,50,000',
-    nowEstimate: 'INR 1,50,000.00*',
+    wasEstimate: 'Empty-Leg Advantage',
+    nowEstimate: 'Price on Enquiry',
   },
   {
     id: 'jai-del-pc12-jan25',
@@ -214,8 +214,8 @@ export const EMPTY_LEGS: EmptyLegSector[] = [
     seats: '06 – 08',
     windowLabel: '25 Jan 2027, 11:00:00',
     image: '/charters/turboprop-pc12.jpg',
-    wasEstimate: 'INR 6,80,000',
-    nowEstimate: 'INR 1,50,000.00*',
+    wasEstimate: 'Empty-Leg Advantage',
+    nowEstimate: 'Price on Enquiry',
   },
   {
     id: 'del-jai-pc12-jan28',
@@ -227,8 +227,8 @@ export const EMPTY_LEGS: EmptyLegSector[] = [
     seats: '06 – 08',
     windowLabel: '28 Jan 2027, 09:30:00',
     image: '/charters/turboprop-pc12.jpg',
-    wasEstimate: 'INR 6,80,000',
-    nowEstimate: 'INR 1,50,000.00*',
+    wasEstimate: 'Empty-Leg Advantage',
+    nowEstimate: 'Price on Enquiry',
   },
   {
     id: 'udr-del-pc12-jan28',
@@ -240,8 +240,8 @@ export const EMPTY_LEGS: EmptyLegSector[] = [
     seats: '06 – 08',
     windowLabel: '28 Jan 2027, 10:30:00',
     image: '/charters/turboprop-pc12.jpg',
-    wasEstimate: 'INR 8,20,000',
-    nowEstimate: 'INR 2,00,000.00*',
+    wasEstimate: 'Empty-Leg Advantage',
+    nowEstimate: 'Price on Enquiry',
   },
   {
     id: 'del-udr-pc12-jan31',
@@ -253,8 +253,8 @@ export const EMPTY_LEGS: EmptyLegSector[] = [
     seats: '06 – 08',
     windowLabel: '31 Jan 2027, 10:00:00',
     image: '/charters/turboprop-pc12.jpg',
-    wasEstimate: 'INR 7,50,000',
-    nowEstimate: 'INR 1,50,000.00*',
+    wasEstimate: 'Empty-Leg Advantage',
+    nowEstimate: 'Price on Enquiry',
   },
   {
     id: 'del-agr-cj2-feb4',
@@ -266,8 +266,8 @@ export const EMPTY_LEGS: EmptyLegSector[] = [
     seats: '06 – 07',
     windowLabel: '4 Feb 2027, 09:30:00',
     image: '/charters/jet-cabin.jpg',
-    wasEstimate: 'INR 5,80,000',
-    nowEstimate: 'INR 1,00,000.00*',
+    wasEstimate: 'Empty-Leg Advantage',
+    nowEstimate: 'Price on Enquiry',
   },
   {
     id: 'jai-del-cj2-feb4',
@@ -279,8 +279,8 @@ export const EMPTY_LEGS: EmptyLegSector[] = [
     seats: '06 – 07',
     windowLabel: '4 Feb 2027, 10:30:00',
     image: '/charters/jet-cabin.jpg',
-    wasEstimate: 'INR 6,20,000',
-    nowEstimate: 'INR 1,00,000.00*',
+    wasEstimate: 'Empty-Leg Advantage',
+    nowEstimate: 'Price on Enquiry',
   },
   {
     id: 'agr-del-b200-mar2',
@@ -292,8 +292,8 @@ export const EMPTY_LEGS: EmptyLegSector[] = [
     seats: '06 – 07',
     windowLabel: '2 Mar 2027, 10:00:00',
     image: '/charters/jet-cabin.jpg',
-    wasEstimate: 'INR 5,50,000',
-    nowEstimate: 'INR 1,00,000.00*',
+    wasEstimate: 'Empty-Leg Advantage',
+    nowEstimate: 'Price on Enquiry',
   },
   {
     id: 'del-agr-b200-mar4',
@@ -305,8 +305,8 @@ export const EMPTY_LEGS: EmptyLegSector[] = [
     seats: '06 – 07',
     windowLabel: '4 Mar 2027, 10:00:00',
     image: '/charters/turboprop-pc12.jpg',
-    wasEstimate: 'INR 5,50,000',
-    nowEstimate: 'INR 1,00,000.00*',
+    wasEstimate: 'Empty-Leg Advantage',
+    nowEstimate: 'Price on Enquiry',
   },
 ];
 
@@ -457,37 +457,37 @@ export const HOURLY_RATES = [
   {
     category: 'Turboprop Aircraft (6–10 Pax)',
     models: 'King Air C90 / B200, Pilatus PC-12',
-    hourlyRate: '₹1,50,000 – ₹2,50,000 / hr',
+    hourlyRate: 'Enquire Now',
     idealFor: 'Short regional runways, Ayodhya, Shirdi & hill airfields',
   },
   {
     category: 'Light Business Jets (6–8 Pax)',
     models: 'Citation CJ2+, Phenom 300',
-    hourlyRate: '₹2,50,000 – ₹4,00,000 / hr',
+    hourlyRate: 'Enquire Now',
     idealFor: 'Delhi ↔ Mumbai, Udaipur, Goa, Bengaluru executive hops',
   },
   {
     category: 'Mid-Size Jets (8–10 Pax)',
     models: 'Hawker 850XP, Citation XLS, Learjet 60',
-    hourlyRate: '₹4,00,000 – ₹6,50,000 / hr',
+    hourlyRate: 'Enquire Now',
     idealFor: 'Stand-up corporate cabins & India ↔ Dubai flights',
   },
   {
     category: 'Heavy & Long-Range Jets (10–16 Pax)',
     models: 'Challenger 604, Falcon 2000, Global 6000',
-    hourlyRate: '₹7,00,000 – ₹15,00,000+ / hr',
+    hourlyRate: 'Enquire Now',
     idealFor: 'Non-stop international charters (Dubai, Europe, Maldives)',
   },
   {
     category: 'Single & Twin-Engine Helicopters (5–7 Pax)',
     models: 'Bell 407, Airbus H125 / H130, AW109',
-    hourlyRate: '₹1,20,000 – ₹3,00,000 / hr',
+    hourlyRate: 'Enquire Now',
     idealFor: 'Char Dham VIP yatras, wedding arrivals & point-to-point drops',
   },
   {
     category: 'Group & Wedding Airliners (50–186 Pax)',
     models: 'ATR 72, Embraer ERJ 145, Airbus A320',
-    hourlyRate: 'Custom Charter Quote',
+    hourlyRate: 'Enquire Now',
     idealFor: 'Destination wedding guests, corporate offsites & MICE delegations',
   },
 ];
@@ -529,8 +529,8 @@ export const CHARTER_TESTIMONIALS: CharterTestimonial[] = [
 
 export const CHARTER_FAQS = [
   {
-    q: 'How much does it cost to hire a private jet or helicopter in India?',
-    a: 'Private charter pricing is billed per flying hour plus positioning (if applicable), airport landing/parking, crew halt, and 18% GST. Indicative hourly rates start around ₹1.5–2.5 Lakh/hr for turboprops, ₹2.5–4.0 Lakh/hr for light jets, ₹4.0–6.5 Lakh/hr for mid-size jets, ₹7.0–15+ Lakh/hr for heavy jets, and ₹1.2–3.0 Lakh/hr for helicopters.',
+    q: 'How is private jet or helicopter charter pricing calculated in India?',
+    a: 'Every charter proposal is tailored around your exact sector, passenger count, aircraft category, flying hours, repositioning leg (if applicable), airport landing/handling charges, crew halt, and 18% GST. Enquire with your route and travel dates to receive an instant custom quote.',
   },
   {
     q: 'When can private jets and helicopters fly (day vs night operations)?',
