@@ -60,7 +60,9 @@ export const CharterExperience: React.FC = () => {
   // Initial Empty-Leg Showcase Modal (BookMyJet style welcome popup)
   const [promoOpen, setPromoOpen] = useState(false);
   const [promoIdx, setPromoIdx] = useState(0);
+  const [showAllEmptyLegs, setShowAllEmptyLegs] = useState(false);
   const activePromo = EMPTY_LEGS[promoIdx];
+  const visibleEmptyLegs = showAllEmptyLegs ? EMPTY_LEGS : EMPTY_LEGS.slice(0, 3);
 
   useEffect(() => {
     const timer = window.setTimeout(() => setPromoOpen(true), 250);
@@ -435,6 +437,20 @@ export const CharterExperience: React.FC = () => {
               </p>
             </div>
           </div>
+
+          {EMPTY_LEGS.length > 3 && (
+            <div className="mt-7 flex justify-center">
+              <button
+                type="button"
+                onClick={() => setShowAllEmptyLegs((prev) => !prev)}
+                className="bg-white hover:bg-slate-900 hover:text-white text-slate-900 border border-slate-300 font-semibold text-xs px-7 py-3 rounded-full transition-colors cursor-pointer shadow-xs"
+              >
+                {showAllEmptyLegs
+                  ? 'Show Fewer Empty-Leg Routes'
+                  : `View All ${EMPTY_LEGS.length} Empty-Leg Routes`}
+              </button>
+            </div>
+          )}
         </Container>
       </section>
 
@@ -488,6 +504,20 @@ export const CharterExperience: React.FC = () => {
               </div>
             ))}
           </div>
+
+          {EMPTY_LEGS.length > 3 && (
+            <div className="mt-7 flex justify-center">
+              <button
+                type="button"
+                onClick={() => setShowAllEmptyLegs((prev) => !prev)}
+                className="bg-white hover:bg-slate-900 hover:text-white text-slate-900 border border-slate-300 font-semibold text-xs px-7 py-3 rounded-full transition-colors cursor-pointer shadow-xs"
+              >
+                {showAllEmptyLegs
+                  ? 'Show Fewer Empty-Leg Routes'
+                  : `View All ${EMPTY_LEGS.length} Empty-Leg Routes`}
+              </button>
+            </div>
+          )}
         </Container>
       </section>
 
@@ -548,6 +578,20 @@ export const CharterExperience: React.FC = () => {
               </div>
             ))}
           </div>
+
+          {EMPTY_LEGS.length > 3 && (
+            <div className="mt-7 flex justify-center">
+              <button
+                type="button"
+                onClick={() => setShowAllEmptyLegs((prev) => !prev)}
+                className="bg-white hover:bg-slate-900 hover:text-white text-slate-900 border border-slate-300 font-semibold text-xs px-7 py-3 rounded-full transition-colors cursor-pointer shadow-xs"
+              >
+                {showAllEmptyLegs
+                  ? 'Show Fewer Empty-Leg Routes'
+                  : `View All ${EMPTY_LEGS.length} Empty-Leg Routes`}
+              </button>
+            </div>
+          )}
         </Container>
       </section>
 
@@ -561,23 +605,37 @@ export const CharterExperience: React.FC = () => {
               Empty Legs
             </h2>
             <div className="hidden sm:block h-px flex-1 bg-slate-300" />
-            <button
-              type="button"
-              onClick={() => openQuoteModal('Empty-Leg Deal Alerts Subscription')}
-              className="inline-flex items-center gap-2 text-xs font-semibold text-slate-800 hover:text-[#B72447] self-start sm:self-auto cursor-pointer"
-            >
-              <span>Request Live Empty-Legs</span>
-              <span className="w-6 h-6 rounded-full bg-[#121212] text-white inline-flex items-center justify-center">
-                <ArrowRight className="w-3.5 h-3.5" />
-              </span>
-            </button>
+            <div className="flex flex-wrap items-center gap-4 self-start sm:self-auto">
+              <button
+                type="button"
+                onClick={() => setShowAllEmptyLegs((prev) => !prev)}
+                className="inline-flex items-center gap-2 text-xs font-semibold text-slate-800 hover:text-[#B72447] cursor-pointer"
+              >
+                <span>
+                  {showAllEmptyLegs ? 'Show Featured 3' : `View All (${EMPTY_LEGS.length})`}
+                </span>
+                <span className="w-6 h-6 rounded-full bg-[#121212] text-white inline-flex items-center justify-center">
+                  {showAllEmptyLegs ? <Minus className="w-3.5 h-3.5" /> : <Plus className="w-3.5 h-3.5" />}
+                </span>
+              </button>
+              <button
+                type="button"
+                onClick={() => openQuoteModal('Empty-Leg Deal Alerts Subscription')}
+                className="inline-flex items-center gap-2 text-xs font-semibold text-slate-800 hover:text-[#B72447] cursor-pointer"
+              >
+                <span>Request Live Empty-Legs</span>
+                <span className="w-6 h-6 rounded-full bg-[#B72447] text-white inline-flex items-center justify-center">
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </span>
+              </button>
+            </div>
           </div>
           <p className="text-sm text-slate-600 mb-8 max-w-3xl">
-            Take advantage of significant savings on one-way repositioning flights. Below are illustrative sectors — share your dates to lock live operator empty-leg positioning.
+            Take advantage of significant savings on one-way repositioning flights across India. Indicative schedules &amp; rates shown below — confirm live aircraft availability with our charter desk.
           </p>
 
           <div className="space-y-5">
-            {EMPTY_LEGS.map((deal) => (
+            {visibleEmptyLegs.map((deal) => (
               <div
                 key={deal.id}
                 className="bg-[#E5DFD6] border border-stone-300/60 grid grid-cols-1 lg:grid-cols-12 overflow-hidden shadow-xs"
@@ -655,6 +713,20 @@ export const CharterExperience: React.FC = () => {
               </div>
             ))}
           </div>
+
+          {EMPTY_LEGS.length > 3 && (
+            <div className="mt-7 flex justify-center">
+              <button
+                type="button"
+                onClick={() => setShowAllEmptyLegs((prev) => !prev)}
+                className="bg-white hover:bg-slate-900 hover:text-white text-slate-900 border border-slate-300 font-semibold text-xs px-7 py-3 rounded-full transition-colors cursor-pointer shadow-xs"
+              >
+                {showAllEmptyLegs
+                  ? 'Show Fewer Empty-Leg Routes'
+                  : `View All ${EMPTY_LEGS.length} Empty-Leg Routes`}
+              </button>
+            </div>
+          )}
         </Container>
       </section>
 
@@ -691,6 +763,20 @@ export const CharterExperience: React.FC = () => {
               </a>
             </div>
           </div>
+
+          {EMPTY_LEGS.length > 3 && (
+            <div className="mt-7 flex justify-center">
+              <button
+                type="button"
+                onClick={() => setShowAllEmptyLegs((prev) => !prev)}
+                className="bg-white hover:bg-slate-900 hover:text-white text-slate-900 border border-slate-300 font-semibold text-xs px-7 py-3 rounded-full transition-colors cursor-pointer shadow-xs"
+              >
+                {showAllEmptyLegs
+                  ? 'Show Fewer Empty-Leg Routes'
+                  : `View All ${EMPTY_LEGS.length} Empty-Leg Routes`}
+              </button>
+            </div>
+          )}
         </Container>
       </section>
 
@@ -802,6 +888,20 @@ export const CharterExperience: React.FC = () => {
               </div>
             ))}
           </div>
+
+          {EMPTY_LEGS.length > 3 && (
+            <div className="mt-7 flex justify-center">
+              <button
+                type="button"
+                onClick={() => setShowAllEmptyLegs((prev) => !prev)}
+                className="bg-white hover:bg-slate-900 hover:text-white text-slate-900 border border-slate-300 font-semibold text-xs px-7 py-3 rounded-full transition-colors cursor-pointer shadow-xs"
+              >
+                {showAllEmptyLegs
+                  ? 'Show Fewer Empty-Leg Routes'
+                  : `View All ${EMPTY_LEGS.length} Empty-Leg Routes`}
+              </button>
+            </div>
+          )}
         </Container>
       </section>
 
@@ -990,6 +1090,20 @@ export const CharterExperience: React.FC = () => {
               </div>
             </div>
           </div>
+
+          {EMPTY_LEGS.length > 3 && (
+            <div className="mt-7 flex justify-center">
+              <button
+                type="button"
+                onClick={() => setShowAllEmptyLegs((prev) => !prev)}
+                className="bg-white hover:bg-slate-900 hover:text-white text-slate-900 border border-slate-300 font-semibold text-xs px-7 py-3 rounded-full transition-colors cursor-pointer shadow-xs"
+              >
+                {showAllEmptyLegs
+                  ? 'Show Fewer Empty-Leg Routes'
+                  : `View All ${EMPTY_LEGS.length} Empty-Leg Routes`}
+              </button>
+            </div>
+          )}
         </Container>
       </section>
 
@@ -1120,6 +1234,9 @@ export const CharterExperience: React.FC = () => {
                 fill
                 className="object-cover"
               />
+              <span className="absolute top-3 left-3 bg-black/65 text-white text-[11px] font-semibold px-2.5 py-1 rounded-full">
+                {promoIdx + 1} / {EMPTY_LEGS.length}
+              </span>
               <button
                 type="button"
                 aria-label="Previous empty leg"
@@ -1178,9 +1295,12 @@ export const CharterExperience: React.FC = () => {
                 </div>
               </div>
 
-              <div className="sm:text-right shrink-0 space-y-2">
+              <div className="sm:text-right shrink-0 space-y-1.5">
                 <div className="font-extrabold text-slate-950 text-base sm:text-lg">
                   {activePromo.nowEstimate}
+                </div>
+                <div className="text-[10px] text-slate-500">
+                  *Indicative excl. GST &amp; handling
                 </div>
                 <button
                   type="button"
@@ -1188,7 +1308,7 @@ export const CharterExperience: React.FC = () => {
                     setPromoOpen(false);
                     openQuoteModal(
                       `Reserve Empty-Leg (${activePromo.fromCity} -> ${activePromo.toCity})`,
-                      `${activePromo.fromCity} -> ${activePromo.toCity} (${activePromo.aircraft})`
+                      `${activePromo.fromCity} -> ${activePromo.toCity} (${activePromo.aircraft} • ${activePromo.windowLabel})`
                     );
                   }}
                   className="w-full sm:w-auto bg-[#121212] hover:bg-[#B72447] text-white font-semibold text-xs px-8 py-3 transition-colors cursor-pointer"
