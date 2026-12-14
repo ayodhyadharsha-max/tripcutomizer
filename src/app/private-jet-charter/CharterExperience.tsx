@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Container } from '@/components/ui/Container';
@@ -56,6 +56,16 @@ export const CharterExperience: React.FC = () => {
   // Customer Testimonials Carousel
   const [testimonialIdx, setTestimonialIdx] = useState(0);
   const activeTestimonial = CHARTER_TESTIMONIALS[testimonialIdx];
+
+  // Initial Empty-Leg Showcase Modal (BookMyJet style welcome popup)
+  const [promoOpen, setPromoOpen] = useState(false);
+  const [promoIdx, setPromoIdx] = useState(0);
+  const activePromo = EMPTY_LEGS[promoIdx];
+
+  useEffect(() => {
+    const timer = window.setTimeout(() => setPromoOpen(true), 250);
+    return () => window.clearTimeout(timer);
+  }, []);
 
   // Quick Modal Estimate
   const [modalOpen, setModalOpen] = useState(false);
@@ -1074,6 +1084,119 @@ export const CharterExperience: React.FC = () => {
                 </button>
               </form>
             )}
+          </div>
+        </div>
+      )}
+
+      {/* =================================================================== */}
+      {/* 9. INITIAL FEATURED EMPTY-LEG WELCOME POPUP (BookMyJet Style)       */}
+      {/* =================================================================== */}
+      {promoOpen && (
+        <div
+          className="fixed inset-0 z-50 bg-black/55 backdrop-blur-xs flex items-center justify-center p-4"
+          onClick={() => setPromoOpen(false)}
+        >
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label="Featured Empty-Leg Charter Deals"
+            onClick={(e) => e.stopPropagation()}
+            className="bg-white text-slate-900 rounded-2xl w-full max-w-[600px] p-5 sm:p-6 pt-9 sm:pt-10 relative shadow-2xl"
+          >
+            <button
+              type="button"
+              onClick={() => setPromoOpen(false)}
+              aria-label="Close empty-leg showcase"
+              className="absolute top-3 right-3.5 text-slate-400 hover:text-slate-800 p-1 cursor-pointer"
+            >
+              <X className="w-4 h-4" />
+            </button>
+
+            {/* Aircraft Image Carousel */}
+            <div className="relative h-[220px] sm:h-[290px] w-full rounded-xl overflow-hidden bg-slate-900 mb-5">
+              <Image
+                src={activePromo.image}
+                alt={activePromo.aircraft}
+                fill
+                className="object-cover"
+              />
+              <button
+                type="button"
+                aria-label="Previous empty leg"
+                onClick={() =>
+                  setPromoIdx((prev) => (prev === 0 ? EMPTY_LEGS.length - 1 : prev - 1))
+                }
+                className="absolute left-2.5 top-1/2 -translate-y-1/2 w-8 h-10 bg-black/55 hover:bg-black/80 text-white flex items-center justify-center rounded transition-colors cursor-pointer"
+              >
+                <ChevronLeft className="w-4 h-4" />
+              </button>
+              <button
+                type="button"
+                aria-label="Next empty leg"
+                onClick={() => setPromoIdx((prev) => (prev + 1) % EMPTY_LEGS.length)}
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 w-8 h-10 bg-black/55 hover:bg-black/80 text-white flex items-center justify-center rounded transition-colors cursor-pointer"
+              >
+                <ChevronRight className="w-4 h-4" />
+              </button>
+            </div>
+
+            {/* Route Row */}
+            <div className="grid grid-cols-11 items-center gap-2 mb-5">
+              <div className="col-span-4">
+                <div className="font-bold text-slate-900 text-base sm:text-lg leading-tight">
+                  {activePromo.fromCity}
+                </div>
+                <div className="text-[11px] text-slate-500 mt-0.5 leading-snug">
+                  {activePromo.fromAirport}
+                </div>
+              </div>
+
+              <div className="col-span-3 flex items-center justify-center gap-2 text-[#B72447]">
+                <span className="h-px flex-1 border-b border-dashed border-slate-300" />
+                <Plane className="w-4 h-4 rotate-45 shrink-0" />
+                <span className="h-px flex-1 border-b border-dashed border-slate-300" />
+              </div>
+
+              <div className="col-span-4 text-right">
+                <div className="font-bold text-slate-900 text-base sm:text-lg leading-tight">
+                  {activePromo.toCity}
+                </div>
+                <div className="text-[11px] text-slate-500 mt-0.5 leading-snug">
+                  {activePromo.toAirport}
+                </div>
+              </div>
+            </div>
+
+            {/* Bottom Aircraft + Price & Reserve CTA */}
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+              <div>
+                <div className="font-bold text-slate-900 text-base sm:text-lg leading-snug">
+                  {activePromo.aircraft}
+                </div>
+                <div className="text-[11px] text-slate-500 mt-0.5">
+                  Seats: {activePromo.seats} • {activePromo.windowLabel}
+                </div>
+              </div>
+
+              <div className="sm:text-right shrink-0 space-y-2">
+                <div className="font-extrabold text-slate-950 text-base sm:text-lg">
+                  {activePromo.nowEstimate}
+                </div>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setPromoOpen(false);
+                    openQuoteModal(
+                      `Reserve Empty-Leg (${activePromo.fromCity} -> ${activePromo.toCity})`,
+                      `${activePromo.fromCity} -> ${activePromo.toCity} (${activePromo.aircraft})`
+                    );
+                  }}
+                  className="w-full sm:w-auto bg-[#121212] hover:bg-[#B72447] text-white font-semibold text-xs px-8 py-3 transition-colors cursor-pointer"
+                >
+                  Reserve Now
+                </button>
+              </div>
+            </div>
           </div>
         </div>
       )}
