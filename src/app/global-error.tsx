@@ -21,7 +21,9 @@ export default function GlobalError({
         const lastReload = Number(sessionStorage.getItem('global_chunk_reload_at') || '0');
         if (Date.now() - lastReload > 10000) {
           sessionStorage.setItem('global_chunk_reload_at', String(Date.now()));
-          window.location.reload();
+          const url = new URL(window.location.href);
+          url.searchParams.set('_r', String(Date.now()));
+          window.location.replace(url.toString());
         }
       } catch {
         window.location.reload();
@@ -38,7 +40,12 @@ export default function GlobalError({
             A new version of the app was deployed. Click below to refresh.
           </p>
           <button
-            onClick={() => window.location.reload()}
+            type="button"
+            onClick={() => {
+              const url = new URL(window.location.href);
+              url.searchParams.set('_r', String(Date.now()));
+              window.location.replace(url.toString());
+            }}
             className="bg-brand-600 text-white font-bold text-xs px-6 py-3 rounded-full shadow-md cursor-pointer"
           >
             Refresh Application

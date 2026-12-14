@@ -13,6 +13,21 @@ function isChunkMismatchError(error: Error & { digest?: string }) {
   );
 }
 
+function cacheBustReload() {
+  try {
+    if ('caches' in window) {
+      caches.keys().then((names) => {
+        names.forEach((n) => caches.delete(n));
+      });
+    }
+  } catch {
+    // ignore cache storage errors
+  }
+  const url = new URL(window.location.href);
+  url.searchParams.set('_r', String(Date.now()));
+  window.location.replace(url.toString());
+}
+
 export default function Error({
   error,
   reset,
@@ -28,16 +43,16 @@ export default function Error({
       const lastReload = Number(sessionStorage.getItem('chunk_error_reload_at') || '0');
       if (Date.now() - lastReload > 10000) {
         sessionStorage.setItem('chunk_error_reload_at', String(Date.now()));
-        window.location.reload();
+        cacheBustReload();
       }
     } catch {
-      window.location.reload();
+      cacheBustReload();
     }
   }, [isChunkError]);
 
   const handleRetry = () => {
     if (isChunkError) {
-      window.location.href = window.location.pathname + window.location.search;
+      cacheBustReload();
     } else {
       reset();
     }

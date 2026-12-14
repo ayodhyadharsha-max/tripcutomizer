@@ -3,12 +3,11 @@
  * Optimized for Instant APK Launch, Offline Resiliency & Fast Photo Delivery
  */
 
-const STATIC_CACHE = 'tripcustomizer-static-v9';
-const IMAGE_CACHE = 'tripcustomizer-images-v9';
-const PAGES_CACHE = 'tripcustomizer-pages-v9';
+const STATIC_CACHE = 'tripcustomizer-static-v10';
+const IMAGE_CACHE = 'tripcustomizer-images-v10';
+const PAGES_CACHE = 'tripcustomizer-pages-v10';
 
 const PRECACHE_ASSETS = [
-  '/',
   '/manifest.json',
   '/hero-banner.webp',
   '/favicon.ico',
@@ -153,33 +152,22 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // C. HTML Page Navigation (Instant Stale-While-Revalidate)
-  // If page is cached, serve in 0ms and update in background. If not, fetch immediately!
+  // C. HTML Page Navigation (Network-First so fresh Vercel deployments never serve stale chunk manifests)
   if (request.mode === 'navigate' || request.headers.get('accept')?.includes('text/html')) {
     event.respondWith(
       (async () => {
         const cache = await caches.open(PAGES_CACHE);
-        const cachedResponse = await cache.match(request);
-
-        const networkFetch = fetch(request)
-          .then((networkResponse) => {
-            if (networkResponse && networkResponse.status === 200) {
-              cache.put(request, networkResponse.clone());
-            }
-            return networkResponse;
-          })
-          .catch(() => null);
-
-        // Instant 0ms return if cached!
-        if (cachedResponse) {
-          event.waitUntil(networkFetch);
-          return cachedResponse;
+        try {
+          const networkResponse = await fetch(request, { cache: 'no-store' });
+          if (networkResponse && networkResponse.status === 200) {
+            cache.put(request, networkResponse.clone()).catch(() => {});
+          }
+          return networkResponse;
+        } catch (err) {
+          const cachedResponse = await cache.match(request);
+          if (cachedResponse) return cachedResponse;
+          return (await caches.match('/')) || new Response('Offline', { status: 503 });
         }
-
-        const networkResponse = await networkFetch;
-        if (networkResponse) return networkResponse;
-
-        return (await caches.match('/')) || new Response('Offline', { status: 503 });
       })()
     );
     return;

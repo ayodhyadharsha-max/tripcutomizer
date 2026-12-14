@@ -346,13 +346,13 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{
             __html: `
               if (typeof window !== 'undefined') {
-                if ('caches' in window && !localStorage.getItem('tc_cache_clean_v8')) {
+                if ('caches' in window && !localStorage.getItem('tc_cache_clean_v10')) {
                   caches.keys().then(function(names) {
                     for (var name of names) {
                       caches.delete(name);
                     }
                   });
-                  localStorage.setItem('tc_cache_clean_v8', '1');
+                  localStorage.setItem('tc_cache_clean_v10', '1');
                 }
                 if ('serviceWorker' in navigator) {
                   window.addEventListener('load', function() {
