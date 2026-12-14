@@ -37,6 +37,7 @@ export const CharterExperience: React.FC = () => {
   const [travelDate, setTravelDate] = useState('');
   const [dateInputActive, setDateInputActive] = useState(false);
   const [guests, setGuests] = useState('');
+  const [guestsOpen, setGuestsOpen] = useState(false);
 
   // Interactive step-2 inside Hero Card & Modal
   const [heroStep2, setHeroStep2] = useState(false);
@@ -273,32 +274,56 @@ export const CharterExperience: React.FC = () => {
                         </div>
                       </div>
 
-                      {/* Guests */}
-                      <div className="border-b border-white/25 pb-2">
-                        <label htmlFor="bmj-guests" className="text-[11px] text-slate-300 block mb-1">
+                      {/* Guests Custom Dropdown (avoids native double arrow & DOM text leak) */}
+                      <div className="border-b border-white/25 pb-2 relative">
+                        <label className="text-[11px] text-slate-300 block mb-1">
                           Guests
                         </label>
-                        <div className="flex items-center gap-2 relative">
-                          <select
-                            id="bmj-guests"
-                            required
-                            value={guests}
-                            onChange={(e) => setGuests(e.target.value)}
-                            style={{ WebkitAppearance: 'none', MozAppearance: 'none', appearance: 'none' }}
-                            className={`w-full bg-transparent pr-6 text-xs font-medium appearance-none focus:outline-none cursor-pointer ${
-                              guests ? 'text-white' : 'text-slate-400'
+                        <button
+                          type="button"
+                          onClick={() => setGuestsOpen((o) => !o)}
+                          aria-expanded={guestsOpen}
+                          aria-haspopup="listbox"
+                          className="w-full flex items-center justify-between gap-2 text-left text-xs font-medium focus:outline-none cursor-pointer"
+                        >
+                          <span className={guests ? 'text-white' : 'text-slate-400'}>
+                            {guests || 'How many people you are travelling with'}
+                          </span>
+                          <ChevronDown
+                            className={`w-4 h-4 text-slate-400 shrink-0 transition-transform ${
+                              guestsOpen ? 'rotate-180' : ''
                             }`}
+                          />
+                        </button>
+                        {guestsOpen && (
+                          <div
+                            role="listbox"
+                            className="absolute left-0 right-0 top-full mt-1 bg-[#181818] border border-white/15 shadow-2xl z-30 py-1 text-xs"
                           >
-                            <option className="bg-[#121212] text-slate-400" value="" disabled hidden>
-                              How many people you are travelling with
-                            </option>
-                            <option className="bg-[#121212] text-white" value="1–4 Passengers">1–4 Passengers (Light Jet / Heli)</option>
-                            <option className="bg-[#121212] text-white" value="5–8 Passengers">5–8 Passengers (Mid-Size Jet)</option>
-                            <option className="bg-[#121212] text-white" value="9–16 Passengers">9–16 Passengers (Heavy Jet)</option>
-                            <option className="bg-[#121212] text-white" value="50–180 Guests">50–180 Guests (Wedding Airliner)</option>
-                          </select>
-                          <ChevronDown className="w-4 h-4 text-slate-400 shrink-0 pointer-events-none" />
-                        </div>
+                            {[
+                              '1–4 Passengers (Light Jet / Heli)',
+                              '5–8 Passengers (Mid-Size Jet)',
+                              '9–16 Passengers (Heavy Jet)',
+                              '50–180 Guests (Wedding Airliner)',
+                            ].map((opt) => (
+                              <button
+                                key={opt}
+                                type="button"
+                                role="option"
+                                aria-selected={guests === opt}
+                                onClick={() => {
+                                  setGuests(opt);
+                                  setGuestsOpen(false);
+                                }}
+                                className={`w-full text-left px-3 py-2 hover:bg-[#B72447] hover:text-white transition-colors cursor-pointer ${
+                                  guests === opt ? 'bg-white/10 text-white font-semibold' : 'text-slate-200'
+                                }`}
+                              >
+                                {opt}
+                              </button>
+                            ))}
+                          </div>
+                        )}
                       </div>
 
                       <button
