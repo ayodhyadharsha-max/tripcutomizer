@@ -11,6 +11,7 @@ const AppDownloadBanner = dynamic(() => import('@/components/homepage/AppDownloa
 const TourismBoardSection = dynamic(() => import('@/components/homepage/TourismBoardSection').then((m) => m.TourismBoardSection));
 const SpecialsSection = dynamic(() => import('@/components/homepage/SpecialsSection').then((m) => m.SpecialsSection));
 const FlightPromotions = dynamic(() => import('@/components/homepage/FlightPromotions').then((m) => m.FlightPromotions));
+const PrivateCharterSection = dynamic(() => import('@/components/homepage/PrivateCharterSection').then((m) => m.PrivateCharterSection));
 const HotelStaysSection = dynamic(() => import('@/components/homepage/HotelStaysSection').then((m) => m.HotelStaysSection));
 const WhyChooseUs = dynamic(() => import('@/components/homepage/WhyChooseUs').then((m) => m.WhyChooseUs));
 const TrendingEditorialGuides = dynamic(() => import('@/components/homepage/TrendingEditorialGuides').then((m) => m.TrendingEditorialGuides));
@@ -262,6 +263,9 @@ export default function Home() {
 
         {/* Top Flight Routes */}
         <FlightPromotions />
+
+        {/* TC Private Aviation: Private Jets & VIP Helicopters */}
+        <PrivateCharterSection />
 
         {/* Explore Hotel Stays */}
         <HotelStaysSection />

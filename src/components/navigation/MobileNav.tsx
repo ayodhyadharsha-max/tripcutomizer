@@ -166,6 +166,13 @@ export const MobileNav: React.FC<MobileNavProps> = ({ isOpen, onClose }) => {
           <div className="border-t border-slate-100 pt-3">
             <span className="text-[10px] uppercase font-bold text-slate-400 tracking-wider block mb-2">More Services</span>
             <div className="space-y-1">
+              <Link href="/private-jet-charter" prefetch={false} onClick={onClose} className="flex items-center justify-between p-2 rounded-lg hover:bg-slate-100">
+                <div className="flex items-center space-x-2.5">
+                  <Plane className="w-4 h-4 text-amber-600" />
+                  <span className="font-bold">Private Jets &amp; Charters</span>
+                </div>
+                <ChevronRight className="w-3.5 h-3.5 text-slate-400" />
+              </Link>
               <Link href="/gift-cards" prefetch={false} onClick={onClose} className="flex items-center justify-between p-2 rounded-lg hover:bg-slate-100">
                 <div className="flex items-center space-x-2.5">
                   <Gift className="w-4 h-4 text-slate-500" />

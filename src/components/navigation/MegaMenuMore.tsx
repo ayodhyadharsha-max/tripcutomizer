@@ -2,10 +2,11 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Gift, Percent, Award, Building2, Users, BookOpen, Briefcase, Info, Mail } from 'lucide-react';
+import { Gift, Percent, Award, Building2, Users, BookOpen, Briefcase, Info, Mail, Plane } from 'lucide-react';
 
 export const MegaMenuMore: React.FC = () => {
   const moreLinks = [
+    { title: 'Private Jets & Charters', href: '/private-jet-charter', desc: 'VIP jets, helicopters & empty-leg flights', icon: Plane },
     { title: 'Travel Gift Cards', href: '/gift-cards', desc: 'Instant e-gift vouchers for holidays & flights', icon: Gift },
     { title: 'Offers & Discounts', href: '/offers', desc: 'Bank cashbacks, holiday deals & promo codes', icon: Percent },
     { title: 'Loyalty Rewards Program', href: '/loyalty', desc: 'Earn reward points on every booking', icon: Award },

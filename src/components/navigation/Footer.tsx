@@ -130,6 +130,7 @@ export const Footer: React.FC = () => {
                 <li><Link href="/mice" className="hover:text-white transition-colors block py-0.5">Meetings & MICE</Link></li>
                 <li><Link href="/gift-cards" className="hover:text-white transition-colors block py-0.5">Gift Cards</Link></li>
                 <li><Link href="/flights" className="hover:text-white transition-colors block py-0.5">Flights</Link></li>
+                <li><Link href="/private-jet-charter" className="hover:text-amber-300 transition-colors block py-0.5">Private Jets &amp; Charters</Link></li>
                 <li><Link href="/hotels" className="hover:text-white transition-colors block py-0.5">Hotels</Link></li>
                 <li><Link href="/blog" className="hover:text-white transition-colors block py-0.5">Travel Blog</Link></li>
                 <li><Link href="/corporate-travel" className="hover:text-white transition-colors block py-0.5">Corporate Travel</Link></li>
@@ -191,6 +192,7 @@ export const Footer: React.FC = () => {
                 <li><Link href="/mice" className="hover:text-white transition-colors">Meetings & MICE</Link></li>
                 <li><Link href="/gift-cards" className="hover:text-white transition-colors">Gift Cards</Link></li>
                 <li><Link href="/flights" className="hover:text-white transition-colors">Flights</Link></li>
+                <li><Link href="/private-jet-charter" className="hover:text-amber-300 transition-colors">Private Jets &amp; Charters</Link></li>
                 <li><Link href="/hotels" className="hover:text-white transition-colors">Hotels</Link></li>
                 <li><Link href="/blog" className="hover:text-white transition-colors">Travel Blog</Link></li>
                 <li><Link href="/corporate-travel" className="hover:text-white transition-colors">Corporate Travel</Link></li>
