@@ -1,9 +1,23 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Private Jet & VIP Helicopter Charter India | Trip Customizer',
+  title: 'Book Private Jet, Helicopter Charter & Air Ambulance in India | Trip Customizer',
   description:
-    'Book private jet charters, air ambulances, wedding aircraft & Char Dham / Ayodhya VIP helicopters via DGCA-approved NSOP operators. Get aircraft options in 30 mins.',
+    'Hire private jets, luxury helicopters, empty leg flights, air ambulance rescue & Char Dham / wedding charters in India. Transparent hourly charter rates & 24x7 quote desk.',
+  keywords: [
+    'private jet charter India',
+    'hire private jet India',
+    'book private plane',
+    'helicopter charter India',
+    'private jet cost India',
+    'empty leg flights India',
+    'wedding private jet India',
+    'Char Dham helicopter yatra',
+    'air ambulance India',
+    'corporate jet hire India',
+    'private plane Delhi Mumbai',
+    'VIP aircraft charter',
+  ],
   alternates: {
     canonical: 'https://www.tripcustomizer.com/private-jet-charter',
   },

@@ -11,6 +11,7 @@ import {
   EXCLUSIVES,
   EMPTY_LEGS,
   FLEET_CATEGORIES,
+  HOURLY_RATES,
   CHARTER_FAQS,
 } from './charterData';
 import {
@@ -788,10 +789,46 @@ export const CharterExperience: React.FC = () => {
       </section>
 
       {/* =================================================================== */}
-      {/* 7. COMPLIANCE, CONTACT BAR & AEO FAQs                               */}
+      {/* 7. PRIVATE JET & HELICOPTER COST GUIDE + COMPLIANCE + AEO FAQs      */}
       {/* =================================================================== */}
       <section className="py-14 bg-slate-50 border-t border-slate-200">
-        <Container>
+        <Container className="space-y-12">
+          {/* Indicative Hourly Rate Guide Table (High-Intent AEO Snippet Magnet) */}
+          <div className="bg-white border border-slate-200 p-6 sm:p-8 shadow-xs">
+            <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 mb-3">
+              <h2 className="text-2xl sm:text-3xl font-light text-slate-900 tracking-tight shrink-0">
+                Private Jet &amp; Helicopter Charter Cost in India
+              </h2>
+              <div className="hidden sm:block h-px flex-1 bg-slate-300" />
+            </div>
+            <p className="text-xs sm:text-sm text-slate-600 mb-6 max-w-3xl">
+              Indicative flying-hour charter benchmarks in India (excludes airport handling, positioning, crew halt &amp; 18% GST). Request an exact all-inclusive quote for your sector.
+            </p>
+
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr className="bg-[#121212] text-white">
+                    <th className="py-3 px-4 font-semibold">Aircraft Category</th>
+                    <th className="py-3 px-4 font-semibold">Popular Models</th>
+                    <th className="py-3 px-4 font-semibold">Indicative Rate / Hr</th>
+                    <th className="py-3 px-4 font-semibold">Best Routes &amp; Use Case</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-200">
+                  {HOURLY_RATES.map((row) => (
+                    <tr key={row.category} className="hover:bg-[#F6F5F3] transition-colors">
+                      <td className="py-3 px-4 font-bold text-slate-900">{row.category}</td>
+                      <td className="py-3 px-4 text-slate-700">{row.models}</td>
+                      <td className="py-3 px-4 font-extrabold text-[#B72447] whitespace-nowrap">{row.hourlyRate}</td>
+                      <td className="py-3 px-4 text-slate-600">{row.idealFor}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             {/* FAQs */}
             <div className="lg:col-span-7 space-y-4">

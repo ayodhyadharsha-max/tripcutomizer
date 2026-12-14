@@ -291,21 +291,76 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
   },
 ];
 
+export const HOURLY_RATES = [
+  {
+    category: 'Turboprop Aircraft (6–10 Pax)',
+    models: 'King Air C90 / B200, Pilatus PC-12',
+    hourlyRate: '₹1,50,000 – ₹2,50,000 / hr',
+    idealFor: 'Short regional runways, Ayodhya, Shirdi & hill airfields',
+  },
+  {
+    category: 'Light Business Jets (6–8 Pax)',
+    models: 'Citation CJ2+, Phenom 300',
+    hourlyRate: '₹2,50,000 – ₹4,00,000 / hr',
+    idealFor: 'Delhi ↔ Mumbai, Udaipur, Goa, Bengaluru executive hops',
+  },
+  {
+    category: 'Mid-Size Jets (8–10 Pax)',
+    models: 'Hawker 850XP, Citation XLS, Learjet 60',
+    hourlyRate: '₹4,00,000 – ₹6,50,000 / hr',
+    idealFor: 'Stand-up corporate cabins & India ↔ Dubai flights',
+  },
+  {
+    category: 'Heavy & Long-Range Jets (10–16 Pax)',
+    models: 'Challenger 604, Falcon 2000, Global 6000',
+    hourlyRate: '₹7,00,000 – ₹15,00,000+ / hr',
+    idealFor: 'Non-stop international charters (Dubai, Europe, Maldives)',
+  },
+  {
+    category: 'Single & Twin-Engine Helicopters (5–7 Pax)',
+    models: 'Bell 407, Airbus H125 / H130, AW109',
+    hourlyRate: '₹1,20,000 – ₹3,00,000 / hr',
+    idealFor: 'Char Dham VIP yatras, wedding arrivals & point-to-point drops',
+  },
+  {
+    category: 'Air Ambulance / Medical Rescue',
+    models: 'ICU Turboprop / Medevac Jet & Helicopter',
+    hourlyRate: '₹3,00,000 – ₹6,00,000+ / hr',
+    idealFor: 'Bed-to-bed emergency medical transfers with ICU doctors',
+  },
+];
+
 export const CHARTER_FAQS = [
   {
-    q: 'How quickly can Trip Customizer arrange a private jet or helicopter charter?',
-    a: 'All on-demand flights are coordinated via DGCA-approved Non-Scheduled Operator Permit (NSOP) aviation partners. Domestic charters can typically be positioned within 3–6 hours subject to slot & crew duty clearances, and quotes are delivered within 30 minutes.',
+    q: 'How much does it cost to hire a private jet or helicopter in India?',
+    a: 'Private charter pricing is billed per flying hour plus positioning (if applicable), airport landing/parking, crew halt, and 18% GST. Indicative hourly rates start around ₹1.5–2.5 Lakh/hr for turboprops, ₹2.5–4.0 Lakh/hr for light jets, ₹4.0–6.5 Lakh/hr for mid-size jets, ₹7.0–15+ Lakh/hr for heavy jets, and ₹1.2–3.0 Lakh/hr for helicopters.',
   },
   {
-    q: 'Can we book VIP helicopter charters for Char Dham Yatra or Ayodhya?',
-    a: 'Yes. We arrange private single-engine and twin-engine helicopter charters for Char Dham (Dehradun – Yamunotri – Gangotri – Kedarnath – Badrinath) as well as point-to-point transfers to Ayodhya, Varanasi, Vaishno Devi (Katra), and wedding venues, subject to DGCA and local helipad clearances.',
+    q: 'When can private jets and helicopters fly (day vs night operations)?',
+    a: 'Single-engine helicopters generally operate from sunrise to sunset under visual flight rules, while fixed-wing private business jets and twin-engine IFR helicopters can fly at night if both origin and destination airports support night-landing facilities.',
   },
   {
-    q: 'What are Empty-Leg flights and how much do they save?',
-    a: 'An empty leg occurs when a charter jet flies unbooked while returning to base or repositioning between two cities. Travelers with flexible dates can access repositioning rates 30%–50% below standard round-trip charter pricing.',
+    q: 'How many days in advance should I book a charter or wedding helicopter?',
+    a: 'Domestic on-demand jets can often be positioned with 3–6 hours notice subject to slot availability. Defence airfields with foreign nationals require 48+ hours clearance, and wedding helipads require 2–4 weeks lead time for District Collector, fire, and police NOCs.',
   },
   {
-    q: 'Are GST invoices, VIP lounge access, and NDA confidentiality included?',
-    a: 'Yes. Every formal charter proposal itemizes flying hours, positioning legs (if any), airport handling/landing charges, crew stay, and GST compliance. Private FBO lounge boarding and strict NDAs are available on request.',
+    q: 'What are Empty-Leg flights and how much can travelers save?',
+    a: 'An empty leg is a one-way repositioning sector when an aircraft returns empty after dropping another client or moves between bases. Flexible travelers can save 30%–50% or more compared to full two-way charter rates.',
+  },
+  {
+    q: 'What is the baggage allowance and pet policy on a private jet charter?',
+    a: 'Luggage capacity depends on aircraft hold size and passenger count (typically 10–15 kg soft bags per guest on light jets/helicopters and generous cabin/hold space on heavy jets). Pet-friendly charters are available on select aircraft upon prior declaration.',
+  },
+  {
+    q: 'What is the difference between Single-Engine and Twin-Engine helicopters?',
+    a: 'Single-engine helicopters (Bell 407, Airbus H125) are ideal for daytime high-altitude hill & Char Dham yatras with 5–6 passengers, while twin-engine helicopters (AW109) add redundant power, higher weight margins, and IFR/night-capable routing for VIP corporate transfers.',
+  },
+  {
+    q: 'Can you arrange emergency Air Ambulance flights and ICU helicopter rescues?',
+    a: 'Yes. Through DGCA-approved NSOP medical aviation partners, our TC Rescue desk coordinates bed-to-bed air ambulance transfers equipped with ICU ventilators, doctors, paramedics, and priority landing clearances 24x7.',
+  },
+  {
+    q: 'Are GST invoices, VIP FBO terminal access, and NDA confidentiality included?',
+    a: 'Yes. Every formal charter proposal itemizes flying hours, positioning legs, handling/watch-hour extension charges, and GST compliance, alongside private FBO terminal boarding and strict NDAs on request.',
   },
 ];
