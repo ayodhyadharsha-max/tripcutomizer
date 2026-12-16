@@ -49,14 +49,14 @@ export const metadata: Metadata = {
     description:
       'Experience the City of Light during Dev Deepawali 2026. Official Kartik Purnima date, Ganga boat prices, Maha Aarti schedule & verified Kashi packages.',
     url: 'https://www.tripcustomizer.com/blog/varanasi-dev-deepawali-2026-dates-boat-booking-ganga-aarti-guide',
-    images: ['https://images.unsplash.com/photo-1561361513-2d000a50f0dc?q=80&w=1200&auto=format&fit=crop'],
+    images: ['/destinations/varanasi.jpg'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Dev Deepawali Varanasi 2026 Guide | Trip Customizer',
     description:
       'Official dates, boat ticket rates, Chet Singh laser show timings, and customized Kashi Vishwanath tour packages.',
-    images: ['https://images.unsplash.com/photo-1561361513-2d000a50f0dc?q=80&w=1200&auto=format&fit=crop'],
+    images: ['/destinations/varanasi.jpg'],
   },
 };
 
@@ -65,7 +65,7 @@ export default function DevDeepawali2026GuidePage() {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'Dev Deepawali Varanasi 2026: Official Date, Ghats Schedule, Boat Price & Kashi Guide 🪔✨',
-    image: 'https://images.unsplash.com/photo-1561361513-2d000a50f0dc?q=80&w=1200&auto=format&fit=crop',
+    image: '/destinations/varanasi.jpg',
     author: {
       '@type': 'Person',
       name: 'Trip Customizer Spiritual Expeditions Editorial',

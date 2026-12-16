@@ -189,7 +189,7 @@ export default function ViralDiwaliHolidayDestinationsPage() {
       highlights:
         'The ultimate festival of lights on Earth: 1 Million+ earthen oil lamps (diyas) floating on the sacred Ganga River across 84 ghats, grand Maha Ganga Aarti, and VIP darshan at Kashi Vishwanath corridor.',
       packageUrl: '/destinations/varanasi',
-      image: 'https://images.unsplash.com/photo-1561361513-2d000a50f0dc?q=80&w=800&auto=format&fit=crop',
+      image: '/destinations/varanasi.jpg',
       itinerarySnippet:
         'Day 1: Varanasi arrival & evening Dashashwamedh Ganga Aarti boat ride | Day 2: Kashi Vishwanath VIP corridor & Sarnath Buddhist stupa | Day 3: Sunrise boat ride on Assi Ghat & local silk saree shopping | Day 4: Departure',
     },

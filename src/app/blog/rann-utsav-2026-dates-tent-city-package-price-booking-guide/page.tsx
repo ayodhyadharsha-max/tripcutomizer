@@ -50,14 +50,14 @@ export const metadata: Metadata = {
     description:
       'Plan your trip to the world-renowned White Desert of Kutch. Tent City Dhordo packages, Full Moon schedule, permits, and curated itineraries.',
     url: 'https://www.tripcustomizer.com/blog/rann-utsav-2026-dates-tent-city-package-price-booking-guide',
-    images: ['https://images.unsplash.com/photo-1609137144813-7d9921338f24?q=80&w=1200&auto=format&fit=crop'],
+    images: ['/destinations/kutch.jpg'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Rann Utsav 2026-2027 Master Booking Guide | Trip Customizer',
     description:
       'Official dates, Dhordo Tent City tariffs, Full Moon dates, online permits, and customized Kutch holiday packages.',
-    images: ['https://images.unsplash.com/photo-1609137144813-7d9921338f24?q=80&w=1200&auto=format&fit=crop'],
+    images: ['/destinations/kutch.jpg'],
   },
 };
 
@@ -66,7 +66,7 @@ export default function RannUtsav2026GuidePage() {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'Rann Utsav 2026-2027: Official Dates, Tent City Price, Full Moon Schedule & Booking Guide 🎪',
-    image: 'https://images.unsplash.com/photo-1609137144813-7d9921338f24?q=80&w=1200&auto=format&fit=crop',
+    image: '/destinations/kutch.jpg',
     author: {
       '@type': 'Person',
       name: 'Trip Customizer Cultural Expeditions Editorial',
@@ -270,7 +270,7 @@ export default function RannUtsav2026GuidePage() {
             {/* Lead Image & Caption */}
             <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
               <Image
-                src="https://images.unsplash.com/photo-1609137144813-7d9921338f24?q=80&w=1200&auto=format&fit=crop"
+                src="/destinations/kutch.jpg"
                 alt="White Desert Rann of Kutch during sunset with camel carts"
                 width={1200}
                 height={680}

@@ -48,11 +48,11 @@ export const HYDERABAD_PREMIUM_PACKAGE: HolidayPackage = {
   discountPrice: 35999,
   rating: 4.9,
   reviewsCount: 168,
-  heroImage: '/destinations/andhra-pradesh.jpg',
+  heroImage: '/destinations/hyderabad.jpg',
   gallery: [
-    'https://images.unsplash.com/photo-1605007493699-ce65834f8a00?w=1200&q=80&fm=webp&fit=crop',
-    'https://images.unsplash.com/photo-1572455857811-045fb4255b5d?w=1200&q=80&fm=webp&fit=crop',
-    'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=1200&q=80&fm=webp&fit=crop',
+    '/destinations/hyderabad.jpg',
+    '/destinations/tamilnadu.jpg',
+    '/destinations/hampi.jpg',
   ],
   highlights: [
     'Handpicked 5-Star Luxury Accommodations at Courtyard by Marriott Hyderabad',
@@ -187,11 +187,11 @@ export const HYDERABAD_CITYSCAPE_PACKAGE: HolidayPackage = {
   discountPrice: 24999,
   rating: 4.8,
   reviewsCount: 142,
-  heroImage: 'https://images.unsplash.com/photo-1572455857811-045fb4255b5d?w=1200&q=80&fm=webp&fit=crop',
+  heroImage: '/destinations/hyderabad.jpg',
   gallery: [
-    'https://images.unsplash.com/photo-1572455857811-045fb4255b5d?w=1200&q=80&fm=webp&fit=crop',
-    'https://images.unsplash.com/photo-1605007493699-ce65834f8a00?w=1200&q=80&fm=webp&fit=crop',
-    'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=1200&q=80&fm=webp&fit=crop',
+    '/destinations/hyderabad.jpg',
+    '/destinations/hampi.jpg',
+    '/destinations/tamilnadu.jpg',
   ],
   highlights: [
     'Full-Day Ramoji Film City studio tour & Snow World indoor snow park',
@@ -334,11 +334,11 @@ export const HYDERABAD_EXCITING_RAMOJI_PACKAGE: HolidayPackage = {
   discountPrice: 16999,
   rating: 4.8,
   reviewsCount: 135,
-  heroImage: 'https://images.unsplash.com/photo-1572455857811-045fb4255b5d?w=1200&q=80&fm=webp&fit=crop',
+  heroImage: '/destinations/hyderabad.jpg',
   gallery: [
-    'https://images.unsplash.com/photo-1572455857811-045fb4255b5d?w=1200&q=80&fm=webp&fit=crop',
-    'https://images.unsplash.com/photo-1605007493699-ce65834f8a00?w=1200&q=80&fm=webp&fit=crop',
-    'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=1200&q=80&fm=webp&fit=crop',
+    '/destinations/hyderabad.jpg',
+    '/destinations/hampi.jpg',
+    '/destinations/tamilnadu.jpg',
   ],
   highlights: [
     'Verified Stay at The Cent Hotel Hyderabad (3★ Standard)',
@@ -464,10 +464,10 @@ export const HYDERABAD_WEEKEND_SPECIAL_PACKAGE: HolidayPackage = {
   discountPrice: 12999,
   rating: 4.8,
   reviewsCount: 118,
-  heroImage: '/destinations/andhra-pradesh.jpg',
+  heroImage: '/destinations/hyderabad.jpg',
   gallery: [
-    'https://images.unsplash.com/photo-1605007493699-ce65834f8a00?w=1200&q=80&fm=webp&fit=crop',
-    'https://images.unsplash.com/photo-1572455857811-045fb4255b5d?w=1200&q=80&fm=webp&fit=crop',
+    '/destinations/hyderabad.jpg',
+    '/destinations/hampi.jpg',
   ],
   highlights: [
     'Verified Stay at The Cent Hotel Hyderabad (3★ Standard)',
@@ -574,11 +574,11 @@ export const HYDERABAD_SRISAILAM_PACKAGE: HolidayPackage = {
   discountPrice: 24999,
   rating: 4.9,
   reviewsCount: 145,
-  heroImage: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=1200&q=80&fm=webp&fit=crop',
+  heroImage: '/destinations/tamilnadu.jpg',
   gallery: [
-    'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=1200&q=80&fm=webp&fit=crop',
-    'https://images.unsplash.com/photo-1605007493699-ce65834f8a00?w=1200&q=80&fm=webp&fit=crop',
-    'https://images.unsplash.com/photo-1572455857811-045fb4255b5d?w=1200&q=80&fm=webp&fit=crop',
+    '/destinations/tamilnadu.jpg',
+    '/destinations/hyderabad.jpg',
+    '/destinations/hampi.jpg',
   ],
   highlights: [
     'Verified Stay at The Cent Hotel Hyderabad (3★ Standard)',

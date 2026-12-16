@@ -61,7 +61,7 @@ export default function BlogHubPage() {
       category: '🎿 Skiing & Snow Special (Dec–Feb)',
       author: 'Uttarakhand Winter Editorial Desk',
       date: 'Nov 17, 2026',
-      image: 'https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=600&auto=format&fit=crop',
+      image: '/destinations/kashmir.jpg',
       summary: 'Explore India’s skiing capital in Uttarakhand! Asia’s 4.15 km cable car tickets, beginner ski instructors, 4x4 snow tire chains, Nanda Devi views, Gorson Bugyal snow trek & 5D/4N packages @ ₹12,499.',
     },
     {
@@ -70,7 +70,7 @@ export default function BlogHubPage() {
       category: '🪔 Sacred Festival of Gods (Nov 28)',
       author: 'Spiritual Expeditions Desk',
       date: 'Nov 04, 2026',
-      image: 'https://images.unsplash.com/photo-1561361513-2d000a50f0dc?q=80&w=600&auto=format&fit=crop',
+      image: '/destinations/varanasi.jpg',
       summary: 'Dates: Nov 28, 2026! Over 15 lakh clay diyas across 84 ghats, Dashashwamedh Maha Aarti with 21 priests, Chet Singh laser show, Ganga boat booking rates & Kashi tour packages @ ₹8,999.',
     },
     {
@@ -106,7 +106,7 @@ export default function BlogHubPage() {
       category: '❄️ Winter 2026–2027 Master Guide',
       author: 'Senior Travel Editorial',
       date: 'Nov 02, 2026',
-      image: 'https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?q=80&w=600&auto=format&fit=crop',
+      image: '/destinations/himachal-pradesh.jpg',
       summary: 'Explore 2026-2027 winter wonderlands and tropical beach escapes! Kashmir Gulmarg skiing, Dubai shopping festival, Sunburn Goa, Manali snow, Rann Utsav Kutch, Vietnam & Kerala starting @ ₹13,999.',
     },
     {
@@ -115,7 +115,7 @@ export default function BlogHubPage() {
       category: '❄️ Kashmir Snow Special',
       author: 'Himalayan Expeditions Desk',
       date: 'Oct 13, 2026',
-      image: 'https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=600&auto=format&fit=crop',
+      image: '/destinations/kashmir.jpg',
       summary: 'Complete guide to booking Gondola Phase 1 (₹800) and Phase 2 (₹1,050) tickets, sold-out hacks, snow seasons, Srinagar houseboats & packages starting @ ₹12,999.',
     },
     {
@@ -133,7 +133,7 @@ export default function BlogHubPage() {
       category: '🎪 White Desert Special (Live)',
       author: 'Cultural Travel Desk',
       date: 'Oct 12, 2026',
-      image: 'https://images.unsplash.com/photo-1609137144813-7d9921338f24?q=80&w=600&auto=format&fit=crop',
+      image: '/destinations/kutch.jpg',
       summary: 'Season starting Nov 1, 2026! Complete guide to Tent City Dhordo tariffs, Full Moon night schedule, online border permits & Kutch tour packages starting @ ₹14,500.',
     },
     {

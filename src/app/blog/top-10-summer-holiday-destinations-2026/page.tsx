@@ -176,7 +176,7 @@ export default function ViralSummerHolidayDestinationsPage() {
       highlights:
         'Stunning color-shifting Pangong Tso Lake, double-humped camel safari at Hunder Sand Dunes, Magnetic Hill, and crossing the highest motorable road at Khardung La Pass.',
       packageUrl: '/holidays/ladakh',
-      image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=800&auto=format&fit=crop',
+      image: '/destinations/ladakh.jpg',
       itinerarySnippet:
         'Day 1: Leh Acclimatization | Day 2: Hall of Fame & Shanti Stupa | Day 3: Khardung La to Nubra Valley | Day 4: Nubra to Pangong Tso Lake | Day 5: Pangong sunrise & back to Leh | Day 6: Monasteries | Day 7: Fly home',
     },

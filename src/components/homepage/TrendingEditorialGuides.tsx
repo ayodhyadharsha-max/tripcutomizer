@@ -36,7 +36,7 @@ export const TrendingEditorialGuides: React.FC = () => {
       location: 'Auli & Joshimath, Uttarakhand',
       duration: '5D / 4N',
       price: '₹12,499',
-      image: 'https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=600&auto=format&fit=crop',
+      image: '/destinations/kashmir.jpg',
     },
     {
       slug: 'christmas-vacation-packages-india-best-places-to-visit-2026-guide',
@@ -76,7 +76,7 @@ export const TrendingEditorialGuides: React.FC = () => {
       location: 'Gulmarg & Srinagar, Kashmir',
       duration: '5D / 4N',
       price: '₹12,999',
-      image: 'https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=600&auto=format&fit=crop',
+      image: '/destinations/kashmir.jpg',
     },
     {
       slug: 'sunburn-goa-2026-dates-tickets-christmas-new-year-package-guide',
@@ -96,7 +96,7 @@ export const TrendingEditorialGuides: React.FC = () => {
       location: 'Dhordo White Desert, Kutch',
       duration: '4D / 3N',
       price: '₹14,500',
-      image: 'https://images.unsplash.com/photo-1609137144813-7d9921338f24?q=80&w=600&auto=format&fit=crop',
+      image: '/destinations/kutch.jpg',
     },
     {
       slug: 'pushkar-mela-2026-dates-schedule-luxury-camps-booking-guide',
@@ -116,7 +116,7 @@ export const TrendingEditorialGuides: React.FC = () => {
       location: 'Domestic Snow & Tropical Escapes',
       duration: '5D to 6D',
       price: '₹13,999',
-      image: 'https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?q=80&w=600&auto=format&fit=crop',
+      image: '/destinations/himachal-pradesh.jpg',
     },
     {
       slug: 'varanasi-dev-deepawali-2026-dates-boat-booking-ganga-aarti-guide',
@@ -126,7 +126,7 @@ export const TrendingEditorialGuides: React.FC = () => {
       location: 'Varanasi Ghats, Uttar Pradesh',
       duration: '3D / 4N',
       price: '₹8,999',
-      image: 'https://images.unsplash.com/photo-1561361513-2d000a50f0dc?q=80&w=600&auto=format&fit=crop',
+      image: '/destinations/varanasi.jpg',
     },
   ];
 

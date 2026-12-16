@@ -128,12 +128,12 @@ export function QuickPackageCreatorModal({
     { label: '🏖️ Goa', url: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1200&q=80&fm=webp&fit=crop' },
     { label: '🏙️ Dubai', url: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1200&q=80&fm=webp&fit=crop' },
     { label: '🌴 Bali', url: 'https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1200&q=80&fm=webp&fit=crop' },
-    { label: '🛕 Ayodhya', url: 'https://images.unsplash.com/photo-1707056507457-3f338d3878b2?w=1200&q=80&fm=webp&fit=crop' },
-    { label: '🎿 Auli', url: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&q=80&fm=webp&fit=crop' },
+    { label: '🛕 Ayodhya', url: '/destinations/ayodhya-varanasi.jpg' },
+    { label: '🎿 Auli', url: '/destinations/auli.jpg' },
     { label: '🐘 Kerala', url: 'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=1200&q=80&fm=webp&fit=crop' },
     { label: '🏰 Rajasthan', url: 'https://images.unsplash.com/photo-1477587458883-47145ed94245?w=1200&q=80&fm=webp&fit=crop' },
-    { label: '🏯 Thailand', url: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80&fm=webp&fit=crop' },
-    { label: '🏝️ Andaman', url: 'https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=1200&q=80&fm=webp&fit=crop' },
+    { label: '🏯 Thailand', url: '/destinations/thailand.jpg' },
+    { label: '🏝️ Andaman', url: '/destinations/andaman.jpg' },
   ];
 
   const handleDevicePhotoUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -686,11 +686,11 @@ Morning breakfast, check out from hotel and transfer smoothly to airport/railway
     if (type === 'temple') {
       setHeroImage('https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=1200&q=80&fm=webp&fit=crop');
     } else if (type === 'valley') {
-      setHeroImage('https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&q=80&fm=webp&fit=crop');
+      setHeroImage('/destinations/himachal-pradesh.jpg');
     } else if (type === 'beach') {
       setHeroImage('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80&fm=webp&fit=crop');
     } else {
-      setHeroImage('https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=1200&q=80&fm=webp&fit=crop');
+      setHeroImage('/destinations/rajasthan.jpg');
     }
   };
 

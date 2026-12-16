@@ -35,7 +35,7 @@ export const DOMESTIC_REGIONS: WebRegionDef[] = [
     "count": 100,
     "min": 9500,
     "max": 32000,
-    "img": "https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=500&q=50&fm=webp&fit=crop"
+    "img": "/destinations/kutch.jpg"
   },
   {
     "region": "Alleppey & Backwaters",
@@ -84,7 +84,7 @@ export const DOMESTIC_REGIONS: WebRegionDef[] = [
     "count": 140,
     "min": 17999,
     "max": 78000,
-    "img": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?w=500&q=50&fm=webp&fit=crop"
+    "img": "/destinations/andaman.jpg"
   },
   {
     "region": "Auli & Chopta",
@@ -134,7 +134,7 @@ export const DOMESTIC_REGIONS: WebRegionDef[] = [
     "count": 80,
     "min": 12000,
     "max": 35000,
-    "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?w=500&q=50&fm=webp&fit=crop"
+    "img": "/destinations/kanha.jpg"
   },
   {
     "region": "Coorg & Mysore",
@@ -147,7 +147,7 @@ export const DOMESTIC_REGIONS: WebRegionDef[] = [
     "count": 130,
     "min": 8999,
     "max": 26000,
-    "img": "https://images.unsplash.com/photo-1590447158019-883d8d5f8bc7?w=500&q=50&fm=webp&fit=crop"
+    "img": "/destinations/chikmagalur.jpg"
   },
   {
     "region": "Corbett National Park",
@@ -196,7 +196,7 @@ export const DOMESTIC_REGIONS: WebRegionDef[] = [
     "count": 100,
     "min": 10500,
     "max": 28000,
-    "img": "https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=500&q=50&fm=webp&fit=crop"
+    "img": "/destinations/kutch.jpg"
   },
   {
     "region": "Gangtok & Sikkim High Altitudes",
@@ -261,7 +261,7 @@ export const DOMESTIC_REGIONS: WebRegionDef[] = [
     "count": 80,
     "min": 7999,
     "max": 22000,
-    "img": "https://images.unsplash.com/photo-1600100397608-f090742f40c7?w=500&q=50&fm=webp&fit=crop"
+    "img": "/destinations/hampi.jpg"
   },
   {
     "region": "Haridwar & Rishikesh Spiritual",
@@ -347,7 +347,7 @@ export const DOMESTIC_REGIONS: WebRegionDef[] = [
     "count": 70,
     "min": 13500,
     "max": 38000,
-    "img": "https://images.unsplash.com/photo-1534177616072-ef7dc120449d?w=500&q=50&fm=webp&fit=crop"
+    "img": "/destinations/kabini.jpg"
   },
   {
     "region": "Kanyakumari & Rameshwaram",
@@ -422,7 +422,7 @@ export const DOMESTIC_REGIONS: WebRegionDef[] = [
     "count": 90,
     "min": 7500,
     "max": 19000,
-    "img": "https://images.unsplash.com/photo-1590447158019-883d8d5f8bc7?w=500&q=50&fm=webp&fit=crop"
+    "img": "/destinations/ooty.jpg"
   },
   {
     "region": "Kovalam Beach & Poovar",
@@ -497,7 +497,7 @@ export const DOMESTIC_REGIONS: WebRegionDef[] = [
     "count": 140,
     "min": 10500,
     "max": 28000,
-    "img": "https://images.unsplash.com/photo-1590447158019-883d8d5f8bc7?w=500&q=50&fm=webp&fit=crop"
+    "img": "/destinations/ooty.jpg"
   },
   {
     "region": "Nainital & Lakes Tour",
@@ -535,7 +535,7 @@ export const DOMESTIC_REGIONS: WebRegionDef[] = [
     "count": 100,
     "min": 7500,
     "max": 21000,
-    "img": "https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=500&q=50&fm=webp&fit=crop"
+    "img": "/destinations/chilika.jpg"
   },
   {
     "region": "Rajasthan Royal Palaces & Forts",
@@ -586,7 +586,7 @@ export const DOMESTIC_REGIONS: WebRegionDef[] = [
     "count": 80,
     "min": 5999,
     "max": 16000,
-    "img": "https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=500&q=50&fm=webp&fit=crop"
+    "img": "/destinations/kutch.jpg"
   },
   {
     "region": "Udaipur City of Lakes",
@@ -623,7 +623,7 @@ export const DOMESTIC_REGIONS: WebRegionDef[] = [
     "count": 110,
     "min": 5500,
     "max": 16000,
-    "img": "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=500&q=50&fm=webp&fit=crop"
+    "img": "/destinations/varanasi.jpg"
   },
   {
     "region": "Wayanad Nature & Waterfalls",
@@ -661,7 +661,7 @@ export const INTERNATIONAL_REGIONS: WebRegionDef[] = [
     "count": 80,
     "min": 29999,
     "max": 68000,
-    "img": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?w=500&q=50&fm=webp&fit=crop"
+    "img": "/destinations/verified/almaty-city.jpg"
   },
   {
     "region": "Amsterdam & Tulip Gardens",
@@ -709,7 +709,7 @@ export const INTERNATIONAL_REGIONS: WebRegionDef[] = [
     "count": 90,
     "min": 31999,
     "max": 72000,
-    "img": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?w=500&q=50&fm=webp&fit=crop"
+    "img": "/destinations/azerbaijan.jpg"
   },
   {
     "region": "Bali Tropical Beaches & Swings",
@@ -1114,7 +1114,7 @@ export const INTERNATIONAL_REGIONS: WebRegionDef[] = [
     "count": 90,
     "min": 34999,
     "max": 78000,
-    "img": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?w=500&q=50&fm=webp&fit=crop"
+    "img": "/destinations/verified/georgia-kazbegi.jpg"
   },
   {
     "region": "Thimphu & Tiger's Nest Bhutan",
@@ -1151,7 +1151,7 @@ export const INTERNATIONAL_REGIONS: WebRegionDef[] = [
     "count": 70,
     "min": 29999,
     "max": 65000,
-    "img": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?w=500&q=50&fm=webp&fit=crop"
+    "img": "/destinations/verified/almaty-city.jpg"
   },
   {
     "region": "Zurich & Matterhorn Mountain",

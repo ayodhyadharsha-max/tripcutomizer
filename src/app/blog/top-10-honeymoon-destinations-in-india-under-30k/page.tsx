@@ -247,7 +247,7 @@ export default function ViralHoneymoonUnder30kPage() {
       duration: '5 Days / 4 Nights',
       romanticHighlight: 'Riding India’s highest ropeway cable car overlooking 23,000 ft Nanda Devi snow peaks.',
       packageUrl: '/destinations/auli',
-      image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=800&auto=format&fit=crop',
+      image: '/destinations/auli.jpg',
       itinerarySnippet:
         'Day 1: Haridwar/Dehradun to Rishikesh luxury camp | Day 2: Ganga Aarti & scenic mountain drive to Joshimath | Day 3: Auli cable car ropeway ride & snow meadow walk | Day 4: Return drive to Rishikesh & riverside cafe dining | Day 5: Departure',
     },
