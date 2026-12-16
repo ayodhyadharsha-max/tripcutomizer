@@ -274,12 +274,21 @@ export default function RootLayout({
       knowsAbout: [
         'Customized Tour Packages',
         'International Holiday Packages',
+        'Private Jet & Helicopter Charters',
         'Spiritual Pilgrimage Yatras',
         'Honeymoon Packages',
         '4-Star & 5-Star Hotels',
         'Flight Bookings',
         'Tourist Visa Assistance',
       ],
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Ram Path, Near Ram Janmabhoomi Complex',
+        addressLocality: 'Ayodhya',
+        addressRegion: 'Uttar Pradesh',
+        postalCode: '224123',
+        addressCountry: 'IN',
+      },
       contactPoint: {
         '@type': 'ContactPoint',
         telephone: '+91-7408763401',
@@ -291,6 +300,7 @@ export default function RootLayout({
       sameAs: [
         'https://www.facebook.com/tripcustomizer',
         'https://www.instagram.com/tripcustomizer',
+        'https://www.linkedin.com/company/trip-customizer',
         'https://twitter.com/tripcustomizer',
       ],
     },

@@ -134,7 +134,7 @@ export const CharterExperience: React.FC = () => {
   );
 
   return (
-    <div className="bg-white text-slate-900 min-h-screen">
+    <main className="bg-white text-slate-900 min-h-screen">
       {/* =================================================================== */}
       {/* 1. BOOKMYJET-STYLE B&W FULL-BLEED HERO + FLOATING PLAN YOUR TRIP    */}
       {/* =================================================================== */}
@@ -149,11 +149,20 @@ export const CharterExperience: React.FC = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/35 to-black/65" />
 
         <Container className="relative z-10 py-10">
+          {/* Crawlable HTML Breadcrumb */}
+          <nav aria-label="Breadcrumb" className="mb-5 text-[11px] text-white/75 flex items-center gap-2">
+            <Link href="/" className="hover:text-white transition-colors">
+              Home
+            </Link>
+            <span>/</span>
+            <span className="text-amber-300 font-medium">Private Jets &amp; Charters</span>
+          </nav>
+
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
             {/* Dark Obsidian Left Card (380px width matching reference) */}
             <div className="w-full max-w-[390px] bg-[#121212]/95 backdrop-blur-md text-white p-7 sm:p-8 shadow-2xl border border-white/10">
               <div className="pb-3 border-b border-white/20 mb-5 flex items-center justify-between">
-                <h1 className="text-xl sm:text-2xl font-normal tracking-tight">Plan Your Trip</h1>
+                <h2 className="text-xl sm:text-2xl font-normal tracking-tight">Plan Your Trip</h2>
                 <span className="text-[10px] uppercase tracking-widest font-bold text-[#F06285]">
                   TC Aviation
                 </span>
@@ -426,31 +435,20 @@ export const CharterExperience: React.FC = () => {
               </datalist>
             </div>
 
-            {/* Right editorial brand tag inside hero */}
-            <div className="hidden lg:block max-w-lg text-right text-white/95 space-y-2 pb-4 drop-shadow">
-              <p className="text-xs uppercase tracking-[0.22em] text-amber-300 font-semibold whitespace-nowrap">
+            {/* Primary Page H1 & Editorial Aviation Summary */}
+            <div className="max-w-lg lg:text-right text-white/95 space-y-2 pb-2 lg:pb-4 drop-shadow">
+              <p className="text-xs uppercase tracking-[0.22em] text-amber-300 font-semibold">
                 Private Jets • Helicopters • Weddings
               </p>
-              <p className="text-2xl font-light leading-snug">
+              <h1 className="text-2xl sm:text-3xl font-light tracking-tight leading-tight text-white">
+                Private Jet &amp; Helicopter Charter India
+              </h1>
+              <p className="text-sm sm:text-base font-light leading-snug text-white/90">
                 Direct FBO departures across India, Dubai, Europe &amp; the Maldives — coordinated via
                 DGCA-approved NSOP operators.
               </p>
             </div>
           </div>
-
-          {EMPTY_LEGS.length > 3 && (
-            <div className="mt-7 flex justify-center">
-              <button
-                type="button"
-                onClick={() => setShowAllEmptyLegs((prev) => !prev)}
-                className="bg-white hover:bg-slate-900 hover:text-white text-slate-900 border border-slate-300 font-semibold text-xs px-7 py-3 rounded-full transition-colors cursor-pointer shadow-xs"
-              >
-                {showAllEmptyLegs
-                  ? 'Show Fewer Empty-Leg Routes'
-                  : `View All ${EMPTY_LEGS.length} Empty-Leg Routes`}
-              </button>
-            </div>
-          )}
         </Container>
       </section>
 
@@ -504,20 +502,6 @@ export const CharterExperience: React.FC = () => {
               </div>
             ))}
           </div>
-
-          {EMPTY_LEGS.length > 3 && (
-            <div className="mt-7 flex justify-center">
-              <button
-                type="button"
-                onClick={() => setShowAllEmptyLegs((prev) => !prev)}
-                className="bg-white hover:bg-slate-900 hover:text-white text-slate-900 border border-slate-300 font-semibold text-xs px-7 py-3 rounded-full transition-colors cursor-pointer shadow-xs"
-              >
-                {showAllEmptyLegs
-                  ? 'Show Fewer Empty-Leg Routes'
-                  : `View All ${EMPTY_LEGS.length} Empty-Leg Routes`}
-              </button>
-            </div>
-          )}
         </Container>
       </section>
 
@@ -911,6 +895,26 @@ export const CharterExperience: React.FC = () => {
                 </tbody>
               </table>
             </div>
+
+            <div className="mt-6 pt-5 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <p className="text-[11px] text-slate-600">
+                Quotes factor in flying hours, positioning leg, airport landing/watch-hour charges, crew halt &amp; GST. Pair flights with curated ground stays:
+              </p>
+              <div className="flex flex-wrap gap-2 shrink-0 text-[11px] font-semibold">
+                <Link href="/char-dham" className="px-3 py-1.5 bg-slate-100 hover:bg-[#121212] hover:text-white text-slate-800 transition-colors">
+                  Char Dham Helicopter Yatra
+                </Link>
+                <Link href="/holidays/ayodhya-varanasi" className="px-3 py-1.5 bg-slate-100 hover:bg-[#121212] hover:text-white text-slate-800 transition-colors">
+                  Ayodhya &amp; Varanasi VIP Tours
+                </Link>
+                <Link href="/holidays/dubai" className="px-3 py-1.5 bg-slate-100 hover:bg-[#121212] hover:text-white text-slate-800 transition-colors">
+                  Dubai Luxury Holidays
+                </Link>
+                <Link href="/corporate-travel" className="px-3 py-1.5 bg-slate-100 hover:bg-[#121212] hover:text-white text-slate-800 transition-colors">
+                  Corporate Aviation &amp; MICE
+                </Link>
+              </div>
+            </div>
           </div>
 
           {/* =============================================================== */}
@@ -1057,20 +1061,6 @@ export const CharterExperience: React.FC = () => {
               </div>
             </div>
           </div>
-
-          {EMPTY_LEGS.length > 3 && (
-            <div className="mt-7 flex justify-center">
-              <button
-                type="button"
-                onClick={() => setShowAllEmptyLegs((prev) => !prev)}
-                className="bg-white hover:bg-slate-900 hover:text-white text-slate-900 border border-slate-300 font-semibold text-xs px-7 py-3 rounded-full transition-colors cursor-pointer shadow-xs"
-              >
-                {showAllEmptyLegs
-                  ? 'Show Fewer Empty-Leg Routes'
-                  : `View All ${EMPTY_LEGS.length} Empty-Leg Routes`}
-              </button>
-            </div>
-          )}
         </Container>
       </section>
 
@@ -1287,6 +1277,6 @@ export const CharterExperience: React.FC = () => {
           </div>
         </div>
       )}
-    </div>
+    </main>
   );
 };

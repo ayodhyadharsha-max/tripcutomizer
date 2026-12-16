@@ -85,8 +85,8 @@ export default function Home() {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     name: 'Trip Customizer Main Sitelinks Navigation',
-    description: 'Corporate navigation sitelinks for holiday packages, honeymoon specials, spiritual yatras, and custom trip planning.',
-    numberOfItems: 8,
+    description: 'Corporate navigation sitelinks for holiday packages, honeymoon specials, private jet charters, spiritual yatras, and custom trip planning.',
+    numberOfItems: 9,
     itemListElement: [
       {
         '@type': 'SiteNavigationElement',
@@ -140,6 +140,13 @@ export default function Home() {
       {
         '@type': 'SiteNavigationElement',
         position: 8,
+        name: 'Private Jet & Helicopter Charters',
+        description: 'On-demand business jets, turboprops, empty-leg routes, and VIP Char Dham & wedding helicopter charters.',
+        url: 'https://www.tripcustomizer.com/private-jet-charter',
+      },
+      {
+        '@type': 'SiteNavigationElement',
+        position: 9,
         name: 'Travel Blog & 2026 Guides',
         description: 'Expert travel guides, itineraries, tips, and destination recommendations for 2026.',
         url: 'https://www.tripcustomizer.com/blog',
@@ -180,6 +187,7 @@ export default function Home() {
     sameAs: [
       'https://www.facebook.com/tripcustomizer',
       'https://www.instagram.com/tripcustomizer',
+      'https://www.linkedin.com/company/trip-customizer',
       'https://twitter.com/tripcustomizer',
     ],
   };

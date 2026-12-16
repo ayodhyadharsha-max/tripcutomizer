@@ -106,6 +106,7 @@ export default function SitemapPage() {
       links: [
         { label: 'Travel Blog & 2026 Guides', href: '/blog' },
         { label: 'Flights Booking Desk', href: '/flights' },
+        { label: 'Private Jet & Helicopter Charters', href: '/private-jet-charter' },
         { label: '4-Star & 5-Star Hotels', href: '/hotels' },
         { label: 'Corporate & MICE Travel', href: '/corporate-travel' },
         { label: 'Travel Insurance Desk', href: '/travel-insurance' },

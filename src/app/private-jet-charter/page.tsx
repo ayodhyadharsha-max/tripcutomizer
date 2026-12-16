@@ -10,6 +10,8 @@ export default function PrivateJetCharterPage() {
         '@type': 'Service',
         '@id': 'https://www.tripcustomizer.com/private-jet-charter#service',
         name: 'Private Jet & VIP Helicopter Charter Concierge',
+        url: 'https://www.tripcustomizer.com/private-jet-charter',
+        image: 'https://www.tripcustomizer.com/charters/jet-exterior.jpg',
         serviceType: 'Private Aviation & Air Charter Brokerage',
         provider: {
           '@type': 'TravelAgency',
@@ -20,7 +22,48 @@ export default function PrivateJetCharterPage() {
         },
         areaServed: ['India', 'United Arab Emirates', 'Europe', 'Maldives'],
         description:
-          'On-demand private business jets, VIP helicopters for Char Dham & Ayodhya, empty-leg deals, bespoke luxury jet vacations, and destination wedding charter aircraft arranged via DGCA-approved NSOP operators.',
+          'On-demand private business jets, turboprops, VIP helicopters for Char Dham & Ayodhya, empty-leg repositioning sectors, luxury jet vacations, and destination wedding charter aircraft coordinated via DGCA-approved NSOP operators.',
+        hasOfferCatalog: {
+          '@type': 'OfferCatalog',
+          name: 'Private Aircraft & Helicopter Charter Services',
+          itemListElement: [
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'Light, Mid-Size & Heavy Business Jet Charters',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'Short-Runway Turboprop Charters (Pilatus PC-12 & King Air B200)',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'VIP & Char Dham Helicopter Charters',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'One-Way Empty-Leg Repositioning Flights',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'Destination Wedding & Corporate Group Airliner Charters',
+              },
+            },
+          ],
+        },
       },
       {
         '@type': 'BreadcrumbList',
