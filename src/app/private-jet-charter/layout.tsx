@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Private Jet & Helicopter Charter India | Trip Customizer',
+  title: 'Trip Customizer | Private Aviation',
   description:
     'Hire private jets, VIP helicopters, empty-leg flights & wedding charters across India. Bespoke quotes via DGCA-approved NSOP operators. Enquire 24x7.',
   keywords: [
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     canonical: 'https://www.tripcustomizer.com/private-jet-charter',
   },
   openGraph: {
-    title: 'Private Jet & Helicopter Charter India | Trip Customizer',
+    title: 'Trip Customizer | Private Aviation — Private Jet & Helicopter Charters',
     description:
       'On-demand business jets, turboprops, empty-leg sectors & VIP helicopters across India, Dubai & global routes. Enquire 24x7.',
     url: 'https://www.tripcustomizer.com/private-jet-charter',
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Private Jet & Helicopter Charter India | Trip Customizer',
+    title: 'Trip Customizer | Private Aviation — Private Jet & Helicopter Charters',
     description:
       'Hire business jets, empty-leg flights, VIP Char Dham helicopters & wedding aircraft charters in India. Enquire 24x7.',
     images: ['https://www.tripcustomizer.com/charters/jet-exterior.jpg'],
