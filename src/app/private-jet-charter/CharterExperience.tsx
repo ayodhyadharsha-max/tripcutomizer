@@ -69,6 +69,21 @@ export const CharterExperience: React.FC = () => {
     return () => window.clearTimeout(timer);
   }, []);
 
+  // Rotate browser tab title automatically every 3.5 seconds between brand & charter service titles
+  useEffect(() => {
+    const titles = [
+      'Trip Customizer | Private Aviation',
+      'Private Jet & Helicopter Charter India',
+    ];
+    let idx = 0;
+    document.title = titles[0];
+    const interval = window.setInterval(() => {
+      idx = (idx + 1) % titles.length;
+      document.title = titles[idx];
+    }, 3500);
+    return () => window.clearInterval(interval);
+  }, []);
+
   // Quick Modal Estimate
   const [modalOpen, setModalOpen] = useState(false);
   const [modalSubject, setModalSubject] = useState('Private Jet Charter Quote');
