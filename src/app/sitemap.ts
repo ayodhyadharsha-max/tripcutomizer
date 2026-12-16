@@ -2,6 +2,12 @@ import { MetadataRoute } from 'next';
 import { getAllCatalogPackages, getCatalogPackagesByDestination } from '@/data/packageCatalog';
 import { getServerCustomPackages, getServerDeletedPackageIds } from '@/lib/serverPackageStore';
 import { getAllProgrammaticSlugs } from '@/data/programmaticPackages';
+import {
+  ALL_ROUTE_SLUGS,
+  ALL_FLEET_SLUGS,
+  ALL_GUIDE_SLUGS,
+  CORE_SILO_PAGES,
+} from '@/data/aviationCatalog';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.tripcustomizer.com';
@@ -461,8 +467,43 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
+  // 8. Private Aviation Core, Niche, Routes (33), Fleet (12) & Guides (6)
+  const aviationSiloPages: MetadataRoute.Sitemap = [
+    ...Object.keys(CORE_SILO_PAGES).map((slug) => ({
+      url: `${baseUrl}/${slug}`,
+      lastModified: currentDate,
+      changeFrequency: 'daily' as const,
+      priority: 0.92,
+    })),
+    {
+      url: `${baseUrl}/private-jet-cost-calculator`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
+      priority: 0.9,
+    },
+    ...ALL_ROUTE_SLUGS.map((slug) => ({
+      url: `${baseUrl}/routes/${slug}`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly' as const,
+      priority: 0.88,
+    })),
+    ...ALL_FLEET_SLUGS.map((slug) => ({
+      url: `${baseUrl}/fleet/${slug}`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly' as const,
+      priority: 0.85,
+    })),
+    ...ALL_GUIDE_SLUGS.map((slug) => ({
+      url: `${baseUrl}/guides/${slug}`,
+      lastModified: currentDate,
+      changeFrequency: 'monthly' as const,
+      priority: 0.86,
+    })),
+  ];
+
   return [
     ...staticPages,
+    ...aviationSiloPages,
     ...holidayDestinationPages,
     ...destinationGuidePages,
     ...honeymoonDestinationPages,

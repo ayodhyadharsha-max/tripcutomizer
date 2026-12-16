@@ -7,6 +7,7 @@ export default function robots(): MetadataRoute.Robots {
     '/admin/',
     '/agent/',
     '/api/',
+    '/thank-you',
     '/checkout',
     '/booking/checkout',
     '/booking/success',
@@ -15,7 +16,8 @@ export default function robots(): MetadataRoute.Robots {
     '/manage-booking',
   ];
 
-  const aiBots = [
+  const explicitlyAllowedBots = [
+    'Googlebot',
     'GPTBot',
     'PerplexityBot',
     'ClaudeBot',
@@ -35,7 +37,7 @@ export default function robots(): MetadataRoute.Robots {
         allow: '/',
         disallow: disallowList,
       },
-      ...aiBots.map((bot) => ({
+      ...explicitlyAllowedBots.map((bot) => ({
         userAgent: bot,
         allow: '/',
         disallow: disallowList,

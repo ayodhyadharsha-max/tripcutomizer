@@ -901,17 +901,26 @@ export const CharterExperience: React.FC = () => {
                 Quotes factor in flying hours, positioning leg, airport landing/watch-hour charges, crew halt &amp; GST. Pair flights with curated ground stays:
               </p>
               <div className="flex flex-wrap gap-2 shrink-0 text-[11px] font-semibold">
-                <Link href="/char-dham" className="px-3 py-1.5 bg-slate-100 hover:bg-[#121212] hover:text-white text-slate-800 transition-colors">
-                  Char Dham Helicopter Yatra
+                <Link href="/private-jet-cost-calculator" className="px-3 py-1.5 bg-[#B72447] text-white hover:bg-[#9E1C3B] transition-colors">
+                  Cost Calculator
                 </Link>
-                <Link href="/holidays/ayodhya-varanasi" className="px-3 py-1.5 bg-slate-100 hover:bg-[#121212] hover:text-white text-slate-800 transition-colors">
-                  Ayodhya &amp; Varanasi VIP Tours
+                <Link href="/empty-leg-flights-india" className="px-3 py-1.5 bg-slate-100 hover:bg-[#121212] hover:text-white text-slate-800 transition-colors">
+                  Empty-Leg Board
                 </Link>
-                <Link href="/holidays/dubai" className="px-3 py-1.5 bg-slate-100 hover:bg-[#121212] hover:text-white text-slate-800 transition-colors">
-                  Dubai Luxury Holidays
+                <Link href="/char-dham-helicopter" className="px-3 py-1.5 bg-slate-100 hover:bg-[#121212] hover:text-white text-slate-800 transition-colors">
+                  Char Dham Helicopter
                 </Link>
-                <Link href="/corporate-travel" className="px-3 py-1.5 bg-slate-100 hover:bg-[#121212] hover:text-white text-slate-800 transition-colors">
-                  Corporate Aviation &amp; MICE
+                <Link href="/wedding-private-jet" className="px-3 py-1.5 bg-slate-100 hover:bg-[#121212] hover:text-white text-slate-800 transition-colors">
+                  Wedding Charters
+                </Link>
+                <Link href="/routes/delhi-to-mumbai-private-jet" className="px-3 py-1.5 bg-slate-100 hover:bg-[#121212] hover:text-white text-slate-800 transition-colors">
+                  Delhi–Mumbai Jet
+                </Link>
+                <Link href="/routes/mumbai-to-dubai-private-jet" className="px-3 py-1.5 bg-slate-100 hover:bg-[#121212] hover:text-white text-slate-800 transition-colors">
+                  Mumbai–Dubai Jet
+                </Link>
+                <Link href="/guides/how-to-book-private-jet-india" className="px-3 py-1.5 bg-slate-100 hover:bg-[#121212] hover:text-white text-slate-800 transition-colors">
+                  Booking Guide
                 </Link>
               </div>
             </div>
