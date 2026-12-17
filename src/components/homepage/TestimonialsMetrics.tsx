@@ -17,19 +17,19 @@ export const TestimonialsMetrics: React.FC = () => {
       name: 'Kanan Nanavati',
       date: 'June, 2026',
       review: 'We completed our Chardham Yatra by helicopter on 6th June 2026 as a group of six. Despite weather challenges, the team ensured smooth darshan and timely return to Dehradun.',
-      avatar: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=200&auto=format&fit=crop',
+      avatar: '/homepage/avatar1.jpg',
     },
     {
       name: 'Geetha Guruswamy',
       date: 'January, 2026',
       review: 'It was a pleasure traveling again—first Europe, now Vietnam—both trips were fantastic! We loved the hotels, itinerary, food, and especially Tour Manager guidance.',
-      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop',
+      avatar: '/homepage/avatar2.jpg',
     },
     {
       name: 'Lawrence Yesudass',
       date: 'December, 2025',
       review: 'My family and I enjoyed a wonderful Europe holiday last Christmas. The entire trip was well-planned, seamless, and truly memorable. We appreciate the smooth execution.',
-      avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop',
+      avatar: '/homepage/avatar3.jpg',
     },
   ];
 

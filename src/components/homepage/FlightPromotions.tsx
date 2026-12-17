@@ -17,15 +17,15 @@ export const FlightPromotions: React.FC = () => {
   const [activeSlide, setActiveSlide] = useState(0);
 
   const routes: RouteItem[] = [
-    { city: 'Delhi', image: 'https://images.unsplash.com/photo-1587474260584-136574528ed5?q=80&w=400&auto=format&fit=crop', vias: ['Mumbai', 'Bengaluru', 'Hyderabad', 'Kolkata'] },
-    { city: 'Mumbai', image: 'https://images.unsplash.com/photo-1570168007204-dfb528c6958f?q=80&w=400&auto=format&fit=crop', vias: ['Bengaluru', 'Chennai', 'Delhi', 'Hyderabad'] },
-    { city: 'Bengaluru', image: 'https://images.unsplash.com/photo-1596176530529-78163a4f7af2?q=80&w=400&auto=format&fit=crop', vias: ['Delhi', 'Mumbai', 'Hyderabad', 'Srinagar'] },
-    { city: 'Kolkata', image: 'https://images.unsplash.com/photo-1558431382-27e303142255?q=80&w=400&auto=format&fit=crop', vias: ['Delhi', 'Mumbai', 'Hyderabad', 'Bangalore'] },
-    { city: 'Dubai', image: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=400&auto=format&fit=crop', vias: ['Mumbai', 'Delhi', 'Chennai', 'Goa'] },
-    { city: 'Singapore', image: 'https://images.unsplash.com/photo-1525625293386-3f8f99389edd?q=80&w=400&auto=format&fit=crop', vias: ['Mumbai', 'Delhi', 'Chennai', 'Hyderabad'] },
-    { city: 'London Heathrow', image: 'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?q=80&w=400&auto=format&fit=crop', vias: ['Delhi', 'Mumbai', 'Ahmedabad', 'Bangalore'] },
-    { city: 'Abu Dhabi', image: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=400&auto=format&fit=crop', vias: ['Kochi', 'Mumbai', 'Delhi', 'Bangalore'] },
-    { city: 'Bangkok', image: 'https://images.unsplash.com/photo-1508009603885-50cf7c579365?q=80&w=400&auto=format&fit=crop', vias: ['Mumbai', 'Delhi', 'Bangalore', 'Ahmedabad'] },
+    { city: 'Delhi', image: '/destinations/delhi-gate.jpg', vias: ['Mumbai', 'Bengaluru', 'Hyderabad', 'Kolkata'] },
+    { city: 'Mumbai', image: '/homepage/mumbai.jpg', vias: ['Bengaluru', 'Chennai', 'Delhi', 'Hyderabad'] },
+    { city: 'Bengaluru', image: '/homepage/bengaluru.jpg', vias: ['Delhi', 'Mumbai', 'Hyderabad', 'Srinagar'] },
+    { city: 'Kolkata', image: '/destinations/west-bengal.jpg', vias: ['Delhi', 'Mumbai', 'Hyderabad', 'Bangalore'] },
+    { city: 'Dubai', image: '/destinations/dubai.jpg', vias: ['Mumbai', 'Delhi', 'Chennai', 'Goa'] },
+    { city: 'Singapore', image: '/destinations/singapore.jpg', vias: ['Mumbai', 'Delhi', 'Chennai', 'Hyderabad'] },
+    { city: 'London Heathrow', image: '/destinations/uk.jpg', vias: ['Delhi', 'Mumbai', 'Ahmedabad', 'Bangalore'] },
+    { city: 'Abu Dhabi', image: '/destinations/abu-dhabi.jpg', vias: ['Kochi', 'Mumbai', 'Delhi', 'Bangalore'] },
+    { city: 'Bangkok', image: '/destinations/thailand.jpg', vias: ['Mumbai', 'Delhi', 'Bangalore', 'Ahmedabad'] },
   ];
 
   // Group routes into 3 items per column / slide

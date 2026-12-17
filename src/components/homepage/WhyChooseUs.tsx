@@ -18,7 +18,7 @@ export const WhyChooseUs: React.FC = () => {
         <div className="relative rounded-3xl overflow-hidden shadow-2xl min-h-[440px] flex flex-col justify-end p-6 sm:p-8 border border-slate-100">
           {/* Background Image */}
           <Image
-            src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=1600&auto=format&fit=crop"
+            src="/destinations/dubai.jpg"
             alt="Why Trip Customizer"
             fill
             className="object-cover"

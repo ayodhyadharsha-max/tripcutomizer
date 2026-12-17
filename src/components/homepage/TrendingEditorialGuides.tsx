@@ -26,7 +26,7 @@ export const TrendingEditorialGuides: React.FC = () => {
       location: 'Phuket, Krabi, Bangkok & Pattaya',
       duration: '5D / 4N',
       price: '₹21,999',
-      image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=600&auto=format&fit=crop',
+      image: '/destinations/thailand.jpg',
     },
     {
       slug: 'auli-skiing-tour-packages-ropeway-ticket-booking-winter-guide',
@@ -36,7 +36,7 @@ export const TrendingEditorialGuides: React.FC = () => {
       location: 'Auli & Joshimath, Uttarakhand',
       duration: '5D / 4N',
       price: '₹12,499',
-      image: '/destinations/kashmir.jpg',
+      image: '/destinations/auli.jpg',
     },
     {
       slug: 'christmas-vacation-packages-india-best-places-to-visit-2026-guide',
@@ -46,7 +46,7 @@ export const TrendingEditorialGuides: React.FC = () => {
       location: 'Goa, Gulmarg, Manali & Kerala',
       duration: '3D to 5D',
       price: '₹10,999',
-      image: 'https://images.unsplash.com/photo-1543258103-a62bdc069871?q=80&w=600&auto=format&fit=crop',
+      image: '/homepage/xmas.jpg',
     },
     {
       slug: 'dubai-shopping-festival-2026-dates-flight-packages-guide',
@@ -56,7 +56,7 @@ export const TrendingEditorialGuides: React.FC = () => {
       location: 'Dubai & UAE (Direct Flights)',
       duration: '5D / 4N',
       price: '₹36,999',
-      image: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=600&auto=format&fit=crop',
+      image: '/destinations/dubai.jpg',
     },
     {
       slug: 'top-10-new-year-2027-travel-packages-india-abroad-guide',
@@ -66,7 +66,7 @@ export const TrendingEditorialGuides: React.FC = () => {
       location: 'India & International Hotspots',
       duration: '4D to 6D',
       price: '₹9,999',
-      image: 'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=600&auto=format&fit=crop',
+      image: '/homepage/nye.jpg',
     },
     {
       slug: 'gulmarg-gondola-ticket-booking-online-kashmir-winter-package-guide',
@@ -86,7 +86,7 @@ export const TrendingEditorialGuides: React.FC = () => {
       location: 'Vagator & North Goa Beaches',
       duration: '4D / 3N',
       price: '₹9,999',
-      image: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=600&auto=format&fit=crop',
+      image: '/destinations/goa.jpg',
     },
     {
       slug: 'rann-utsav-2026-dates-tent-city-package-price-booking-guide',
