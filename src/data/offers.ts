@@ -80,7 +80,7 @@ export const FESTIVE_OFFERS: TravelOffer[] = [
     title: 'Flat 12% Off Christmas & New Year International Return Flights',
     code: 'FLY2027',
     validity: 'Valid till 10 Jan 2027',
-    image: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=600&auto=format&fit=crop',
+    image: '/homepage/flights.jpg',
     product: 'Festive Flights',
     badgeTone: 'bg-indigo-600 text-white',
     terms: 'Applicable on round-trip international flights departing from India.',

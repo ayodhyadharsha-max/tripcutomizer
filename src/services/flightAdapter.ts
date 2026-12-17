@@ -40,7 +40,7 @@ export class MockFlightProvider implements IFlightProvider {
       id: 'fl-1',
       airline: 'Emirates',
       airlineCode: 'EK',
-      airlineLogo: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=200&auto=format&fit=crop',
+      airlineLogo: '/homepage/flights.jpg',
       flightNumber: 'EK-511',
       fromCode: 'DEL',
       fromCity: 'New Delhi',
