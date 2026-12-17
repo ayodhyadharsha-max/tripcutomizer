@@ -142,7 +142,7 @@ export default function BlogHubPage() {
       category: '🐪 Royal Rajasthan Fair',
       author: 'Rajasthan Heritage Desk',
       date: 'Oct 12, 2026',
-      image: 'https://images.unsplash.com/photo-1544717305-2782549b5136?q=80&w=600&auto=format&fit=crop',
+      image: '/destinations/pushkar.jpg',
       summary: 'Dates: Nov 20–28, 2026! World’s largest camel fair, Kartik Purnima Maha Aarti on Pushkar lake, luxury Swiss desert camps & hot air balloon safaris starting @ ₹11,999.',
     },
     {

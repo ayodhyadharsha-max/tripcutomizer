@@ -49,14 +49,14 @@ export const metadata: Metadata = {
     description:
       'Plan your trip to the world’s largest camel fair in Pushkar, Rajasthan. Dates, Kartik Purnima schedule, luxury desert camps, hot air balloons & verified packages.',
     url: 'https://www.tripcustomizer.com/blog/pushkar-mela-2026-dates-schedule-luxury-camps-booking-guide',
-    images: ['https://images.unsplash.com/photo-1544717305-2782549b5136?q=80&w=1200&auto=format&fit=crop'],
+    images: ['/destinations/pushkar.jpg'],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Pushkar Mela 2026 Master Booking Guide | Trip Customizer',
     description:
       'Official dates, day-wise schedule, desert camps, hot air balloon rates, and customized Rajasthan holiday packages.',
-    images: ['https://images.unsplash.com/photo-1544717305-2782549b5136?q=80&w=1200&auto=format&fit=crop'],
+    images: ['/destinations/pushkar.jpg'],
   },
 };
 
@@ -65,7 +65,7 @@ export default function PushkarMela2026GuidePage() {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'Pushkar Mela 2026: Official Dates, Full Schedule, Luxury Tent Price & Booking Guide 🐪🎪',
-    image: 'https://images.unsplash.com/photo-1544717305-2782549b5136?q=80&w=1200&auto=format&fit=crop',
+    image: '/destinations/pushkar.jpg',
     author: {
       '@type': 'Person',
       name: 'Trip Customizer Rajasthan Heritage Editorial',
@@ -262,7 +262,7 @@ export default function PushkarMela2026GuidePage() {
             {/* Lead Image & Caption */}
             <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
               <Image
-                src="https://images.unsplash.com/photo-1544717305-2782549b5136?q=80&w=1200&auto=format&fit=crop"
+                src="/destinations/pushkar.jpg"
                 alt="Pushkar Camel Fair decorated camels in Thar desert sand dunes during sunset"
                 width={1200}
                 height={680}

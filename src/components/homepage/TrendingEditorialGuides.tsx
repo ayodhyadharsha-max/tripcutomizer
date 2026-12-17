@@ -106,7 +106,7 @@ export const TrendingEditorialGuides: React.FC = () => {
       location: 'Pushkar Fairgrounds, Rajasthan',
       duration: '4D / 3N',
       price: '₹11,999',
-      image: 'https://images.unsplash.com/photo-1544717305-2782549b5136?q=80&w=600&auto=format&fit=crop',
+      image: '/destinations/pushkar.jpg',
     },
     {
       slug: 'top-10-best-winter-destinations-2026',
